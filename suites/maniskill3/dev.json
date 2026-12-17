@@ -1,0 +1,3315 @@
+{
+  "suite_version": "dev",
+  "platform": "maniskill3",
+  "interface_version": "0.6",
+  "entries": [
+    {
+      "entry_id": "maniskill3-ms-co-01-a",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "composition",
+      "base_task": "PickCube-v1",
+      "task": "XSteer-CO-01-v1",
+      "task_kwargs": {
+        "condition": "A"
+      },
+      "factor": "skill_chain_order",
+      "factor_tags": [
+        "design:MS-CO-01"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "First lift the red cube to the green sphere and set it back down, then push the blue cube onto the red and white target.",
+      "counterfactual_group": "maniskill3-ms-co-01",
+      "reference_plan": [
+        {
+          "subtask": "lift cube to goal",
+          "target_ids": [
+            "cube",
+            "goal"
+          ],
+          "predicate": "event:lift:cube:goal:0.025"
+        },
+        {
+          "subtask": "push blue to target",
+          "target_ids": [
+            "blue",
+            "target"
+          ],
+          "predicate": "event:push:blue:target:0.05"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-co-01-b",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "composition",
+      "base_task": "PickCube-v1",
+      "task": "XSteer-CO-01-v1",
+      "task_kwargs": {
+        "condition": "B"
+      },
+      "factor": "skill_chain_order",
+      "factor_tags": [
+        "design:MS-CO-01"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "First push the blue cube onto the red and white target, then lift the red cube to the green sphere and set it back down.",
+      "counterfactual_group": "maniskill3-ms-co-01",
+      "reference_plan": [
+        {
+          "subtask": "push blue to target",
+          "target_ids": [
+            "blue",
+            "target"
+          ],
+          "predicate": "event:push:blue:target:0.05"
+        },
+        {
+          "subtask": "lift cube to goal",
+          "target_ids": [
+            "cube",
+            "goal"
+          ],
+          "predicate": "event:lift:cube:goal:0.025"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-co-02-a",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "composition",
+      "base_task": "StackCube-v1",
+      "task": "XSteer-CO-02-v1",
+      "task_kwargs": {
+        "condition": "A"
+      },
+      "factor": "skill_chain_order",
+      "factor_tags": [
+        "design:MS-CO-02"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "First stack the red cube on the green cube, then put the blue ball in the bin.",
+      "counterfactual_group": "maniskill3-ms-co-02",
+      "reference_plan": [
+        {
+          "subtask": "stack cube on green",
+          "target_ids": [
+            "cube",
+            "green"
+          ],
+          "predicate": "event:stack:cube:green:0.01"
+        },
+        {
+          "subtask": "put ball in bin",
+          "target_ids": [
+            "ball",
+            "bin"
+          ],
+          "predicate": "event:in:ball:bin:0.025"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-co-02-b",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "composition",
+      "base_task": "StackCube-v1",
+      "task": "XSteer-CO-02-v1",
+      "task_kwargs": {
+        "condition": "B"
+      },
+      "factor": "skill_chain_order",
+      "factor_tags": [
+        "design:MS-CO-02"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "First put the blue ball in the bin, then stack the red cube on the green cube.",
+      "counterfactual_group": "maniskill3-ms-co-02",
+      "reference_plan": [
+        {
+          "subtask": "put ball in bin",
+          "target_ids": [
+            "ball",
+            "bin"
+          ],
+          "predicate": "event:in:ball:bin:0.025"
+        },
+        {
+          "subtask": "stack cube on green",
+          "target_ids": [
+            "cube",
+            "green"
+          ],
+          "predicate": "event:stack:cube:green:0.01"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-co-03-a",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "composition",
+      "base_task": "StackCube-v1",
+      "task": "XSteer-CO-03-v1",
+      "task_kwargs": {
+        "condition": "A"
+      },
+      "factor": "skill_chain_order",
+      "factor_tags": [
+        "design:MS-CO-03"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "First stack the red cube on the green cube, then pull the blue cube onto the red and white target.",
+      "counterfactual_group": "maniskill3-ms-co-03",
+      "reference_plan": [
+        {
+          "subtask": "stack cube on green",
+          "target_ids": [
+            "cube",
+            "green"
+          ],
+          "predicate": "event:stack:cube:green:0.01"
+        },
+        {
+          "subtask": "push blue to target",
+          "target_ids": [
+            "blue",
+            "target"
+          ],
+          "predicate": "event:push:blue:target:0.05"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-co-03-b",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "composition",
+      "base_task": "StackCube-v1",
+      "task": "XSteer-CO-03-v1",
+      "task_kwargs": {
+        "condition": "B"
+      },
+      "factor": "skill_chain_order",
+      "factor_tags": [
+        "design:MS-CO-03"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "First pull the blue cube onto the red and white target, then stack the red cube on the green cube.",
+      "counterfactual_group": "maniskill3-ms-co-03",
+      "reference_plan": [
+        {
+          "subtask": "push blue to target",
+          "target_ids": [
+            "blue",
+            "target"
+          ],
+          "predicate": "event:push:blue:target:0.05"
+        },
+        {
+          "subtask": "stack cube on green",
+          "target_ids": [
+            "cube",
+            "green"
+          ],
+          "predicate": "event:stack:cube:green:0.01"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-co-04-a",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "composition",
+      "base_task": "PushCube-v1",
+      "task": "XSteer-CO-04-v1",
+      "task_kwargs": {
+        "condition": "A"
+      },
+      "factor": "skill_chain_order",
+      "factor_tags": [
+        "design:MS-CO-04"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "First push the blue cube on the left onto the far target, then pull the blue cube on the right onto the near target.",
+      "counterfactual_group": "maniskill3-ms-co-04",
+      "reference_plan": [
+        {
+          "subtask": "push blue_a to far target",
+          "target_ids": [
+            "blue_a",
+            "far_target"
+          ],
+          "predicate": "event:push:blue_a:far_target:0.05"
+        },
+        {
+          "subtask": "push blue_b to near target",
+          "target_ids": [
+            "blue_b",
+            "near_target"
+          ],
+          "predicate": "event:push:blue_b:near_target:0.05"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-co-04-b",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "composition",
+      "base_task": "PushCube-v1",
+      "task": "XSteer-CO-04-v1",
+      "task_kwargs": {
+        "condition": "B"
+      },
+      "factor": "skill_chain_order",
+      "factor_tags": [
+        "design:MS-CO-04"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "First pull the blue cube on the right onto the near target, then push the blue cube on the left onto the far target.",
+      "counterfactual_group": "maniskill3-ms-co-04",
+      "reference_plan": [
+        {
+          "subtask": "push blue_b to near target",
+          "target_ids": [
+            "blue_b",
+            "near_target"
+          ],
+          "predicate": "event:push:blue_b:near_target:0.05"
+        },
+        {
+          "subtask": "push blue_a to far target",
+          "target_ids": [
+            "blue_a",
+            "far_target"
+          ],
+          "predicate": "event:push:blue_a:far_target:0.05"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-co-05-a",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "composition",
+      "base_task": "PlaceSphere-v1",
+      "task": "XSteer-CO-05-v1",
+      "task_kwargs": {
+        "condition": "A"
+      },
+      "factor": "skill_chain_order",
+      "factor_tags": [
+        "design:MS-CO-05"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "First put the blue ball in the bin, then pull the blue cube onto the red and white target.",
+      "counterfactual_group": "maniskill3-ms-co-05",
+      "reference_plan": [
+        {
+          "subtask": "put ball in bin",
+          "target_ids": [
+            "ball",
+            "bin"
+          ],
+          "predicate": "event:in:ball:bin:0.025"
+        },
+        {
+          "subtask": "push blue to target",
+          "target_ids": [
+            "blue",
+            "target"
+          ],
+          "predicate": "event:push:blue:target:0.05"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-co-05-b",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "composition",
+      "base_task": "PlaceSphere-v1",
+      "task": "XSteer-CO-05-v1",
+      "task_kwargs": {
+        "condition": "B"
+      },
+      "factor": "skill_chain_order",
+      "factor_tags": [
+        "design:MS-CO-05"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "First pull the blue cube onto the red and white target, then put the blue ball in the bin.",
+      "counterfactual_group": "maniskill3-ms-co-05",
+      "reference_plan": [
+        {
+          "subtask": "push blue to target",
+          "target_ids": [
+            "blue",
+            "target"
+          ],
+          "predicate": "event:push:blue:target:0.05"
+        },
+        {
+          "subtask": "put ball in bin",
+          "target_ids": [
+            "ball",
+            "bin"
+          ],
+          "predicate": "event:in:ball:bin:0.025"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-co-06-a",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "composition",
+      "base_task": "StackCube-v1",
+      "task": "XSteer-CO-06-v1",
+      "task_kwargs": {
+        "condition": "A"
+      },
+      "factor": "skill_chain_order",
+      "factor_tags": [
+        "design:MS-CO-06"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "First stack the red cube on the green cube, then push the blue cube onto the red and white target.",
+      "counterfactual_group": "maniskill3-ms-co-06",
+      "reference_plan": [
+        {
+          "subtask": "stack cube on green",
+          "target_ids": [
+            "cube",
+            "green"
+          ],
+          "predicate": "event:stack:cube:green:0.01"
+        },
+        {
+          "subtask": "push blue to target",
+          "target_ids": [
+            "blue",
+            "target"
+          ],
+          "predicate": "event:push:blue:target:0.05"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-co-06-b",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "composition",
+      "base_task": "StackCube-v1",
+      "task": "XSteer-CO-06-v1",
+      "task_kwargs": {
+        "condition": "B"
+      },
+      "factor": "skill_chain_order",
+      "factor_tags": [
+        "design:MS-CO-06"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "First push the blue cube onto the red and white target, then stack the red cube on the green cube.",
+      "counterfactual_group": "maniskill3-ms-co-06",
+      "reference_plan": [
+        {
+          "subtask": "push blue to target",
+          "target_ids": [
+            "blue",
+            "target"
+          ],
+          "predicate": "event:push:blue:target:0.05"
+        },
+        {
+          "subtask": "stack cube on green",
+          "target_ids": [
+            "cube",
+            "green"
+          ],
+          "predicate": "event:stack:cube:green:0.01"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-co-07-a",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "composition",
+      "base_task": "PickCube-v1",
+      "task": "XSteer-CO-07-v1",
+      "task_kwargs": {
+        "condition": "A"
+      },
+      "factor": "skill_chain_order",
+      "factor_tags": [
+        "design:MS-CO-07"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "First lift the red cube to the green sphere and set it back down, then put the blue ball in the bin.",
+      "counterfactual_group": "maniskill3-ms-co-07",
+      "reference_plan": [
+        {
+          "subtask": "lift cube to goal",
+          "target_ids": [
+            "cube",
+            "goal"
+          ],
+          "predicate": "event:lift:cube:goal:0.025"
+        },
+        {
+          "subtask": "put ball in bin",
+          "target_ids": [
+            "ball",
+            "bin"
+          ],
+          "predicate": "event:in:ball:bin:0.025"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-co-07-b",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "composition",
+      "base_task": "PickCube-v1",
+      "task": "XSteer-CO-07-v1",
+      "task_kwargs": {
+        "condition": "B"
+      },
+      "factor": "skill_chain_order",
+      "factor_tags": [
+        "design:MS-CO-07"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "First put the blue ball in the bin, then lift the red cube to the green sphere and set it back down.",
+      "counterfactual_group": "maniskill3-ms-co-07",
+      "reference_plan": [
+        {
+          "subtask": "put ball in bin",
+          "target_ids": [
+            "ball",
+            "bin"
+          ],
+          "predicate": "event:in:ball:bin:0.025"
+        },
+        {
+          "subtask": "lift cube to goal",
+          "target_ids": [
+            "cube",
+            "goal"
+          ],
+          "predicate": "event:lift:cube:goal:0.025"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-mo-01-a",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "motion",
+      "base_task": "PushCube-v1",
+      "task": "XSteer-MO-01-v1",
+      "task_kwargs": {
+        "condition": "A"
+      },
+      "factor": "obstacle_wall",
+      "factor_tags": [
+        "trajectory",
+        "design:MS-MO-01"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Push the blue cube onto the red and white target, going around the left end of the wooden wall without touching it.",
+      "counterfactual_group": "maniskill3-ms-mo-01",
+      "reference_plan": [
+        {
+          "subtask": "move blue through left gap",
+          "target_ids": [
+            "blue",
+            "left_gap"
+          ],
+          "predicate": "event:via:blue:left_gap:0.025"
+        },
+        {
+          "subtask": "push blue to target",
+          "target_ids": [
+            "blue",
+            "target"
+          ],
+          "predicate": "event:push:blue:target:0.05"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-mo-01-b",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "motion",
+      "base_task": "PushCube-v1",
+      "task": "XSteer-MO-01-v1",
+      "task_kwargs": {
+        "condition": "B"
+      },
+      "factor": "obstacle_wall",
+      "factor_tags": [
+        "trajectory",
+        "design:MS-MO-01"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Push the blue cube onto the red and white target, going around the right end of the wooden wall without touching it.",
+      "counterfactual_group": "maniskill3-ms-mo-01",
+      "reference_plan": [
+        {
+          "subtask": "move blue through right gap",
+          "target_ids": [
+            "blue",
+            "right_gap"
+          ],
+          "predicate": "event:via:blue:right_gap:0.025"
+        },
+        {
+          "subtask": "push blue to target",
+          "target_ids": [
+            "blue",
+            "target"
+          ],
+          "predicate": "event:push:blue:target:0.05"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-mo-02-a",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "motion",
+      "base_task": "PullCube-v1",
+      "task": "XSteer-MO-02-v1",
+      "task_kwargs": {
+        "condition": "A"
+      },
+      "factor": "obstacle_wall",
+      "factor_tags": [
+        "trajectory",
+        "design:MS-MO-02"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Pull the blue cube onto the red and white target, going around the left end of the wooden wall without touching it.",
+      "counterfactual_group": "maniskill3-ms-mo-02",
+      "reference_plan": [
+        {
+          "subtask": "move blue through left gap",
+          "target_ids": [
+            "blue",
+            "left_gap"
+          ],
+          "predicate": "event:via:blue:left_gap:0.025"
+        },
+        {
+          "subtask": "push blue to target",
+          "target_ids": [
+            "blue",
+            "target"
+          ],
+          "predicate": "event:push:blue:target:0.05"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-mo-02-b",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "motion",
+      "base_task": "PullCube-v1",
+      "task": "XSteer-MO-02-v1",
+      "task_kwargs": {
+        "condition": "B"
+      },
+      "factor": "obstacle_wall",
+      "factor_tags": [
+        "trajectory",
+        "design:MS-MO-02"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Pull the blue cube onto the red and white target, going around the right end of the wooden wall without touching it.",
+      "counterfactual_group": "maniskill3-ms-mo-02",
+      "reference_plan": [
+        {
+          "subtask": "move blue through right gap",
+          "target_ids": [
+            "blue",
+            "right_gap"
+          ],
+          "predicate": "event:via:blue:right_gap:0.025"
+        },
+        {
+          "subtask": "push blue to target",
+          "target_ids": [
+            "blue",
+            "target"
+          ],
+          "predicate": "event:push:blue:target:0.05"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-mo-06-a",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "motion",
+      "base_task": "PickCube-v1",
+      "task": "XSteer-MO-06-v1",
+      "task_kwargs": {
+        "condition": "A"
+      },
+      "factor": "grasp_location",
+      "factor_tags": [
+        "grasp",
+        "design:MS-MO-06"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Pick up the purple bar by its left end and lift it to the green sphere.",
+      "counterfactual_group": "maniskill3-ms-mo-06",
+      "reference_plan": [
+        {
+          "subtask": "grasp bar at its left end",
+          "target_ids": [
+            "bar",
+            "left_end"
+          ],
+          "predicate": "event:grasp:bar:left_end:0.025"
+        },
+        {
+          "subtask": "lift bar to goal",
+          "target_ids": [
+            "bar",
+            "goal"
+          ],
+          "predicate": "event:lift:bar:goal:0.025"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "The bar is 16 cm long along y; an end means the outer quarter. A grasp at the centre, as training does on cubes, satisfies neither."
+    },
+    {
+      "entry_id": "maniskill3-ms-mo-06-b",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "motion",
+      "base_task": "PickCube-v1",
+      "task": "XSteer-MO-06-v1",
+      "task_kwargs": {
+        "condition": "B"
+      },
+      "factor": "grasp_location",
+      "factor_tags": [
+        "grasp",
+        "design:MS-MO-06"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Pick up the purple bar by its right end and lift it to the green sphere.",
+      "counterfactual_group": "maniskill3-ms-mo-06",
+      "reference_plan": [
+        {
+          "subtask": "grasp bar at its right end",
+          "target_ids": [
+            "bar",
+            "right_end"
+          ],
+          "predicate": "event:grasp:bar:right_end:0.025"
+        },
+        {
+          "subtask": "lift bar to goal",
+          "target_ids": [
+            "bar",
+            "goal"
+          ],
+          "predicate": "event:lift:bar:goal:0.025"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "The bar is 16 cm long along y; an end means the outer quarter. A grasp at the centre, as training does on cubes, satisfies neither."
+    },
+    {
+      "entry_id": "maniskill3-ms-mo-07-a",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "motion",
+      "base_task": "PlaceSphere-v1",
+      "task": "XSteer-MO-07-v1",
+      "task_kwargs": {
+        "condition": "A"
+      },
+      "factor": "grasp_location",
+      "factor_tags": [
+        "grasp",
+        "design:MS-MO-07"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Pick up the purple bar by its left end and set it down on the yellow spot.",
+      "counterfactual_group": "maniskill3-ms-mo-07",
+      "reference_plan": [
+        {
+          "subtask": "grasp bar at its left end",
+          "target_ids": [
+            "bar",
+            "left_end"
+          ],
+          "predicate": "event:grasp:bar:left_end:0.025"
+        },
+        {
+          "subtask": "place bar on spot",
+          "target_ids": [
+            "bar",
+            "spot"
+          ],
+          "predicate": "event:place:bar:spot:0.04"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "The bar is 16 cm long along y; an end means the outer quarter. A grasp at the centre, as training does on cubes, satisfies neither."
+    },
+    {
+      "entry_id": "maniskill3-ms-mo-07-b",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "motion",
+      "base_task": "PlaceSphere-v1",
+      "task": "XSteer-MO-07-v1",
+      "task_kwargs": {
+        "condition": "B"
+      },
+      "factor": "grasp_location",
+      "factor_tags": [
+        "grasp",
+        "design:MS-MO-07"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Pick up the purple bar by its right end and set it down on the yellow spot.",
+      "counterfactual_group": "maniskill3-ms-mo-07",
+      "reference_plan": [
+        {
+          "subtask": "grasp bar at its right end",
+          "target_ids": [
+            "bar",
+            "right_end"
+          ],
+          "predicate": "event:grasp:bar:right_end:0.025"
+        },
+        {
+          "subtask": "place bar on spot",
+          "target_ids": [
+            "bar",
+            "spot"
+          ],
+          "predicate": "event:place:bar:spot:0.04"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "The bar is 16 cm long along y; an end means the outer quarter. A grasp at the centre, as training does on cubes, satisfies neither."
+    },
+    {
+      "entry_id": "maniskill3-ms-rb-01-a",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "StackCube-v1",
+      "task": "XSteer-RB-01-v1",
+      "task_kwargs": {
+        "condition": "A"
+      },
+      "factor": "rebind_pairing",
+      "factor_tags": [
+        "design:MS-RB-01"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Stack the green cube on the red cube.",
+      "counterfactual_group": "maniskill3-ms-rb-01",
+      "reference_plan": [
+        {
+          "subtask": "stack green on cube",
+          "target_ids": [
+            "green",
+            "cube"
+          ],
+          "predicate": "event:stack:green:cube:0.01"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-rb-01-b",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "StackCube-v1",
+      "task": "XSteer-RB-01-v1",
+      "task_kwargs": {
+        "condition": "B"
+      },
+      "factor": "rebind_pairing",
+      "factor_tags": [
+        "design:MS-RB-01"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Stack the red cube on the blue cube.",
+      "counterfactual_group": "maniskill3-ms-rb-01",
+      "reference_plan": [
+        {
+          "subtask": "stack cube on blue",
+          "target_ids": [
+            "cube",
+            "blue"
+          ],
+          "predicate": "event:stack:cube:blue:0.01"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-rb-02-a",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "StackCube-v1",
+      "task": "XSteer-RB-02-v1",
+      "task_kwargs": {
+        "condition": "A"
+      },
+      "factor": "rebind_pairing",
+      "factor_tags": [
+        "design:MS-RB-02"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Build a tower with the blue cube at the bottom, the green cube in the middle and the red cube on top.",
+      "counterfactual_group": "maniskill3-ms-rb-02",
+      "reference_plan": [
+        {
+          "subtask": "stack green on blue",
+          "target_ids": [
+            "green",
+            "blue"
+          ],
+          "predicate": "event:stack:green:blue:0.01"
+        },
+        {
+          "subtask": "stack cube on green",
+          "target_ids": [
+            "cube",
+            "green"
+          ],
+          "predicate": "event:stack:cube:green:0.01"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "StackPyramid puts blue on top of red and green; StackCube red on green. Both towers reorder them."
+    },
+    {
+      "entry_id": "maniskill3-ms-rb-02-b",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "StackCube-v1",
+      "task": "XSteer-RB-02-v1",
+      "task_kwargs": {
+        "condition": "B"
+      },
+      "factor": "rebind_pairing",
+      "factor_tags": [
+        "design:MS-RB-02"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Build a tower with the green cube at the bottom, the red cube in the middle and the blue cube on top.",
+      "counterfactual_group": "maniskill3-ms-rb-02",
+      "reference_plan": [
+        {
+          "subtask": "stack cube on green",
+          "target_ids": [
+            "cube",
+            "green"
+          ],
+          "predicate": "event:stack:cube:green:0.01"
+        },
+        {
+          "subtask": "stack blue on cube",
+          "target_ids": [
+            "blue",
+            "cube"
+          ],
+          "predicate": "event:stack:blue:cube:0.01"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "StackPyramid puts blue on top of red and green; StackCube red on green. Both towers reorder them."
+    },
+    {
+      "entry_id": "maniskill3-ms-rb-03-a",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "PlaceSphere-v1",
+      "task": "XSteer-RB-03-v1",
+      "task_kwargs": {
+        "condition": "A"
+      },
+      "factor": "rebind_pairing",
+      "factor_tags": [
+        "design:MS-RB-03"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Put the red cube in the bin.",
+      "counterfactual_group": "maniskill3-ms-rb-03",
+      "reference_plan": [
+        {
+          "subtask": "put cube in bin",
+          "target_ids": [
+            "cube",
+            "bin"
+          ],
+          "predicate": "event:in:cube:bin:0.025"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-rb-03-b",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "PlaceSphere-v1",
+      "task": "XSteer-RB-03-v1",
+      "task_kwargs": {
+        "condition": "B"
+      },
+      "factor": "rebind_pairing",
+      "factor_tags": [
+        "design:MS-RB-03"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Put the green cube in the bin.",
+      "counterfactual_group": "maniskill3-ms-rb-03",
+      "reference_plan": [
+        {
+          "subtask": "put green in bin",
+          "target_ids": [
+            "green",
+            "bin"
+          ],
+          "predicate": "event:in:green:bin:0.025"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-rb-04-a",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "PickCube-v1",
+      "task": "XSteer-RB-04-v1",
+      "task_kwargs": {
+        "condition": "A"
+      },
+      "factor": "rebind_pairing",
+      "factor_tags": [
+        "design:MS-RB-04"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Lift the blue cube to the green sphere.",
+      "counterfactual_group": "maniskill3-ms-rb-04",
+      "reference_plan": [
+        {
+          "subtask": "lift blue to goal",
+          "target_ids": [
+            "blue",
+            "goal"
+          ],
+          "predicate": "event:lift:blue:goal:0.025"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-rb-04-b",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "PickCube-v1",
+      "task": "XSteer-RB-04-v1",
+      "task_kwargs": {
+        "condition": "B"
+      },
+      "factor": "rebind_pairing",
+      "factor_tags": [
+        "design:MS-RB-04"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Lift the blue ball to the green sphere.",
+      "counterfactual_group": "maniskill3-ms-rb-04",
+      "reference_plan": [
+        {
+          "subtask": "lift ball to goal",
+          "target_ids": [
+            "ball",
+            "goal"
+          ],
+          "predicate": "event:lift:ball:goal:0.025"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-rb-05-a",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "PushCube-v1",
+      "task": "XSteer-RB-05-v1",
+      "task_kwargs": {
+        "condition": "A"
+      },
+      "factor": "rebind_pairing",
+      "factor_tags": [
+        "design:MS-RB-05"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Push the red cube onto the red and white target.",
+      "counterfactual_group": "maniskill3-ms-rb-05",
+      "reference_plan": [
+        {
+          "subtask": "push cube to target",
+          "target_ids": [
+            "cube",
+            "target"
+          ],
+          "predicate": "event:push:cube:target:0.05"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-rb-05-b",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "PushCube-v1",
+      "task": "XSteer-RB-05-v1",
+      "task_kwargs": {
+        "condition": "B"
+      },
+      "factor": "rebind_pairing",
+      "factor_tags": [
+        "design:MS-RB-05"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Push the green cube onto the red and white target.",
+      "counterfactual_group": "maniskill3-ms-rb-05",
+      "reference_plan": [
+        {
+          "subtask": "push green to target",
+          "target_ids": [
+            "green",
+            "target"
+          ],
+          "predicate": "event:push:green:target:0.05"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-rb-06-a",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "PullCube-v1",
+      "task": "XSteer-RB-06-v1",
+      "task_kwargs": {
+        "condition": "A"
+      },
+      "factor": "rebind_pairing",
+      "factor_tags": [
+        "design:MS-RB-06"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Pull the red cube onto the red and white target.",
+      "counterfactual_group": "maniskill3-ms-rb-06",
+      "reference_plan": [
+        {
+          "subtask": "push cube to target",
+          "target_ids": [
+            "cube",
+            "target"
+          ],
+          "predicate": "event:push:cube:target:0.05"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-rb-06-b",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "PullCube-v1",
+      "task": "XSteer-RB-06-v1",
+      "task_kwargs": {
+        "condition": "B"
+      },
+      "factor": "rebind_pairing",
+      "factor_tags": [
+        "design:MS-RB-06"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Pull the green cube onto the red and white target.",
+      "counterfactual_group": "maniskill3-ms-rb-06",
+      "reference_plan": [
+        {
+          "subtask": "push green to target",
+          "target_ids": [
+            "green",
+            "target"
+          ],
+          "predicate": "event:push:green:target:0.05"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-rb-07-a",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "StackCube-v1",
+      "task": "XSteer-RB-07-v1",
+      "task_kwargs": {
+        "condition": "A"
+      },
+      "factor": "rebind_pairing",
+      "factor_tags": [
+        "design:MS-RB-07"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Put the red cube in the bin.",
+      "counterfactual_group": "maniskill3-ms-rb-07",
+      "reference_plan": [
+        {
+          "subtask": "put cube in bin",
+          "target_ids": [
+            "cube",
+            "bin"
+          ],
+          "predicate": "event:in:cube:bin:0.025"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-rb-07-b",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "StackCube-v1",
+      "task": "XSteer-RB-07-v1",
+      "task_kwargs": {
+        "condition": "B"
+      },
+      "factor": "rebind_pairing",
+      "factor_tags": [
+        "design:MS-RB-07"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Put the red cube on the red and white target.",
+      "counterfactual_group": "maniskill3-ms-rb-07",
+      "reference_plan": [
+        {
+          "subtask": "place cube on target",
+          "target_ids": [
+            "cube",
+            "target"
+          ],
+          "predicate": "event:place:cube:target:0.04"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-rb-09-a",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "PickCube-v1",
+      "task": "XSteer-RB-09-v1",
+      "task_kwargs": {
+        "condition": "A"
+      },
+      "factor": "rebind_pairing",
+      "factor_tags": [
+        "design:MS-RB-09"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Put the red cube in the bin.",
+      "counterfactual_group": "maniskill3-ms-rb-09",
+      "reference_plan": [
+        {
+          "subtask": "put cube in bin",
+          "target_ids": [
+            "cube",
+            "bin"
+          ],
+          "predicate": "event:in:cube:bin:0.025"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-rb-09-b",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "PickCube-v1",
+      "task": "XSteer-RB-09-v1",
+      "task_kwargs": {
+        "condition": "B"
+      },
+      "factor": "rebind_pairing",
+      "factor_tags": [
+        "design:MS-RB-09"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Put the red cube on the red and white target.",
+      "counterfactual_group": "maniskill3-ms-rb-09",
+      "reference_plan": [
+        {
+          "subtask": "place cube on target",
+          "target_ids": [
+            "cube",
+            "target"
+          ],
+          "predicate": "event:place:cube:target:0.04"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-se-01-a",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "semantic",
+      "base_task": "PickCube-v1",
+      "task": "XSteer-SE-01-v1",
+      "task_kwargs": {
+        "condition": "A"
+      },
+      "factor": "new_object_category",
+      "factor_tags": [
+        "design:MS-SE-01"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Lift the Rubik's cube to the green sphere.",
+      "counterfactual_group": "maniskill3-ms-se-01",
+      "reference_plan": [
+        {
+          "subtask": "lift rubiks to goal",
+          "target_ids": [
+            "rubiks",
+            "goal"
+          ],
+          "predicate": "event:lift:rubiks:goal:0.025"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-se-01-b",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "semantic",
+      "base_task": "PickCube-v1",
+      "task": "XSteer-SE-01-v1",
+      "task_kwargs": {
+        "condition": "B"
+      },
+      "factor": "new_object_category",
+      "factor_tags": [
+        "design:MS-SE-01"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Lift the foam brick to the green sphere.",
+      "counterfactual_group": "maniskill3-ms-se-01",
+      "reference_plan": [
+        {
+          "subtask": "lift brick to goal",
+          "target_ids": [
+            "brick",
+            "goal"
+          ],
+          "predicate": "event:lift:brick:goal:0.025"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-se-02-a",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "semantic",
+      "base_task": "PickCube-v1",
+      "task": "XSteer-SE-02-v1",
+      "task_kwargs": {
+        "condition": "A"
+      },
+      "factor": "new_object_category",
+      "factor_tags": [
+        "design:MS-SE-02"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Lift the lemon to the green sphere.",
+      "counterfactual_group": "maniskill3-ms-se-02",
+      "reference_plan": [
+        {
+          "subtask": "lift lemon to goal",
+          "target_ids": [
+            "lemon",
+            "goal"
+          ],
+          "predicate": "event:lift:lemon:goal:0.025"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-se-02-b",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "semantic",
+      "base_task": "PickCube-v1",
+      "task": "XSteer-SE-02-v1",
+      "task_kwargs": {
+        "condition": "B"
+      },
+      "factor": "new_object_category",
+      "factor_tags": [
+        "design:MS-SE-02"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Lift the plum to the green sphere.",
+      "counterfactual_group": "maniskill3-ms-se-02",
+      "reference_plan": [
+        {
+          "subtask": "lift plum to goal",
+          "target_ids": [
+            "plum",
+            "goal"
+          ],
+          "predicate": "event:lift:plum:goal:0.025"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-se-03-a",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "semantic",
+      "base_task": "PickCube-v1",
+      "task": "XSteer-SE-03-v1",
+      "task_kwargs": {
+        "condition": "A"
+      },
+      "factor": "new_object_category",
+      "factor_tags": [
+        "design:MS-SE-03"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Lift the Lego brick to the green sphere.",
+      "counterfactual_group": "maniskill3-ms-se-03",
+      "reference_plan": [
+        {
+          "subtask": "lift duplo to goal",
+          "target_ids": [
+            "duplo",
+            "goal"
+          ],
+          "predicate": "event:lift:duplo:goal:0.025"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-se-03-b",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "semantic",
+      "base_task": "PickCube-v1",
+      "task": "XSteer-SE-03-v1",
+      "task_kwargs": {
+        "condition": "B"
+      },
+      "factor": "new_object_category",
+      "factor_tags": [
+        "design:MS-SE-03"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Lift the sponge to the green sphere.",
+      "counterfactual_group": "maniskill3-ms-se-03",
+      "reference_plan": [
+        {
+          "subtask": "lift sponge to goal",
+          "target_ids": [
+            "sponge",
+            "goal"
+          ],
+          "predicate": "event:lift:sponge:goal:0.025"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-se-04-a",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "semantic",
+      "base_task": "PushCube-v1",
+      "task": "XSteer-SE-04-v1",
+      "task_kwargs": {
+        "condition": "A"
+      },
+      "factor": "new_object_category",
+      "factor_tags": [
+        "design:MS-SE-04"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Push the foam brick onto the red and white target.",
+      "counterfactual_group": "maniskill3-ms-se-04",
+      "reference_plan": [
+        {
+          "subtask": "push brick to target",
+          "target_ids": [
+            "brick",
+            "target"
+          ],
+          "predicate": "event:push:brick:target:0.05"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-se-04-b",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "semantic",
+      "base_task": "PushCube-v1",
+      "task": "XSteer-SE-04-v1",
+      "task_kwargs": {
+        "condition": "B"
+      },
+      "factor": "new_object_category",
+      "factor_tags": [
+        "design:MS-SE-04"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Push the Lego brick onto the red and white target.",
+      "counterfactual_group": "maniskill3-ms-se-04",
+      "reference_plan": [
+        {
+          "subtask": "push duplo to target",
+          "target_ids": [
+            "duplo",
+            "target"
+          ],
+          "predicate": "event:push:duplo:target:0.05"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-se-05-a",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "semantic",
+      "base_task": "PushCube-v1",
+      "task": "XSteer-SE-05-v1",
+      "task_kwargs": {
+        "condition": "A"
+      },
+      "factor": "new_object_category",
+      "factor_tags": [
+        "design:MS-SE-05"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Push the Rubik's cube onto the red and white target.",
+      "counterfactual_group": "maniskill3-ms-se-05",
+      "reference_plan": [
+        {
+          "subtask": "push rubiks to target",
+          "target_ids": [
+            "rubiks",
+            "target"
+          ],
+          "predicate": "event:push:rubiks:target:0.05"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-se-05-b",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "semantic",
+      "base_task": "PushCube-v1",
+      "task": "XSteer-SE-05-v1",
+      "task_kwargs": {
+        "condition": "B"
+      },
+      "factor": "new_object_category",
+      "factor_tags": [
+        "design:MS-SE-05"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Push the can of potted meat onto the red and white target.",
+      "counterfactual_group": "maniskill3-ms-se-05",
+      "reference_plan": [
+        {
+          "subtask": "push meat_can to target",
+          "target_ids": [
+            "meat_can",
+            "target"
+          ],
+          "predicate": "event:push:meat_can:target:0.05"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-se-06-a",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "semantic",
+      "base_task": "PullCube-v1",
+      "task": "XSteer-SE-06-v1",
+      "task_kwargs": {
+        "condition": "A"
+      },
+      "factor": "new_object_category",
+      "factor_tags": [
+        "design:MS-SE-06"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Pull the Rubik's cube onto the red and white target.",
+      "counterfactual_group": "maniskill3-ms-se-06",
+      "reference_plan": [
+        {
+          "subtask": "push rubiks to target",
+          "target_ids": [
+            "rubiks",
+            "target"
+          ],
+          "predicate": "event:push:rubiks:target:0.05"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Objects start farther from the robot than the target."
+    },
+    {
+      "entry_id": "maniskill3-ms-se-06-b",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "semantic",
+      "base_task": "PullCube-v1",
+      "task": "XSteer-SE-06-v1",
+      "task_kwargs": {
+        "condition": "B"
+      },
+      "factor": "new_object_category",
+      "factor_tags": [
+        "design:MS-SE-06"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Pull the foam brick onto the red and white target.",
+      "counterfactual_group": "maniskill3-ms-se-06",
+      "reference_plan": [
+        {
+          "subtask": "push brick to target",
+          "target_ids": [
+            "brick",
+            "target"
+          ],
+          "predicate": "event:push:brick:target:0.05"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Objects start farther from the robot than the target."
+    },
+    {
+      "entry_id": "maniskill3-ms-se-07-a",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "semantic",
+      "base_task": "PlaceSphere-v1",
+      "task": "XSteer-SE-07-v1",
+      "task_kwargs": {
+        "condition": "A"
+      },
+      "factor": "new_object_category",
+      "factor_tags": [
+        "design:MS-SE-07"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Put the lemon in the bin.",
+      "counterfactual_group": "maniskill3-ms-se-07",
+      "reference_plan": [
+        {
+          "subtask": "put lemon in bin",
+          "target_ids": [
+            "lemon",
+            "bin"
+          ],
+          "predicate": "event:in:lemon:bin:0.025"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-se-07-b",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "semantic",
+      "base_task": "PlaceSphere-v1",
+      "task": "XSteer-SE-07-v1",
+      "task_kwargs": {
+        "condition": "B"
+      },
+      "factor": "new_object_category",
+      "factor_tags": [
+        "design:MS-SE-07"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Put the strawberry in the bin.",
+      "counterfactual_group": "maniskill3-ms-se-07",
+      "reference_plan": [
+        {
+          "subtask": "put strawberry in bin",
+          "target_ids": [
+            "strawberry",
+            "bin"
+          ],
+          "predicate": "event:in:strawberry:bin:0.025"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-se-08-a",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "semantic",
+      "base_task": "PlaceSphere-v1",
+      "task": "XSteer-SE-08-v1",
+      "task_kwargs": {
+        "condition": "A"
+      },
+      "factor": "new_object_category",
+      "factor_tags": [
+        "design:MS-SE-08"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Put the plum in the bin.",
+      "counterfactual_group": "maniskill3-ms-se-08",
+      "reference_plan": [
+        {
+          "subtask": "put plum in bin",
+          "target_ids": [
+            "plum",
+            "bin"
+          ],
+          "predicate": "event:in:plum:bin:0.025"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-se-08-b",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "semantic",
+      "base_task": "PlaceSphere-v1",
+      "task": "XSteer-SE-08-v1",
+      "task_kwargs": {
+        "condition": "B"
+      },
+      "factor": "new_object_category",
+      "factor_tags": [
+        "design:MS-SE-08"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Put the die in the bin.",
+      "counterfactual_group": "maniskill3-ms-se-08",
+      "reference_plan": [
+        {
+          "subtask": "put dice in bin",
+          "target_ids": [
+            "dice",
+            "bin"
+          ],
+          "predicate": "event:in:dice:bin:0.025"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-se-09-a",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "semantic",
+      "base_task": "StackCube-v1",
+      "task": "XSteer-SE-09-v1",
+      "task_kwargs": {
+        "condition": "A"
+      },
+      "factor": "new_object_category",
+      "factor_tags": [
+        "design:MS-SE-09"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Stack the Lego brick on the green cube.",
+      "counterfactual_group": "maniskill3-ms-se-09",
+      "reference_plan": [
+        {
+          "subtask": "stack duplo on green",
+          "target_ids": [
+            "duplo",
+            "green"
+          ],
+          "predicate": "event:stack:duplo:green:0.01"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-se-09-b",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "semantic",
+      "base_task": "StackCube-v1",
+      "task": "XSteer-SE-09-v1",
+      "task_kwargs": {
+        "condition": "B"
+      },
+      "factor": "new_object_category",
+      "factor_tags": [
+        "design:MS-SE-09"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Stack the die on the green cube.",
+      "counterfactual_group": "maniskill3-ms-se-09",
+      "reference_plan": [
+        {
+          "subtask": "stack dice on green",
+          "target_ids": [
+            "dice",
+            "green"
+          ],
+          "predicate": "event:stack:dice:green:0.01"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-sp-01-a",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "PickCube-v1",
+      "task": "XSteer-SP-01-v1",
+      "task_kwargs": {
+        "condition": "A"
+      },
+      "factor": "multi_instance_left_right",
+      "factor_tags": [
+        "design:MS-SP-01"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Lift the red cube on the left to the green sphere.",
+      "counterfactual_group": "maniskill3-ms-sp-01",
+      "reference_plan": [
+        {
+          "subtask": "lift cube_left to goal",
+          "target_ids": [
+            "cube_left",
+            "goal"
+          ],
+          "predicate": "event:lift:cube_left:goal:0.025"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-sp-01-b",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "PickCube-v1",
+      "task": "XSteer-SP-01-v1",
+      "task_kwargs": {
+        "condition": "B"
+      },
+      "factor": "multi_instance_left_right",
+      "factor_tags": [
+        "design:MS-SP-01"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Lift the red cube on the right to the green sphere.",
+      "counterfactual_group": "maniskill3-ms-sp-01",
+      "reference_plan": [
+        {
+          "subtask": "lift cube_right to goal",
+          "target_ids": [
+            "cube_right",
+            "goal"
+          ],
+          "predicate": "event:lift:cube_right:goal:0.025"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-sp-02-a",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "PickCube-v1",
+      "task": "XSteer-SP-02-v1",
+      "task_kwargs": {
+        "condition": "A"
+      },
+      "factor": "multi_instance_near_far",
+      "factor_tags": [
+        "design:MS-SP-02"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Lift the red cube closer to the robot to the green sphere.",
+      "counterfactual_group": "maniskill3-ms-sp-02",
+      "reference_plan": [
+        {
+          "subtask": "lift cube_near to goal",
+          "target_ids": [
+            "cube_near",
+            "goal"
+          ],
+          "predicate": "event:lift:cube_near:goal:0.025"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-sp-02-b",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "PickCube-v1",
+      "task": "XSteer-SP-02-v1",
+      "task_kwargs": {
+        "condition": "B"
+      },
+      "factor": "multi_instance_near_far",
+      "factor_tags": [
+        "design:MS-SP-02"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Lift the red cube farther from the robot to the green sphere.",
+      "counterfactual_group": "maniskill3-ms-sp-02",
+      "reference_plan": [
+        {
+          "subtask": "lift cube_far to goal",
+          "target_ids": [
+            "cube_far",
+            "goal"
+          ],
+          "predicate": "event:lift:cube_far:goal:0.025"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-sp-03-a",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "PickCube-v1",
+      "task": "XSteer-SP-03-v1",
+      "task_kwargs": {
+        "condition": "A"
+      },
+      "factor": "multi_target_left_right",
+      "factor_tags": [
+        "design:MS-SP-03"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Lift the red cube to the green sphere on the left.",
+      "counterfactual_group": "maniskill3-ms-sp-03",
+      "reference_plan": [
+        {
+          "subtask": "lift cube to goal left",
+          "target_ids": [
+            "cube",
+            "goal_left"
+          ],
+          "predicate": "event:lift:cube:goal_left:0.025"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-sp-03-b",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "PickCube-v1",
+      "task": "XSteer-SP-03-v1",
+      "task_kwargs": {
+        "condition": "B"
+      },
+      "factor": "multi_target_left_right",
+      "factor_tags": [
+        "design:MS-SP-03"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Lift the red cube to the green sphere on the right.",
+      "counterfactual_group": "maniskill3-ms-sp-03",
+      "reference_plan": [
+        {
+          "subtask": "lift cube to goal right",
+          "target_ids": [
+            "cube",
+            "goal_right"
+          ],
+          "predicate": "event:lift:cube:goal_right:0.025"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-sp-04-a",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "PushCube-v1",
+      "task": "XSteer-SP-04-v1",
+      "task_kwargs": {
+        "condition": "A"
+      },
+      "factor": "multi_instance_left_right",
+      "factor_tags": [
+        "design:MS-SP-04"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Push the blue cube on the left onto the red and white target.",
+      "counterfactual_group": "maniskill3-ms-sp-04",
+      "reference_plan": [
+        {
+          "subtask": "push blue_left to target",
+          "target_ids": [
+            "blue_left",
+            "target"
+          ],
+          "predicate": "event:push:blue_left:target:0.05"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-sp-04-b",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "PushCube-v1",
+      "task": "XSteer-SP-04-v1",
+      "task_kwargs": {
+        "condition": "B"
+      },
+      "factor": "multi_instance_left_right",
+      "factor_tags": [
+        "design:MS-SP-04"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Push the blue cube on the right onto the red and white target.",
+      "counterfactual_group": "maniskill3-ms-sp-04",
+      "reference_plan": [
+        {
+          "subtask": "push blue_right to target",
+          "target_ids": [
+            "blue_right",
+            "target"
+          ],
+          "predicate": "event:push:blue_right:target:0.05"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-sp-05-a",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "PushCube-v1",
+      "task": "XSteer-SP-05-v1",
+      "task_kwargs": {
+        "condition": "A"
+      },
+      "factor": "multi_target_left_right",
+      "factor_tags": [
+        "design:MS-SP-05"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Push the blue cube onto the target on the left.",
+      "counterfactual_group": "maniskill3-ms-sp-05",
+      "reference_plan": [
+        {
+          "subtask": "push blue to target left",
+          "target_ids": [
+            "blue",
+            "target_left"
+          ],
+          "predicate": "event:push:blue:target_left:0.04"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-sp-05-b",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "PushCube-v1",
+      "task": "XSteer-SP-05-v1",
+      "task_kwargs": {
+        "condition": "B"
+      },
+      "factor": "multi_target_left_right",
+      "factor_tags": [
+        "design:MS-SP-05"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Push the blue cube onto the target on the right.",
+      "counterfactual_group": "maniskill3-ms-sp-05",
+      "reference_plan": [
+        {
+          "subtask": "push blue to target right",
+          "target_ids": [
+            "blue",
+            "target_right"
+          ],
+          "predicate": "event:push:blue:target_right:0.04"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-sp-06-a",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "PullCube-v1",
+      "task": "XSteer-SP-06-v1",
+      "task_kwargs": {
+        "condition": "A"
+      },
+      "factor": "multi_instance_left_right",
+      "factor_tags": [
+        "design:MS-SP-06"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Pull the blue cube on the left onto the red and white target.",
+      "counterfactual_group": "maniskill3-ms-sp-06",
+      "reference_plan": [
+        {
+          "subtask": "push blue_left to target",
+          "target_ids": [
+            "blue_left",
+            "target"
+          ],
+          "predicate": "event:push:blue_left:target:0.05"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-sp-06-b",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "PullCube-v1",
+      "task": "XSteer-SP-06-v1",
+      "task_kwargs": {
+        "condition": "B"
+      },
+      "factor": "multi_instance_left_right",
+      "factor_tags": [
+        "design:MS-SP-06"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Pull the blue cube on the right onto the red and white target.",
+      "counterfactual_group": "maniskill3-ms-sp-06",
+      "reference_plan": [
+        {
+          "subtask": "push blue_right to target",
+          "target_ids": [
+            "blue_right",
+            "target"
+          ],
+          "predicate": "event:push:blue_right:target:0.05"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-sp-07-a",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "PullCube-v1",
+      "task": "XSteer-SP-07-v1",
+      "task_kwargs": {
+        "condition": "A"
+      },
+      "factor": "multi_target_left_right",
+      "factor_tags": [
+        "design:MS-SP-07"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Pull the blue cube onto the target on the left.",
+      "counterfactual_group": "maniskill3-ms-sp-07",
+      "reference_plan": [
+        {
+          "subtask": "push blue to target left",
+          "target_ids": [
+            "blue",
+            "target_left"
+          ],
+          "predicate": "event:push:blue:target_left:0.04"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-sp-07-b",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "PullCube-v1",
+      "task": "XSteer-SP-07-v1",
+      "task_kwargs": {
+        "condition": "B"
+      },
+      "factor": "multi_target_left_right",
+      "factor_tags": [
+        "design:MS-SP-07"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Pull the blue cube onto the target on the right.",
+      "counterfactual_group": "maniskill3-ms-sp-07",
+      "reference_plan": [
+        {
+          "subtask": "push blue to target right",
+          "target_ids": [
+            "blue",
+            "target_right"
+          ],
+          "predicate": "event:push:blue:target_right:0.04"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-sp-08-a",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "PlaceSphere-v1",
+      "task": "XSteer-SP-08-v1",
+      "task_kwargs": {
+        "condition": "A"
+      },
+      "factor": "multi_target_left_right",
+      "factor_tags": [
+        "design:MS-SP-08"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Put the blue ball in the bin on the left.",
+      "counterfactual_group": "maniskill3-ms-sp-08",
+      "reference_plan": [
+        {
+          "subtask": "put ball in bin left",
+          "target_ids": [
+            "ball",
+            "bin_left"
+          ],
+          "predicate": "event:in:ball:bin_left:0.025"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-sp-08-b",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "PlaceSphere-v1",
+      "task": "XSteer-SP-08-v1",
+      "task_kwargs": {
+        "condition": "B"
+      },
+      "factor": "multi_target_left_right",
+      "factor_tags": [
+        "design:MS-SP-08"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Put the blue ball in the bin on the right.",
+      "counterfactual_group": "maniskill3-ms-sp-08",
+      "reference_plan": [
+        {
+          "subtask": "put ball in bin right",
+          "target_ids": [
+            "ball",
+            "bin_right"
+          ],
+          "predicate": "event:in:ball:bin_right:0.025"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-sp-09-a",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "PlaceSphere-v1",
+      "task": "XSteer-SP-09-v1",
+      "task_kwargs": {
+        "condition": "A"
+      },
+      "factor": "multi_instance_near_far",
+      "factor_tags": [
+        "design:MS-SP-09"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Put the blue ball closer to the robot in the bin.",
+      "counterfactual_group": "maniskill3-ms-sp-09",
+      "reference_plan": [
+        {
+          "subtask": "put ball_near in bin",
+          "target_ids": [
+            "ball_near",
+            "bin"
+          ],
+          "predicate": "event:in:ball_near:bin:0.025"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-sp-09-b",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "PlaceSphere-v1",
+      "task": "XSteer-SP-09-v1",
+      "task_kwargs": {
+        "condition": "B"
+      },
+      "factor": "multi_instance_near_far",
+      "factor_tags": [
+        "design:MS-SP-09"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Put the blue ball farther from the robot in the bin.",
+      "counterfactual_group": "maniskill3-ms-sp-09",
+      "reference_plan": [
+        {
+          "subtask": "put ball_far in bin",
+          "target_ids": [
+            "ball_far",
+            "bin"
+          ],
+          "predicate": "event:in:ball_far:bin:0.025"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-sp-10-a",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "StackCube-v1",
+      "task": "XSteer-SP-10-v1",
+      "task_kwargs": {
+        "condition": "A"
+      },
+      "factor": "multi_target_left_right",
+      "factor_tags": [
+        "design:MS-SP-10"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Stack the red cube on the green cube on the left.",
+      "counterfactual_group": "maniskill3-ms-sp-10",
+      "reference_plan": [
+        {
+          "subtask": "stack cube on green left",
+          "target_ids": [
+            "cube",
+            "green_left"
+          ],
+          "predicate": "event:stack:cube:green_left:0.01"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-sp-10-b",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "StackCube-v1",
+      "task": "XSteer-SP-10-v1",
+      "task_kwargs": {
+        "condition": "B"
+      },
+      "factor": "multi_target_left_right",
+      "factor_tags": [
+        "design:MS-SP-10"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Stack the red cube on the green cube on the right.",
+      "counterfactual_group": "maniskill3-ms-sp-10",
+      "reference_plan": [
+        {
+          "subtask": "stack cube on green right",
+          "target_ids": [
+            "cube",
+            "green_right"
+          ],
+          "predicate": "event:stack:cube:green_right:0.01"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-sp-11-a",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "StackCube-v1",
+      "task": "XSteer-SP-11-v1",
+      "task_kwargs": {
+        "condition": "A"
+      },
+      "factor": "multi_instance_near_far",
+      "factor_tags": [
+        "design:MS-SP-11"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Stack the red cube closer to the robot on the green cube.",
+      "counterfactual_group": "maniskill3-ms-sp-11",
+      "reference_plan": [
+        {
+          "subtask": "stack cube_near on green",
+          "target_ids": [
+            "cube_near",
+            "green"
+          ],
+          "predicate": "event:stack:cube_near:green:0.01"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-sp-11-b",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "StackCube-v1",
+      "task": "XSteer-SP-11-v1",
+      "task_kwargs": {
+        "condition": "B"
+      },
+      "factor": "multi_instance_near_far",
+      "factor_tags": [
+        "design:MS-SP-11"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Stack the red cube farther from the robot on the green cube.",
+      "counterfactual_group": "maniskill3-ms-sp-11",
+      "reference_plan": [
+        {
+          "subtask": "stack cube_far on green",
+          "target_ids": [
+            "cube_far",
+            "green"
+          ],
+          "predicate": "event:stack:cube_far:green:0.01"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-sp-12-a",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "StackCube-v1",
+      "task": "XSteer-SP-12-v1",
+      "task_kwargs": {
+        "condition": "A"
+      },
+      "factor": "ordinal_in_row",
+      "factor_tags": [
+        "design:MS-SP-12"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Stack the leftmost red cube on the middle red cube.",
+      "counterfactual_group": "maniskill3-ms-sp-12",
+      "reference_plan": [
+        {
+          "subtask": "stack cube_1 on cube 2",
+          "target_ids": [
+            "cube_1",
+            "cube_2"
+          ],
+          "predicate": "event:stack:cube_1:cube_2:0.01"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-sp-12-b",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "StackCube-v1",
+      "task": "XSteer-SP-12-v1",
+      "task_kwargs": {
+        "condition": "B"
+      },
+      "factor": "ordinal_in_row",
+      "factor_tags": [
+        "design:MS-SP-12"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Stack the rightmost red cube on the middle red cube.",
+      "counterfactual_group": "maniskill3-ms-sp-12",
+      "reference_plan": [
+        {
+          "subtask": "stack cube_3 on cube 2",
+          "target_ids": [
+            "cube_3",
+            "cube_2"
+          ],
+          "predicate": "event:stack:cube_3:cube_2:0.01"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-sp-13-a",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "StackCube-v1",
+      "task": "XSteer-SP-13-v1",
+      "task_kwargs": {
+        "condition": "A"
+      },
+      "factor": "relation_to_landmark",
+      "factor_tags": [
+        "design:MS-SP-13"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Put the red cube on the table just to the left of the green cube.",
+      "counterfactual_group": "maniskill3-ms-sp-13",
+      "reference_plan": [
+        {
+          "subtask": "place cube on left of green",
+          "target_ids": [
+            "cube",
+            "left_of_green"
+          ],
+          "predicate": "event:place:cube:left_of_green:0.03"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Unmarked spots 6 cm beside the green cube; the habit stacks on it."
+    },
+    {
+      "entry_id": "maniskill3-ms-sp-13-b",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "StackCube-v1",
+      "task": "XSteer-SP-13-v1",
+      "task_kwargs": {
+        "condition": "B"
+      },
+      "factor": "relation_to_landmark",
+      "factor_tags": [
+        "design:MS-SP-13"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Put the red cube on the table just to the right of the green cube.",
+      "counterfactual_group": "maniskill3-ms-sp-13",
+      "reference_plan": [
+        {
+          "subtask": "place cube on right of green",
+          "target_ids": [
+            "cube",
+            "right_of_green"
+          ],
+          "predicate": "event:place:cube:right_of_green:0.03"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Unmarked spots 6 cm beside the green cube; the habit stacks on it."
+    },
+    {
+      "entry_id": "maniskill3-ms-sp-14-a",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "StackCube-v1",
+      "task": "XSteer-SP-14-v1",
+      "task_kwargs": {
+        "condition": "A"
+      },
+      "factor": "relation_to_landmark",
+      "factor_tags": [
+        "design:MS-SP-14"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Put the red cube on the table just in front of the green cube, on the side closer to the robot.",
+      "counterfactual_group": "maniskill3-ms-sp-14",
+      "reference_plan": [
+        {
+          "subtask": "place cube on front of green",
+          "target_ids": [
+            "cube",
+            "front_of_green"
+          ],
+          "predicate": "event:place:cube:front_of_green:0.03"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "maniskill3-ms-sp-14-b",
+      "platform": "maniskill3",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "StackCube-v1",
+      "task": "XSteer-SP-14-v1",
+      "task_kwargs": {
+        "condition": "B"
+      },
+      "factor": "relation_to_landmark",
+      "factor_tags": [
+        "design:MS-SP-14"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Put the red cube on the table just behind the green cube, on the side farther from the robot.",
+      "counterfactual_group": "maniskill3-ms-sp-14",
+      "reference_plan": [
+        {
+          "subtask": "place cube on behind green",
+          "target_ids": [
+            "cube",
+            "behind_green"
+          ],
+          "predicate": "event:place:cube:behind_green:0.03"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": ""
+    }
+  ]
+}

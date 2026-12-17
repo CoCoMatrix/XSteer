@@ -1,0 +1,358 @@
+{
+  "Rigid": {
+    "mug": [
+      {
+        "category": "mug",
+        "category_idx": 0,
+        "group": null,
+        "xlim": [
+          -0.45,
+          0.45
+        ],
+        "ylim": [
+          -0.25,
+          0.02
+        ],
+        "zlim": null,
+        "qpos": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "rotate_deg": [
+          15,
+          165
+        ],
+        "rotate_rand": true,
+        "relative_plane": "Table",
+        "place_tag": null,
+        "margin": 0.05,
+        "check_mode": "bbox",
+        "need_check_stable": true,
+        "label": "mug0",
+        "default_pos": [
+          0.29308421251980316,
+          -0.023379352500054507,
+          0.8023
+        ],
+        "default_ori": [
+          0.9065755708433587,
+          0.0,
+          0.0,
+          0.42204352186716276
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "physics": {
+          "mass": 0.15,
+          "friction": 0.45,
+          "size": [
+            0.14628267112262167,
+            0.11598380978169663,
+            0.075
+          ],
+          "type": "rigid"
+        },
+        "visual": {}
+      },
+      {
+        "category": "mug",
+        "category_idx": 8,
+        "group": null,
+        "xlim": [
+          -0.45,
+          0.45
+        ],
+        "ylim": [
+          -0.25,
+          0.02
+        ],
+        "zlim": null,
+        "qpos": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "rotate_deg": [
+          15,
+          165
+        ],
+        "rotate_rand": true,
+        "relative_plane": "Table",
+        "place_tag": null,
+        "margin": 0.05,
+        "check_mode": "bbox",
+        "need_check_stable": true,
+        "label": "mug1",
+        "default_pos": [
+          0.005770745228900987,
+          -0.2072382173548192,
+          0.7993
+        ],
+        "default_ori": [
+          0.3129766811037706,
+          0.0,
+          0.0,
+          0.9497608104598066
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "physics": {
+          "mass": 0.25,
+          "friction": 0.45,
+          "size": [
+            0.12127228249760465,
+            0.09349132099134881,
+            0.06900000000000003
+          ],
+          "type": "rigid"
+        },
+        "visual": {}
+      },
+      {
+        "category": "mug",
+        "category_idx": 6,
+        "group": null,
+        "xlim": [
+          -0.45,
+          0.45
+        ],
+        "ylim": [
+          -0.25,
+          0.02
+        ],
+        "zlim": null,
+        "qpos": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "rotate_deg": [
+          15,
+          165
+        ],
+        "rotate_rand": true,
+        "relative_plane": "Table",
+        "place_tag": null,
+        "margin": 0.05,
+        "check_mode": "bbox",
+        "need_check_stable": true,
+        "label": "mug2",
+        "default_pos": [
+          -0.3814477727117575,
+          -0.18260620890718557,
+          0.7993
+        ],
+        "default_ori": [
+          0.73197185060963,
+          0.0,
+          0.0,
+          0.6813348735497939
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "physics": {
+          "mass": 0.12,
+          "friction": 0.32,
+          "size": [
+            0.10581324580151177,
+            0.0794766643824957,
+            0.069
+          ],
+          "type": "rigid"
+        },
+        "visual": {}
+      }
+    ]
+  },
+  "Geometry": {
+    "cup_holder": [
+      {
+        "category": "cup_holder",
+        "category_idx": 0,
+        "group": null,
+        "xlim": [
+          -0.2,
+          0.2
+        ],
+        "ylim": [
+          0.0,
+          0.05
+        ],
+        "zlim": null,
+        "qpos": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "rotate_deg": 25,
+        "rotate_rand": true,
+        "relative_plane": "Table",
+        "place_tag": null,
+        "margin": 0.03,
+        "check_mode": "bbox",
+        "need_check_stable": true,
+        "label": "cup_holder",
+        "default_pos": [
+          -0.053725878840581276,
+          0.014401855398880265,
+          0.9394
+        ],
+        "default_ori": [
+          0.9778896247214287,
+          0.0,
+          0.0,
+          -0.20912169151521154
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "physics": {
+          "size": [
+            0.18089972714695587,
+            0.1808998165831644,
+            0.349
+          ],
+          "mass": 0.0,
+          "friction": 0.0,
+          "type": "geometry"
+        },
+        "visual": {}
+      }
+    ],
+    "camera_stand": [
+      {
+        "category": "camera_stand",
+        "category_idx": 0,
+        "group": null,
+        "xlim": [
+          0.0,
+          0.0
+        ],
+        "ylim": [
+          -0.47,
+          -0.47
+        ],
+        "zlim": [
+          0.715,
+          0.715
+        ],
+        "qpos": [
+          0.707,
+          -0.707,
+          0.0,
+          0.0
+        ],
+        "rotate_deg": 0,
+        "rotate_rand": false,
+        "relative_plane": "Ground",
+        "place_tag": null,
+        "margin": 0.01,
+        "check_mode": "bbox",
+        "need_check_stable": true,
+        "label": "camera_stand",
+        "default_pos": [
+          0.0,
+          -0.47,
+          0.765
+        ],
+        "default_ori": [
+          0.707,
+          -0.707,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "physics": {
+          "type": "geometry"
+        },
+        "visual": {}
+      }
+    ]
+  },
+  "Room": {
+    "default": "Simple_Room_nolight",
+    "default_pos": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "default_rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  "Table": {
+    "default": "material_0122",
+    "scale": [
+      1.4,
+      1.1,
+      0.05
+    ],
+    "default_pos": [
+      0.0,
+      -0.05,
+      0.74
+    ],
+    "default_ori": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "Ground": {
+    "geometry": "cube",
+    "thickness": 0.1,
+    "axis": "Z",
+    "default_pos": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "materials": {
+      "type": "mdl",
+      "default": "material_0564",
+      "random": false
+    },
+    "physics_material": {
+      "static_friction": 1.0,
+      "dynamic_friction": 1.0,
+      "restitution": 0.0,
+      "friction_combine_mode": "multiply",
+      "restitution_combine_mode": "multiply",
+      "compliant_contact_stiffness": 0.0,
+      "compliant_contact_damping": 0.0
+    }
+  },
+  "Background": {
+    "intensity": 1000,
+    "category_name": "brown_photostudio_02_4k.hdr"
+  }
+}

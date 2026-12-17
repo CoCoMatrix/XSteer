@@ -1,0 +1,15 @@
+{
+  "benchmark": "robotwin",
+  "attn_window": 64,
+  "action_per_frame": 16,
+  "frame_chunk_size": 1,
+  "input_height": 224,
+  "input_width": 288,
+  "robot_views": [
+    "head",
+    "left_wrist",
+    "right_wrist"
+  ],
+  "task_text": "task instruction",
+  "visual_prompt": "matching demo for the entry"
+}

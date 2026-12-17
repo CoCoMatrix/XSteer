@@ -1,0 +1,279 @@
+{
+  "upstream_commit": "ea8b21121ebb3cd201ff5b3fe361944ac94eda3f",
+  "assets": [
+    {
+      "asset_id": "021_cup/base0",
+      "effective_scale": [
+        0.088,
+        0.088,
+        0.088
+      ],
+      "source_sha256": {
+        "assets/objects/021_cup/collision/base0.glb": "176cdeb32f0152656f50b68e1312e01e74c6e96634f6f9271d9566ee77c9e2ca",
+        "assets/objects/021_cup/model_data0.json": "6d9818a8cbd16380ca5ec4b0d9bc259273753a65101dfc61bbd2d8591fbff651",
+        "assets/objects/021_cup/visual/base0.glb": "ea0b83f737c86b1823f6d3a7aeb7e9dcaf4d7b3b82b02a19207c968ebffad69a"
+      }
+    },
+    {
+      "asset_id": "019_coaster/base0",
+      "effective_scale": [
+        0.055,
+        0.055,
+        0.055
+      ],
+      "source_sha256": {
+        "assets/objects/019_coaster/collision/base0.glb": "a91454417d43afcb1b58606da13edc1ceddca373d1a0f2d2bd085d47cd8b6133",
+        "assets/objects/019_coaster/model_data0.json": "153071f65e7521c1e29ec63caca178f8aba9460fbd60fbbe73fcf3872e49d97b",
+        "assets/objects/019_coaster/visual/base0.glb": "982bb9441fa9296c183b952004069161a833a5031ec67e3229114dc430b4a382"
+      }
+    },
+    {
+      "asset_id": "047_mouse/base0",
+      "effective_scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "source_sha256": {
+        "assets/objects/047_mouse/collision/base0.glb": "bb489a586a323b9cda0303b00ae381235a7652d7c2936c314631927b7bf0edea",
+        "assets/objects/047_mouse/model_data0.json": "ec9826adaf1ab0a950607cca52ae1f84be4f8713b58697c2b5992e58756853dd",
+        "assets/objects/047_mouse/visual/base0.glb": "29ea5540e000591c21a7bc88a4b3a84f8c5482f9c4f8b560758004afc566209b"
+      }
+    },
+    {
+      "asset_id": "047_mouse/base1",
+      "effective_scale": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "source_sha256": {
+        "assets/objects/047_mouse/collision/base1.glb": "cd2f4fb2fc5217939bbebe6c2aecc3a1e059be7edded5d82a75a56302e97845c",
+        "assets/objects/047_mouse/model_data1.json": "0a4a14550626bd9f992c53d64938a5986d76a834163c1d76743d835659153360",
+        "assets/objects/047_mouse/visual/base1.glb": "e255c9b5dae5262a919607907621e0fbe10f1360719e652f4172dddab8a60d24"
+      }
+    },
+    {
+      "asset_id": "047_mouse/base2",
+      "effective_scale": [
+        0.4,
+        0.4,
+        0.4
+      ],
+      "source_sha256": {
+        "assets/objects/047_mouse/collision/base2.glb": "0c96c8bfbe91f412260664aec22b918707195936718dbaf825445da020eeb57b",
+        "assets/objects/047_mouse/model_data2.json": "b35034f1e20533d458123db0c6d417002d37e771544cc24ac0e648062d5da1ee",
+        "assets/objects/047_mouse/visual/base2.glb": "ebd36e2177a80fc0b08848528132e02c33b3c8df1d8e5a9803c058719c52c0a1"
+      }
+    },
+    {
+      "asset_id": "057_toycar/base0",
+      "effective_scale": [
+        0.05,
+        0.05,
+        0.05
+      ],
+      "source_sha256": {
+        "assets/objects/057_toycar/collision/base0.glb": "1d2184f72e349195855b38184d4ecb1cd785ece0cf33cc5648b4e05cba2e783a",
+        "assets/objects/057_toycar/model_data0.json": "64935f1c4536c66ac968405fc08fd7f355b5ba4354d6bf16a6ead2bda24b239f",
+        "assets/objects/057_toycar/visual/base0.glb": "25b11744c1797aebc2ef2e3d14b35fda588708f24ec987f4ad73b120c6f61a7a"
+      }
+    },
+    {
+      "asset_id": "050_bell/base0",
+      "effective_scale": [
+        0.05,
+        0.05,
+        0.05
+      ],
+      "source_sha256": {
+        "assets/objects/050_bell/collision/base0.glb": "c53dd199633820484c031ee9328e0de952adacccc44e48af49283ee5e7d29796",
+        "assets/objects/050_bell/model_data0.json": "cee44b84c415189c45f415e92f8708cbfadd5e350b311e06fbf9087f25eaadcb",
+        "assets/objects/050_bell/visual/base0.glb": "c7983e86f99a94f7f07733f8b0712c5465dcf6dae13544522bb67868ee258e93"
+      }
+    },
+    {
+      "asset_id": "006_hamburg/base1",
+      "effective_scale": [
+        0.035,
+        0.035,
+        0.035
+      ],
+      "source_sha256": {
+        "assets/objects/006_hamburg/collision/base1.glb": "1886e412e5669c458da1f9e593e796236ad834f67df05cabf0914b219242890b",
+        "assets/objects/006_hamburg/model_data1.json": "1ed8855cb75bfa5f68d8a47f3b3eea6797677e5e014a4512138558d009f55c1a",
+        "assets/objects/006_hamburg/visual/base1.glb": "9604e3b9da0d06dbc402a1827b4b973126d089406961606425cfd94f67f9395d"
+      }
+    },
+    {
+      "asset_id": "008_tray/base0",
+      "effective_scale": [
+        0.16,
+        0.16,
+        0.16
+      ],
+      "source_sha256": {
+        "assets/objects/008_tray/collision/base0.glb": "77d926998fb1a58ea2c2951be3221fff561c5e8df5af317fa0dd23bdbd6b7373",
+        "assets/objects/008_tray/model_data0.json": "d5ed105c12c12f7e2be3b2be2305c21badbd11da3a10f4f00dac0bf7d44b469f",
+        "assets/objects/008_tray/visual/base0.glb": "5ec991fae6cad57abbf9d17b262d4ba0b84abd9bdb5f51fa8d7a66ad59e504a2"
+      }
+    },
+    {
+      "asset_id": "071_can/base0",
+      "effective_scale": [
+        0.05,
+        0.05,
+        0.05
+      ],
+      "source_sha256": {
+        "assets/objects/071_can/collision/base0.glb": "599bd4d8a598def3a24ce52118a681c9457c94dd5bc28c41b5ad36fddee2c2ef",
+        "assets/objects/071_can/model_data0.json": "78eb137b42da2d6fa0b9208717964838e01cf6c65c5c6b14ad7c988d6ff2acfb",
+        "assets/objects/071_can/visual/base0.glb": "b88e8c97cbd09cd54b486dfe13fefbb253cab39afe005d1b6b14293b8ccf44d2"
+      }
+    },
+    {
+      "asset_id": "062_plasticbox/base5",
+      "effective_scale": [
+        0.1,
+        0.1,
+        0.1
+      ],
+      "source_sha256": {
+        "assets/objects/062_plasticbox/collision/base5.glb": "cccf827752c19d2db8af7eee1e21c9a7c4a7c97960a4fa4aa21a3ae1980559a5",
+        "assets/objects/062_plasticbox/model_data5.json": "4ec18e398b102e977c06ccc0e2ae78326c0821521cbecfe2131ee0765827396d",
+        "assets/objects/062_plasticbox/visual/base5.glb": "6f19d34637350ced79693aac4cd6e671dda7b99e16746da6ec52a55173224362"
+      }
+    },
+    {
+      "asset_id": "080_pillbottle/base1",
+      "effective_scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "source_sha256": {
+        "assets/objects/080_pillbottle/collision/base1.glb": "34f250a2fe78a9ba0af033ddb101f4e959c9d48a54b1070dce216a888be8f769",
+        "assets/objects/080_pillbottle/model_data1.json": "82e7fc5cf3f88c6ddbe9c94892d4595414193b7f736b1dc07ab677660e0159ba",
+        "assets/objects/080_pillbottle/visual/base1.glb": "d483d1d63cd5bd40b932f4d73f3b4a88ab8c86109e387c4d378df4c903b43cf1"
+      }
+    },
+    {
+      "asset_id": "072_electronicscale/base0",
+      "effective_scale": [
+        0.08,
+        0.08,
+        0.08
+      ],
+      "source_sha256": {
+        "assets/objects/072_electronicscale/collision/base0.glb": "3c5e42ef06d27131e1ded4534a01dad4faee352d9575ccff38a1fa03015b4dd7",
+        "assets/objects/072_electronicscale/model_data0.json": "017233781651b2504f1297dd9dde4cdff1c2fe49aa9089cb073332a8b920419f",
+        "assets/objects/072_electronicscale/visual/base0.glb": "32992c6f934910c3f7ce9ca018436ab512dc966466d5e14a8733d6c10c333f46"
+      }
+    },
+    {
+      "asset_id": "002_bowl/base1",
+      "effective_scale": [
+        0.047,
+        0.047,
+        0.047
+      ],
+      "source_sha256": {
+        "assets/objects/002_bowl/collision/base1.glb": "931b2e31e2d0c392a6ebf64c079abd0d96a3247ba068f6f99fb3bf33f110d0b0",
+        "assets/objects/002_bowl/model_data1.json": "b725e5708f1f9bc2ed8c75043a37d4630f6ece1a1827186f83cccb8ca6a786bc",
+        "assets/objects/002_bowl/visual/base1.glb": "c83390c30c350aae6abf66874ad39c4b7240a6bbc01753648842249e40cf6bfe"
+      }
+    },
+    {
+      "asset_id": "003_plate/base0",
+      "effective_scale": [
+        0.025,
+        0.025,
+        0.025
+      ],
+      "source_sha256": {
+        "assets/objects/003_plate/collision/base0.glb": "2d2682b1294d70ebd997bb174e7cef34e8f86f2da496621445eefd4aab621266",
+        "assets/objects/003_plate/model_data0.json": "0361bfd713327f782e3b026c3e0be5526a2a6e436dea075bf052a45137f50c87",
+        "assets/objects/003_plate/visual/base0.glb": "557429b6d585ff8b511428cb5726332a45bfc54f50537c9b5fa6ba60b08a39e0"
+      }
+    },
+    {
+      "asset_id": "114_bottle/base1",
+      "effective_scale": [
+        0.12,
+        0.12,
+        0.12
+      ],
+      "source_sha256": {
+        "assets/objects/114_bottle/collision/base1.glb": "dfeb25c45ec1645f986da460d12c9cd4cbcc7290d58884842e12a29d94fe3b7c",
+        "assets/objects/114_bottle/model_data1.json": "e2e440497bb38cc0167c501896719ba114765bd2f7f65b20d155d695416a21c4",
+        "assets/objects/114_bottle/visual/base1.glb": "cfd8b601cad70675e17af8c595e1caa4470d45e885d4d7789d2df3935e65555a"
+      }
+    },
+    {
+      "asset_id": "011_dustbin/base0",
+      "effective_scale": [
+        0.2,
+        0.2,
+        0.2
+      ],
+      "source_sha256": {
+        "assets/objects/011_dustbin/collision/base0.glb": "78119e648f6d70bab0e36769e6ebf2720489dd21ea2b0dcb136a15b3982e3aeb",
+        "assets/objects/011_dustbin/model_data0.json": "32cde12d868cfb1824e50b1ab44c94b681097891f4c21cb110d91ace93c7345f",
+        "assets/objects/011_dustbin/visual/base0.glb": "36a94f463a16c33a9f5cc2c232e129e0ea9385ee728ff6baddfd3a1aa79b0263"
+      }
+    },
+    {
+      "asset_id": "005_french-fries/base0",
+      "effective_scale": [
+        0.05,
+        0.05,
+        0.05
+      ],
+      "source_sha256": {
+        "assets/objects/005_french-fries/collision/base0.glb": "a04c407b4d4515c918434a30016dd6870c0cf4ba73939d4dfdd1491821af48ad",
+        "assets/objects/005_french-fries/model_data0.json": "4898fa866977a4ad5243d0a4b82ccd272a2f2b366307ef2544b633d4a25c7d64",
+        "assets/objects/005_french-fries/visual/base0.glb": "56351da2216cfae003565d4bc510f40756e51896e28fac172bfd68dd5833b4cd"
+      }
+    },
+    {
+      "asset_id": "071_can/base1",
+      "effective_scale": [
+        0.05,
+        0.05,
+        0.05
+      ],
+      "source_sha256": {
+        "assets/objects/071_can/collision/base1.glb": "9b235816dc3933284f25348e4e310bbc93d24b2ada6c1b51828d620a50b97558",
+        "assets/objects/071_can/model_data1.json": "59e048001cf71074931603dc6651eb01ba75d9e9bee17235f64c9c9364fc4c0a",
+        "assets/objects/071_can/visual/base1.glb": "ff5e1460f084d72f2a25d4f98d41a644cb63565f2a34b64b544bee315df6f49d"
+      }
+    },
+    {
+      "asset_id": "114_bottle/base2",
+      "effective_scale": [
+        0.12,
+        0.12,
+        0.12
+      ],
+      "source_sha256": {
+        "assets/objects/114_bottle/collision/base2.glb": "5b760af9418f6d1272693e3539e84ab8cbfc8e161d41be9702414bc571e99d02",
+        "assets/objects/114_bottle/model_data2.json": "67e15152fb67c499bce718aadeb07a0f057fe7a68aa795530ea130e40ab4e48a",
+        "assets/objects/114_bottle/visual/base2.glb": "bc9156f6eda496b591c03cfbc5088d9a1a42dc3f8ac25c120b7c97f54b0c8c9e"
+      }
+    },
+    {
+      "asset_id": "114_bottle/base3",
+      "effective_scale": [
+        0.132,
+        0.132,
+        0.132
+      ],
+      "source_sha256": {
+        "assets/objects/114_bottle/collision/base3.glb": "3e661138f5dfbcda201766d181525c8e6e2cce26400df95829eb2772fed1a9e8",
+        "assets/objects/114_bottle/model_data3.json": "e6936ee653911ae1b9e1edab46bf3bd6abd4f55f652f2b64424ae6fec82e9460",
+        "assets/objects/114_bottle/visual/base3.glb": "bcf7da24d20a2d2b4b79ca6b7bf9de175ea649d53461dc820d857437df116cb7"
+      }
+    }
+  ],
+  "note": "Native create_actor overrides scale arguments with model_data scale. Primitive pads and blocks retain native dimensions."
+}

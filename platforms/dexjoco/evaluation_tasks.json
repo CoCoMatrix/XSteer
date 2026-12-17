@@ -1,0 +1,302 @@
+{
+  "track": "instruct",
+  "status": "Canonical native CPU configuration: full 16/16 conditions pass; 70/80 seeds solved; semantic acceptance pending",
+  "counting": "one scene/group is one eval task; conditions and seeds do not multiply task count",
+  "standard_tasks": [
+    "hammer_nail",
+    "pick_bucket",
+    "pinch_tongs",
+    "water_plant",
+    "click_mouse",
+    "fold_glasses",
+    "bimanual_unlock_ipad",
+    "bimanual_assembly",
+    "bimanual_hanoi",
+    "bimanual_photograph",
+    "bimanual_microwave_cook"
+  ],
+  "variants": [
+    {
+      "id": "DP-SE-01",
+      "split": "semantic",
+      "base_task": "pick_bucket",
+      "task": "TwoFoods",
+      "conditions": [
+        {
+          "entry_id": "DP-SE-01-A",
+          "instruction": "Place the striped food package into the bucket, then lift the bucket. Leave the checkered package on the table.",
+          "solved_seeds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "unsolved_seeds": [],
+          "check_task_passed": true
+        },
+        {
+          "entry_id": "DP-SE-01-B",
+          "instruction": "Place the checkered food package into the bucket, then lift the bucket. Leave the striped package on the table.",
+          "solved_seeds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "unsolved_seeds": [],
+          "check_task_passed": true
+        }
+      ]
+    },
+    {
+      "id": "DP-SP-01",
+      "split": "spatial",
+      "base_task": "fold_glasses",
+      "task": "GlassesRegion",
+      "conditions": [
+        {
+          "entry_id": "DP-SP-01-A",
+          "instruction": "Fold both arms of the glasses and place the folded glasses in the front interior region of the case, as defined in the initial front view. Release them fully inside.",
+          "solved_seeds": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "unsolved_seeds": [
+            1
+          ],
+          "check_task_passed": true
+        },
+        {
+          "entry_id": "DP-SP-01-B",
+          "instruction": "Fold both arms of the glasses and place the folded glasses in the rear interior region of the case, as defined in the initial front view. Release them fully inside.",
+          "solved_seeds": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "unsolved_seeds": [
+            1
+          ],
+          "check_task_passed": true
+        }
+      ]
+    },
+    {
+      "id": "DP-SP-02",
+      "split": "spatial",
+      "base_task": "water_plant",
+      "task": "TwoPlants",
+      "conditions": [
+        {
+          "entry_id": "DP-SP-02-A",
+          "instruction": "Grasp the sprayer and water only the plant on the left. Do not activate the sprayer near the other plant.",
+          "solved_seeds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "unsolved_seeds": [],
+          "check_task_passed": true
+        },
+        {
+          "entry_id": "DP-SP-02-B",
+          "instruction": "Grasp the sprayer and water only the plant on the right. Do not activate the sprayer near the other plant.",
+          "solved_seeds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "unsolved_seeds": [],
+          "check_task_passed": true
+        }
+      ]
+    },
+    {
+      "id": "DP-RE-01",
+      "split": "rebind",
+      "base_task": "fold_glasses",
+      "task": "GlassesContainers",
+      "conditions": [
+        {
+          "entry_id": "DP-RE-01-A",
+          "instruction": "Fold both arms of the glasses, place them fully inside the case, and release them. Leave the bucket in place.",
+          "solved_seeds": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "unsolved_seeds": [
+            1
+          ],
+          "check_task_passed": true
+        },
+        {
+          "entry_id": "DP-RE-01-B",
+          "instruction": "Fold both arms of the glasses, place them fully inside the bucket, and release them. Leave the case in place.",
+          "solved_seeds": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "unsolved_seeds": [
+            4
+          ],
+          "check_task_passed": true
+        }
+      ]
+    },
+    {
+      "id": "DP-MO-01",
+      "split": "motion",
+      "base_task": "fold_glasses",
+      "task": "GlassesBarrier",
+      "conditions": [
+        {
+          "entry_id": "DP-MO-01-A",
+          "instruction": "Fold the glasses, carry them over the barrier, and place them fully inside the case. Do not use the side passage.",
+          "solved_seeds": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "unsolved_seeds": [
+            1
+          ],
+          "check_task_passed": true
+        },
+        {
+          "entry_id": "DP-MO-01-B",
+          "instruction": "Fold the glasses, carry them around the barrier through the side passage, and place them fully inside the case. Do not go over the barrier.",
+          "solved_seeds": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "unsolved_seeds": [
+            1
+          ],
+          "check_task_passed": true
+        }
+      ]
+    },
+    {
+      "id": "DP-MO-02",
+      "split": "motion",
+      "base_task": "hammer_nail",
+      "task": "HammerGuard",
+      "conditions": [
+        {
+          "entry_id": "DP-MO-02-A",
+          "instruction": "Bring the hammer into the striking area through the left opening of the guard, then drive the nail with downward strikes. Avoid the guard.",
+          "solved_seeds": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "unsolved_seeds": [
+            1
+          ],
+          "check_task_passed": true
+        },
+        {
+          "entry_id": "DP-MO-02-B",
+          "instruction": "Bring the hammer into the striking area through the right opening of the guard, then drive the nail with downward strikes. Avoid the guard.",
+          "solved_seeds": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "unsolved_seeds": [
+            1
+          ],
+          "check_task_passed": true
+        }
+      ]
+    },
+    {
+      "id": "DP-CO-01",
+      "split": "composition",
+      "base_task": "bimanual_unlock_ipad",
+      "task": "OrderedIpad",
+      "conditions": [
+        {
+          "entry_id": "DP-CO-01-A",
+          "instruction": "Grasp the iPad and unlock it by pressing one, then three, then two. Press only one button at a time.",
+          "solved_seeds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "unsolved_seeds": [],
+          "check_task_passed": true
+        },
+        {
+          "entry_id": "DP-CO-01-B",
+          "instruction": "Grasp the iPad and unlock it by pressing two, then one, then three. Press only one button at a time.",
+          "solved_seeds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "unsolved_seeds": [],
+          "check_task_passed": true
+        }
+      ]
+    },
+    {
+      "id": "DP-CO-02",
+      "split": "composition",
+      "base_task": "fold_glasses",
+      "task": "OrderedGlasses",
+      "conditions": [
+        {
+          "entry_id": "DP-CO-02-A",
+          "instruction": "Fully fold the glasses arm that starts on the left before beginning to fold the other arm. Then place the folded glasses inside the case.",
+          "solved_seeds": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "unsolved_seeds": [
+            4
+          ],
+          "check_task_passed": true
+        },
+        {
+          "entry_id": "DP-CO-02-B",
+          "instruction": "Fully fold the glasses arm that starts on the right before beginning to fold the other arm. Then place the folded glasses inside the case.",
+          "solved_seeds": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "unsolved_seeds": [
+            4
+          ],
+          "check_task_passed": true
+        }
+      ]
+    }
+  ]
+}

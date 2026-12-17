@@ -1,0 +1,21 @@
+{
+  "command": [
+    "platforms/robotwin/env/run_instruct.sh",
+    "<workspace>/robotwin-instruct-runs/composition/verify_jobs.py",
+    "RT-COMP-001:100000:chain",
+    "RT-COMP-001-B:100000:chain",
+    "RT-COMP-002:100000:chain",
+    "RT-COMP-002-B:100000:chain",
+    "RT-COMP-003:100000:chain",
+    "RT-COMP-003-B:100000:chain",
+    "RT-COMP-004:100000:chain",
+    "RT-COMP-004-B:100000:chain",
+    "RT-COMP-004:100000:0",
+    "RT-COMP-004:100000:2"
+  ],
+  "exit_code": 0,
+  "peak_tree_rss_bytes": 7085899776,
+  "elapsed_seconds": 603.1728530810215,
+  "guard_reason": null,
+  "guard": "single-job flock; 16 GiB process-tree RSS watchdog; 32 GiB available reserve; systemd unavailable"
+}

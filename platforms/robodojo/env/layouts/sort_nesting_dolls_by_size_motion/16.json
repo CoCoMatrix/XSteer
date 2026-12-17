@@ -1,0 +1,402 @@
+{
+  "Rigid": {
+    "matryoshka_dolls": [
+      {
+        "category": "matryoshka_dolls",
+        "category_idx": 5,
+        "group": "texture1",
+        "xlim": [
+          -0.45,
+          0.45
+        ],
+        "ylim": [
+          -0.25,
+          -0.05
+        ],
+        "zlim": null,
+        "qpos": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "rotate_deg": 0,
+        "rotate_rand": 45,
+        "relative_plane": "Table",
+        "place_tag": null,
+        "margin": 0.02,
+        "check_mode": "bbox",
+        "need_check_stable": true,
+        "label": "doll0",
+        "default_pos": [
+          0.2241026104623303,
+          -0.2048035421522902,
+          0.8304006430274666
+        ],
+        "default_ori": [
+          0.9999964750186383,
+          0.0004999982375093193,
+          -0.0025999908350484596,
+          -0.00019999929500372768
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "physics": {
+          "mass": 0.05,
+          "friction": 0.45,
+          "size": [
+            0.07310966915824842,
+            0.07315188130263284,
+            0.131
+          ],
+          "type": "rigid"
+        },
+        "visual": {}
+      },
+      {
+        "category": "matryoshka_dolls",
+        "category_idx": 7,
+        "group": "texture1",
+        "xlim": [
+          -0.45,
+          0.45
+        ],
+        "ylim": [
+          -0.25,
+          -0.05
+        ],
+        "zlim": null,
+        "qpos": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "rotate_deg": 0,
+        "rotate_rand": 45,
+        "relative_plane": "Table",
+        "place_tag": null,
+        "margin": 0.02,
+        "check_mode": "bbox",
+        "need_check_stable": true,
+        "label": "doll1",
+        "default_pos": [
+          0.3198515848558091,
+          -0.07623875468956379,
+          0.8103013485440478
+        ],
+        "default_ori": [
+          0.9999866702665274,
+          -0.0039999466810661105,
+          -0.0014999800053997912,
+          -0.0028999613437729293
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "physics": {
+          "mass": 0.05,
+          "friction": 0.45,
+          "size": [
+            0.05022801870227643,
+            0.05025701771539103,
+            0.09
+          ],
+          "type": "rigid"
+        },
+        "visual": {}
+      },
+      {
+        "category": "matryoshka_dolls",
+        "category_idx": 8,
+        "group": "texture1",
+        "xlim": [
+          -0.45,
+          0.45
+        ],
+        "ylim": [
+          -0.25,
+          -0.05
+        ],
+        "zlim": null,
+        "qpos": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "rotate_deg": 0,
+        "rotate_rand": 45,
+        "relative_plane": "Table",
+        "place_tag": null,
+        "margin": 0.02,
+        "check_mode": "bbox",
+        "need_check_stable": true,
+        "label": "doll2",
+        "default_pos": [
+          -0.24293830516019635,
+          -0.24446918102247997,
+          0.800200091599824
+        ],
+        "default_ori": [
+          0.9999317883368349,
+          0.0008000254332127893,
+          -0.0011000349706675853,
+          0.011600368781585444
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "physics": {
+          "mass": 0.05,
+          "friction": 0.45,
+          "size": [
+            0.03906623784581589,
+            0.03908879137361476,
+            0.07
+          ],
+          "type": "rigid"
+        },
+        "visual": {}
+      },
+      {
+        "category": "matryoshka_dolls",
+        "category_idx": 6,
+        "group": "texture1",
+        "xlim": [
+          -0.45,
+          0.45
+        ],
+        "ylim": [
+          -0.25,
+          -0.05
+        ],
+        "zlim": null,
+        "qpos": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "rotate_deg": 0,
+        "rotate_rand": 45,
+        "relative_plane": "Table",
+        "place_tag": null,
+        "margin": 0.02,
+        "check_mode": "bbox",
+        "need_check_stable": true,
+        "label": "doll3",
+        "default_pos": [
+          -0.4079772752653578,
+          -0.1251286141124552,
+          0.8203001603672431
+        ],
+        "default_ori": [
+          0.9999976400083543,
+          -0.0005999985840050126,
+          -0.0005999985840050126,
+          0.0019999952800167087
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "physics": {
+          "mass": 0.05,
+          "friction": 0.45,
+          "size": [
+            0.06138980020467088,
+            0.06142524470816473,
+            0.10999999999999999
+          ],
+          "type": "rigid"
+        },
+        "visual": {}
+      },
+      {
+        "category": "matryoshka_dolls",
+        "category_idx": 9,
+        "group": "texture1",
+        "xlim": [
+          -0.45,
+          0.45
+        ],
+        "ylim": [
+          -0.25,
+          -0.05
+        ],
+        "zlim": null,
+        "qpos": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "rotate_deg": 0,
+        "rotate_rand": 45,
+        "relative_plane": "Table",
+        "place_tag": null,
+        "margin": 0.02,
+        "check_mode": "bbox",
+        "need_check_stable": true,
+        "label": "doll4",
+        "default_pos": [
+          0.431548918265552,
+          -0.05655505102925289,
+          0.7901001367495214
+        ],
+        "default_ori": [
+          0.9999982500045937,
+          0.0009999982500045938,
+          -0.0014999973750068909,
+          -0.0004999991250022969
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "physics": {
+          "mass": 0.05,
+          "friction": 0.45,
+          "size": [
+            0.027904454972126097,
+            0.027920564940991925,
+            0.05
+          ],
+          "type": "rigid"
+        },
+        "visual": {}
+      }
+    ]
+  },
+  "Geometry": {
+    "camera_stand": [
+      {
+        "category": "camera_stand",
+        "category_idx": 0,
+        "group": null,
+        "xlim": [
+          0.0,
+          0.0
+        ],
+        "ylim": [
+          -0.47,
+          -0.47
+        ],
+        "zlim": [
+          0.715,
+          0.715
+        ],
+        "qpos": [
+          0.707,
+          -0.707,
+          0.0,
+          0.0
+        ],
+        "rotate_deg": 0,
+        "rotate_rand": false,
+        "relative_plane": "Ground",
+        "place_tag": null,
+        "margin": 0.01,
+        "check_mode": "bbox",
+        "need_check_stable": true,
+        "label": "camera_stand",
+        "default_pos": [
+          0.0,
+          -0.47,
+          0.765
+        ],
+        "default_ori": [
+          0.707,
+          -0.707,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "physics": {
+          "type": "geometry"
+        },
+        "visual": {}
+      }
+    ]
+  },
+  "Room": {
+    "default": "Simple_Room_nolight",
+    "default_pos": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "default_rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  "Table": {
+    "default": "material_0122",
+    "scale": [
+      1.4,
+      1.1,
+      0.05
+    ],
+    "default_pos": [
+      0.0,
+      -0.05,
+      0.74
+    ],
+    "default_ori": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "Ground": {
+    "geometry": "cube",
+    "thickness": 0.1,
+    "axis": "Z",
+    "default_pos": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "materials": {
+      "type": "mdl",
+      "default": "material_0564",
+      "random": false
+    },
+    "physics_material": {
+      "static_friction": 1.0,
+      "dynamic_friction": 1.0,
+      "restitution": 0.0,
+      "friction_combine_mode": "multiply",
+      "restitution_combine_mode": "multiply",
+      "compliant_contact_stiffness": 0.0,
+      "compliant_contact_damping": 0.0
+    }
+  },
+  "Background": {
+    "intensity": 1000,
+    "category_name": "brown_photostudio_02_4k.hdr"
+  }
+}

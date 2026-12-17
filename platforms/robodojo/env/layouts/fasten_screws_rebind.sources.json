@@ -1,0 +1,13 @@
+{
+  "note": "Unmodified upstream layout_set 0 files whose three nuts are blue (idx 2), white (idx 3) and red (idx 1); copied verbatim.",
+  "files": {
+    "0.json": {
+      "upstream": "Assets/Eval_Layout/RoboDojo/arx_x5/0/fasten_screws_1.json",
+      "sha256": "fb65645ae483f85a8738a73b4ab370cb3bd71508a968292c217967c882e3778b"
+    },
+    "1.json": {
+      "upstream": "Assets/Eval_Layout/RoboDojo/arx_x5/0/fasten_screws_27.json",
+      "sha256": "2b537dc7e45c2b022e4eac8ed58ae8e00d4a9dd9c445e8d6ac9eb894608975fe"
+    }
+  }
+}

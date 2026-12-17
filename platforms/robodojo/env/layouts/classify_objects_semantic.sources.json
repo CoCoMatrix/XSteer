@@ -1,0 +1,21 @@
+{
+  "repository": "RoboDojo-Benchmark/RoboDojo",
+  "revision": "1127bda94f172d757386945af3eb3a6754d1a4e6",
+  "scope": "pilot/development only; not held-out evaluation seeds",
+  "layouts": [
+    {
+      "pilot_seed": 0,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/classify_objects_3.json",
+      "sha256": "d11ac5e14ab8fd9c8eee0c1cc827d7827b86b3cec4b97e496ef384470f171ff5",
+      "bytes": 13225,
+      "positions_modified": false
+    },
+    {
+      "pilot_seed": 1,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/classify_objects_4.json",
+      "sha256": "49c99299e632b60fde270fb69ce6421739d6e517971654ae5566ef213a754aa3",
+      "bytes": 13328,
+      "positions_modified": false
+    }
+  ]
+}

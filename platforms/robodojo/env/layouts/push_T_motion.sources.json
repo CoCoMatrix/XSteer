@@ -1,0 +1,204 @@
+{
+  "revision": "1127bda94f172d757386945af3eb3a6754d1a4e6",
+  "robodojo_commit": "fbfbbcb3801397fa00dcffaef3ca64d97c3fe76f",
+  "scope": "Official eval set 0/index 0; inspected development pilot, not held-out",
+  "task": "push_T_motion",
+  "base_task": "push_T",
+  "asset_manifests": [
+    "assets-stack-bowls.json",
+    "assets-push-T-motion.json"
+  ],
+  "runtime_layout_source": "Official mother-task SeedManager; SHA-256 checked by existing task implementation. This copy preserves upstream bytes for review and installation; it is not raised a second time.",
+  "layouts": [
+    {
+      "pilot_seed": 0,
+      "layout_set": 0,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/push_T_0.json",
+      "sha256": "5d6c4c37b2715479cb6a16f6d1200c5de740f1fbbaa216640b3b8828295f0b07",
+      "layout_sha256": "5d6c4c37b2715479cb6a16f6d1200c5de740f1fbbaa216640b3b8828295f0b07",
+      "local_path": "push_T_motion/0.json",
+      "runtime_changes": {
+        "added_geometry": "one static obstacle",
+        "original_layout_fields_changed": []
+      }
+    }
+  ],
+  "seeds": {
+    "0": {
+      "local_path": "push_T_motion/0.json",
+      "sha256": "5d6c4c37b2715479cb6a16f6d1200c5de740f1fbbaa216640b3b8828295f0b07",
+      "made_by": "official copy",
+      "official_layout_index": 0,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/push_T_0.json"
+    },
+    "1": {
+      "local_path": "push_T_motion/1.json",
+      "sha256": "afd62264a511058ff4243f898471642e66fb1bf8aab794a13ee33179a2a10ddb",
+      "made_by": "official copy",
+      "official_layout_index": 1,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/push_T_1.json"
+    },
+    "2": {
+      "local_path": "push_T_motion/2.json",
+      "sha256": "19a6d0035ba3047bbc143f64eab7ba9fdfc9bb65add317d799a956df896e24c0",
+      "made_by": "official copy",
+      "official_layout_index": 2,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/push_T_2.json"
+    },
+    "3": {
+      "local_path": "push_T_motion/3.json",
+      "sha256": "8c231073494d04972a82f704215898232b5a87d7f77a0f11f52fc0b2fa6f5f8b",
+      "made_by": "official copy",
+      "official_layout_index": 3,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/push_T_3.json"
+    },
+    "4": {
+      "local_path": "push_T_motion/4.json",
+      "sha256": "22b19d652d1d4e834cbd8ac68070dcc0f14ea827c045ab0bd0921abc5b0c67e7",
+      "made_by": "official copy",
+      "official_layout_index": 4,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/push_T_4.json"
+    },
+    "5": {
+      "local_path": "push_T_motion/5.json",
+      "sha256": "5d0587a9c8ad08295c2272fb51be604e589e25aaea77d541d5651eeee40f410b",
+      "made_by": "official copy",
+      "official_layout_index": 5,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/push_T_5.json"
+    },
+    "6": {
+      "local_path": "push_T_motion/6.json",
+      "sha256": "8d9ec5222a1ea24aae4f196f1a8cd4fb47606e40eaecb9708ffa64943fe1809c",
+      "made_by": "official copy",
+      "official_layout_index": 6,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/push_T_6.json"
+    },
+    "7": {
+      "local_path": "push_T_motion/7.json",
+      "sha256": "f3c6b07bb41ef08e796e2980f692e748e1d7ddcaa4922491bc76a544928548e6",
+      "made_by": "official copy",
+      "official_layout_index": 7,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/push_T_7.json"
+    },
+    "8": {
+      "local_path": "push_T_motion/8.json",
+      "sha256": "070ca4687e3e5f3a593fd56ba7cd6363063bc290399dc9860a228622a16ebf76",
+      "made_by": "official copy",
+      "official_layout_index": 8,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/push_T_8.json"
+    },
+    "9": {
+      "local_path": "push_T_motion/9.json",
+      "sha256": "617d6cda7408ee24947e5ad86c7df819c1f73124a59f3b7a9079e8999a415361",
+      "made_by": "official copy",
+      "official_layout_index": 9,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/push_T_9.json"
+    },
+    "10": {
+      "local_path": "push_T_motion/10.json",
+      "sha256": "c5690b180bf20bdde704d201514742df724742b689049755587f86c1305bae92",
+      "made_by": "official copy",
+      "official_layout_index": 10,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/push_T_10.json"
+    },
+    "11": {
+      "local_path": "push_T_motion/11.json",
+      "sha256": "f269dabf9d913efb0774b239b1e51c9858965aaca922ef51564455337c2817a0",
+      "made_by": "official copy",
+      "official_layout_index": 11,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/push_T_11.json"
+    },
+    "12": {
+      "local_path": "push_T_motion/12.json",
+      "sha256": "33296e8bff919d8003cdbdf6ec81b44956c60e0f6d6f50784a588819f4f7a90f",
+      "made_by": "official copy",
+      "official_layout_index": 12,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/push_T_12.json"
+    },
+    "13": {
+      "local_path": "push_T_motion/13.json",
+      "sha256": "4f56fd23fde06db9af24cd40e8f70b4c398d73efa563d059725c7ea180a5d47c",
+      "made_by": "official copy",
+      "official_layout_index": 13,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/push_T_13.json"
+    },
+    "14": {
+      "local_path": "push_T_motion/14.json",
+      "sha256": "65ebf0cc13ee53b41fa2c74e99aeaa70bab44a2906633eb5a59b693bbdd00030",
+      "made_by": "official copy",
+      "official_layout_index": 14,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/push_T_14.json"
+    },
+    "16": {
+      "local_path": "push_T_motion/16.json",
+      "sha256": "18f8eb6aee1a985cdbe52023a2b0e9383810857814c7cec0777cb934c9fabbe7",
+      "made_by": "official copy",
+      "official_layout_index": 16,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/push_T_16.json"
+    },
+    "17": {
+      "local_path": "push_T_motion/17.json",
+      "sha256": "70c65c6916303ae7ab46a2fb62f00df8cdcdf6c8283449ff04ac9056210eb9d2",
+      "made_by": "official copy",
+      "official_layout_index": 17,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/push_T_17.json"
+    },
+    "18": {
+      "local_path": "push_T_motion/18.json",
+      "sha256": "65a1f4af90abd2473ab20d4085557d4a3a0b79d1351251339debbbf9d1a1946a",
+      "made_by": "official copy",
+      "official_layout_index": 18,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/push_T_18.json"
+    },
+    "19": {
+      "local_path": "push_T_motion/19.json",
+      "sha256": "497bcd4454f1f3200b7806fd865152631022f7d227a195f85886163cb981bed8",
+      "made_by": "official copy",
+      "official_layout_index": 19,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/push_T_19.json"
+    },
+    "20": {
+      "local_path": "push_T_motion/20.json",
+      "sha256": "7d8c673ff0070499383b77cd224cd0661d4db698229574e4ab500a3a00cc6484",
+      "made_by": "official copy",
+      "official_layout_index": 20,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/push_T_20.json"
+    },
+    "21": {
+      "local_path": "push_T_motion/21.json",
+      "sha256": "661cc3776c87cf5549dc5e83d5ddb344546154e917826dd53f1be34bb295c196",
+      "made_by": "official copy",
+      "official_layout_index": 21,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/push_T_21.json"
+    },
+    "22": {
+      "local_path": "push_T_motion/22.json",
+      "sha256": "39e8155325b083290833d206b4f1045a801af507c378ca868f9c6f408584cb1a",
+      "made_by": "official copy",
+      "official_layout_index": 22,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/push_T_22.json"
+    },
+    "23": {
+      "local_path": "push_T_motion/23.json",
+      "sha256": "a2bd907ec4e9e397aee2d77bb74e0d4e14bf0f1559b203d2860425157e550c7a",
+      "made_by": "official copy",
+      "official_layout_index": 23,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/push_T_23.json"
+    },
+    "24": {
+      "local_path": "push_T_motion/24.json",
+      "sha256": "437941ba01e1e36c301e00545fccf3bc5b4ab3f3518b78a375c6df427e49652f",
+      "made_by": "official copy",
+      "official_layout_index": 24,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/push_T_24.json"
+    },
+    "25": {
+      "local_path": "push_T_motion/25.json",
+      "sha256": "cef91e49ac89a13673887a4dafc4e9a420ae947a60befd10316f247534b3ec62",
+      "made_by": "official copy",
+      "official_layout_index": 25,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/push_T_25.json"
+    }
+  },
+  "seed_recipe": "seed 0 = approved official file 0; seed k>=1 (k != 0) = official file k, byte copy. Runtime scene changes (pedestals / obstacle) are applied by the task as for seed 0; obstacles keep their seed-0 relation to the anchor objects (obstacle_anchors)."
+}

@@ -1,0 +1,17 @@
+{
+  "url": "https://analyst-asks-gradually-sought.trycloudflare.com/",
+  "files": {
+    "index.html": {
+      "status": 200,
+      "sha256": "4a3c67132f72b1b2ab389d40cbdbd56f1600f02283de1dbbc6a0c82a9763a00f"
+    },
+    "manifest.json": {
+      "status": 200,
+      "sha256": "02a315cd823f31f254adb6684a1c2bc03f33614c6db34faca07347196211b6e1"
+    },
+    "robotwin-motion-review-v2.zip": {
+      "status": 200,
+      "sha256": "cbe3a4d74a030c8429575c8eefcbc15f8eb5106e77334b6f60b5686252ece43b"
+    }
+  }
+}

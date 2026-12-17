@@ -1,0 +1,326 @@
+{
+  "schema_version": 1,
+  "task": "sort_nesting_dolls_by_size_motion",
+  "base_task": "sort_nesting_dolls_by_size",
+  "integration_baseline": "fd9385a6bab06938757bb74ef330c8f2686ce572",
+  "organization_date": "2026-11-20",
+  "scope": "Official file0 / seed0, 1.5cm pedestal scene unchanged; revised physical reference finishes in a horizontally centered sorted row.",
+  "source_snapshot": "<storage>/xsteer/outputs/motion-prompt-20261124/code-prompt-revision.tar.gz",
+  "runtime_source_sha256": {
+    "platforms/robodojo/tasks/sort_nesting_dolls_by_size_motion.py": "7f637362afb002810520402be5dcf315a4e3430674e9180dbfacdb7c87069702",
+    "platforms/robodojo/adapter.py": "981c4562fd0fccba3dc00f8c468c096564c4cfa44136bc631f7a145984c980a2",
+    "platforms/robodojo/snapshot.py": "a11ddcdce41d1c2a25b43c18b3c91b458c860a71814e34acd363cdf0b82966d7",
+    "platforms/robodojo/tasks/_motion_robot.py": "07fe1c2bc4476447e2143df8fb9a994087be90dcb3543a70e5b7dfd79b055b9a",
+    "platforms/robodojo/tasks/_motion_geometry.py": "d93c50363e1447f1173e1beb9074deda2e60b7b40098de6c5d0aede79286726f",
+    "platforms/robodojo/tasks/_motion_scene.py": "0b9171d5890f83f384d99c73245c90391b5909d7b1ea9d02410db7e9d9c369f1",
+    "platforms/robodojo/tasks/_motion_layout.py": "34406d0161b7333a9a43dd22dc10cf1866ed3bdef17bda08d7c8587e0a110c49",
+    "platforms/robodojo/tasks/_motion_control.py": "71f246dfd770269d67e378858032b5006338963a4e54b50017a9b19ecd187c63",
+    "platforms/robodojo/tasks/_seed_layouts.py": "ab3d44bff245ea501339669b5fe08087769c0ed528f21620f821fdb3fc20f328"
+  },
+  "organization_only": false,
+  "physical_rerun_during_organization": true,
+  "asset_manifests": [
+    "assets-stack-bowls.json",
+    "assets-sort-nesting-dolls-by-size-motion.json"
+  ],
+  "pinned_layout_source": "env/layouts/sort_nesting_dolls_by_size_motion.sources.json",
+  "entries": [
+    {
+      "entry": {
+        "entry_id": "robodojo-motion-sort-nesting-dolls-by-size",
+        "platform": "robodojo",
+        "track": "instruct",
+        "split": "motion",
+        "base_task": "sort_nesting_dolls_by_size",
+        "task": "sort_nesting_dolls_by_size_motion",
+        "task_kwargs": {
+          "layout_set": 0,
+          "pedestal_height": 0.015
+        },
+        "factor": "initial_object_height",
+        "factor_tags": [
+          "motion"
+        ],
+        "seeds": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          25,
+          26,
+          27
+        ],
+        "instruction": "Adjust your grasping height to pick up the five nesting dolls from their raised pedestals, then arrange them in a row from left to right, from smallest to largest.",
+        "reference_plan": [
+          {
+            "subtask": "complete the native task under the declared scene change",
+            "target_ids": [
+              "doll0",
+              "doll1",
+              "doll2",
+              "doll3",
+              "doll4"
+            ],
+            "predicate": "motion_task_complete"
+          }
+        ],
+        "heldout_tasks": [],
+        "acceptance": "candidate",
+        "notes": "Development candidate, official eval layout 0 only. Physical validation is recorded in tasks/docs/sort_nesting_dolls_by_size_motion/VALIDATION.md; not a policy score."
+      },
+      "variant": "default",
+      "physical_result": {
+        "path": "<storage>/xsteer/motion_review/20261120_revision_02/outputs/dolls_centered_wide_02/result.json",
+        "sha256": "50cd395cc375b0096b429289d0535e2a4aada5e04e41e736bfbd0d0465eb7088",
+        "success": true,
+        "actions": 989,
+        "native_budget": 1050,
+        "video": "<storage>/xsteer/motion_review/20261120_revision_02/outputs/dolls_centered_wide_02/head.mp4",
+        "video_kind": "robot_rollout"
+      },
+      "shared_check": {
+        "path": "<workspace>/experiments/robodojo-seeds50-990/seed0_evidence/robodojo-motion-sort-nesting-dolls-by-size/summary.json",
+        "sha256": "1ed31c1438c29167e5ec30b608da5097d6a01bca3dd29519fc7f25532d6f4963",
+        "summary": {
+          "platform": "robodojo",
+          "passed": true,
+          "entries": [
+            {
+              "entry_id": "robodojo-motion-sort-nesting-dolls-by-size",
+              "seeds": [
+                0
+              ],
+              "solved_seeds": [
+                0
+              ],
+              "unsolved_seeds": [],
+              "review_seed": 0,
+              "failures": [],
+              "warnings": []
+            }
+          ]
+        },
+        "review_image": "<workspace>/experiments/robodojo-seeds50-990/seed0_evidence/robodojo-motion-sort-nesting-dolls-by-size/review.jpg"
+      },
+      "counterfactual": "not applicable: no mutually exclusive instruction goals",
+      "revision_analysis": {
+        "scene": "<storage>/xsteer/motion_review/20261120_revision_02/analysis/dolls_scene_unchanged.json",
+        "final_placement": "<storage>/xsteer/motion_review/20261120_revision_02/analysis/dolls_centered_analysis.json"
+      },
+      "previous_shared_check": {
+        "path": "<storage>/xsteer/motion_review/20261120_revision_02/outputs/dolls_centered_check_01/summary.json",
+        "sha256": "1b406ed027a53c89210337685348cb0e139ba94bc09333f562efe4fa170ed64f",
+        "summary": {
+          "platform": "robodojo",
+          "passed": true,
+          "entries": [
+            {
+              "entry_id": "robodojo-motion-sort-nesting-dolls-by-size",
+              "seeds": [
+                0
+              ],
+              "solved_seeds": [
+                0
+              ],
+              "unsolved_seeds": [],
+              "review_seed": 0,
+              "failures": []
+            }
+          ]
+        },
+        "review_image": "<storage>/xsteer/motion_review/20261120_revision_02/outputs/dolls_centered_check_01/review.jpg"
+      },
+      "pre_composition_shared_check": {
+        "path": "<storage>/xsteer/motion_cleanup/20261120_single_file_01/outputs/sort_nesting_dolls_by_size_motion_check_02/summary.json",
+        "sha256": "1b406ed027a53c89210337685348cb0e139ba94bc09333f562efe4fa170ed64f",
+        "summary": {
+          "platform": "robodojo",
+          "passed": true,
+          "entries": [
+            {
+              "entry_id": "robodojo-motion-sort-nesting-dolls-by-size",
+              "seeds": [
+                0
+              ],
+              "solved_seeds": [
+                0
+              ],
+              "unsolved_seeds": [],
+              "review_seed": 0,
+              "failures": []
+            }
+          ]
+        },
+        "review_image": "<storage>/xsteer/motion_cleanup/20261120_single_file_01/outputs/sort_nesting_dolls_by_size_motion_check_02/review.jpg"
+      },
+      "previous_instruction_shared_check": {
+        "path": "<storage>/xsteer/composition_batch/20261120_01/outputs/sort_nesting_dolls_by_size_motion_snapshot_regression_v1/summary.json",
+        "sha256": "1b406ed027a53c89210337685348cb0e139ba94bc09333f562efe4fa170ed64f",
+        "summary": {
+          "platform": "robodojo",
+          "passed": true,
+          "entries": [
+            {
+              "entry_id": "robodojo-motion-sort-nesting-dolls-by-size",
+              "seeds": [
+                0
+              ],
+              "solved_seeds": [
+                0
+              ],
+              "unsolved_seeds": [],
+              "review_seed": 0,
+              "failures": []
+            }
+          ]
+        },
+        "review_image": "<storage>/xsteer/composition_batch/20261120_01/outputs/sort_nesting_dolls_by_size_motion_snapshot_regression_v1/review.jpg"
+      },
+      "pre_seeds50_shared_check": {
+        "path": "<storage>/xsteer/outputs/motion-prompt-20261124/dolls-check/summary.json",
+        "sha256": "1ed31c1438c29167e5ec30b608da5097d6a01bca3dd29519fc7f25532d6f4963",
+        "summary": {
+          "platform": "robodojo",
+          "passed": true,
+          "entries": [
+            {
+              "entry_id": "robodojo-motion-sort-nesting-dolls-by-size",
+              "seeds": [
+                0
+              ],
+              "solved_seeds": [
+                0
+              ],
+              "unsolved_seeds": [],
+              "review_seed": 0,
+              "failures": [],
+              "warnings": []
+            }
+          ]
+        },
+        "review_image": "<storage>/xsteer/outputs/motion-prompt-20261124/dolls-check/review.jpg"
+      },
+      "eval_seeds": {
+        "seeds": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          25,
+          26,
+          27
+        ],
+        "policy": "user 2026-11-29: a seed is valid when it builds with all assets, passes reset validity, is not trivially successful under the no-op, and its scene matches the entry's intent (prefilter.py); the solver is not required to solve it",
+        "evidence": [
+          {
+            "path": "<workspace>/experiments/robodojo-seeds50-990/seed0_evidence/eval_seeds/final_seeds_25.json",
+            "sha256": "1ea529d3a672fccd3937c72ba0523c0252001df5b78c38447ebb4ca099fb6b27"
+          },
+          {
+            "path": "<workspace>/experiments/robodojo-seeds50-990/seed0_evidence/eval_seeds/pass_table.json",
+            "sha256": "34c22db41363cf261e50f97b4d06f66fba0eb356f3767d8c36c96b4aa1ec2311"
+          }
+        ]
+      }
+    }
+  ],
+  "physical_source_snapshot": "<storage>/xsteer/motion_review/20261120_revision_02/code_snapshots/code_revision_v18.tar.gz",
+  "provenance_note": "Current runtime hashes and SuiteEntry instruction were physically rechecked on 2026-11-24 with the unmodified shared checker. Physical_result and video remain historical recordings with their original source provenance; no new video is claimed. The previous full validation record is retained in previous_prompt_validation.",
+  "previous_validation": {
+    "archive": "<storage>/xsteer/motion_cleanup/20261120_single_file_01/backup/before.tar.gz",
+    "member": "xsteer_bench/platforms/robodojo/tasks/docs/sort_nesting_dolls_by_size_motion/VALIDATION.json",
+    "sha256": "aa201dbcff4fb0636cac6786966e7d9f5a6ba998fcb575224f14f689f3892687"
+  },
+  "env_naming": {
+    "manifest_pattern": "assets-<base-task>-motion.json",
+    "layout_pattern": "layouts/<task_motion>/<index>.json",
+    "report": "<storage>/xsteer/motion_cleanup/20261120_single_file_01/delivery/env_manifest_renames.json",
+    "asset_bytes_unchanged": true
+  },
+  "single_file_cleanup": {
+    "implementation": "tasks/sort_nesting_dolls_by_size_motion.py",
+    "native_class_loading": "module __getattr__, requested by native task_registry",
+    "active_scene": "motion only; no disabling or base replay",
+    "physical_video_rerecorded": false,
+    "validation": "New shared checker physically executes the consolidated solver. Prior videos retain their original provenance.",
+    "method_equivalence_report": "<storage>/xsteer/motion_cleanup/20261120_single_file_01/delivery/method_equivalence.json"
+  },
+  "previous_composition_integration_validation": {
+    "archive": "<storage>/xsteer/composition_batch/20261120_01/backup/before.tar.gz",
+    "member": "platforms/robodojo/tasks/docs/sort_nesting_dolls_by_size_motion/VALIDATION.json",
+    "sha256": "1b5dfbd0b035c450ac4b5ce2fd58188771898300cdf723b3017e718c2268e624"
+  },
+  "shared_snapshot_regression": {
+    "reason": "Add explicit articulated object joint/drive snapshots for Composition; preserve existing Motion controls, scenes and scoring.",
+    "source_snapshot": "<storage>/xsteer/composition_batch/20261120_01/code_snapshots/code_v14.tar.gz",
+    "physical_solver_rerun": true,
+    "new_motion_video": false,
+    "scope": "Pilot seed 0 using the unmodified shared check_task runner; original physical videos retain their original source provenance."
+  },
+  "previous_prompt_validation": {
+    "archive": "<storage>/xsteer/outputs/motion-prompt-20261124/before-instructions.tar.gz",
+    "member": "before-instructions/sort_nesting_dolls_by_size_motion-VALIDATION.json",
+    "sha256": "79c6aa7be9919229acdc404dfed8f335b0c449c02b14d88a278dc8517c1775ec"
+  },
+  "instruction_revision": {
+    "date": "2026-11-24",
+    "baseline_commit": "df6a8fed5e635a2b1cf30772ea92109a81b36ea9",
+    "old_instruction": "Arrange the five nesting dolls in a row from left to right, from smallest to largest.",
+    "new_instruction": "Adjust your grasping height to pick up the five nesting dolls from their raised pedestals, then arrange them in a row from left to right, from smallest to largest.",
+    "change_scope": "Instruction text only; scene, controller and native success unchanged.",
+    "physical_solver_rerun": true,
+    "new_motion_video": false,
+    "seeds": [
+      0
+    ],
+    "input_record": "<storage>/xsteer/outputs/motion-prompt-20261124/sort_nesting_dolls_by_size_motion-inputs.json",
+    "source_snapshot_sha256": "5362654729b2e0da19dc40bbb23ce9cf6874994f8a00bf6966bbb6a127ecb8e6",
+    "native_runtime_patch": "<storage>/xsteer/outputs/motion-prompt-20261124/native-runtime.patch",
+    "isaaclab_runtime_patch": "<storage>/xsteer/outputs/motion-prompt-20261124/isaaclab-runtime.patch",
+    "limitation": "Privileged reference solvability only. Native terminal success does not independently score grasp-height instruction following."
+  },
+  "seeds50_revalidation": {
+    "date": "2026-11-29",
+    "reason": "Seed -> pinned-layout map (tasks/_seed_layouts.py); obstacles keep their seed-0 relation to anchor objects; 25 evaluation seeds per entry. Seed-0 scene and layout bytes unchanged.",
+    "physical_solver_rerun": true,
+    "scope": "Pilot seed 0 with the unmodified shared check_task runner and reference solver (999); physical_result videos keep their original provenance.",
+    "workdir": "<workspace>/experiments/robodojo-seeds50-990"
+  },
+  "runtime_source_note": "2026-12-16: platforms/robodojo/adapter.py hash refreshed after an additive change for the end-to-end harness (ik_guard_rad, off by default; finish_requirements, success_without_finish). The joint and ee step paths used here are unchanged; physical evidence was not re-run. Previous hash: 28e5034a297b65f7666e574513b8c6d22e546986576ab7de264f897e882b271c."
+}

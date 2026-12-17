@@ -1,0 +1,191 @@
+{
+  "revision": "1127bda94f172d757386945af3eb3a6754d1a4e6",
+  "repo": "RoboDojo-Benchmark/RoboDojo",
+  "repo_type": "dataset",
+  "base_manifest": "assets-stack-bowls.json",
+  "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/0/hang_mugs_0.json",
+  "objects": [
+    {
+      "label": "mug0",
+      "category": "mug",
+      "category_idx": 8,
+      "default_pos": [
+        -0.42239571445048335,
+        -0.011278900531604385,
+        0.7993
+      ],
+      "default_ori": [
+        0.9870301594039866,
+        0.0,
+        0.0,
+        0.16053493210806385
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "label": "mug1",
+      "category": "mug",
+      "category_idx": 5,
+      "default_pos": [
+        -0.11753503448175882,
+        -0.15055545048515132,
+        0.7993
+      ],
+      "default_ori": [
+        0.5121463751500517,
+        0.0,
+        0.0,
+        0.8588981839663317
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "label": "mug2",
+      "category": "mug",
+      "category_idx": 7,
+      "default_pos": [
+        0.322690711447212,
+        -0.1639501293998988,
+        0.7993
+      ],
+      "default_ori": [
+        0.6240695790884637,
+        0.0,
+        0.0,
+        0.7813687736634654
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "label": "cup_holder",
+      "category": "cup_holder",
+      "category_idx": 0,
+      "default_pos": [
+        0.14221508919609377,
+        0.005116438027759757,
+        0.9394
+      ],
+      "default_ori": [
+        0.9803909551222023,
+        0.0,
+        0.0,
+        -0.1970623635161618
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "label": "camera_stand",
+      "category": "camera_stand",
+      "category_idx": 0,
+      "default_pos": [
+        0.0,
+        -0.47,
+        0.765
+      ],
+      "default_ori": [
+        0.707,
+        -0.707,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  ],
+  "files": [
+    {
+      "rfilename": "Assets/Eval_Layout/RoboDojo/arx_x5/0/hang_mugs_0.json",
+      "size": 6777,
+      "sha256": "d257f31ef0597bcc47470ce8df823a120283257669426175f0ee8099a83cb601"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Geometry/camera_stand/00000/metadata.json",
+      "size": 2414,
+      "sha256": "981392df89e5a45a28c0240ef0cb289b778550ec7ad49e98419a813865bb3d30"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Geometry/camera_stand/00000/object.usd",
+      "size": 8103315,
+      "sha256": "6c4b9ec4cd325f6e47d862b87e7dddbe9adc5e9a5aa0f04224c47d0f16a600a8"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Geometry/cup_holder/00000/description.json",
+      "size": 6787,
+      "sha256": "a57709afdfcc551542feb5e8e49131fabc6bba98be3b5e352451b1b393023ca5"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Geometry/cup_holder/00000/metadata.json",
+      "size": 5887,
+      "sha256": "0d8361d4d4b30c9b1c23401b5f56aaa87d27ad72efd3318cfff603fbb8d14efa"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Geometry/cup_holder/00000/object.usdz",
+      "size": 1118796,
+      "sha256": "8a5aab5c880d741c34030104e3f52ebf0fd68e4680d286f973b5cb6654f1e77c"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/mug/00005/description.json",
+      "size": 7706,
+      "sha256": "f0ebafea4a971a199f9ded0db12b0964b85de0ec2c1776a26e27760296994f90"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/mug/00005/metadata.json",
+      "size": 4687,
+      "sha256": "af8164c080fa8413e1a42821a909381c6ef22050a1eaa8bfc0b92b037bef5d0f"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/mug/00005/object.usdz",
+      "size": 19974487,
+      "sha256": "9422cb6be8bc238b4c3a07142a1d72ed76407cbe6ea1ac10421fa1c8e315f814"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/mug/00007/description.json",
+      "size": 6734,
+      "sha256": "bd086573bba1fd3cb160ea82a78e34687e28626835b9ee915e83ae2b9dae8b52"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/mug/00007/metadata.json",
+      "size": 4644,
+      "sha256": "56c4ccd99056761ac5bc1017294d216fbc7d28c69db39561d3252912fb20ec1c"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/mug/00007/object.usdz",
+      "size": 8694248,
+      "sha256": "294f55ff25f16cbc0a506dfff0341a1edc813be5f3e20c37a4ea621aeefc0073"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/mug/00008/description.json",
+      "size": 7767,
+      "sha256": "f5a77f8a16b4ee726ce58c012dd40704f9db02f78385b9bbbc1a2a007796f277"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/mug/00008/metadata.json",
+      "size": 4695,
+      "sha256": "b03015142a220d1a15c87477f49be911aada48f68617428837075a5026833580"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/mug/00008/object.usdz",
+      "size": 26872786,
+      "sha256": "b552d000d0f3abd1e9336d5df3041e52e9ae44e1f8445783e087fdb606d6de00"
+    }
+  ]
+}

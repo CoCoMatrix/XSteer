@@ -1,0 +1,135 @@
+{
+  "revision": "1127bda94f172d757386945af3eb3a6754d1a4e6",
+  "files": [
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/pen/00001/description.json",
+      "size": 6032,
+      "blobId": "23ef527255613a6cc45f4ec57b7a3c2856269fb5",
+      "lfs": {
+        "sha256": "2e8e60a0f618c4a141e01d4750e4e497eb753b265b473d66d0ec142ea4b50cc2",
+        "size": 6032,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/pen/00001/metadata.json",
+      "size": 4845,
+      "blobId": "c3c6dea69a820ed4cf0db17b82871aaf05774a62",
+      "lfs": {
+        "sha256": "ba06cdc6765b77f685b781c498afbd6f169683da933bdbde4ac37d67a380d1da",
+        "size": 4845,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/pen/00001/object.usdz",
+      "size": 5024889,
+      "blobId": "4953585e8acf4426ea83ff1a5f33033d80fecf28",
+      "lfs": {
+        "sha256": "41e4041e99bf385d7279935e02761e0d4ecc61f526377b38d990da3fe6eaced5",
+        "size": 5024889,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/pen/00004/metadata.json",
+      "size": 5316,
+      "blobId": "58667ed6ceac12b2acbcf5757eaefb0b18e129b5",
+      "lfs": {
+        "sha256": "d5b71fa6a96ced02ad6dbb266ed91f741825112f8b712becda742457a2cca831",
+        "size": 5316,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/pen/00004/object.usdz",
+      "size": 1241025,
+      "blobId": "a3baea1e4dbd8de5569bb7de9bf226b02a2059e9",
+      "lfs": {
+        "sha256": "418cbfae8d531b2a63084c1635c34561c2cfe5d7ce0eacdf813e2227a1e81d6b",
+        "size": 1241025,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/oil_pen/00000/description.json",
+      "size": 7527,
+      "blobId": "9f3adcce9cd2223908b5e2594f02c25aabd58fbd",
+      "lfs": {
+        "sha256": "1550ad6f41bbca37ff0ee5dabe126c68349f4c1fc80dd7387da30c97b2dad0e1",
+        "size": 7527,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/oil_pen/00000/metadata.json",
+      "size": 4911,
+      "blobId": "2ab65435d357701e62f99cc6fc311569a66dc3d7",
+      "lfs": {
+        "sha256": "1d2a741f605e351c35c5db925cefca75e9a59bc6dd0e8c2d3eb8e59862fd8416",
+        "size": 4911,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/oil_pen/00000/object.usdz",
+      "size": 22817390,
+      "blobId": "8b0975dc60f2d2b53979f6455adc1d2b902576dd",
+      "lfs": {
+        "sha256": "779c84a9f57e13e18bb950d862f7829c0c2965108482b854a05318f84cc4b216",
+        "size": 22817390,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/oil_pen/00001/description.json",
+      "size": 7721,
+      "blobId": "a7b7515b570fe37fb7d64e8ddac6db176298f933",
+      "lfs": {
+        "sha256": "1f211db5e4ef480b48b9872739aae9c4f9307f71f08f981c95984e98845e8d52",
+        "size": 7721,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/oil_pen/00001/metadata.json",
+      "size": 4896,
+      "blobId": "a7a0b1128cba0c0f59f4c059eac2ceaf59685d0c",
+      "lfs": {
+        "sha256": "7ee97ba5d1e4aefbe0e5aacb15fa85371ead9b6fc0282f4ea049e85299bcd504",
+        "size": 4896,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/oil_pen/00001/object.usdz",
+      "size": 22596502,
+      "blobId": "c6f0a3d63dd4202624f40cdfbfd2cdce22c32660",
+      "lfs": {
+        "sha256": "b53adc5cda22e6bd205d083958b853a48342e30c55ce0b6db6b35c6a3c88c460",
+        "size": 22596502,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/pen_holder/00000/metadata.json",
+      "size": 3444,
+      "blobId": "50d269d7e4d923bc4227823e8216c8e903823896",
+      "lfs": {
+        "sha256": "9176f45ce9289da6ddad9cd918b961c941248952c0346c4e1bb32d9bda3fa785",
+        "size": 3444,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/pen_holder/00000/object.usdz",
+      "size": 97034,
+      "blobId": "4ae41f8709deeb0c079ca28c75f7664b79d3ed24",
+      "lfs": {
+        "sha256": "8774e50e0eee97cad170bbffb4f2e7ab4e4d487212e5eee7b92ba947aa916b63",
+        "size": 97034,
+        "pointerSize": 130
+      }
+    }
+  ]
+}

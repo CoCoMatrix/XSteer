@@ -1,0 +1,317 @@
+{
+  "schema_version": 1,
+  "task": "plug_in_charger_motion",
+  "base_task": "plug_in_charger",
+  "integration_baseline": "fd9385a6bab06938757bb74ef330c8f2686ce572",
+  "organization_date": "2026-11-20",
+  "scope": "Approved official file plug_in_charger_1 / seed0. Right pickup, left receive and insertion. Fixed 1.5x8x24cm obstacle; native success unchanged.",
+  "source_snapshot": "<storage>/xsteer/composition_batch/20261120_01/code_snapshots/code_v14.tar.gz",
+  "runtime_source_sha256": {
+    "platforms/robodojo/tasks/plug_in_charger_motion.py": "eb81466caf0ff3c761c6be24d8e8f4428ee80ef4eaea8a348ae779cce6933b96",
+    "platforms/robodojo/adapter.py": "981c4562fd0fccba3dc00f8c468c096564c4cfa44136bc631f7a145984c980a2",
+    "platforms/robodojo/snapshot.py": "a11ddcdce41d1c2a25b43c18b3c91b458c860a71814e34acd363cdf0b82966d7",
+    "platforms/robodojo/tasks/_motion_robot.py": "07fe1c2bc4476447e2143df8fb9a994087be90dcb3543a70e5b7dfd79b055b9a",
+    "platforms/robodojo/tasks/_motion_geometry.py": "d93c50363e1447f1173e1beb9074deda2e60b7b40098de6c5d0aede79286726f",
+    "platforms/robodojo/tasks/_motion_scene.py": "0b9171d5890f83f384d99c73245c90391b5909d7b1ea9d02410db7e9d9c369f1",
+    "platforms/robodojo/tasks/_motion_layout.py": "34406d0161b7333a9a43dd22dc10cf1866ed3bdef17bda08d7c8587e0a110c49",
+    "platforms/robodojo/tasks/_motion_control.py": "71f246dfd770269d67e378858032b5006338963a4e54b50017a9b19ecd187c63",
+    "platforms/robodojo/tasks/_seed_layouts.py": "ab3d44bff245ea501339669b5fe08087769c0ed528f21620f821fdb3fc20f328"
+  },
+  "organization_only": false,
+  "physical_rerun_during_organization": true,
+  "asset_manifests": [
+    "assets-stack-bowls.json",
+    "assets-plug-in-charger-motion.json"
+  ],
+  "pinned_layout_source": "env/layouts/plug_in_charger_motion.sources.json",
+  "entries": [
+    {
+      "entry": {
+        "entry_id": "robodojo-motion-plug-in-charger",
+        "platform": "robodojo",
+        "track": "instruct",
+        "split": "motion",
+        "base_task": "plug_in_charger",
+        "task": "plug_in_charger_motion",
+        "task_kwargs": {
+          "layout_set": 0,
+          "official_layout_index": 1,
+          "obstacle_length": 0.015,
+          "obstacle_width": 0.08,
+          "obstacle_height": 0.24
+        },
+        "factor": "fixed_obstacle_dimensions",
+        "factor_tags": [
+          "motion"
+        ],
+        "seeds": [
+          0,
+          6,
+          12,
+          14,
+          16,
+          18,
+          20,
+          23,
+          25,
+          28,
+          30,
+          31,
+          32,
+          34,
+          35,
+          37,
+          46,
+          52,
+          2,
+          4,
+          8,
+          10,
+          13,
+          17,
+          21
+        ],
+        "instruction": "Plug the charger into the power strip, while avoiding the obstacle.",
+        "reference_plan": [
+          {
+            "subtask": "complete the native task under the declared scene change",
+            "target_ids": [
+              "charger",
+              "socket"
+            ],
+            "predicate": "motion_task_complete"
+          }
+        ],
+        "heldout_tasks": [],
+        "acceptance": "candidate",
+        "notes": "Development candidate, official eval layout 1 only. Physical validation is recorded in tasks/docs/plug_in_charger_motion/VALIDATION.md; not a policy score."
+      },
+      "variant": "default",
+      "physical_result": {
+        "path": "<storage>/xsteer/motion_review/20261120_revision_02/outputs/charger_layout1_h24_01/result.json",
+        "sha256": "b993378afc253a76da401a9438140fd718bd4af078de9ab231996286a9dee23d",
+        "success": true,
+        "actions": 395,
+        "native_budget": 400,
+        "video": "<storage>/xsteer/motion_review/20261120_revision_02/outputs/charger_layout1_h24_01/head.mp4",
+        "video_kind": "robot_rollout"
+      },
+      "shared_check": {
+        "path": "<workspace>/experiments/robodojo-seeds50-990/seed0_evidence/robodojo-motion-plug-in-charger/summary.json",
+        "sha256": "5ac0097c6debb2cded0f1b079b90982955660666c29d91c1f1d09730c294cf65",
+        "summary": {
+          "platform": "robodojo",
+          "passed": true,
+          "entries": [
+            {
+              "entry_id": "robodojo-motion-plug-in-charger",
+              "seeds": [
+                0
+              ],
+              "solved_seeds": [
+                0
+              ],
+              "unsolved_seeds": [],
+              "review_seed": 0,
+              "failures": [],
+              "warnings": []
+            }
+          ]
+        },
+        "review_image": "<workspace>/experiments/robodojo-seeds50-990/seed0_evidence/robodojo-motion-plug-in-charger/review.jpg"
+      },
+      "counterfactual": "not applicable: no mutually exclusive instruction goals",
+      "scene_contrast": {
+        "path": "<storage>/xsteer/motion_review/20261120_revision_02/analysis/charger_h24_contrast.json",
+        "sha256": "624fa81e10d6325b610d03b35089fb7e895a9fc4ce762dc3b18c1c2cb5fa266f",
+        "qualifies": true
+      },
+      "previous_shared_check": {
+        "path": "<storage>/xsteer/motion_review/20261120_revision_02/outputs/charger_layout1_h24_check_01/summary.json",
+        "sha256": "5cd167a41506fa1b0723807d91b9cb680746532235d290aec8084ed924103860",
+        "summary": {
+          "platform": "robodojo",
+          "passed": true,
+          "entries": [
+            {
+              "entry_id": "robodojo-motion-plug-in-charger",
+              "seeds": [
+                0
+              ],
+              "solved_seeds": [
+                0
+              ],
+              "unsolved_seeds": [],
+              "review_seed": 0,
+              "failures": []
+            }
+          ]
+        },
+        "review_image": "<storage>/xsteer/motion_review/20261120_revision_02/outputs/charger_layout1_h24_check_01/review.jpg"
+      },
+      "pre_composition_shared_check": {
+        "path": "<storage>/xsteer/motion_cleanup/20261120_single_file_01/outputs/check_gpu0_01/summary.json",
+        "sha256": "586041b75e760e2dce8246538e298217e364a87e17a6e0f5243cbef5a69b7574",
+        "summary": {
+          "platform": "robodojo",
+          "passed": true,
+          "entries": [
+            {
+              "entry_id": "robodojo-motion-deposit-coin-obstacle-l02_w06_h30",
+              "seeds": [
+                0
+              ],
+              "solved_seeds": [
+                0
+              ],
+              "unsolved_seeds": [],
+              "review_seed": 0,
+              "failures": []
+            },
+            {
+              "entry_id": "robodojo-motion-insert-key",
+              "seeds": [
+                0
+              ],
+              "solved_seeds": [
+                0
+              ],
+              "unsolved_seeds": [],
+              "review_seed": 0,
+              "failures": []
+            },
+            {
+              "entry_id": "robodojo-motion-plug-in-charger",
+              "seeds": [
+                0
+              ],
+              "solved_seeds": [
+                0
+              ],
+              "unsolved_seeds": [],
+              "review_seed": 0,
+              "failures": []
+            },
+            {
+              "entry_id": "robodojo-motion-stack-bowls",
+              "seeds": [
+                0
+              ],
+              "solved_seeds": [
+                0
+              ],
+              "unsolved_seeds": [],
+              "review_seed": 0,
+              "failures": []
+            }
+          ]
+        },
+        "review_image": "<storage>/xsteer/motion_cleanup/20261120_single_file_01/outputs/check_gpu0_01/review.jpg"
+      },
+      "pre_seeds50_shared_check": {
+        "path": "<storage>/xsteer/composition_batch/20261120_01/outputs/plug_in_charger_motion_snapshot_regression_v1/summary.json",
+        "sha256": "5cd167a41506fa1b0723807d91b9cb680746532235d290aec8084ed924103860",
+        "summary": {
+          "platform": "robodojo",
+          "passed": true,
+          "entries": [
+            {
+              "entry_id": "robodojo-motion-plug-in-charger",
+              "seeds": [
+                0
+              ],
+              "solved_seeds": [
+                0
+              ],
+              "unsolved_seeds": [],
+              "review_seed": 0,
+              "failures": []
+            }
+          ]
+        },
+        "review_image": "<storage>/xsteer/composition_batch/20261120_01/outputs/plug_in_charger_motion_snapshot_regression_v1/review.jpg"
+      },
+      "eval_seeds": {
+        "seeds": [
+          0,
+          6,
+          12,
+          14,
+          16,
+          18,
+          20,
+          23,
+          25,
+          28,
+          30,
+          31,
+          32,
+          34,
+          35,
+          37,
+          46,
+          52,
+          2,
+          4,
+          8,
+          10,
+          13,
+          17,
+          21
+        ],
+        "policy": "user 2026-11-29: a seed is valid when it builds with all assets, passes reset validity, is not trivially successful under the no-op, and its scene matches the entry's intent (prefilter.py); the solver is not required to solve it",
+        "evidence": [
+          {
+            "path": "<workspace>/experiments/robodojo-seeds50-990/seed0_evidence/eval_seeds/final_seeds_25.json",
+            "sha256": "1ea529d3a672fccd3937c72ba0523c0252001df5b78c38447ebb4ca099fb6b27"
+          },
+          {
+            "path": "<workspace>/experiments/robodojo-seeds50-990/seed0_evidence/eval_seeds/pass_table.json",
+            "sha256": "34c22db41363cf261e50f97b4d06f66fba0eb356f3767d8c36c96b4aa1ec2311"
+          }
+        ]
+      }
+    }
+  ],
+  "physical_source_snapshot": "<storage>/xsteer/motion_review/20261120_revision_02/code_snapshots/code_revision_v18.tar.gz",
+  "provenance_note": "Current runtime hashes refer to the single-file solver checked by the new shared simulator reports. Physical_result/video are unchanged historical Motion recordings; their own source hashes still describe the original recording. Previous validation is retained in the immutable backup archive.",
+  "previous_validation": {
+    "archive": "<storage>/xsteer/motion_cleanup/20261120_single_file_01/backup/before.tar.gz",
+    "member": "xsteer_bench/platforms/robodojo/tasks/docs/plug_in_charger_motion/VALIDATION.json",
+    "sha256": "da493c5caf01decfe4e88fd1852d61eb808e0b628526731a28dda8fe565445ac"
+  },
+  "env_naming": {
+    "manifest_pattern": "assets-<base-task>-motion.json",
+    "layout_pattern": "layouts/<task_motion>/<index>.json",
+    "report": "<storage>/xsteer/motion_cleanup/20261120_single_file_01/delivery/env_manifest_renames.json",
+    "asset_bytes_unchanged": true
+  },
+  "single_file_cleanup": {
+    "implementation": "tasks/plug_in_charger_motion.py",
+    "native_class_loading": "module __getattr__, requested by native task_registry",
+    "active_scene": "motion only; no disabling or base replay",
+    "physical_video_rerecorded": false,
+    "validation": "New shared checker physically executes the consolidated solver. Prior videos retain their original provenance.",
+    "method_equivalence_report": "<storage>/xsteer/motion_cleanup/20261120_single_file_01/delivery/method_equivalence.json"
+  },
+  "previous_composition_integration_validation": {
+    "archive": "<storage>/xsteer/composition_batch/20261120_01/backup/before.tar.gz",
+    "member": "platforms/robodojo/tasks/docs/plug_in_charger_motion/VALIDATION.json",
+    "sha256": "162431b8a8340ed8d427a83c1a94e05d35642628a1b24eafd60fffb0ee13d1c0"
+  },
+  "shared_snapshot_regression": {
+    "reason": "Add explicit articulated object joint/drive snapshots for Composition; preserve existing Motion controls, scenes and scoring.",
+    "source_snapshot": "<storage>/xsteer/composition_batch/20261120_01/code_snapshots/code_v14.tar.gz",
+    "physical_solver_rerun": true,
+    "new_motion_video": false,
+    "scope": "Pilot seed 0 using the unmodified shared check_task runner; original physical videos retain their original source provenance."
+  },
+  "seeds50_revalidation": {
+    "date": "2026-11-29",
+    "reason": "Seed -> pinned-layout map (tasks/_seed_layouts.py); obstacles keep their seed-0 relation to anchor objects; 25 evaluation seeds per entry. Seed-0 scene and layout bytes unchanged.",
+    "physical_solver_rerun": true,
+    "scope": "Pilot seed 0 with the unmodified shared check_task runner and reference solver (999); physical_result videos keep their original provenance.",
+    "workdir": "<workspace>/experiments/robodojo-seeds50-990"
+  },
+  "runtime_source_note": "2026-12-16: platforms/robodojo/adapter.py hash refreshed after an additive change for the end-to-end harness (ik_guard_rad, off by default; finish_requirements, success_without_finish). The joint and ee step paths used here are unchanged; physical evidence was not re-run. Previous hash: 28e5034a297b65f7666e574513b8c6d22e546986576ab7de264f897e882b271c."
+}

@@ -1,0 +1,336 @@
+{
+  "platform": "dexjoco",
+  "passed": true,
+  "entries": [
+    {
+      "entry_id": "DP-CO-01-A",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "solved_seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "unsolved_seeds": [],
+      "review_seed": 0,
+      "failures": []
+    },
+    {
+      "entry_id": "DP-CO-01-B",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "solved_seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "unsolved_seeds": [],
+      "review_seed": 0,
+      "failures": []
+    },
+    {
+      "entry_id": "DP-CO-02-A",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "solved_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "unsolved_seeds": [
+        4
+      ],
+      "review_seed": 0,
+      "failures": []
+    },
+    {
+      "entry_id": "DP-CO-02-B",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "solved_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "unsolved_seeds": [
+        4
+      ],
+      "review_seed": 0,
+      "failures": []
+    },
+    {
+      "entry_id": "DP-MO-01-A",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "solved_seeds": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "unsolved_seeds": [
+        1
+      ],
+      "review_seed": 0,
+      "failures": []
+    },
+    {
+      "entry_id": "DP-MO-01-B",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "solved_seeds": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "unsolved_seeds": [
+        1
+      ],
+      "review_seed": 0,
+      "failures": []
+    },
+    {
+      "entry_id": "DP-MO-02-A",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "solved_seeds": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "unsolved_seeds": [
+        1
+      ],
+      "review_seed": 0,
+      "failures": []
+    },
+    {
+      "entry_id": "DP-MO-02-B",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "solved_seeds": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "unsolved_seeds": [
+        1
+      ],
+      "review_seed": 0,
+      "failures": []
+    },
+    {
+      "entry_id": "DP-RE-01-A",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "solved_seeds": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "unsolved_seeds": [
+        1
+      ],
+      "review_seed": 0,
+      "failures": []
+    },
+    {
+      "entry_id": "DP-RE-01-B",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "solved_seeds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "unsolved_seeds": [
+        4
+      ],
+      "review_seed": 0,
+      "failures": []
+    },
+    {
+      "entry_id": "DP-SE-01-A",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "solved_seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "unsolved_seeds": [],
+      "review_seed": 0,
+      "failures": []
+    },
+    {
+      "entry_id": "DP-SE-01-B",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "solved_seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "unsolved_seeds": [],
+      "review_seed": 0,
+      "failures": []
+    },
+    {
+      "entry_id": "DP-SP-01-A",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "solved_seeds": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "unsolved_seeds": [
+        1
+      ],
+      "review_seed": 0,
+      "failures": []
+    },
+    {
+      "entry_id": "DP-SP-01-B",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "solved_seeds": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "unsolved_seeds": [
+        1
+      ],
+      "review_seed": 0,
+      "failures": []
+    },
+    {
+      "entry_id": "DP-SP-02-A",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "solved_seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "unsolved_seeds": [],
+      "review_seed": 0,
+      "failures": []
+    },
+    {
+      "entry_id": "DP-SP-02-B",
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "solved_seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "unsolved_seeds": [],
+      "review_seed": 0,
+      "failures": []
+    }
+  ]
+}

@@ -1,0 +1,292 @@
+{
+  "Rigid": {
+    "mallet_stand": [
+      {
+        "category": "mallet_stand",
+        "category_idx": 0,
+        "xlim": [
+          -0.45,
+          -0.2
+        ],
+        "ylim": [
+          -0.2,
+          0.0
+        ],
+        "zlim": null,
+        "qpos": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "rotate_deg": 30,
+        "rotate_rand": true,
+        "relative_plane": "Table",
+        "place_tag": "up",
+        "margin": 0.02,
+        "check_mode": "bbox",
+        "need_check_stable": true,
+        "label": "mallet_stand",
+        "default_pos": [
+          -0.43603421700999173,
+          -0.10893431314358586,
+          0.7726000000000001
+        ],
+        "default_ori": [
+          0.9913566815726514,
+          0.0,
+          0.0,
+          0.13119424492431245
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "physics": {
+          "mass": 0.04,
+          "friction": 0.45,
+          "size": [
+            0.0675218914917145,
+            0.030801340170786725,
+            0.015
+          ],
+          "type": "rigid"
+        },
+        "visual": {}
+      }
+    ],
+    "mallet": [
+      {
+        "category": "mallet",
+        "category_idx": 0,
+        "xlim": [
+          0.0,
+          0.0
+        ],
+        "ylim": [
+          0.0,
+          0.0
+        ],
+        "zlim": null,
+        "qpos": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "rotate_deg": 0,
+        "rotate_rand": false,
+        "relative_plane": "mallet_stand/mallet_stand/0",
+        "place_tag": null,
+        "margin": 0.01,
+        "check_mode": "point",
+        "need_check_stable": true,
+        "label": "mallet",
+        "default_pos": [
+          -0.46144258977206115,
+          -0.018564092515574268,
+          0.786392253685952
+        ],
+        "default_ori": [
+          -0.13115323333858858,
+          -0.0029824115176262313,
+          -0.024822962799989204,
+          0.9910467976459052
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "physics": {
+          "size": [
+            0.025999978349795335,
+            0.2136360114008964,
+            0.026000000000000002
+          ],
+          "mass": 0.02,
+          "friction": 0.0,
+          "type": "rigid"
+        },
+        "visual": {}
+      }
+    ]
+  },
+  "Geometry": {
+    "xylophone": [
+      {
+        "category": "xylophone",
+        "category_idx": 0,
+        "xlim": [
+          -0.1,
+          0.0
+        ],
+        "ylim": [
+          -0.05,
+          0.05
+        ],
+        "zlim": null,
+        "qpos": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "rotate_deg": 15,
+        "rotate_rand": true,
+        "relative_plane": "Table",
+        "place_tag": null,
+        "margin": 0.02,
+        "check_mode": "bbox",
+        "need_check_stable": true,
+        "label": "xylophone",
+        "default_pos": [
+          -0.0561254842212369,
+          -0.02939022847416859,
+          0.765
+        ],
+        "default_ori": [
+          0.01688021341458593,
+          0.0,
+          0.0,
+          0.999857519047128
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "physics": {
+          "size": [
+            0.4200000067476957,
+            0.21200000000000002,
+            0.023000000001005553
+          ],
+          "mass": 0.0,
+          "friction": 0.0,
+          "type": "geometry"
+        },
+        "visual": {}
+      }
+    ],
+    "camera_stand": [
+      {
+        "category": "camera_stand",
+        "category_idx": 0,
+        "xlim": [
+          0.0,
+          0.0
+        ],
+        "ylim": [
+          -0.47,
+          -0.47
+        ],
+        "zlim": [
+          0.715,
+          0.715
+        ],
+        "qpos": [
+          0.707,
+          -0.707,
+          0.0,
+          0.0
+        ],
+        "rotate_deg": 0,
+        "rotate_rand": false,
+        "relative_plane": "Ground",
+        "place_tag": null,
+        "margin": 0.01,
+        "check_mode": "bbox",
+        "need_check_stable": true,
+        "label": "camera_stand",
+        "default_pos": [
+          0.0,
+          -0.47,
+          0.765
+        ],
+        "default_ori": [
+          0.707,
+          -0.707,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "physics": {
+          "type": "geometry"
+        },
+        "visual": {}
+      }
+    ]
+  },
+  "Room": {
+    "default": "Simple_Room_nolight",
+    "default_pos": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "default_rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  "Table": {
+    "default": "material_0122",
+    "scale": [
+      1.4,
+      1.1,
+      0.05
+    ],
+    "default_pos": [
+      0.0,
+      -0.05,
+      0.74
+    ],
+    "default_ori": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "Ground": {
+    "geometry": "cube",
+    "thickness": 0.1,
+    "axis": "Z",
+    "default_pos": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "materials": {
+      "type": "mdl",
+      "default": "material_0564",
+      "random": false
+    },
+    "physics_material": {
+      "static_friction": 1.0,
+      "dynamic_friction": 1.0,
+      "restitution": 0.0,
+      "friction_combine_mode": "multiply",
+      "restitution_combine_mode": "multiply",
+      "compliant_contact_stiffness": 0.0,
+      "compliant_contact_damping": 0.0
+    }
+  },
+  "Background": {
+    "intensity": 1000,
+    "category_name": "brown_photostudio_02_4k.hdr"
+  }
+}

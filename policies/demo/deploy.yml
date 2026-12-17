@@ -1,0 +1,2 @@
+# Passed to Model(config) as a dict. Override any key at launch with --set key=value.
+chunk_size: 8

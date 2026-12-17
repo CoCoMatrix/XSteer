@@ -1,0 +1,219 @@
+{
+  "revision": "1127bda94f172d757386945af3eb3a6754d1a4e6",
+  "robodojo_commit": "fbfbbcb3801397fa00dcffaef3ca64d97c3fe76f",
+  "scope": "Official eval set 0 / file index 2, explicitly mapped to pilot seed 0; user-selected right-pickup layout, not held-out",
+  "task": "deposit_coin_motion",
+  "base_task": "deposit_coin",
+  "asset_manifests": [
+    "assets-stack-bowls.json",
+    "assets-deposit-coin-motion.json"
+  ],
+  "runtime_layout_source": "Byte-pinned official file selected by task-local SeedManager mapping; no edits to original layout records or shared assets.",
+  "layouts": [
+    {
+      "pilot_seed": 0,
+      "layout_set": 0,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/deposit_coin_2.json",
+      "sha256": "cead76f03f6c425eae5bb486a210a346d1d1e6f681774d78b363098393485b2e",
+      "layout_sha256": "cead76f03f6c425eae5bb486a210a346d1d1e6f681774d78b363098393485b2e",
+      "local_path": "deposit_coin_motion/2.json",
+      "runtime_changes": {
+        "added_geometry": "one static obstacle",
+        "original_layout_fields_changed": []
+      },
+      "official_layout_index": 2
+    }
+  ],
+  "previous_layouts": [
+    {
+      "pilot_seed": 0,
+      "layout_set": 0,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/deposit_coin_0.json",
+      "sha256": "53bd0820af9e5a8156e3ad0689f6ebbf40c28189c04991fb31d1d57ab3037f5f",
+      "layout_sha256": "53bd0820af9e5a8156e3ad0689f6ebbf40c28189c04991fb31d1d57ab3037f5f",
+      "local_path": "deposit_coin_motion/0.json",
+      "runtime_changes": {
+        "added_geometry": "one static obstacle",
+        "original_layout_fields_changed": []
+      }
+    }
+  ],
+  "seeds": {
+    "0": {
+      "local_path": "deposit_coin_motion/2.json",
+      "sha256": "cead76f03f6c425eae5bb486a210a346d1d1e6f681774d78b363098393485b2e",
+      "made_by": "official copy",
+      "official_layout_index": 2,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/deposit_coin_2.json"
+    },
+    "3": {
+      "local_path": "deposit_coin_motion/3.json",
+      "sha256": "d86c143d04dad41b4770be22527305df478e17838c7224c656b56677d75c7549",
+      "made_by": "official copy",
+      "official_layout_index": 3,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/deposit_coin_3.json"
+    },
+    "4": {
+      "local_path": "deposit_coin_motion/4.json",
+      "sha256": "6b17a2d69fae69ccefc6ff40715bbb5f1953dc48d80ea5c0f25861107b4a480d",
+      "made_by": "official copy",
+      "official_layout_index": 4,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/deposit_coin_4.json"
+    },
+    "6": {
+      "local_path": "deposit_coin_motion/6.json",
+      "sha256": "cfd19d77e23c6007e3682bcd549a6989e0a4c9b4e44a3893840755ed2d3efc16",
+      "made_by": "official copy",
+      "official_layout_index": 6,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/deposit_coin_6.json"
+    },
+    "7": {
+      "local_path": "deposit_coin_motion/7.json",
+      "sha256": "bea6562aea1d2555e099867e78642d535b86a6e8c7e76c18b8eb193e58b12500",
+      "made_by": "official copy",
+      "official_layout_index": 7,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/deposit_coin_7.json"
+    },
+    "9": {
+      "local_path": "deposit_coin_motion/9.json",
+      "sha256": "b0f8a0781ee047f693c362829d764191bd7a0782d64ee719724eda93fd0830fb",
+      "made_by": "official copy",
+      "official_layout_index": 9,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/deposit_coin_9.json"
+    },
+    "10": {
+      "local_path": "deposit_coin_motion/10.json",
+      "sha256": "cd068c3320fa5962240360b812666712b34865f8cc47c49f0100acf058a2ce07",
+      "made_by": "official copy",
+      "official_layout_index": 10,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/deposit_coin_10.json"
+    },
+    "11": {
+      "local_path": "deposit_coin_motion/11.json",
+      "sha256": "19e015e3505dde98d85fd4bb5c6e6b4adf28395a22e8c7b0bc51b5aee1a20618",
+      "made_by": "official copy",
+      "official_layout_index": 11,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/deposit_coin_11.json"
+    },
+    "12": {
+      "local_path": "deposit_coin_motion/12.json",
+      "sha256": "c2a132910e9dc4c502a1c45004a427241c974350f3a4afef48a486c4ff125882",
+      "made_by": "official copy",
+      "official_layout_index": 12,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/deposit_coin_12.json"
+    },
+    "13": {
+      "local_path": "deposit_coin_motion/13.json",
+      "sha256": "240ae4ff2c752489c183e7791d122ed8f7ca1384721d1fd178a2dfa4e36eaed4",
+      "made_by": "official copy",
+      "official_layout_index": 13,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/deposit_coin_13.json"
+    },
+    "14": {
+      "local_path": "deposit_coin_motion/14.json",
+      "sha256": "71660159e2517b4583c30c258f1da71527921e9cd3a9e63de983a2b589d5ea4b",
+      "made_by": "official copy",
+      "official_layout_index": 14,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/deposit_coin_14.json"
+    },
+    "15": {
+      "local_path": "deposit_coin_motion/15.json",
+      "sha256": "587e4cd3521e1fb12020ab6a711c03a7cf1310fdd9ec13bba90f0e62d5eb1675",
+      "made_by": "official copy",
+      "official_layout_index": 15,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/deposit_coin_15.json"
+    },
+    "19": {
+      "local_path": "deposit_coin_motion/19.json",
+      "sha256": "016b5b2d972b45ce5eaa17fe1caf00a24e3656f28c244beb39ca734583bbe87d",
+      "made_by": "official copy",
+      "official_layout_index": 19,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/deposit_coin_19.json"
+    },
+    "24": {
+      "local_path": "deposit_coin_motion/24.json",
+      "sha256": "82dbc02f7bec49354706c56adb197b910224bc94a3bd8268ede4c3cf3a7a34fd",
+      "made_by": "official copy",
+      "official_layout_index": 24,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/deposit_coin_24.json"
+    },
+    "25": {
+      "local_path": "deposit_coin_motion/25.json",
+      "sha256": "273151b523bf0d2c88c690280aa9d0691f1d2f464e66a5228b2ff6ed4859b802",
+      "made_by": "official copy",
+      "official_layout_index": 25,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/deposit_coin_25.json"
+    },
+    "27": {
+      "local_path": "deposit_coin_motion/27.json",
+      "sha256": "ebe2be0b72d74df24151ddb6a73f881ce55f35b727e46ccf9ae6f1fbf8ec74d5",
+      "made_by": "official copy",
+      "official_layout_index": 27,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/deposit_coin_27.json"
+    },
+    "30": {
+      "local_path": "deposit_coin_motion/30.json",
+      "sha256": "fe9fd13c3b7447a8ed2035f73ba551a136c61ab2d0b86628dfa3537b1d8642f4",
+      "made_by": "official copy",
+      "official_layout_index": 30,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/deposit_coin_30.json"
+    },
+    "32": {
+      "local_path": "deposit_coin_motion/32.json",
+      "sha256": "1ad10148b1c43fda4686f0540285c135e482f782d8412fb37af0851ebfe6aa94",
+      "made_by": "official copy",
+      "official_layout_index": 32,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/deposit_coin_32.json"
+    },
+    "35": {
+      "local_path": "deposit_coin_motion/35.json",
+      "sha256": "ae1277377b0bb8a99b958d19813020594404ee115906ea5e6ca7e2f3267f0539",
+      "made_by": "official copy",
+      "official_layout_index": 35,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/deposit_coin_35.json"
+    },
+    "40": {
+      "local_path": "deposit_coin_motion/40.json",
+      "sha256": "0c11373eef41c4c6c654f4f5423dec2ab0a13bb6d26925c6c5b5ea9e6a99f6a3",
+      "made_by": "official copy",
+      "official_layout_index": 40,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/deposit_coin_40.json"
+    },
+    "42": {
+      "local_path": "deposit_coin_motion/42.json",
+      "sha256": "41ee26f271cce4169d96cc5858c08f9d187debe9b2c2675f2b4d1f1f603fe129",
+      "made_by": "official copy",
+      "official_layout_index": 42,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/deposit_coin_42.json"
+    },
+    "44": {
+      "local_path": "deposit_coin_motion/44.json",
+      "sha256": "013b19161674e56c72c94640f741200a6c0e2aec5b9655e09c87d8f298b97a10",
+      "made_by": "official copy",
+      "official_layout_index": 44,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/deposit_coin_44.json"
+    },
+    "45": {
+      "local_path": "deposit_coin_motion/45.json",
+      "sha256": "23b3ec984861374b04d410cc1c49910be0fdcc5cdccb29fa1562a1e43eb68a26",
+      "made_by": "official copy",
+      "official_layout_index": 45,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/deposit_coin_45.json"
+    },
+    "55": {
+      "local_path": "deposit_coin_motion/55.json",
+      "sha256": "7595380e52316e7bb639ff3335fa341884081da3ac19c97fd9534f5976003f8b",
+      "made_by": "official copy",
+      "official_layout_index": 55,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/deposit_coin_55.json"
+    },
+    "58": {
+      "local_path": "deposit_coin_motion/58.json",
+      "sha256": "94da9a6f0bc97cead0dcac704ad14bba17d245267beff8d080bd6386343e59ab",
+      "made_by": "official copy",
+      "official_layout_index": 58,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/deposit_coin_58.json"
+    }
+  },
+  "seed_recipe": "seed 0 = approved official file 2; seed k>=1 (k != 2) = official file k, byte copy. Runtime scene changes (pedestals / obstacle) are applied by the task as for seed 0; obstacles keep their seed-0 relation to the anchor objects (obstacle_anchors)."
+}

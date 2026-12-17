@@ -1,0 +1,10 @@
+# One independently trained model. Paths are supplied via CLI or PI05_* variables.
+platform: robotwin
+condition: subtask
+steps: 30000
+batch: 64
+devices: 8
+save_every: 6000
+seed: 42
+read_workers: 8
+prefetch: 2

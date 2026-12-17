@@ -1,0 +1,395 @@
+{
+  "revision": "1127bda94f172d757386945af3eb3a6754d1a4e6",
+  "files": [
+    {
+      "rfilename": "Assets/Eval_Layout/RoboDojo/arx_x5/0/organize_table_0.json",
+      "blobId": "238e72f29587a3c2afb3efbf8b37126d3f4b9ef2",
+      "size": 11114,
+      "lfs": {
+        "sha256": "e55e5cffef73b1967ad26dc0c7c8933ce05e68f329450ae0ac933abf386fa5ba",
+        "size": 11114,
+        "pointerSize": 130
+      }
+    },
+    {
+      "rfilename": "Assets/Eval_Layout/RoboDojo/arx_x5/0/organize_table_1.json",
+      "blobId": "eb796d16370375c2d7fc6ea95e36fba79b32df23",
+      "size": 11119,
+      "lfs": {
+        "sha256": "cc44fde5d0d4461123b2ec469d6bb02f47a621ee2f6b2bc81269213b82b2342d",
+        "size": 11119,
+        "pointerSize": 130
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Geometry/cube_cushion/00002/description.json",
+      "blobId": "35bcba0d0491598b442131ca2c6a87befc60121d",
+      "size": 7802,
+      "lfs": {
+        "sha256": "1c31189371a874bda8773b60522f700b76bb7712380e6667abc94f612e3c65c4",
+        "size": 7802,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Geometry/cube_cushion/00002/metadata.json",
+      "blobId": "2fc903dc0eb1a165b34f14f6da733338605e31d6",
+      "size": 4314,
+      "lfs": {
+        "sha256": "9c2816df664ad3064c1df76167aefb7d4fb514123c05aee337fb20d806b3c2c2",
+        "size": 4314,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Geometry/cube_cushion/00002/object.usdz",
+      "blobId": "a452744701a807e910078fe022d5a9d3e8217cf5",
+      "size": 6083,
+      "lfs": {
+        "sha256": "9b8597068f3ac60fc2530dd02c5a268fbe6b35536e6725d6f01dab6fa8fe3fd3",
+        "size": 6083,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Geometry/drawer/00000/metadata.json",
+      "blobId": "7df07368cc63ae7fb923dbb3596fc8e4120a7a1a",
+      "size": 3530,
+      "lfs": {
+        "sha256": "b184ba5d4ee020440b1a48c8fa6e21f2ae8c5dd0f30a18994cdc92ca2347d32d",
+        "size": 3530,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Geometry/drawer/00000/object.usdz",
+      "blobId": "5b24dcfa287442d7fd2196dee7e24ca06891e707",
+      "size": 2264230,
+      "lfs": {
+        "sha256": "0cda2588a2723646679bc08bdb434fd79f992a28c8d5e7c6e754ee4d8d092f19",
+        "size": 2264230,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Geometry/frame/00000/metadata.json",
+      "blobId": "acf6e84bbd813c244f314a748a3e3e707007eda6",
+      "size": 3316,
+      "lfs": {
+        "sha256": "2ca33b0452068bd01787f484050ce1837b6a5c66fa96ef62a17767873c510840",
+        "size": 3316,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Geometry/frame/00000/object.usdz",
+      "blobId": "e0679328a24742e74e27b73eb8d3f5d5449691c3",
+      "size": 7944,
+      "lfs": {
+        "sha256": "5fa5c3051f1868daab8ee3a0d90dfdc7434d57d6758b5ee73920fb3f27c19f3f",
+        "size": 7944,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Geometry/monitor/00000/description.json",
+      "blobId": "50ee9168a57fccef71957f378144b23c5bd6c5a5",
+      "size": 7082,
+      "lfs": {
+        "sha256": "9c29fbbfd04737bbe81de7727018e115a3b72ac64ffc6f90a71f858794daadb4",
+        "size": 7082,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Geometry/monitor/00000/metadata.json",
+      "blobId": "7a74088ffed35bb8643180622ab4bbdfecc67bf0",
+      "size": 3426,
+      "lfs": {
+        "sha256": "fbbbef890324ea2585f3995a0f3291e118a4af65db8423ca69f9d4783b6690ce",
+        "size": 3426,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Geometry/monitor/00000/object.usdz",
+      "blobId": "b573cb691a37823021ed9ae431802f70b425e1f2",
+      "size": 8422596,
+      "lfs": {
+        "sha256": "3eee9aa9041aa3906ab80b079f0c97413572ffb17c74e3e28d5179fb4491ffee",
+        "size": 8422596,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Geometry/monitor/00001/description.json",
+      "blobId": "caffa361228f3076b28af70b6913877b865ef365",
+      "size": 6339,
+      "lfs": {
+        "sha256": "88f27842e004260ba57c6117ffdb8df3bd1319a15d1d9c4c6a42f30513366388",
+        "size": 6339,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Geometry/monitor/00001/metadata.json",
+      "blobId": "a883f55f6f4143084303bcfd3581c3ec78044d93",
+      "size": 3422,
+      "lfs": {
+        "sha256": "5602b898059332890ec73ba0b819cd7a65c601427516eed799bde95ab5cfd042",
+        "size": 3422,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Geometry/monitor/00001/object.usdz",
+      "blobId": "ee67821081710ba39b4dd4f45039186558970d87",
+      "size": 808194,
+      "lfs": {
+        "sha256": "562e1563ab4c9f5d990d33a85661623524a46423fbc0f1f87545121b486e91a8",
+        "size": 808194,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Geometry/mousemat/00000/description.json",
+      "blobId": "eb7ba4ae0a36f10d5c2d6be877a4391582ed2d92",
+      "size": 6263,
+      "lfs": {
+        "sha256": "cb1f0773bec25c52bab80bc0707bfcd57fcf37d3cac44cd736eecf146b1d90f3",
+        "size": 6263,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Geometry/mousemat/00000/metadata.json",
+      "blobId": "071446fe9da080d799f6d6e89facec59a041b137",
+      "size": 3427,
+      "lfs": {
+        "sha256": "9f096ee8e83ae99d974bb52609948e648a7ac95b8303a7efa2d962b963f8e18e",
+        "size": 3427,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Geometry/mousemat/00000/object.usdz",
+      "blobId": "d5a405fc4ad7b5fa3dab19ca3612d61fda8000da",
+      "size": 1496893,
+      "lfs": {
+        "sha256": "fff160fbca6a2d6987901c7c06a2c57ae7c37e659d1b96abc865dc8a060555a1",
+        "size": 1496893,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/alarm/00000/description.json",
+      "blobId": "869e9bd386bfbf82b628b7bad6fede3809298449",
+      "size": 7020,
+      "lfs": {
+        "sha256": "cf170bd3300b8b19262745c8f2dad2e3c18efc83b3f74ba570cbb1b3a40a3ee8",
+        "size": 7020,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/alarm/00000/metadata.json",
+      "blobId": "617b2d2e1641e1080a7b7d79a0353bbdb05daff4",
+      "size": 3458,
+      "lfs": {
+        "sha256": "d4670ac239f1fb0342f4717a5ae118c2858e363b51ab1cb42f8ff3d456eeefd9",
+        "size": 3458,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/alarm/00000/object.usdz",
+      "blobId": "a82fdb7bf8e49b24a9b99af27dcf9e682c3a5d36",
+      "size": 34706863,
+      "lfs": {
+        "sha256": "3dc2b091b12e1d01767a20ccfb7c937e840511ed16cd75b76ff64561f079c678",
+        "size": 34706863,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/garage/00006/description.json",
+      "blobId": "d73ccf9a3725066a5a14b71f8d4c051c889bb2c9",
+      "size": 7124,
+      "lfs": {
+        "sha256": "f547adf777795cebaea3afcafac5677225dc1b6a1b0a87fddb67991251bee047",
+        "size": 7124,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/garage/00006/metadata.json",
+      "blobId": "f937beb08d18d288a8d4ff41061652bc726f232a",
+      "size": 3496,
+      "lfs": {
+        "sha256": "bbe0cd73347c38169b9e0946038d15347fb13ed7f085786a7de932e8d897f463",
+        "size": 3496,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/garage/00006/object.usdz",
+      "blobId": "7be43f95718e507f7f649f34bbdfd2cdf1e60278",
+      "size": 40036618,
+      "lfs": {
+        "sha256": "606618e81b8b83136b7fed4861e544124184ee6d18adb444d097f5238551e367",
+        "size": 40036618,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/garage/00008/description.json",
+      "blobId": "8f362ff30ee298580547451ba8e80fc2ec5dbf54",
+      "size": 8084,
+      "lfs": {
+        "sha256": "aff459cbaca734aa8be94af1637cb58f2443aa0b57e4ddcb7486ac3d2389120d",
+        "size": 8084,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/garage/00008/metadata.json",
+      "blobId": "655922b01821874bc65bc0b2bff17276bc70376a",
+      "size": 5173,
+      "lfs": {
+        "sha256": "6997891009cc1c856d37a43d96427e381e829216f863cab1fb76b9879f45fb30",
+        "size": 5173,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/garage/00008/object.usdz",
+      "blobId": "4e9fccad3259180f839e5a0275b0cb9bf2cb3a1f",
+      "size": 31004463,
+      "lfs": {
+        "sha256": "58c55fdc9004f05bd3b129f518a3fe97948768f3f184d824146f742783ada3fd",
+        "size": 31004463,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/keyboard/00000/description.json",
+      "blobId": "581b6f2386e1fac5ee1af2c275e64103eab50d75",
+      "size": 6455,
+      "lfs": {
+        "sha256": "b5627e2f255172b93f983cc739d703c6df1f6ad31d65ac16225fefe2010e6c62",
+        "size": 6455,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/keyboard/00000/metadata.json",
+      "blobId": "89a0771f757e94d45b47f0409a1e8735cc3c9650",
+      "size": 3424,
+      "lfs": {
+        "sha256": "07aabcddd84ced704314f56a4eb305247e578529d1c59a9ae13c860a8db04a6b",
+        "size": 3424,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/keyboard/00000/object.usdz",
+      "blobId": "5e2cfe02e642fc6f369f91e9061dab82eaa08a7e",
+      "size": 14442069,
+      "lfs": {
+        "sha256": "c9a6669e220ae1d462171f459735e068be3926b2062b7104482a17d4cb9eac8b",
+        "size": 14442069,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/keyboard/00002/description.json",
+      "blobId": "0889c9dac36d72c8e4561a858f951ea71fb36b2c",
+      "size": 6426,
+      "lfs": {
+        "sha256": "dcd31f2a41c53d829b21c6d97d97c3d34206646b1a4e60450211312659cc78d9",
+        "size": 6426,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/keyboard/00002/metadata.json",
+      "blobId": "11133a5fbecdbf7e17069a3be873ea9a58aaa835",
+      "size": 3414,
+      "lfs": {
+        "sha256": "5869132ae8736bdf8dd5252b84d45b437972f26c4d73148d5c269ee181820362",
+        "size": 3414,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/keyboard/00002/object.usdz",
+      "blobId": "b87045db3c20c9a7716c5ee75fbfda8f2b9c6896",
+      "size": 8322247,
+      "lfs": {
+        "sha256": "b4f08ccd6ce4b9eda7e39f692668acc41523f6620a4fe07ed4f1d77ab61e9475",
+        "size": 8322247,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/mouse/00004/description.json",
+      "blobId": "a33c8e14c3aabb3c25da5a6c1a99f09be027ab8f",
+      "size": 8821,
+      "lfs": {
+        "sha256": "740abee36545951520374c40c57d8f46ba2da6617bc025cca80ef90d694b9b6d",
+        "size": 8821,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/mouse/00004/metadata.json",
+      "blobId": "985db7e6df468a23a92d29057cc2118556cfa20e",
+      "size": 3538,
+      "lfs": {
+        "sha256": "3c9699b2e1aa4e09e89dcccb39433b12e47ce7e68eca8a93f3ee8565101bb616",
+        "size": 3538,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/mouse/00004/object.usdz",
+      "blobId": "97dc81ce50107f9f391a48d7b360b5d6b95bd353",
+      "size": 39340100,
+      "lfs": {
+        "sha256": "9f3b954e88aaba6ab5ecc0a57014eb32001d86d40f71047ae9a3c2653d84e394",
+        "size": 39340100,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/mouse/00007/description.json",
+      "blobId": "c255715c41d1d210735bd889bd3d7a4519e53915",
+      "size": 7431,
+      "lfs": {
+        "sha256": "e1013045f7b18a19d2f215c767701db54edc29eba9d38d9aaa0df776263f6a21",
+        "size": 7431,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/mouse/00007/metadata.json",
+      "blobId": "04b173977e711382c44f46163f3b73e2b0423161",
+      "size": 3520,
+      "lfs": {
+        "sha256": "44b0bc23161081382d571d2e377f037e6acee6ea4649480155df73d7c311cafa",
+        "size": 3520,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/mouse/00007/object.usdz",
+      "blobId": "f30e08d87a520e63a8c0c7a36a98b3fdb0937b91",
+      "size": 32711959,
+      "lfs": {
+        "sha256": "c255f5f6c332e95969a7b45aecbb69d4724e30b42adb42c6fb2370fb65c8a659",
+        "size": 32711959,
+        "pointerSize": 133
+      }
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "entry_id": "RT-MOT-007",
+  "instruction": "Grasp the phone by its top end, insert the bottom into the narrow stand slot, and release it securely. Complete the task without regrasping.",
+  "seed": 100000,
+  "mode": "direct",
+  "source_commit": "d65f8ed14a96041316d595a5ac653d5a40d90a5d",
+  "fps": 10,
+  "formal_acceptance": false,
+  "source_files": {
+    "motion_arm.py": "47694a54be2952f537f4601562ab04a2c51877c3da2725f5d8322043581edc3e",
+    "motion_grasp.py": "0911b584b0de2922ae6c8ccb9f024bc0cd135b7de60a8ef6fbd8e9b53399552e",
+    "motion_evidence.py": "f834511675cfefc19c7907eb3502f80f10cb891ab29aa13aa421cd33989d7f5c",
+    "motion_hammer.py": "9e200ecdbc0acbbc1a10a5ad1dd05f3d70fdc643b16b3d9d040c6266fb8c1fd8",
+    "motion_catalog.py": "716988d005286329f223fe4b8a740b892b62c848d8053c6ed119af5cf81c3a60",
+    "motion.py": "3fc571768231a3ac3cfd7211c999a4023b8f913322f2cdbdf3fbf6178b5fa0d4",
+    "motion_drawer.py": "874d2c8997a300be3f4e8ac8a07eeb13631c9f2e3ec67869049390078fba4d21",
+    "motion_tray.py": "a2966a21961f21389584d0f9554624ea75441b09a45adb3cbbe41f05fc408ee4"
+  },
+  "initial_result": {
+    "success": false,
+    "rubric": {
+      "native_goal": false,
+      "target_region": false,
+      "released": true,
+      "supported": false,
+      "stable": false,
+      "physically_grasped": false,
+      "correct_grasp_region": true,
+      "single_grasp": false,
+      "no_early_release": true,
+      "obstacle_clear": true
+    }
+  },
+  "objects": {
+    "subject": [
+      -0.19999995827674866,
+      -0.1600009948015213,
+      0.7413294911384583,
+      0.706919252872467,
+      0.7072942852973938,
+      2.6939114832202904e-05,
+      -2.6725105271907523e-05
+    ],
+    "destination": [
+      -0.14000000059604645,
+      0.03999999910593033,
+      0.7400000095367432,
+      0.7071068286895752,
+      0.7071068286895752,
+      0.0,
+      0.0
+    ],
+    "obstacle_0": [
+      -0.18451963365077972,
+      0.0320846363902092,
+      0.8627326488494873,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "obstacle_1": [
+      -0.09603098779916763,
+      0.0320846363902092,
+      0.8627326488494873,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "result": {
+    "success": false,
+    "rubric": {
+      "native_goal": true,
+      "target_region": true,
+      "released": true,
+      "supported": true,
+      "stable": true,
+      "physically_grasped": true,
+      "correct_grasp_region": false,
+      "single_grasp": true,
+      "no_early_release": true,
+      "obstacle_clear": false
+    }
+  },
+  "events": [
+    {
+      "step": 1293,
+      "event": "physical_grasp"
+    }
+  ],
+  "obstacle_hits": [
+    {
+      "step": 3006,
+      "bodies": [
+        "077_phone",
+        "motion_obstacle_0"
+      ]
+    }
+  ],
+  "final_objects": {
+    "subject": [
+      -0.14555823802947998,
+      0.03333089500665665,
+      0.8997063040733337,
+      0.1563413143157959,
+      0.6628207564353943,
+      0.16204814612865448,
+      0.7141193151473999
+    ],
+    "destination": [
+      -0.14000000059604645,
+      0.03999999910593033,
+      0.7400000095367432,
+      0.7071068286895752,
+      0.7071068286895752,
+      0.0,
+      0.0
+    ],
+    "obstacle_0": [
+      -0.18451963365077972,
+      0.0320846363902092,
+      0.8627326488494873,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "obstacle_1": [
+      -0.09603098779916763,
+      0.0320846363902092,
+      0.8627326488494873,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  }
+}

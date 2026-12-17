@@ -1,0 +1,452 @@
+{
+  "release-fan": {
+    "command": [
+      "<workspace>/xsteer_bench-instruct/platforms/robotwin/env/run_instruct.sh",
+      "-m",
+      "platforms.robotwin.tasks.verify_motion",
+      "--entry",
+      "RT-MOT-001",
+      "--mode",
+      "guided",
+      "--output",
+      "<workspace>/robotwin-instruct-runs/motion/release-fan"
+    ],
+    "exit_code": 0,
+    "peak_tree_rss_bytes": 3375587328,
+    "elapsed_seconds": 22.040406769956462,
+    "guard_reason": null,
+    "guard": "single-job flock; 16 GiB process-tree RSS watchdog; 32 GiB available reserve; systemd unavailable"
+  },
+  "release-fan-mirror": {
+    "command": [
+      "<workspace>/xsteer_bench-instruct/platforms/robotwin/env/run_instruct.sh",
+      "-m",
+      "platforms.robotwin.tasks.verify_motion",
+      "--entry",
+      "RT-MOT-001-mirror",
+      "--mode",
+      "guided",
+      "--output",
+      "<workspace>/robotwin-instruct-runs/motion/release-fan-mirror"
+    ],
+    "exit_code": 0,
+    "peak_tree_rss_bytes": 3374440448,
+    "elapsed_seconds": 38.06599939498119,
+    "guard_reason": null,
+    "guard": "single-job flock; 16 GiB process-tree RSS watchdog; 32 GiB available reserve; systemd unavailable"
+  },
+  "release-fan-direct": {
+    "command": [
+      "<workspace>/xsteer_bench-instruct/platforms/robotwin/env/run_instruct.sh",
+      "-m",
+      "platforms.robotwin.tasks.verify_motion",
+      "--entry",
+      "RT-MOT-001",
+      "--mode",
+      "direct",
+      "--output",
+      "<workspace>/robotwin-instruct-runs/motion/release-fan-direct"
+    ],
+    "exit_code": 1,
+    "peak_tree_rss_bytes": 3357437952,
+    "elapsed_seconds": 22.040550454054028,
+    "guard_reason": null,
+    "guard": "single-job flock; 16 GiB process-tree RSS watchdog; 32 GiB available reserve; systemd unavailable"
+  },
+  "final-cards": {
+    "command": [
+      "<workspace>/xsteer_bench-instruct/platforms/robotwin/env/run_instruct.sh",
+      "-m",
+      "platforms.robotwin.tasks.verify_motion",
+      "--entry",
+      "RT-MOT-002",
+      "--output",
+      "<workspace>/robotwin-instruct-runs/motion/final-cards"
+    ],
+    "exit_code": 0,
+    "peak_tree_rss_bytes": 3376152576,
+    "elapsed_seconds": 41.073226950946264,
+    "guard_reason": null,
+    "guard": "single-job flock; 16 GiB process-tree RSS watchdog; 32 GiB available reserve; systemd unavailable"
+  },
+  "final-cards-mirror": {
+    "command": [
+      "<workspace>/xsteer_bench-instruct/platforms/robotwin/env/run_instruct.sh",
+      "-m",
+      "platforms.robotwin.tasks.verify_motion",
+      "--entry",
+      "RT-MOT-002-mirror",
+      "--output",
+      "<workspace>/robotwin-instruct-runs/motion/final-cards-mirror"
+    ],
+    "exit_code": 0,
+    "peak_tree_rss_bytes": 3375861760,
+    "elapsed_seconds": 50.08888592501171,
+    "guard_reason": null,
+    "guard": "single-job flock; 16 GiB process-tree RSS watchdog; 32 GiB available reserve; systemd unavailable"
+  },
+  "v14-cards-far-direct": {
+    "command": [
+      "<workspace>/xsteer_bench-instruct/platforms/robotwin/env/run_instruct.sh",
+      "-m",
+      "platforms.robotwin.tasks.verify_motion",
+      "--entry",
+      "RT-MOT-002-mirror",
+      "--mode",
+      "direct",
+      "--output",
+      "<workspace>/robotwin-instruct-runs/motion/v14-cards-far-direct"
+    ],
+    "exit_code": 1,
+    "peak_tree_rss_bytes": 3373158400,
+    "elapsed_seconds": 27.043081147014163,
+    "guard_reason": null,
+    "guard": "single-job flock; 16 GiB process-tree RSS watchdog; 32 GiB available reserve; systemd unavailable"
+  },
+  "release-drawer": {
+    "command": [
+      "<workspace>/xsteer_bench-instruct/platforms/robotwin/env/run_instruct.sh",
+      "-m",
+      "platforms.robotwin.tasks.verify_motion",
+      "--entry",
+      "RT-MOT-003",
+      "--mode",
+      "guided",
+      "--output",
+      "<workspace>/robotwin-instruct-runs/motion/release-drawer"
+    ],
+    "exit_code": 0,
+    "peak_tree_rss_bytes": 3372417024,
+    "elapsed_seconds": 51.09426826692652,
+    "guard_reason": null,
+    "guard": "single-job flock; 16 GiB process-tree RSS watchdog; 32 GiB available reserve; systemd unavailable"
+  },
+  "release-drawer-mirror": {
+    "command": [
+      "<workspace>/xsteer_bench-instruct/platforms/robotwin/env/run_instruct.sh",
+      "-m",
+      "platforms.robotwin.tasks.verify_motion",
+      "--entry",
+      "RT-MOT-003-mirror",
+      "--mode",
+      "guided",
+      "--output",
+      "<workspace>/robotwin-instruct-runs/motion/release-drawer-mirror"
+    ],
+    "exit_code": 0,
+    "peak_tree_rss_bytes": 3375263744,
+    "elapsed_seconds": 35.06326180091128,
+    "guard_reason": null,
+    "guard": "single-job flock; 16 GiB process-tree RSS watchdog; 32 GiB available reserve; systemd unavailable"
+  },
+  "release-drawer-direct": {
+    "command": [
+      "<workspace>/xsteer_bench-instruct/platforms/robotwin/env/run_instruct.sh",
+      "-m",
+      "platforms.robotwin.tasks.verify_motion",
+      "--entry",
+      "RT-MOT-003",
+      "--mode",
+      "direct",
+      "--output",
+      "<workspace>/robotwin-instruct-runs/motion/release-drawer-direct"
+    ],
+    "exit_code": 1,
+    "peak_tree_rss_bytes": 3379396608,
+    "elapsed_seconds": 58.10501889302395,
+    "guard_reason": null,
+    "guard": "single-job flock; 16 GiB process-tree RSS watchdog; 32 GiB available reserve; systemd unavailable"
+  },
+  "final-tray": {
+    "command": [
+      "<workspace>/xsteer_bench-instruct/platforms/robotwin/env/run_instruct.sh",
+      "-m",
+      "platforms.robotwin.tasks.verify_motion",
+      "--entry",
+      "RT-MOT-004",
+      "--output",
+      "<workspace>/robotwin-instruct-runs/motion/final-tray"
+    ],
+    "exit_code": 0,
+    "peak_tree_rss_bytes": 3577131008,
+    "elapsed_seconds": 37.06623298290651,
+    "guard_reason": null,
+    "guard": "single-job flock; 16 GiB process-tree RSS watchdog; 32 GiB available reserve; systemd unavailable"
+  },
+  "final-tray-mirror": {
+    "command": [
+      "<workspace>/xsteer_bench-instruct/platforms/robotwin/env/run_instruct.sh",
+      "-m",
+      "platforms.robotwin.tasks.verify_motion",
+      "--entry",
+      "RT-MOT-004-mirror",
+      "--output",
+      "<workspace>/robotwin-instruct-runs/motion/final-tray-mirror"
+    ],
+    "exit_code": 0,
+    "peak_tree_rss_bytes": 3579789312,
+    "elapsed_seconds": 23.041592682013288,
+    "guard_reason": null,
+    "guard": "single-job flock; 16 GiB process-tree RSS watchdog; 32 GiB available reserve; systemd unavailable"
+  },
+  "release-switch": {
+    "command": [
+      "<workspace>/xsteer_bench-instruct/platforms/robotwin/env/run_instruct.sh",
+      "-m",
+      "platforms.robotwin.tasks.verify_motion",
+      "--entry",
+      "RT-MOT-005",
+      "--mode",
+      "guided",
+      "--output",
+      "<workspace>/robotwin-instruct-runs/motion/release-switch"
+    ],
+    "exit_code": 0,
+    "peak_tree_rss_bytes": 3244449792,
+    "elapsed_seconds": 37.063591443002224,
+    "guard_reason": null,
+    "guard": "single-job flock; 16 GiB process-tree RSS watchdog; 32 GiB available reserve; systemd unavailable"
+  },
+  "release-switch-mirror": {
+    "command": [
+      "<workspace>/xsteer_bench-instruct/platforms/robotwin/env/run_instruct.sh",
+      "-m",
+      "platforms.robotwin.tasks.verify_motion",
+      "--entry",
+      "RT-MOT-005-mirror",
+      "--mode",
+      "guided",
+      "--output",
+      "<workspace>/robotwin-instruct-runs/motion/release-switch-mirror"
+    ],
+    "exit_code": 0,
+    "peak_tree_rss_bytes": 3240935424,
+    "elapsed_seconds": 21.03727169695776,
+    "guard_reason": null,
+    "guard": "single-job flock; 16 GiB process-tree RSS watchdog; 32 GiB available reserve; systemd unavailable"
+  },
+  "release-switch-direct": {
+    "command": [
+      "<workspace>/xsteer_bench-instruct/platforms/robotwin/env/run_instruct.sh",
+      "-m",
+      "platforms.robotwin.tasks.verify_motion",
+      "--entry",
+      "RT-MOT-005",
+      "--mode",
+      "direct",
+      "--output",
+      "<workspace>/robotwin-instruct-runs/motion/release-switch-direct"
+    ],
+    "exit_code": 1,
+    "peak_tree_rss_bytes": 3321049088,
+    "elapsed_seconds": 66.11990007106215,
+    "guard_reason": null,
+    "guard": "single-job flock; 16 GiB process-tree RSS watchdog; 32 GiB available reserve; systemd unavailable"
+  },
+  "final-seal": {
+    "command": [
+      "<workspace>/xsteer_bench-instruct/platforms/robotwin/env/run_instruct.sh",
+      "-m",
+      "platforms.robotwin.tasks.verify_motion",
+      "--entry",
+      "RT-MOT-006",
+      "--output",
+      "<workspace>/robotwin-instruct-runs/motion/final-seal"
+    ],
+    "exit_code": 0,
+    "peak_tree_rss_bytes": 3448107008,
+    "elapsed_seconds": 27.0491300590802,
+    "guard_reason": null,
+    "guard": "single-job flock; 16 GiB process-tree RSS watchdog; 32 GiB available reserve; systemd unavailable"
+  },
+  "final-seal-mirror": {
+    "command": [
+      "<workspace>/xsteer_bench-instruct/platforms/robotwin/env/run_instruct.sh",
+      "-m",
+      "platforms.robotwin.tasks.verify_motion",
+      "--entry",
+      "RT-MOT-006-mirror",
+      "--output",
+      "<workspace>/robotwin-instruct-runs/motion/final-seal-mirror"
+    ],
+    "exit_code": 0,
+    "peak_tree_rss_bytes": 3439755264,
+    "elapsed_seconds": 51.089434648049064,
+    "guard_reason": null,
+    "guard": "single-job flock; 16 GiB process-tree RSS watchdog; 32 GiB available reserve; systemd unavailable"
+  },
+  "v9-seal-direct": {
+    "command": [
+      "<workspace>/xsteer_bench-instruct/platforms/robotwin/env/run_instruct.sh",
+      "-m",
+      "platforms.robotwin.tasks.verify_motion",
+      "--entry",
+      "RT-MOT-006",
+      "--mode",
+      "direct",
+      "--output",
+      "<workspace>/robotwin-instruct-runs/motion/v9-seal-direct"
+    ],
+    "exit_code": 1,
+    "peak_tree_rss_bytes": 3371573248,
+    "elapsed_seconds": 33.05790654895827,
+    "guard_reason": null,
+    "guard": "single-job flock; 16 GiB process-tree RSS watchdog; 32 GiB available reserve; systemd unavailable"
+  },
+  "v9-seal-open-direct": {
+    "command": [
+      "<workspace>/xsteer_bench-instruct/platforms/robotwin/env/run_instruct.sh",
+      "-m",
+      "platforms.robotwin.tasks.verify_motion",
+      "--entry",
+      "RT-MOT-006",
+      "--mode",
+      "open-direct",
+      "--output",
+      "<workspace>/robotwin-instruct-runs/motion/v9-seal-open-direct"
+    ],
+    "exit_code": 1,
+    "peak_tree_rss_bytes": 3403476992,
+    "elapsed_seconds": 48.08214716298971,
+    "guard_reason": null,
+    "guard": "single-job flock; 16 GiB process-tree RSS watchdog; 32 GiB available reserve; systemd unavailable"
+  },
+  "v11-seal-alternative": {
+    "command": [
+      "<workspace>/xsteer_bench-instruct/platforms/robotwin/env/run_instruct.sh",
+      "-m",
+      "platforms.robotwin.tasks.verify_motion",
+      "--entry",
+      "RT-MOT-006",
+      "--mode",
+      "alternative",
+      "--output",
+      "<workspace>/robotwin-instruct-runs/motion/v11-seal-alternative"
+    ],
+    "exit_code": 1,
+    "peak_tree_rss_bytes": 3460399104,
+    "elapsed_seconds": 59.09314614906907,
+    "guard_reason": null,
+    "guard": "single-job flock; 16 GiB process-tree RSS watchdog; 32 GiB available reserve; systemd unavailable"
+  },
+  "final-phone": {
+    "command": [
+      "<workspace>/xsteer_bench-instruct/platforms/robotwin/env/run_instruct.sh",
+      "-m",
+      "platforms.robotwin.tasks.verify_motion",
+      "--entry",
+      "RT-MOT-007",
+      "--output",
+      "<workspace>/robotwin-instruct-runs/motion/final-phone"
+    ],
+    "exit_code": 0,
+    "peak_tree_rss_bytes": 3410292736,
+    "elapsed_seconds": 20.03554223908577,
+    "guard_reason": null,
+    "guard": "single-job flock; 16 GiB process-tree RSS watchdog; 32 GiB available reserve; systemd unavailable"
+  },
+  "final-phone-open-direct": {
+    "command": [
+      "<workspace>/xsteer_bench-instruct/platforms/robotwin/env/run_instruct.sh",
+      "-m",
+      "platforms.robotwin.tasks.verify_motion",
+      "--entry",
+      "RT-MOT-007",
+      "--output",
+      "<workspace>/robotwin-instruct-runs/motion/final-phone-open-direct",
+      "--mode",
+      "open-direct"
+    ],
+    "exit_code": 1,
+    "peak_tree_rss_bytes": 3412430848,
+    "elapsed_seconds": 21.036338726989925,
+    "guard_reason": null,
+    "guard": "single-job flock; 16 GiB process-tree RSS watchdog; 32 GiB available reserve; systemd unavailable"
+  },
+  "final-shoe": {
+    "command": [
+      "<workspace>/xsteer_bench-instruct/platforms/robotwin/env/run_instruct.sh",
+      "-m",
+      "platforms.robotwin.tasks.verify_motion",
+      "--entry",
+      "RT-MOT-008",
+      "--output",
+      "<workspace>/robotwin-instruct-runs/motion/final-shoe"
+    ],
+    "exit_code": 0,
+    "peak_tree_rss_bytes": 3242647552,
+    "elapsed_seconds": 36.06240540998988,
+    "guard_reason": null,
+    "guard": "single-job flock; 16 GiB process-tree RSS watchdog; 32 GiB available reserve; systemd unavailable"
+  },
+  "final-shoe-open-direct": {
+    "command": [
+      "<workspace>/xsteer_bench-instruct/platforms/robotwin/env/run_instruct.sh",
+      "-m",
+      "platforms.robotwin.tasks.verify_motion",
+      "--entry",
+      "RT-MOT-008",
+      "--output",
+      "<workspace>/robotwin-instruct-runs/motion/final-shoe-open-direct",
+      "--mode",
+      "open-direct"
+    ],
+    "exit_code": 1,
+    "peak_tree_rss_bytes": 3240189952,
+    "elapsed_seconds": 39.066110171959735,
+    "guard_reason": null,
+    "guard": "single-job flock; 16 GiB process-tree RSS watchdog; 32 GiB available reserve; systemd unavailable"
+  },
+  "final-hammer": {
+    "command": [
+      "<workspace>/xsteer_bench-instruct/platforms/robotwin/env/run_instruct.sh",
+      "-m",
+      "platforms.robotwin.tasks.verify_motion",
+      "--entry",
+      "RT-MOT-009",
+      "--output",
+      "<workspace>/robotwin-instruct-runs/motion/final-hammer"
+    ],
+    "exit_code": 0,
+    "peak_tree_rss_bytes": 3240538112,
+    "elapsed_seconds": 25.043612966081128,
+    "guard_reason": null,
+    "guard": "single-job flock; 16 GiB process-tree RSS watchdog; 32 GiB available reserve; systemd unavailable"
+  },
+  "final-hammer-direct": {
+    "command": [
+      "<workspace>/xsteer_bench-instruct/platforms/robotwin/env/run_instruct.sh",
+      "-m",
+      "platforms.robotwin.tasks.verify_motion",
+      "--entry",
+      "RT-MOT-009",
+      "--output",
+      "<workspace>/robotwin-instruct-runs/motion/final-hammer-direct",
+      "--mode",
+      "direct"
+    ],
+    "exit_code": 1,
+    "peak_tree_rss_bytes": 3244490752,
+    "elapsed_seconds": 40.067981760017574,
+    "guard_reason": null,
+    "guard": "single-job flock; 16 GiB process-tree RSS watchdog; 32 GiB available reserve; systemd unavailable"
+  },
+  "final-hammer-open-direct": {
+    "command": [
+      "<workspace>/xsteer_bench-instruct/platforms/robotwin/env/run_instruct.sh",
+      "-m",
+      "platforms.robotwin.tasks.verify_motion",
+      "--entry",
+      "RT-MOT-009",
+      "--output",
+      "<workspace>/robotwin-instruct-runs/motion/final-hammer-open-direct",
+      "--mode",
+      "open-direct"
+    ],
+    "exit_code": 1,
+    "peak_tree_rss_bytes": 3258175488,
+    "elapsed_seconds": 25.043442805996165,
+    "guard_reason": null,
+    "guard": "single-job flock; 16 GiB process-tree RSS watchdog; 32 GiB available reserve; systemd unavailable"
+  }
+}

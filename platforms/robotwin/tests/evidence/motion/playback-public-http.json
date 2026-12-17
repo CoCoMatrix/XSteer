@@ -1,0 +1,31 @@
+{
+  "url": "https://analyst-asks-gradually-sought.trycloudflare.com/",
+  "checked_at": "2026-11-23T06:55:34.571385+00:00",
+  "checks": [
+    {
+      "file": "index.html",
+      "status": 200,
+      "sha256": "cda57305bfff21e910de47afe5ec741bf261b9296a7b28b6e75baab7dae6b525",
+      "matches_local": true
+    },
+    {
+      "file": "manifest.json",
+      "status": 200,
+      "sha256": "f4f2a529d7b5eb5a8cd5977679994923061f06a9333afc83b93ff0fcc0c4a4d2",
+      "matches_local": true
+    },
+    {
+      "file": "robotwin-motion-review-v3.zip",
+      "method": "HEAD",
+      "status": 200,
+      "bytes": 59710683
+    },
+    {
+      "file": "robotwin-motion-review-v3.zip",
+      "method": "GET",
+      "range": "bytes=-22",
+      "status": 206,
+      "matches_local": true
+    }
+  ]
+}

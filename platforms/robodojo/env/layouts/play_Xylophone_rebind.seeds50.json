@@ -1,0 +1,131 @@
+{
+  "revision": "1127bda94f172d757386945af3eb3a6754d1a4e6",
+  "recipe": "verbatim copies of the official layouts the validated seeds resolved to (seed n = official file n); A: 25 seeds, B: 0 and 1",
+  "layouts": [
+    {
+      "seed": 0,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/play_Xylophone_0.json",
+      "sha256": "acb2c7dacf66afe330797215b2fe325b203f5745ffc31bae1406272975184265"
+    },
+    {
+      "seed": 1,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/play_Xylophone_1.json",
+      "sha256": "b960458483372c14547f2848ffab1ff0ad63a1a4c0083517935304885d126bdb"
+    },
+    {
+      "seed": 3,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/play_Xylophone_3.json",
+      "sha256": "65299a6164e4c4b4b49e2f68e8ed1835e67a1c3747e1d44c1c9e3079cd3f7783"
+    },
+    {
+      "seed": 4,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/play_Xylophone_4.json",
+      "sha256": "6394087532ff92907dc035c66a4b022d170bfbe3e7c393fa8eeabf149cee8fd3"
+    },
+    {
+      "seed": 5,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/play_Xylophone_5.json",
+      "sha256": "c5c3c59eefcfa446ebaf149d4db022616e41de27c01376dfb61b6f376fadf318"
+    },
+    {
+      "seed": 6,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/play_Xylophone_6.json",
+      "sha256": "99dfe2c18db31c84db08eacc7f5f7ce1904eaf4dcd2627d4f9b2eed9c47c02a0"
+    },
+    {
+      "seed": 7,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/play_Xylophone_7.json",
+      "sha256": "64b4966e24f165c631a22e79b26ffeefb24222079e10331dd4e7c9329e6c9672"
+    },
+    {
+      "seed": 8,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/play_Xylophone_8.json",
+      "sha256": "d56ffc419bdf017bf59be9e3a9363a42d8c372bd7631dabe005cc9fa20017583"
+    },
+    {
+      "seed": 9,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/play_Xylophone_9.json",
+      "sha256": "351fe4830e75d4eff130d96474a901e9169f4608872f1ccf2442585ebaf38240"
+    },
+    {
+      "seed": 10,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/play_Xylophone_10.json",
+      "sha256": "33c330270b33593ad773594bd36b3f72e42d175a0a03e9e8f7c5ac602899540c"
+    },
+    {
+      "seed": 11,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/play_Xylophone_11.json",
+      "sha256": "ed657aa64d94605eb0981d10e7654925483e7e351ec1321da501bd9fabdc5fe4"
+    },
+    {
+      "seed": 12,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/play_Xylophone_12.json",
+      "sha256": "bddc9c28a422b2c259aac1307323d24b3409eaaf0a7dd4a7a68d56235006da86"
+    },
+    {
+      "seed": 13,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/play_Xylophone_13.json",
+      "sha256": "2ec032afed15288ce06825b12e620f5625a564e2bd797a95297f010d32b6da51"
+    },
+    {
+      "seed": 14,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/play_Xylophone_14.json",
+      "sha256": "213a9a6dc613fd47dda478116b68d0b1baaf5f891209f441e25d58b887d4c645"
+    },
+    {
+      "seed": 15,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/play_Xylophone_15.json",
+      "sha256": "0b06135af61b20bdce95189dcb69a099945bce597f6ac23d2d7a9a4ffb796b6e"
+    },
+    {
+      "seed": 16,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/play_Xylophone_16.json",
+      "sha256": "e7c4113d2e9776abcc3f5f0631eb10f8a5b5baa654ef6d8ebf856ccf74082d92"
+    },
+    {
+      "seed": 17,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/play_Xylophone_17.json",
+      "sha256": "7e4b627e18ee8a66d24a249d5c78c7d1452f12454212c37e3d116b19e3399a16"
+    },
+    {
+      "seed": 18,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/play_Xylophone_18.json",
+      "sha256": "00cbbead0926c3a2439e64ca5fdb4778d069caab7a7e520f89d85f3f0e332118"
+    },
+    {
+      "seed": 19,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/play_Xylophone_19.json",
+      "sha256": "79686efcdba49f0d938c7b73c0ee993e3f05dbe3fb2c842201913477babbf1f0"
+    },
+    {
+      "seed": 20,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/play_Xylophone_20.json",
+      "sha256": "c5b647faffcefd07cf53cd9aeef59c274f95b9a969bc9db19f99d4b8f4e93f4c"
+    },
+    {
+      "seed": 21,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/play_Xylophone_21.json",
+      "sha256": "fedca3efed0c21a850e0c5905c00677d2ea88d0ed3bc72813761a30fc473620e"
+    },
+    {
+      "seed": 22,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/play_Xylophone_22.json",
+      "sha256": "f0d28196980b0985ba0fad63c493209643024289b2d3b4ea5590f4997ae38390"
+    },
+    {
+      "seed": 23,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/play_Xylophone_23.json",
+      "sha256": "f07877a3c0826ef5d087feba771abee50eac54f3251873e3a182fa7f68486514"
+    },
+    {
+      "seed": 24,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/play_Xylophone_24.json",
+      "sha256": "947a9abc63f7e0dacc20d8e08ed2a6b92fd9ece287a94aebbe3b77a5967a59b9"
+    },
+    {
+      "seed": 25,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/play_Xylophone_25.json",
+      "sha256": "5e51b62f34beb1073172dadc98b37ffc3099a63afd143c90e89d68b9addc9f65"
+    }
+  ]
+}

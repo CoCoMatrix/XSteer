@@ -1,0 +1,38 @@
+{
+  "revision": "1127bda94f172d757386945af3eb3a6754d1a4e6",
+  "scope": "Pilot layouts for pour_liquid_then_dustbin_composition: official pour_liquid_into_cup eval set 0 files 0 and 1, plus the dustbin and table from put_bottles_into_dustbin, copied with its official pose. Pour objects unchanged. Not held-out.",
+  "layouts": [
+    {
+      "pilot_seed": 0,
+      "base": "Eval_Layout/RoboDojo/arx_x5/0/pour_liquid_into_cup_0.json",
+      "base_sha256": "99d7b7cba10a7926e00eb2ad117a2e7ce812afd8876239f692acc6bea54bfc9c",
+      "added": [
+        {
+          "from": "Eval_Layout/RoboDojo/arx_x5/0/put_bottles_into_dustbin_0.json",
+          "source_sha256": "3c2168f460d48dde2d72d55429f1af7e850725b642dfcb8c8d5e31ed2ec25537",
+          "copied": [
+            "dustbin",
+            "Table"
+          ]
+        }
+      ],
+      "layout_sha256": "9c93c9df9e7f0fcf1536cc358320e6bc061d1ea8a356b9672fc2abad3c0afad6"
+    },
+    {
+      "pilot_seed": 1,
+      "base": "Eval_Layout/RoboDojo/arx_x5/0/pour_liquid_into_cup_1.json",
+      "base_sha256": "3e23645e53661268fd26382d3ae6810d8b497543ed91481eba71e9ded1feeee0",
+      "added": [
+        {
+          "from": "Eval_Layout/RoboDojo/arx_x5/0/put_bottles_into_dustbin_0.json",
+          "source_sha256": "3c2168f460d48dde2d72d55429f1af7e850725b642dfcb8c8d5e31ed2ec25537",
+          "copied": [
+            "dustbin",
+            "Table"
+          ]
+        }
+      ],
+      "layout_sha256": "c14ddef710a316f5c5c1039791e8ff02bee603a1ad33f3f9e1e80716da19d6f5"
+    }
+  ]
+}

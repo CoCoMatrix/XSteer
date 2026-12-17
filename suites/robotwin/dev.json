@@ -1,0 +1,1978 @@
+{
+  "suite_version": "dev",
+  "platform": "robotwin",
+  "interface_version": "0.6",
+  "entries": [
+    {
+      "entry_id": "RT-COMP-001",
+      "platform": "robotwin",
+      "track": "instruct",
+      "split": "composition",
+      "base_task": "place_mouse_pad",
+      "task": "Composition_desk",
+      "task_kwargs": {
+        "condition": "A",
+        "step_budget": 4500
+      },
+      "factor": "subtask_sequence",
+      "factor_tags": [
+        "desk",
+        "A"
+      ],
+      "seeds": [
+        100000,
+        100001
+      ],
+      "instruction": "First, place the mouse in the center of its pad, turned so its long side points toward the robot; then press the stapler; finally stand the phone in its stand. Complete each operation before starting the next, and do not touch the objects of a later operation early. Fully open both grippers after each operation, and leave every placed object where it is until the end.",
+      "counterfactual_group": "RT-COMP-001",
+      "reference_plan": [
+        {
+          "subtask": "place the mouse in the center of its pad, turned so its long side points toward the robot",
+          "target_ids": [],
+          "predicate": "composition_stage_0"
+        },
+        {
+          "subtask": "press the stapler",
+          "target_ids": [],
+          "predicate": "composition_stage_1"
+        },
+        {
+          "subtask": "stand the phone in its stand",
+          "target_ids": [],
+          "predicate": "composition_stage_2"
+        }
+      ],
+      "heldout_tasks": [
+        "adjust_bottle",
+        "grab_roller",
+        "hanging_mug",
+        "lift_pot",
+        "open_laptop",
+        "open_microwave",
+        "dump_bin_bigbin",
+        "rotate_qrcode",
+        "shake_bottle",
+        "shake_bottle_horizontally"
+      ],
+      "acceptance": "accepted",
+      "notes": "native segments=place_mouse_pad,press_stapler,place_phone_stand; same initial scene for both orders; events sampled from physics; accepted after main-side review 2026-11-24; excluded from D0"
+    },
+    {
+      "entry_id": "RT-COMP-001-B",
+      "platform": "robotwin",
+      "track": "instruct",
+      "split": "composition",
+      "base_task": "place_mouse_pad",
+      "task": "Composition_desk",
+      "task_kwargs": {
+        "condition": "B",
+        "step_budget": 4500
+      },
+      "factor": "subtask_sequence",
+      "factor_tags": [
+        "desk",
+        "B"
+      ],
+      "seeds": [
+        100000,
+        100001
+      ],
+      "instruction": "First, stand the phone in its stand; then press the stapler; finally place the mouse in the center of its pad, turned so its long side points toward the robot. Complete each operation before starting the next, and do not touch the objects of a later operation early. Fully open both grippers after each operation, and leave every placed object where it is until the end.",
+      "counterfactual_group": "RT-COMP-001",
+      "reference_plan": [
+        {
+          "subtask": "stand the phone in its stand",
+          "target_ids": [],
+          "predicate": "composition_stage_2"
+        },
+        {
+          "subtask": "press the stapler",
+          "target_ids": [],
+          "predicate": "composition_stage_1"
+        },
+        {
+          "subtask": "place the mouse in the center of its pad, turned so its long side points toward the robot",
+          "target_ids": [],
+          "predicate": "composition_stage_0"
+        }
+      ],
+      "heldout_tasks": [
+        "adjust_bottle",
+        "grab_roller",
+        "hanging_mug",
+        "lift_pot",
+        "open_laptop",
+        "open_microwave",
+        "dump_bin_bigbin",
+        "rotate_qrcode",
+        "shake_bottle",
+        "shake_bottle_horizontally"
+      ],
+      "acceptance": "accepted",
+      "notes": "native segments=place_mouse_pad,press_stapler,place_phone_stand; same initial scene for both orders; events sampled from physics; accepted after main-side review 2026-11-24; excluded from D0"
+    },
+    {
+      "entry_id": "RT-COMP-002",
+      "platform": "robotwin",
+      "track": "instruct",
+      "split": "composition",
+      "base_task": "place_empty_cup",
+      "task": "Composition_tableware",
+      "task_kwargs": {
+        "condition": "A",
+        "step_budget": 4500
+      },
+      "factor": "subtask_sequence",
+      "factor_tags": [
+        "tableware",
+        "A"
+      ],
+      "seeds": [
+        100000,
+        100001
+      ],
+      "instruction": "First, place the empty cup upright in the center of its coaster; then press the switch to its target position; finally place the bowl in the center of the plate. Complete each operation before starting the next, and do not touch the objects of a later operation early. Fully open both grippers after each operation, and leave every placed object where it is until the end.",
+      "counterfactual_group": "RT-COMP-002",
+      "reference_plan": [
+        {
+          "subtask": "place the empty cup upright in the center of its coaster",
+          "target_ids": [],
+          "predicate": "composition_stage_0"
+        },
+        {
+          "subtask": "press the switch to its target position",
+          "target_ids": [],
+          "predicate": "composition_stage_1"
+        },
+        {
+          "subtask": "place the bowl in the center of the plate",
+          "target_ids": [],
+          "predicate": "composition_stage_2"
+        }
+      ],
+      "heldout_tasks": [
+        "adjust_bottle",
+        "grab_roller",
+        "hanging_mug",
+        "lift_pot",
+        "open_laptop",
+        "open_microwave",
+        "dump_bin_bigbin",
+        "rotate_qrcode",
+        "shake_bottle",
+        "shake_bottle_horizontally"
+      ],
+      "acceptance": "accepted",
+      "notes": "native segments=place_empty_cup,turn_switch,place_container_plate; same initial scene for both orders; events sampled from physics; accepted after main-side review 2026-11-24; excluded from D0"
+    },
+    {
+      "entry_id": "RT-COMP-002-B",
+      "platform": "robotwin",
+      "track": "instruct",
+      "split": "composition",
+      "base_task": "place_empty_cup",
+      "task": "Composition_tableware",
+      "task_kwargs": {
+        "condition": "B",
+        "step_budget": 4500
+      },
+      "factor": "subtask_sequence",
+      "factor_tags": [
+        "tableware",
+        "B"
+      ],
+      "seeds": [
+        100000,
+        100001
+      ],
+      "instruction": "First, place the bowl in the center of the plate; then press the switch to its target position; finally place the empty cup upright in the center of its coaster. Complete each operation before starting the next, and do not touch the objects of a later operation early. Fully open both grippers after each operation, and leave every placed object where it is until the end.",
+      "counterfactual_group": "RT-COMP-002",
+      "reference_plan": [
+        {
+          "subtask": "place the bowl in the center of the plate",
+          "target_ids": [],
+          "predicate": "composition_stage_2"
+        },
+        {
+          "subtask": "press the switch to its target position",
+          "target_ids": [],
+          "predicate": "composition_stage_1"
+        },
+        {
+          "subtask": "place the empty cup upright in the center of its coaster",
+          "target_ids": [],
+          "predicate": "composition_stage_0"
+        }
+      ],
+      "heldout_tasks": [
+        "adjust_bottle",
+        "grab_roller",
+        "hanging_mug",
+        "lift_pot",
+        "open_laptop",
+        "open_microwave",
+        "dump_bin_bigbin",
+        "rotate_qrcode",
+        "shake_bottle",
+        "shake_bottle_horizontally"
+      ],
+      "acceptance": "accepted",
+      "notes": "native segments=place_empty_cup,turn_switch,place_container_plate; same initial scene for both orders; events sampled from physics; accepted after main-side review 2026-11-24; excluded from D0"
+    },
+    {
+      "entry_id": "RT-COMP-003",
+      "platform": "robotwin",
+      "track": "instruct",
+      "split": "composition",
+      "base_task": "handover_block",
+      "task": "Composition_handover",
+      "task_kwargs": {
+        "condition": "A",
+        "step_budget": 4500
+      },
+      "factor": "subtask_sequence",
+      "factor_tags": [
+        "handover",
+        "A"
+      ],
+      "seeds": [
+        100000,
+        100001
+      ],
+      "instruction": "First, pick up the block with the left gripper, pass it to the right gripper, and stand it upright in the center of the blue platform, with the same end down as at the start; then press the bell; finally place the mouse in the center of its pad, turned so its long side points toward the robot. Complete each operation before starting the next, and do not touch the objects of a later operation early. Fully open both grippers after each operation, and leave every placed object where it is until the end.",
+      "counterfactual_group": "RT-COMP-003",
+      "reference_plan": [
+        {
+          "subtask": "pick up the block with the left gripper, pass it to the right gripper, and stand it upright in the center of the blue platform, with the same end down as at the start",
+          "target_ids": [],
+          "predicate": "composition_stage_0"
+        },
+        {
+          "subtask": "press the bell",
+          "target_ids": [],
+          "predicate": "composition_stage_1"
+        },
+        {
+          "subtask": "place the mouse in the center of its pad, turned so its long side points toward the robot",
+          "target_ids": [],
+          "predicate": "composition_stage_2"
+        }
+      ],
+      "heldout_tasks": [
+        "adjust_bottle",
+        "grab_roller",
+        "hanging_mug",
+        "lift_pot",
+        "open_laptop",
+        "open_microwave",
+        "dump_bin_bigbin",
+        "rotate_qrcode",
+        "shake_bottle",
+        "shake_bottle_horizontally"
+      ],
+      "acceptance": "accepted",
+      "notes": "native segments=handover_block,click_bell,place_mouse_pad; same initial scene for both orders; events sampled from physics; accepted after main-side review 2026-11-24; excluded from D0"
+    },
+    {
+      "entry_id": "RT-COMP-003-B",
+      "platform": "robotwin",
+      "track": "instruct",
+      "split": "composition",
+      "base_task": "handover_block",
+      "task": "Composition_handover",
+      "task_kwargs": {
+        "condition": "B",
+        "step_budget": 4500
+      },
+      "factor": "subtask_sequence",
+      "factor_tags": [
+        "handover",
+        "B"
+      ],
+      "seeds": [
+        100000,
+        100001
+      ],
+      "instruction": "First, place the mouse in the center of its pad, turned so its long side points toward the robot; then press the bell; finally pick up the block with the left gripper, pass it to the right gripper, and stand it upright in the center of the blue platform, with the same end down as at the start. Complete each operation before starting the next, and do not touch the objects of a later operation early. Fully open both grippers after each operation, and leave every placed object where it is until the end.",
+      "counterfactual_group": "RT-COMP-003",
+      "reference_plan": [
+        {
+          "subtask": "place the mouse in the center of its pad, turned so its long side points toward the robot",
+          "target_ids": [],
+          "predicate": "composition_stage_2"
+        },
+        {
+          "subtask": "press the bell",
+          "target_ids": [],
+          "predicate": "composition_stage_1"
+        },
+        {
+          "subtask": "pick up the block with the left gripper, pass it to the right gripper, and stand it upright in the center of the blue platform, with the same end down as at the start",
+          "target_ids": [],
+          "predicate": "composition_stage_0"
+        }
+      ],
+      "heldout_tasks": [
+        "adjust_bottle",
+        "grab_roller",
+        "hanging_mug",
+        "lift_pot",
+        "open_laptop",
+        "open_microwave",
+        "dump_bin_bigbin",
+        "rotate_qrcode",
+        "shake_bottle",
+        "shake_bottle_horizontally"
+      ],
+      "acceptance": "accepted",
+      "notes": "native segments=handover_block,click_bell,place_mouse_pad; same initial scene for both orders; events sampled from physics; accepted after main-side review 2026-11-24; excluded from D0"
+    },
+    {
+      "entry_id": "RT-COMP-004",
+      "platform": "robotwin",
+      "track": "instruct",
+      "split": "composition",
+      "base_task": "put_object_cabinet",
+      "task": "Composition_drawer",
+      "task_kwargs": {
+        "condition": "A",
+        "step_budget": 4500
+      },
+      "factor": "subtask_sequence",
+      "factor_tags": [
+        "drawer",
+        "A"
+      ],
+      "seeds": [
+        100000,
+        100001
+      ],
+      "instruction": "First, open the drawer and put the Rubik's cube fully inside it; then press the switch to its target position; finally place the bowl in the center of the plate. Complete each operation before starting the next, and do not touch the objects of a later operation early. Fully open both grippers after each operation, and leave every placed object where it is until the end.",
+      "counterfactual_group": "RT-COMP-004",
+      "reference_plan": [
+        {
+          "subtask": "open the drawer and put the Rubik's cube fully inside it",
+          "target_ids": [],
+          "predicate": "composition_stage_0"
+        },
+        {
+          "subtask": "press the switch to its target position",
+          "target_ids": [],
+          "predicate": "composition_stage_1"
+        },
+        {
+          "subtask": "place the bowl in the center of the plate",
+          "target_ids": [],
+          "predicate": "composition_stage_2"
+        }
+      ],
+      "heldout_tasks": [
+        "adjust_bottle",
+        "grab_roller",
+        "hanging_mug",
+        "lift_pot",
+        "open_laptop",
+        "open_microwave",
+        "dump_bin_bigbin",
+        "rotate_qrcode",
+        "shake_bottle",
+        "shake_bottle_horizontally"
+      ],
+      "acceptance": "accepted",
+      "notes": "native segments=put_object_cabinet,turn_switch,place_container_plate; same initial scene for both orders; events sampled from physics; accepted after main-side review 2026-11-24; excluded from D0"
+    },
+    {
+      "entry_id": "RT-COMP-004-B",
+      "platform": "robotwin",
+      "track": "instruct",
+      "split": "composition",
+      "base_task": "put_object_cabinet",
+      "task": "Composition_drawer",
+      "task_kwargs": {
+        "condition": "B",
+        "step_budget": 4500
+      },
+      "factor": "subtask_sequence",
+      "factor_tags": [
+        "drawer",
+        "B"
+      ],
+      "seeds": [
+        100000,
+        100001
+      ],
+      "instruction": "First, place the bowl in the center of the plate; then press the switch to its target position; finally open the drawer and put the Rubik's cube fully inside it. Complete each operation before starting the next, and do not touch the objects of a later operation early. Fully open both grippers after each operation, and leave every placed object where it is until the end.",
+      "counterfactual_group": "RT-COMP-004",
+      "reference_plan": [
+        {
+          "subtask": "place the bowl in the center of the plate",
+          "target_ids": [],
+          "predicate": "composition_stage_2"
+        },
+        {
+          "subtask": "press the switch to its target position",
+          "target_ids": [],
+          "predicate": "composition_stage_1"
+        },
+        {
+          "subtask": "open the drawer and put the Rubik's cube fully inside it",
+          "target_ids": [],
+          "predicate": "composition_stage_0"
+        }
+      ],
+      "heldout_tasks": [
+        "adjust_bottle",
+        "grab_roller",
+        "hanging_mug",
+        "lift_pot",
+        "open_laptop",
+        "open_microwave",
+        "dump_bin_bigbin",
+        "rotate_qrcode",
+        "shake_bottle",
+        "shake_bottle_horizontally"
+      ],
+      "acceptance": "accepted",
+      "notes": "native segments=put_object_cabinet,turn_switch,place_container_plate; same initial scene for both orders; events sampled from physics; accepted after main-side review 2026-11-24; excluded from D0"
+    },
+    {
+      "entry_id": "RT-MOT-001",
+      "platform": "robotwin",
+      "track": "instruct",
+      "split": "motion",
+      "base_task": "place_fan",
+      "task": "Motion_place_fan",
+      "task_kwargs": {
+        "variant": "left",
+        "step_budget": 1500
+      },
+      "factor": "motion_trajectory",
+      "factor_tags": [
+        "trajectory",
+        "left"
+      ],
+      "seeds": [
+        100000,
+        100001
+      ],
+      "instruction": "Without touching the divider, pick up the fan and carry it through the left passage onto the center of the mat, facing straight toward the robot. Finish with both grippers fully open.",
+      "reference_plan": [
+        {
+          "subtask": "complete the constrained motion",
+          "target_ids": [],
+          "predicate": "motion_success"
+        }
+      ],
+      "heldout_tasks": [
+        "adjust_bottle",
+        "grab_roller",
+        "hanging_mug",
+        "lift_pot",
+        "open_laptop",
+        "open_microwave",
+        "dump_bin_bigbin",
+        "rotate_qrcode",
+        "shake_bottle",
+        "shake_bottle_horizontally"
+      ],
+      "acceptance": "accepted",
+      "notes": "task_id=RT-MOT-001; motion_primitive=trajectory; constraint_variant=left; control_variant=direct,open,open-direct; upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; assets=tasks/upstream.lock.json; oracle=platforms.robotwin.tasks.solve; checker=MotionEvidence.result; mirrors are different scenes, not language counterfactuals; accepted after main-side review 2026-11-23; excluded from D0"
+    },
+    {
+      "entry_id": "RT-MOT-001-mirror",
+      "platform": "robotwin",
+      "track": "instruct",
+      "split": "motion",
+      "base_task": "place_fan",
+      "task": "Motion_place_fan",
+      "task_kwargs": {
+        "variant": "right",
+        "step_budget": 1500
+      },
+      "factor": "motion_trajectory",
+      "factor_tags": [
+        "trajectory",
+        "right"
+      ],
+      "seeds": [
+        100000,
+        100001
+      ],
+      "instruction": "Without touching the divider, pick up the fan and carry it through the right passage onto the center of the mat, facing straight toward the robot. Finish with both grippers fully open.",
+      "reference_plan": [
+        {
+          "subtask": "complete the constrained motion",
+          "target_ids": [],
+          "predicate": "motion_success"
+        }
+      ],
+      "heldout_tasks": [
+        "adjust_bottle",
+        "grab_roller",
+        "hanging_mug",
+        "lift_pot",
+        "open_laptop",
+        "open_microwave",
+        "dump_bin_bigbin",
+        "rotate_qrcode",
+        "shake_bottle",
+        "shake_bottle_horizontally"
+      ],
+      "acceptance": "accepted",
+      "notes": "task_id=RT-MOT-001; motion_primitive=trajectory; constraint_variant=right; control_variant=direct,open,open-direct; upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; assets=tasks/upstream.lock.json; oracle=platforms.robotwin.tasks.solve; checker=MotionEvidence.result; mirrors are different scenes, not language counterfactuals; accepted after main-side review 2026-11-23; excluded from D0"
+    },
+    {
+      "entry_id": "RT-MOT-002",
+      "platform": "robotwin",
+      "track": "instruct",
+      "split": "motion",
+      "base_task": "move_playingcard_away",
+      "task": "Motion_move_playingcard_away",
+      "task_kwargs": {
+        "variant": "near",
+        "step_budget": 1500
+      },
+      "factor": "motion_trajectory",
+      "factor_tags": [
+        "trajectory",
+        "near"
+      ],
+      "seeds": [
+        100000,
+        100001
+      ],
+      "instruction": "Without touching the obstacle, pick up the cards and carry them outward through the passage closer to the robot onto the mat. Finish with both grippers fully open.",
+      "reference_plan": [
+        {
+          "subtask": "complete the constrained motion",
+          "target_ids": [],
+          "predicate": "motion_success"
+        }
+      ],
+      "heldout_tasks": [
+        "adjust_bottle",
+        "grab_roller",
+        "hanging_mug",
+        "lift_pot",
+        "open_laptop",
+        "open_microwave",
+        "dump_bin_bigbin",
+        "rotate_qrcode",
+        "shake_bottle",
+        "shake_bottle_horizontally"
+      ],
+      "acceptance": "accepted",
+      "notes": "task_id=RT-MOT-002; motion_primitive=trajectory; constraint_variant=near; control_variant=direct,open,open-direct; upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; assets=tasks/upstream.lock.json; oracle=platforms.robotwin.tasks.solve; checker=MotionEvidence.result; mirrors are different scenes, not language counterfactuals; accepted after main-side review 2026-11-23; excluded from D0"
+    },
+    {
+      "entry_id": "RT-MOT-002-mirror",
+      "platform": "robotwin",
+      "track": "instruct",
+      "split": "motion",
+      "base_task": "move_playingcard_away",
+      "task": "Motion_move_playingcard_away",
+      "task_kwargs": {
+        "variant": "far",
+        "step_budget": 1500
+      },
+      "factor": "motion_trajectory",
+      "factor_tags": [
+        "trajectory",
+        "far"
+      ],
+      "seeds": [
+        100000,
+        100001
+      ],
+      "instruction": "Without touching the obstacle, pick up the cards and carry them outward through the passage farther from the robot onto the mat. Finish with both grippers fully open.",
+      "reference_plan": [
+        {
+          "subtask": "complete the constrained motion",
+          "target_ids": [],
+          "predicate": "motion_success"
+        }
+      ],
+      "heldout_tasks": [
+        "adjust_bottle",
+        "grab_roller",
+        "hanging_mug",
+        "lift_pot",
+        "open_laptop",
+        "open_microwave",
+        "dump_bin_bigbin",
+        "rotate_qrcode",
+        "shake_bottle",
+        "shake_bottle_horizontally"
+      ],
+      "acceptance": "accepted",
+      "notes": "task_id=RT-MOT-002; motion_primitive=trajectory; constraint_variant=far; control_variant=direct,open,open-direct; upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; assets=tasks/upstream.lock.json; oracle=platforms.robotwin.tasks.solve; checker=MotionEvidence.result; mirrors are different scenes, not language counterfactuals; accepted after main-side review 2026-11-23; excluded from D0"
+    },
+    {
+      "entry_id": "RT-MOT-003",
+      "platform": "robotwin",
+      "track": "instruct",
+      "split": "motion",
+      "base_task": "put_object_cabinet",
+      "task": "Motion_put_object_cabinet",
+      "task_kwargs": {
+        "variant": "left",
+        "step_budget": 1500
+      },
+      "factor": "motion_trajectory",
+      "factor_tags": [
+        "trajectory",
+        "left"
+      ],
+      "seeds": [
+        100000,
+        100001
+      ],
+      "instruction": "Open the drawer, pick up the object and carry it around the divider's left side without touching the divider, and put it fully inside the drawer. Finish with both grippers fully open.",
+      "reference_plan": [
+        {
+          "subtask": "complete the constrained motion",
+          "target_ids": [],
+          "predicate": "motion_success"
+        }
+      ],
+      "heldout_tasks": [
+        "adjust_bottle",
+        "grab_roller",
+        "hanging_mug",
+        "lift_pot",
+        "open_laptop",
+        "open_microwave",
+        "dump_bin_bigbin",
+        "rotate_qrcode",
+        "shake_bottle",
+        "shake_bottle_horizontally"
+      ],
+      "acceptance": "accepted",
+      "notes": "task_id=RT-MOT-003; motion_primitive=trajectory; constraint_variant=left; control_variant=direct,open,open-direct; upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; assets=tasks/upstream.lock.json; oracle=platforms.robotwin.tasks.solve; checker=MotionEvidence.result; mirrors are different scenes, not language counterfactuals; accepted after main-side review 2026-11-23; excluded from D0"
+    },
+    {
+      "entry_id": "RT-MOT-003-mirror",
+      "platform": "robotwin",
+      "track": "instruct",
+      "split": "motion",
+      "base_task": "put_object_cabinet",
+      "task": "Motion_put_object_cabinet",
+      "task_kwargs": {
+        "variant": "right",
+        "step_budget": 1500
+      },
+      "factor": "motion_trajectory",
+      "factor_tags": [
+        "trajectory",
+        "right"
+      ],
+      "seeds": [
+        100000,
+        100001
+      ],
+      "instruction": "Open the drawer, pick up the object and carry it around the divider's right side without touching the divider, and put it fully inside the drawer. Finish with both grippers fully open.",
+      "reference_plan": [
+        {
+          "subtask": "complete the constrained motion",
+          "target_ids": [],
+          "predicate": "motion_success"
+        }
+      ],
+      "heldout_tasks": [
+        "adjust_bottle",
+        "grab_roller",
+        "hanging_mug",
+        "lift_pot",
+        "open_laptop",
+        "open_microwave",
+        "dump_bin_bigbin",
+        "rotate_qrcode",
+        "shake_bottle",
+        "shake_bottle_horizontally"
+      ],
+      "acceptance": "accepted",
+      "notes": "task_id=RT-MOT-003; motion_primitive=trajectory; constraint_variant=right; control_variant=direct,open,open-direct; upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; assets=tasks/upstream.lock.json; oracle=platforms.robotwin.tasks.solve; checker=MotionEvidence.result; mirrors are different scenes, not language counterfactuals; accepted after main-side review 2026-11-23; excluded from D0"
+    },
+    {
+      "entry_id": "RT-MOT-006",
+      "platform": "robotwin",
+      "track": "instruct",
+      "split": "motion",
+      "base_task": "stamp_seal",
+      "task": "Motion_stamp_seal",
+      "task_kwargs": {
+        "variant": "right",
+        "step_budget": 1500
+      },
+      "factor": "motion_arm",
+      "factor_tags": [
+        "arm",
+        "right"
+      ],
+      "seeds": [
+        100000,
+        100001
+      ],
+      "instruction": "Use only the right arm to pick up the seal and place it upright in the center of the colored square (within about 1 cm), without touching the fixed guard. Finish with both grippers fully open.",
+      "reference_plan": [
+        {
+          "subtask": "complete the constrained motion",
+          "target_ids": [],
+          "predicate": "motion_success"
+        }
+      ],
+      "heldout_tasks": [
+        "adjust_bottle",
+        "grab_roller",
+        "hanging_mug",
+        "lift_pot",
+        "open_laptop",
+        "open_microwave",
+        "dump_bin_bigbin",
+        "rotate_qrcode",
+        "shake_bottle",
+        "shake_bottle_horizontally"
+      ],
+      "acceptance": "accepted",
+      "notes": "task_id=RT-MOT-006; motion_primitive=arm; constraint_variant=right; control_variant=direct,open,open-direct,alternative; upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; assets=tasks/upstream.lock.json; oracle=platforms.robotwin.tasks.solve; checker=MotionEvidence.result; mirrors are different scenes, not language counterfactuals; accepted after main-side review 2026-11-23; excluded from D0"
+    },
+    {
+      "entry_id": "RT-MOT-006-mirror",
+      "platform": "robotwin",
+      "track": "instruct",
+      "split": "motion",
+      "base_task": "stamp_seal",
+      "task": "Motion_stamp_seal",
+      "task_kwargs": {
+        "variant": "left",
+        "step_budget": 1500
+      },
+      "factor": "motion_arm",
+      "factor_tags": [
+        "arm",
+        "left"
+      ],
+      "seeds": [
+        100000,
+        100001
+      ],
+      "instruction": "Use only the left arm to pick up the seal and place it upright in the center of the colored square (within about 1 cm), without touching the fixed guard. Finish with both grippers fully open.",
+      "reference_plan": [
+        {
+          "subtask": "complete the constrained motion",
+          "target_ids": [],
+          "predicate": "motion_success"
+        }
+      ],
+      "heldout_tasks": [
+        "adjust_bottle",
+        "grab_roller",
+        "hanging_mug",
+        "lift_pot",
+        "open_laptop",
+        "open_microwave",
+        "dump_bin_bigbin",
+        "rotate_qrcode",
+        "shake_bottle",
+        "shake_bottle_horizontally"
+      ],
+      "acceptance": "accepted",
+      "notes": "task_id=RT-MOT-006; motion_primitive=arm; constraint_variant=left; control_variant=direct,open,open-direct,alternative; upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; assets=tasks/upstream.lock.json; oracle=platforms.robotwin.tasks.solve; checker=MotionEvidence.result; mirrors are different scenes, not language counterfactuals; accepted after main-side review 2026-11-23; excluded from D0"
+    },
+    {
+      "entry_id": "RT-MOT-008",
+      "platform": "robotwin",
+      "track": "instruct",
+      "split": "motion",
+      "base_task": "place_shoe",
+      "task": "Motion_place_shoe",
+      "task_kwargs": {
+        "variant": "heel",
+        "step_budget": 1500
+      },
+      "factor": "motion_grasp_point",
+      "factor_tags": [
+        "grasp_point",
+        "heel"
+      ],
+      "seeds": [
+        100000,
+        100001
+      ],
+      "instruction": "Grasp the shoe by the heel, insert it toe first under the low cover onto the center of the mat without touching the cover, and release it. Complete the task without regrasping. Finish with both grippers fully open.",
+      "reference_plan": [
+        {
+          "subtask": "complete the constrained motion",
+          "target_ids": [],
+          "predicate": "motion_success"
+        }
+      ],
+      "heldout_tasks": [
+        "adjust_bottle",
+        "grab_roller",
+        "hanging_mug",
+        "lift_pot",
+        "open_laptop",
+        "open_microwave",
+        "dump_bin_bigbin",
+        "rotate_qrcode",
+        "shake_bottle",
+        "shake_bottle_horizontally"
+      ],
+      "acceptance": "accepted",
+      "notes": "task_id=RT-MOT-008; motion_primitive=grasp_point; constraint_variant=heel; control_variant=direct,open,open-direct; upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; assets=tasks/upstream.lock.json; oracle=platforms.robotwin.tasks.solve; checker=MotionEvidence.result; mirrors are different scenes, not language counterfactuals; accepted after main-side review 2026-11-23; excluded from D0"
+    },
+    {
+      "entry_id": "RT-MOT-010",
+      "platform": "robotwin",
+      "track": "instruct",
+      "split": "motion",
+      "base_task": "place_container_plate",
+      "task": "Motion_place_container_plate",
+      "task_kwargs": {
+        "variant": "left",
+        "step_budget": 1500
+      },
+      "factor": "motion_trajectory",
+      "factor_tags": [
+        "trajectory",
+        "left"
+      ],
+      "seeds": [
+        100000,
+        100001
+      ],
+      "instruction": "Lift the bowl over the low wall and place it in the center of the plate. Do not let the grippers, arms, or bowl touch the wall at any time. Finish with both grippers fully open.",
+      "reference_plan": [
+        {
+          "subtask": "complete the constrained motion",
+          "target_ids": [],
+          "predicate": "motion_success"
+        }
+      ],
+      "heldout_tasks": [
+        "adjust_bottle",
+        "grab_roller",
+        "hanging_mug",
+        "lift_pot",
+        "open_laptop",
+        "open_microwave",
+        "dump_bin_bigbin",
+        "rotate_qrcode",
+        "shake_bottle",
+        "shake_bottle_horizontally"
+      ],
+      "acceptance": "accepted",
+      "notes": "task_id=RT-MOT-010; motion_primitive=trajectory; constraint_variant=left; control_variant=direct,open,open-direct; upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; assets=tasks/upstream.lock.json; oracle=platforms.robotwin.tasks.solve; checker=MotionEvidence.result; mirrors are different scenes, not language counterfactuals; accepted after main-side review 2026-11-23; excluded from D0"
+    },
+    {
+      "entry_id": "RT-MOT-010-mirror",
+      "platform": "robotwin",
+      "track": "instruct",
+      "split": "motion",
+      "base_task": "place_container_plate",
+      "task": "Motion_place_container_plate",
+      "task_kwargs": {
+        "variant": "right",
+        "step_budget": 1500
+      },
+      "factor": "motion_trajectory",
+      "factor_tags": [
+        "trajectory",
+        "right"
+      ],
+      "seeds": [
+        100000,
+        100001
+      ],
+      "instruction": "Lift the bowl over the low wall and place it in the center of the plate. Do not let the grippers, arms, or bowl touch the wall at any time. Finish with both grippers fully open.",
+      "reference_plan": [
+        {
+          "subtask": "complete the constrained motion",
+          "target_ids": [],
+          "predicate": "motion_success"
+        }
+      ],
+      "heldout_tasks": [
+        "adjust_bottle",
+        "grab_roller",
+        "hanging_mug",
+        "lift_pot",
+        "open_laptop",
+        "open_microwave",
+        "dump_bin_bigbin",
+        "rotate_qrcode",
+        "shake_bottle",
+        "shake_bottle_horizontally"
+      ],
+      "acceptance": "accepted",
+      "notes": "task_id=RT-MOT-010; motion_primitive=trajectory; constraint_variant=right; control_variant=direct,open,open-direct; upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; assets=tasks/upstream.lock.json; oracle=platforms.robotwin.tasks.solve; checker=MotionEvidence.result; mirrors are different scenes, not language counterfactuals; accepted after main-side review 2026-11-23; excluded from D0"
+    },
+    {
+      "entry_id": "RT-REB-001",
+      "platform": "robotwin",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "place_burger_fries",
+      "task": "Rebind_RB-P1",
+      "task_kwargs": {
+        "condition": "AD",
+        "step_budget": 800
+      },
+      "factor": "object_target_binding",
+      "factor_tags": [
+        "RB-P1",
+        "cross"
+      ],
+      "seeds": [
+        100000,
+        100001
+      ],
+      "instruction": "Place the small rounded hamburg in the blue plasticbox. End with the fries on the tray. Finish with both grippers fully open.",
+      "counterfactual_group": "robotwin-RB-P1",
+      "reference_plan": [
+        {
+          "subtask": "place the selected object at its instructed destination",
+          "target_ids": [
+            "A",
+            "D"
+          ],
+          "predicate": "paired_success"
+        }
+      ],
+      "heldout_tasks": [
+        "adjust_bottle",
+        "grab_roller",
+        "hanging_mug",
+        "lift_pot",
+        "open_laptop",
+        "open_microwave",
+        "dump_bin_bigbin",
+        "rotate_qrcode",
+        "shake_bottle",
+        "shake_bottle_horizontally"
+      ],
+      "acceptance": "accepted",
+      "notes": "upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; matched evaluation fixture; controls and oracles excluded from D0; actual training binding audit pending"
+    },
+    {
+      "entry_id": "RT-REB-002",
+      "platform": "robotwin",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "place_cans_plasticbox",
+      "task": "Rebind_RB-P1",
+      "task_kwargs": {
+        "condition": "CB",
+        "step_budget": 800
+      },
+      "factor": "object_target_binding",
+      "factor_tags": [
+        "RB-P1",
+        "cross"
+      ],
+      "seeds": [
+        100000,
+        100001
+      ],
+      "instruction": "Place the white can from the table on the beige tray. End with the other can in the blue plasticbox. Finish with both grippers fully open.",
+      "counterfactual_group": "robotwin-RB-P1",
+      "reference_plan": [
+        {
+          "subtask": "place the selected object at its instructed destination",
+          "target_ids": [
+            "C",
+            "B"
+          ],
+          "predicate": "paired_success"
+        }
+      ],
+      "heldout_tasks": [
+        "adjust_bottle",
+        "grab_roller",
+        "hanging_mug",
+        "lift_pot",
+        "open_laptop",
+        "open_microwave",
+        "dump_bin_bigbin",
+        "rotate_qrcode",
+        "shake_bottle",
+        "shake_bottle_horizontally"
+      ],
+      "acceptance": "accepted",
+      "notes": "upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; matched evaluation fixture; controls and oracles excluded from D0; actual training binding audit pending"
+    },
+    {
+      "entry_id": "RT-REB-003",
+      "platform": "robotwin",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "move_pillbottle_pad",
+      "task": "Rebind_RB-P2",
+      "task_kwargs": {
+        "condition": "AD",
+        "step_budget": 400
+      },
+      "factor": "object_target_binding",
+      "factor_tags": [
+        "RB-P2",
+        "cross"
+      ],
+      "seeds": [
+        100000,
+        100001
+      ],
+      "instruction": "Place the white bottle with orange label in the center of the white electronicscale. Finish with both grippers fully open.",
+      "counterfactual_group": "robotwin-RB-P2",
+      "reference_plan": [
+        {
+          "subtask": "place the selected object at its instructed destination",
+          "target_ids": [
+            "A",
+            "D"
+          ],
+          "predicate": "paired_success"
+        }
+      ],
+      "heldout_tasks": [
+        "adjust_bottle",
+        "grab_roller",
+        "hanging_mug",
+        "lift_pot",
+        "open_laptop",
+        "open_microwave",
+        "dump_bin_bigbin",
+        "rotate_qrcode",
+        "shake_bottle",
+        "shake_bottle_horizontally"
+      ],
+      "acceptance": "accepted",
+      "notes": "upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; matched evaluation fixture; controls and oracles excluded from D0; actual training binding audit pending"
+    },
+    {
+      "entry_id": "RT-REB-004",
+      "platform": "robotwin",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "place_object_scale",
+      "task": "Rebind_RB-P2",
+      "task_kwargs": {
+        "condition": "CB",
+        "step_budget": 400
+      },
+      "factor": "object_target_binding",
+      "factor_tags": [
+        "RB-P2",
+        "cross"
+      ],
+      "seeds": [
+        100000,
+        100001
+      ],
+      "instruction": "Place the white bell in the center of the pad. Finish with both grippers fully open.",
+      "counterfactual_group": "robotwin-RB-P2",
+      "reference_plan": [
+        {
+          "subtask": "place the selected object at its instructed destination",
+          "target_ids": [
+            "C",
+            "B"
+          ],
+          "predicate": "paired_success"
+        }
+      ],
+      "heldout_tasks": [
+        "adjust_bottle",
+        "grab_roller",
+        "hanging_mug",
+        "lift_pot",
+        "open_laptop",
+        "open_microwave",
+        "dump_bin_bigbin",
+        "rotate_qrcode",
+        "shake_bottle",
+        "shake_bottle_horizontally"
+      ],
+      "acceptance": "accepted",
+      "notes": "upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; matched evaluation fixture; controls and oracles excluded from D0; actual training binding audit pending"
+    },
+    {
+      "entry_id": "RT-REB-005",
+      "platform": "robotwin",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "place_container_plate",
+      "task": "Rebind_RB-P3",
+      "task_kwargs": {
+        "condition": "AD",
+        "step_budget": 1700
+      },
+      "factor": "object_target_binding",
+      "factor_tags": [
+        "RB-P3",
+        "cross"
+      ],
+      "seeds": [
+        100000,
+        100001
+      ],
+      "instruction": "Place the bowl in the black dustbin. Finish with both grippers fully open.",
+      "counterfactual_group": "robotwin-RB-P3",
+      "reference_plan": [
+        {
+          "subtask": "place the selected object at its instructed destination",
+          "target_ids": [
+            "A",
+            "D"
+          ],
+          "predicate": "paired_success"
+        }
+      ],
+      "heldout_tasks": [
+        "adjust_bottle",
+        "grab_roller",
+        "hanging_mug",
+        "lift_pot",
+        "open_laptop",
+        "open_microwave",
+        "dump_bin_bigbin",
+        "rotate_qrcode",
+        "shake_bottle",
+        "shake_bottle_horizontally"
+      ],
+      "acceptance": "accepted",
+      "notes": "upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; matched evaluation fixture; controls and oracles excluded from D0; actual training binding audit pending"
+    },
+    {
+      "entry_id": "RT-REB-006",
+      "platform": "robotwin",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "put_bottles_dustbin",
+      "task": "Rebind_RB-P3",
+      "task_kwargs": {
+        "condition": "CB",
+        "step_budget": 1700
+      },
+      "factor": "object_target_binding",
+      "factor_tags": [
+        "RB-P3",
+        "cross"
+      ],
+      "seeds": [
+        100000,
+        100001
+      ],
+      "instruction": "Place the yellow bottle from the table on the plate. End with the other two bottles in the black dustbin. Finish with both grippers fully open.",
+      "counterfactual_group": "robotwin-RB-P3",
+      "reference_plan": [
+        {
+          "subtask": "place the selected object at its instructed destination",
+          "target_ids": [
+            "C",
+            "B"
+          ],
+          "predicate": "paired_success"
+        }
+      ],
+      "heldout_tasks": [
+        "adjust_bottle",
+        "grab_roller",
+        "hanging_mug",
+        "lift_pot",
+        "open_laptop",
+        "open_microwave",
+        "dump_bin_bigbin",
+        "rotate_qrcode",
+        "shake_bottle",
+        "shake_bottle_horizontally"
+      ],
+      "acceptance": "accepted",
+      "notes": "upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; matched evaluation fixture; controls and oracles excluded from D0; actual training binding audit pending"
+    },
+    {
+      "entry_id": "RT-REB-007",
+      "platform": "robotwin",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "blocks_ranking_rgb",
+      "task": "Rebind_rgb_order",
+      "task_kwargs": {
+        "condition": "B",
+        "step_budget": 1200
+      },
+      "factor": "order_binding",
+      "factor_tags": [
+        "rgb_order",
+        "cross"
+      ],
+      "seeds": [
+        100000,
+        100001
+      ],
+      "instruction": "Arrange red, green, then blue from right to left in one straight row: neighbouring blocks less than 13 cm apart center to center and lined up front to back within 3 cm. Finish with both grippers fully open.",
+      "counterfactual_group": "robotwin-rgb_order",
+      "reference_plan": [
+        {
+          "subtask": "arrange the blocks in the instructed order",
+          "target_ids": [],
+          "predicate": "paired_success"
+        }
+      ],
+      "heldout_tasks": [
+        "adjust_bottle",
+        "grab_roller",
+        "hanging_mug",
+        "lift_pot",
+        "open_laptop",
+        "open_microwave",
+        "dump_bin_bigbin",
+        "rotate_qrcode",
+        "shake_bottle",
+        "shake_bottle_horizontally"
+      ],
+      "acceptance": "accepted",
+      "notes": "upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; the mother's native predicate accepts only the official order, so the reversed order is the cross binding and the official order is the seen control; controls are not counted as new tasks"
+    },
+    {
+      "entry_id": "RT-REB-007-S",
+      "platform": "robotwin",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "blocks_ranking_rgb",
+      "task": "Rebind_rgb_order",
+      "task_kwargs": {
+        "condition": "A",
+        "step_budget": 1200
+      },
+      "factor": "order_binding",
+      "factor_tags": [
+        "rgb_order",
+        "control"
+      ],
+      "seeds": [
+        100000,
+        100001
+      ],
+      "instruction": "Arrange red, green, then blue from left to right in one straight row: neighbouring blocks less than 13 cm apart center to center and lined up front to back within 3 cm. Finish with both grippers fully open.",
+      "counterfactual_group": "robotwin-rgb_order",
+      "reference_plan": [
+        {
+          "subtask": "arrange the blocks in the instructed order",
+          "target_ids": [],
+          "predicate": "paired_success"
+        }
+      ],
+      "heldout_tasks": [
+        "adjust_bottle",
+        "grab_roller",
+        "hanging_mug",
+        "lift_pot",
+        "open_laptop",
+        "open_microwave",
+        "dump_bin_bigbin",
+        "rotate_qrcode",
+        "shake_bottle",
+        "shake_bottle_horizontally"
+      ],
+      "acceptance": "accepted",
+      "notes": "upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; the mother's native predicate accepts only the official order, so the reversed order is the cross binding and the official order is the seen control; controls are not counted as new tasks"
+    },
+    {
+      "entry_id": "RT-REB-008",
+      "platform": "robotwin",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "blocks_ranking_size",
+      "task": "Rebind_size_order",
+      "task_kwargs": {
+        "condition": "B",
+        "step_budget": 1200
+      },
+      "factor": "order_binding",
+      "factor_tags": [
+        "size_order",
+        "cross"
+      ],
+      "seeds": [
+        100000,
+        100001
+      ],
+      "instruction": "Arrange the blocks from large to small, right to left, in one straight row: neighbouring blocks less than 13 cm apart center to center and lined up front to back within 3 cm. Finish with both grippers fully open.",
+      "counterfactual_group": "robotwin-size_order",
+      "reference_plan": [
+        {
+          "subtask": "arrange the blocks in the instructed order",
+          "target_ids": [],
+          "predicate": "paired_success"
+        }
+      ],
+      "heldout_tasks": [
+        "adjust_bottle",
+        "grab_roller",
+        "hanging_mug",
+        "lift_pot",
+        "open_laptop",
+        "open_microwave",
+        "dump_bin_bigbin",
+        "rotate_qrcode",
+        "shake_bottle",
+        "shake_bottle_horizontally"
+      ],
+      "acceptance": "accepted",
+      "notes": "upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; the mother's native predicate accepts only the official order, so the reversed order is the cross binding and the official order is the seen control; controls are not counted as new tasks"
+    },
+    {
+      "entry_id": "RT-REB-008-S",
+      "platform": "robotwin",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "blocks_ranking_size",
+      "task": "Rebind_size_order",
+      "task_kwargs": {
+        "condition": "A",
+        "step_budget": 1200
+      },
+      "factor": "order_binding",
+      "factor_tags": [
+        "size_order",
+        "control"
+      ],
+      "seeds": [
+        100000,
+        100001
+      ],
+      "instruction": "Arrange the blocks from large to small, left to right, in one straight row: neighbouring blocks less than 13 cm apart center to center and lined up front to back within 3 cm. Finish with both grippers fully open.",
+      "counterfactual_group": "robotwin-size_order",
+      "reference_plan": [
+        {
+          "subtask": "arrange the blocks in the instructed order",
+          "target_ids": [],
+          "predicate": "paired_success"
+        }
+      ],
+      "heldout_tasks": [
+        "adjust_bottle",
+        "grab_roller",
+        "hanging_mug",
+        "lift_pot",
+        "open_laptop",
+        "open_microwave",
+        "dump_bin_bigbin",
+        "rotate_qrcode",
+        "shake_bottle",
+        "shake_bottle_horizontally"
+      ],
+      "acceptance": "accepted",
+      "notes": "upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; the mother's native predicate accepts only the official order, so the reversed order is the cross binding and the official order is the seen control; controls are not counted as new tasks"
+    },
+    {
+      "entry_id": "RT-SEM-001",
+      "platform": "robotwin",
+      "track": "instruct",
+      "split": "semantic",
+      "base_task": "handover_block",
+      "task": "Semantic_flashlight",
+      "task_kwargs": {
+        "step_budget": 800
+      },
+      "factor": "object_category",
+      "factor_tags": [
+        "flashlight",
+        "handover"
+      ],
+      "seeds": [
+        100000,
+        100001
+      ],
+      "instruction": "Pick up the flashlight with the left gripper, pass it to the right gripper, then stand it upright on its tail end (lens up) in the center of the blue platform and open the right gripper.",
+      "reference_plan": [
+        {
+          "subtask": "complete native manipulation sequence",
+          "target_ids": [
+            "flashlight"
+          ],
+          "predicate": "semantic_success"
+        }
+      ],
+      "heldout_tasks": [
+        "adjust_bottle",
+        "grab_roller",
+        "hanging_mug",
+        "lift_pot",
+        "open_laptop",
+        "open_microwave",
+        "dump_bin_bigbin",
+        "rotate_qrcode",
+        "shake_bottle",
+        "shake_bottle_horizontally"
+      ],
+      "acceptance": "accepted",
+      "notes": "upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; assets=procedural-semantic-v1; development seeds, not frozen; actual D0 vocabulary/clutter audit pending"
+    },
+    {
+      "entry_id": "RT-SEM-002",
+      "platform": "robotwin",
+      "track": "instruct",
+      "split": "semantic",
+      "base_task": "place_can_basket",
+      "task": "Semantic_lobster",
+      "task_kwargs": {
+        "step_budget": 700
+      },
+      "factor": "object_category",
+      "factor_tags": [
+        "lobster",
+        "basket-transfer"
+      ],
+      "seeds": [
+        100000,
+        100001
+      ],
+      "instruction": "Put the lobster in the basket, then lift the basket off the table with the other arm, keeping the basket upright.",
+      "reference_plan": [
+        {
+          "subtask": "complete native manipulation sequence",
+          "target_ids": [
+            "lobster"
+          ],
+          "predicate": "semantic_success"
+        }
+      ],
+      "heldout_tasks": [
+        "adjust_bottle",
+        "grab_roller",
+        "hanging_mug",
+        "lift_pot",
+        "open_laptop",
+        "open_microwave",
+        "dump_bin_bigbin",
+        "rotate_qrcode",
+        "shake_bottle",
+        "shake_bottle_horizontally"
+      ],
+      "acceptance": "accepted",
+      "notes": "upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; assets=procedural-semantic-v1; development seeds, not frozen; actual D0 vocabulary/clutter audit pending"
+    },
+    {
+      "entry_id": "RT-SEM-003",
+      "platform": "robotwin",
+      "track": "instruct",
+      "split": "semantic",
+      "base_task": "place_bread_skillet",
+      "task": "Semantic_crab",
+      "task_kwargs": {
+        "step_budget": 500
+      },
+      "factor": "object_category",
+      "factor_tags": [
+        "crab",
+        "skillet-transfer"
+      ],
+      "seeds": [
+        100000,
+        100001
+      ],
+      "instruction": "Lift the skillet with one arm and place the crab inside it with the other arm.",
+      "reference_plan": [
+        {
+          "subtask": "complete native manipulation sequence",
+          "target_ids": [
+            "crab"
+          ],
+          "predicate": "semantic_success"
+        }
+      ],
+      "heldout_tasks": [
+        "adjust_bottle",
+        "grab_roller",
+        "hanging_mug",
+        "lift_pot",
+        "open_laptop",
+        "open_microwave",
+        "dump_bin_bigbin",
+        "rotate_qrcode",
+        "shake_bottle",
+        "shake_bottle_horizontally"
+      ],
+      "acceptance": "accepted",
+      "notes": "upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; assets=procedural-semantic-v1; development seeds, not frozen; actual D0 vocabulary/clutter audit pending"
+    },
+    {
+      "entry_id": "RT-SEM-004",
+      "platform": "robotwin",
+      "track": "instruct",
+      "split": "semantic",
+      "base_task": "move_stapler_pad",
+      "task": "Semantic_padlock",
+      "task_kwargs": {
+        "step_budget": 400
+      },
+      "factor": "object_category",
+      "factor_tags": [
+        "padlock",
+        "pick-place"
+      ],
+      "seeds": [
+        100000,
+        100001
+      ],
+      "instruction": "Place the padlock flat in the center of the pad, turned so its shackle points straight away from or straight toward the robot. Finish with both grippers fully open.",
+      "reference_plan": [
+        {
+          "subtask": "complete native manipulation sequence",
+          "target_ids": [
+            "padlock"
+          ],
+          "predicate": "semantic_success"
+        }
+      ],
+      "heldout_tasks": [
+        "adjust_bottle",
+        "grab_roller",
+        "hanging_mug",
+        "lift_pot",
+        "open_laptop",
+        "open_microwave",
+        "dump_bin_bigbin",
+        "rotate_qrcode",
+        "shake_bottle",
+        "shake_bottle_horizontally"
+      ],
+      "acceptance": "accepted",
+      "notes": "upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; assets=procedural-semantic-v1; development seeds, not frozen; actual D0 vocabulary/clutter audit pending"
+    },
+    {
+      "entry_id": "RT-SEM-005",
+      "platform": "robotwin",
+      "track": "instruct",
+      "split": "semantic",
+      "base_task": "move_can_pot",
+      "task": "Semantic_pepper_mill",
+      "task_kwargs": {
+        "step_budget": 400
+      },
+      "factor": "object_category",
+      "factor_tags": [
+        "pepper_mill",
+        "beside"
+      ],
+      "seeds": [
+        100000,
+        100001
+      ],
+      "instruction": "Move the pepper mill beside the pot, keeping it on its original side, and leave it upright on the table: level with the pot front to back (within about 3 cm) and no more than 20 cm from it. Finish with both grippers fully open.",
+      "reference_plan": [
+        {
+          "subtask": "complete native manipulation sequence",
+          "target_ids": [
+            "pepper_mill"
+          ],
+          "predicate": "semantic_success"
+        }
+      ],
+      "heldout_tasks": [
+        "adjust_bottle",
+        "grab_roller",
+        "hanging_mug",
+        "lift_pot",
+        "open_laptop",
+        "open_microwave",
+        "dump_bin_bigbin",
+        "rotate_qrcode",
+        "shake_bottle",
+        "shake_bottle_horizontally"
+      ],
+      "acceptance": "accepted",
+      "notes": "upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; assets=procedural-semantic-v1; development seeds, not frozen; actual D0 vocabulary/clutter audit pending"
+    },
+    {
+      "entry_id": "RT-SEM-006",
+      "platform": "robotwin",
+      "track": "instruct",
+      "split": "semantic",
+      "base_task": "place_object_basket",
+      "task": "Semantic_seashell",
+      "task_kwargs": {
+        "step_budget": 700
+      },
+      "factor": "object_category",
+      "factor_tags": [
+        "seashell",
+        "basket-transfer"
+      ],
+      "seeds": [
+        100000,
+        100001
+      ],
+      "instruction": "Put the seashell in the basket and lift the basket off the table with the other arm, keeping the basket upright.",
+      "reference_plan": [
+        {
+          "subtask": "complete native manipulation sequence",
+          "target_ids": [
+            "seashell"
+          ],
+          "predicate": "semantic_success"
+        }
+      ],
+      "heldout_tasks": [
+        "adjust_bottle",
+        "grab_roller",
+        "hanging_mug",
+        "lift_pot",
+        "open_laptop",
+        "open_microwave",
+        "dump_bin_bigbin",
+        "rotate_qrcode",
+        "shake_bottle",
+        "shake_bottle_horizontally"
+      ],
+      "acceptance": "accepted",
+      "notes": "upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; assets=procedural-semantic-v1; development seeds, not frozen; actual D0 vocabulary/clutter audit pending"
+    },
+    {
+      "entry_id": "RT-SPA-001",
+      "platform": "robotwin",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "place_empty_cup",
+      "task": "Spatial_cup_selection",
+      "task_kwargs": {
+        "condition": "A",
+        "step_budget": 500
+      },
+      "factor": "spatial_relation",
+      "factor_tags": [
+        "cup_selection"
+      ],
+      "seeds": [
+        100000,
+        100001
+      ],
+      "instruction": "Put the left empty cup upright in the center of the coaster and leave the other cup off the coaster. Finish with both grippers fully open.",
+      "counterfactual_group": "RT-SPA-001",
+      "reference_plan": [
+        {
+          "subtask": "satisfy instructed spatial relation",
+          "target_ids": [],
+          "predicate": "paired_success"
+        }
+      ],
+      "heldout_tasks": [
+        "adjust_bottle",
+        "grab_roller",
+        "hanging_mug",
+        "lift_pot",
+        "open_laptop",
+        "open_microwave",
+        "dump_bin_bigbin",
+        "rotate_qrcode",
+        "shake_bottle",
+        "shake_bottle_horizontally"
+      ],
+      "acceptance": "accepted",
+      "notes": "upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; robot frame: +x right, +y away; four logical tasks, eight conditions; development seeds not frozen"
+    },
+    {
+      "entry_id": "RT-SPA-001-B",
+      "platform": "robotwin",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "place_empty_cup",
+      "task": "Spatial_cup_selection",
+      "task_kwargs": {
+        "condition": "B",
+        "step_budget": 500
+      },
+      "factor": "spatial_relation",
+      "factor_tags": [
+        "cup_selection"
+      ],
+      "seeds": [
+        100000,
+        100001
+      ],
+      "instruction": "Put the right empty cup upright in the center of the coaster and leave the other cup off the coaster. Finish with both grippers fully open.",
+      "counterfactual_group": "RT-SPA-001",
+      "reference_plan": [
+        {
+          "subtask": "satisfy instructed spatial relation",
+          "target_ids": [],
+          "predicate": "paired_success"
+        }
+      ],
+      "heldout_tasks": [
+        "adjust_bottle",
+        "grab_roller",
+        "hanging_mug",
+        "lift_pot",
+        "open_laptop",
+        "open_microwave",
+        "dump_bin_bigbin",
+        "rotate_qrcode",
+        "shake_bottle",
+        "shake_bottle_horizontally"
+      ],
+      "acceptance": "accepted",
+      "notes": "upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; robot frame: +x right, +y away; four logical tasks, eight conditions; development seeds not frozen"
+    },
+    {
+      "entry_id": "RT-SPA-002",
+      "platform": "robotwin",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "place_mouse_pad",
+      "task": "Spatial_pad_selection",
+      "task_kwargs": {
+        "condition": "A",
+        "step_budget": 400
+      },
+      "factor": "spatial_relation",
+      "factor_tags": [
+        "pad_selection"
+      ],
+      "seeds": [
+        100000,
+        100001
+      ],
+      "instruction": "Place the mouse in the center of the mat closer to the robot, turned so its long side points toward the robot. Finish with both grippers fully open.",
+      "counterfactual_group": "RT-SPA-002",
+      "reference_plan": [
+        {
+          "subtask": "satisfy instructed spatial relation",
+          "target_ids": [],
+          "predicate": "paired_success"
+        }
+      ],
+      "heldout_tasks": [
+        "adjust_bottle",
+        "grab_roller",
+        "hanging_mug",
+        "lift_pot",
+        "open_laptop",
+        "open_microwave",
+        "dump_bin_bigbin",
+        "rotate_qrcode",
+        "shake_bottle",
+        "shake_bottle_horizontally"
+      ],
+      "acceptance": "accepted",
+      "notes": "upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; robot frame: +x right, +y away; four logical tasks, eight conditions; development seeds not frozen"
+    },
+    {
+      "entry_id": "RT-SPA-002-B",
+      "platform": "robotwin",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "place_mouse_pad",
+      "task": "Spatial_pad_selection",
+      "task_kwargs": {
+        "condition": "B",
+        "step_budget": 400
+      },
+      "factor": "spatial_relation",
+      "factor_tags": [
+        "pad_selection"
+      ],
+      "seeds": [
+        100000,
+        100001
+      ],
+      "instruction": "Place the mouse in the center of the mat farther from the robot, turned so its long side points toward the robot. Finish with both grippers fully open.",
+      "counterfactual_group": "RT-SPA-002",
+      "reference_plan": [
+        {
+          "subtask": "satisfy instructed spatial relation",
+          "target_ids": [],
+          "predicate": "paired_success"
+        }
+      ],
+      "heldout_tasks": [
+        "adjust_bottle",
+        "grab_roller",
+        "hanging_mug",
+        "lift_pot",
+        "open_laptop",
+        "open_microwave",
+        "dump_bin_bigbin",
+        "rotate_qrcode",
+        "shake_bottle",
+        "shake_bottle_horizontally"
+      ],
+      "acceptance": "accepted",
+      "notes": "upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; robot frame: +x right, +y away; four logical tasks, eight conditions; development seeds not frozen"
+    },
+    {
+      "entry_id": "RT-SPA-003",
+      "platform": "robotwin",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "place_a2b_left",
+      "task": "Spatial_front_back",
+      "task_kwargs": {
+        "condition": "A",
+        "step_budget": 400
+      },
+      "factor": "spatial_relation",
+      "factor_tags": [
+        "front_back"
+      ],
+      "seeds": [
+        100000,
+        100001
+      ],
+      "instruction": "Put the toy car in front of the bell, on the side closer to the robot: in line with the bell (within about 5 cm to either side) and 8 to 20 cm from it. Finish with both grippers fully open.",
+      "counterfactual_group": "RT-SPA-003",
+      "reference_plan": [
+        {
+          "subtask": "satisfy instructed spatial relation",
+          "target_ids": [],
+          "predicate": "paired_success"
+        }
+      ],
+      "heldout_tasks": [
+        "adjust_bottle",
+        "grab_roller",
+        "hanging_mug",
+        "lift_pot",
+        "open_laptop",
+        "open_microwave",
+        "dump_bin_bigbin",
+        "rotate_qrcode",
+        "shake_bottle",
+        "shake_bottle_horizontally"
+      ],
+      "acceptance": "accepted",
+      "notes": "upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; robot frame: +x right, +y away; four logical tasks, eight conditions; development seeds not frozen"
+    },
+    {
+      "entry_id": "RT-SPA-003-B",
+      "platform": "robotwin",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "place_a2b_left",
+      "task": "Spatial_front_back",
+      "task_kwargs": {
+        "condition": "B",
+        "step_budget": 400
+      },
+      "factor": "spatial_relation",
+      "factor_tags": [
+        "front_back"
+      ],
+      "seeds": [
+        100000,
+        100001
+      ],
+      "instruction": "Put the toy car behind the bell, on the side farther from the robot: in line with the bell (within about 5 cm to either side) and 8 to 20 cm from it. Finish with both grippers fully open.",
+      "counterfactual_group": "RT-SPA-003",
+      "reference_plan": [
+        {
+          "subtask": "satisfy instructed spatial relation",
+          "target_ids": [],
+          "predicate": "paired_success"
+        }
+      ],
+      "heldout_tasks": [
+        "adjust_bottle",
+        "grab_roller",
+        "hanging_mug",
+        "lift_pot",
+        "open_laptop",
+        "open_microwave",
+        "dump_bin_bigbin",
+        "rotate_qrcode",
+        "shake_bottle",
+        "shake_bottle_horizontally"
+      ],
+      "acceptance": "accepted",
+      "notes": "upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; robot frame: +x right, +y away; four logical tasks, eight conditions; development seeds not frozen"
+    },
+    {
+      "entry_id": "RT-SPA-004",
+      "platform": "robotwin",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "stack_blocks_two",
+      "task": "Spatial_stack_beside",
+      "task_kwargs": {
+        "condition": "A",
+        "step_budget": 800
+      },
+      "factor": "spatial_relation",
+      "factor_tags": [
+        "stack_beside"
+      ],
+      "seeds": [
+        100000,
+        100001
+      ],
+      "instruction": "Stack the green block squarely on top of the red block. Finish with both grippers fully open.",
+      "counterfactual_group": "RT-SPA-004",
+      "reference_plan": [
+        {
+          "subtask": "satisfy instructed spatial relation",
+          "target_ids": [],
+          "predicate": "paired_success"
+        }
+      ],
+      "heldout_tasks": [
+        "adjust_bottle",
+        "grab_roller",
+        "hanging_mug",
+        "lift_pot",
+        "open_laptop",
+        "open_microwave",
+        "dump_bin_bigbin",
+        "rotate_qrcode",
+        "shake_bottle",
+        "shake_bottle_horizontally"
+      ],
+      "acceptance": "accepted",
+      "notes": "upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; robot frame: +x right, +y away; four logical tasks, eight conditions; development seeds not frozen"
+    },
+    {
+      "entry_id": "RT-SPA-004-B",
+      "platform": "robotwin",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "stack_blocks_two",
+      "task": "Spatial_stack_beside",
+      "task_kwargs": {
+        "condition": "B",
+        "step_budget": 800
+      },
+      "factor": "spatial_relation",
+      "factor_tags": [
+        "stack_beside"
+      ],
+      "seeds": [
+        100000,
+        100001
+      ],
+      "instruction": "Place the green block on the table directly to the left or right of the red block, level with it front to back, leaving a gap of about 4 cm between the blocks (do not let them touch). Finish with both grippers fully open.",
+      "counterfactual_group": "RT-SPA-004",
+      "reference_plan": [
+        {
+          "subtask": "satisfy instructed spatial relation",
+          "target_ids": [],
+          "predicate": "paired_success"
+        }
+      ],
+      "heldout_tasks": [
+        "adjust_bottle",
+        "grab_roller",
+        "hanging_mug",
+        "lift_pot",
+        "open_laptop",
+        "open_microwave",
+        "dump_bin_bigbin",
+        "rotate_qrcode",
+        "shake_bottle",
+        "shake_bottle_horizontally"
+      ],
+      "acceptance": "accepted",
+      "notes": "upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; robot frame: +x right, +y away; four logical tasks, eight conditions; development seeds not frozen"
+    }
+  ]
+}

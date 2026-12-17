@@ -1,0 +1,21 @@
+# planexec S1 (executor). Passed to Model(config); override at launch with --set key=value.
+# Serve from the repository root:
+#   python scripts/serve_policy.py --policy learn/policies/planexec_s1 --port 8000
+# Which executor backend to run (see EXECUTORS in model.py).
+executor: hold
+# Steer slots this S1 reads; S2 must only send these.
+accepts: [text, canvas, reference]
+text_levels: [task, subtask, atomic]
+chunk_size: 8  # hold only
+
+# executor: lingbot_va (serve from the lingbot env; methods/planexec/lingbot_va/README.md).
+# Required: checkpoint (<save-root>/checkpoints/checkpoint_step_<N>/transformer) and
+# lingbot_model (lingbot-va-base dir); pass them with --set. Optional: device (cuda:0),
+# prefix_keys ([overlay], as trained), frame_chunk_size, guidance_scale,
+# action_guidance_scale, num_inference_steps, action_num_inference_steps, record_dir.
+
+# executor: openwam (serve from the openwam env; methods/planexec/openwam_s1/README.md).
+# The platform (robotwin / libero: cameras, state, action type) is read from the
+# checkpoint's normalization_stats.npy; nothing to set here.
+# Required: checkpoint (OpenWAM training output dir). Optional: ckpt_name, openwam_root, device,
+# prefix_keys ([canvas], as trained), denoise_steps (10), execute_steps (32), seed (42).

@@ -1,0 +1,209 @@
+{
+  "revision": "1127bda94f172d757386945af3eb3a6754d1a4e6",
+  "robodojo_commit": "fbfbbcb3801397fa00dcffaef3ca64d97c3fe76f",
+  "scope": "Official eval set 0/index 0; inspected development pilot, not held-out",
+  "task": "hang_mugs_motion",
+  "base_task": "hang_mugs",
+  "asset_manifests": [
+    "assets-stack-bowls.json",
+    "assets-hang-mugs-motion.json"
+  ],
+  "runtime_layout_source": "Official mother-task SeedManager; SHA-256 checked by existing task implementation. This copy preserves upstream bytes for review and installation; it is not raised a second time.",
+  "layouts": [
+    {
+      "pilot_seed": 0,
+      "layout_set": 0,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/hang_mugs_0.json",
+      "sha256": "d257f31ef0597bcc47470ce8df823a120283257669426175f0ee8099a83cb601",
+      "layout_sha256": "d257f31ef0597bcc47470ce8df823a120283257669426175f0ee8099a83cb601",
+      "local_path": "hang_mugs_motion/0.json",
+      "runtime_changes": {
+        "added_geometry": "static pedestal for each raised object",
+        "z_offset_m": 0.035,
+        "labels": [
+          "mug0",
+          "mug1",
+          "mug2"
+        ]
+      }
+    }
+  ],
+  "seeds": {
+    "0": {
+      "local_path": "hang_mugs_motion/0.json",
+      "sha256": "d257f31ef0597bcc47470ce8df823a120283257669426175f0ee8099a83cb601",
+      "made_by": "official copy",
+      "official_layout_index": 0,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/hang_mugs_0.json"
+    },
+    "1": {
+      "local_path": "hang_mugs_motion/1.json",
+      "sha256": "0666ea4dd79a9b1d1239764152eae078c09906ba7e892049d48d598291601829",
+      "made_by": "official copy",
+      "official_layout_index": 1,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/hang_mugs_1.json"
+    },
+    "2": {
+      "local_path": "hang_mugs_motion/2.json",
+      "sha256": "a2ec98e88cd6efa500512f662bc8b4fceb632c05af78e0ce9ea3ae9b98028d54",
+      "made_by": "official copy",
+      "official_layout_index": 2,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/hang_mugs_2.json"
+    },
+    "3": {
+      "local_path": "hang_mugs_motion/3.json",
+      "sha256": "4e0739802cfeefea7dfecc8d5d41fd017b9b6f23432309bb50caa0b8a2196cf7",
+      "made_by": "official copy",
+      "official_layout_index": 3,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/hang_mugs_3.json"
+    },
+    "4": {
+      "local_path": "hang_mugs_motion/4.json",
+      "sha256": "b88d7ad19a3b127cb942ccc6379ba921f4f43f5d42e75125f66b6d35be5e2e34",
+      "made_by": "official copy",
+      "official_layout_index": 4,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/hang_mugs_4.json"
+    },
+    "5": {
+      "local_path": "hang_mugs_motion/5.json",
+      "sha256": "cc01126f642036bbe08b20140fc23bfc98d77944f3c33996dd7d13d66da69c8b",
+      "made_by": "official copy",
+      "official_layout_index": 5,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/hang_mugs_5.json"
+    },
+    "6": {
+      "local_path": "hang_mugs_motion/6.json",
+      "sha256": "d5854d3ab70cf324baec11aef0defda20dfc69dfba6bfa198a2851c7f09dfa82",
+      "made_by": "official copy",
+      "official_layout_index": 6,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/hang_mugs_6.json"
+    },
+    "8": {
+      "local_path": "hang_mugs_motion/8.json",
+      "sha256": "5424c94918cc16bba8fee15db8c96ba38f5fe2204369b9ccac47744135ffcf08",
+      "made_by": "official copy",
+      "official_layout_index": 8,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/hang_mugs_8.json"
+    },
+    "9": {
+      "local_path": "hang_mugs_motion/9.json",
+      "sha256": "812eec804b96be1a9c6beca04cb4b898143d5d2d425e5de87d57fe01fe4490aa",
+      "made_by": "official copy",
+      "official_layout_index": 9,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/hang_mugs_9.json"
+    },
+    "10": {
+      "local_path": "hang_mugs_motion/10.json",
+      "sha256": "a3839fa7f89b6ce74e5ae3b37e11765a619663655ed044cfea1e8bf979d1c90e",
+      "made_by": "official copy",
+      "official_layout_index": 10,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/hang_mugs_10.json"
+    },
+    "11": {
+      "local_path": "hang_mugs_motion/11.json",
+      "sha256": "98aead0211af6493fa546fde8b9a6dd308471e6c19f6bd8b44c11f516f204984",
+      "made_by": "official copy",
+      "official_layout_index": 11,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/hang_mugs_11.json"
+    },
+    "12": {
+      "local_path": "hang_mugs_motion/12.json",
+      "sha256": "95d6e208dfe84e2b829c26e79e798fdcffe69844e5f629217366e85d25b79ffd",
+      "made_by": "official copy",
+      "official_layout_index": 12,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/hang_mugs_12.json"
+    },
+    "13": {
+      "local_path": "hang_mugs_motion/13.json",
+      "sha256": "bf1e7efaad76351722080f45eedf3bc10524ba5b76a73ac737b3ab06649ac9e8",
+      "made_by": "official copy",
+      "official_layout_index": 13,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/hang_mugs_13.json"
+    },
+    "14": {
+      "local_path": "hang_mugs_motion/14.json",
+      "sha256": "2670d379f4a12ad7267def755d506f19cc2b9df954bbb6d3072ec6aa82b9a6e1",
+      "made_by": "official copy",
+      "official_layout_index": 14,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/hang_mugs_14.json"
+    },
+    "15": {
+      "local_path": "hang_mugs_motion/15.json",
+      "sha256": "04a19a6c63c2acfe1e29ec7158c13f0d85dc0966f936ea71ca130d0fe624ff7c",
+      "made_by": "official copy",
+      "official_layout_index": 15,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/hang_mugs_15.json"
+    },
+    "16": {
+      "local_path": "hang_mugs_motion/16.json",
+      "sha256": "2dc1e085904ea04be1dff6d093f6a4b94c1b079a4d4eecaa24c13b613fb6a42a",
+      "made_by": "official copy",
+      "official_layout_index": 16,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/hang_mugs_16.json"
+    },
+    "17": {
+      "local_path": "hang_mugs_motion/17.json",
+      "sha256": "d6add1d60125295635ee91daa85893fcc95f2e6a119a6147ac37873f803c3511",
+      "made_by": "official copy",
+      "official_layout_index": 17,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/hang_mugs_17.json"
+    },
+    "18": {
+      "local_path": "hang_mugs_motion/18.json",
+      "sha256": "ccf236f27a2811012b1e8e7d95b4dbb061d5700e624173601f1783c9ba9d010f",
+      "made_by": "official copy",
+      "official_layout_index": 18,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/hang_mugs_18.json"
+    },
+    "19": {
+      "local_path": "hang_mugs_motion/19.json",
+      "sha256": "a2617392abcfafe6ca145fbaec7979411d256a2ea7398e8814daec9c89ab663f",
+      "made_by": "official copy",
+      "official_layout_index": 19,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/hang_mugs_19.json"
+    },
+    "20": {
+      "local_path": "hang_mugs_motion/20.json",
+      "sha256": "ca7e79e4a5f8092f147242f5ee82a54b741fb6a9dd7daaf3c3c0beea4588d27e",
+      "made_by": "official copy",
+      "official_layout_index": 20,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/hang_mugs_20.json"
+    },
+    "21": {
+      "local_path": "hang_mugs_motion/21.json",
+      "sha256": "be14483cfb9fdec60950729d7fcde231cf1340a43de6be328dfa677f16b6c3ff",
+      "made_by": "official copy",
+      "official_layout_index": 21,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/hang_mugs_21.json"
+    },
+    "22": {
+      "local_path": "hang_mugs_motion/22.json",
+      "sha256": "50b4c1f518f892b72f19618c8633e2f002ef6349fa75961414e4bfdabf31b973",
+      "made_by": "official copy",
+      "official_layout_index": 22,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/hang_mugs_22.json"
+    },
+    "23": {
+      "local_path": "hang_mugs_motion/23.json",
+      "sha256": "a14245abfc12af4f61a5eaa3d2eaf8288170269ddc263b86d41734090772a680",
+      "made_by": "official copy",
+      "official_layout_index": 23,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/hang_mugs_23.json"
+    },
+    "24": {
+      "local_path": "hang_mugs_motion/24.json",
+      "sha256": "2ca1b9f762eed341fd244d66003e219165d948e2bcce5fc36534d4db908005c5",
+      "made_by": "official copy",
+      "official_layout_index": 24,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/hang_mugs_24.json"
+    },
+    "25": {
+      "local_path": "hang_mugs_motion/25.json",
+      "sha256": "ba1f09e0ece49aedce12973e75427e8d7b3f577eb2be75a7d6e21be6c42a0224",
+      "made_by": "official copy",
+      "official_layout_index": 25,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/hang_mugs_25.json"
+    }
+  },
+  "seed_recipe": "seed 0 = approved official file 0; seed k>=1 (k != 0) = official file k, byte copy. Runtime scene changes (pedestals / obstacle) are applied by the task as for seed 0; obstacles keep their seed-0 relation to the anchor objects (obstacle_anchors)."
+}

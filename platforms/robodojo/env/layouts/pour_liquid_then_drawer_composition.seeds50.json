@@ -1,0 +1,351 @@
+{
+  "revision": "1127bda94f172d757386945af3eb3a6754d1a4e6",
+  "scope": "Extra layouts for the 50-seed entry: official pour_liquid_into_cup eval set 0 file <seed> plus the drawer from organize_table, built as the pilot files.",
+  "layouts": [
+    {
+      "pilot_seed": 3,
+      "base": "Eval_Layout/RoboDojo/arx_x5/0/pour_liquid_into_cup_3.json",
+      "base_sha256": "424595e53077cb2ca4e3d332cf5e3b32f0be39761b742472f3a2a7059ff83887",
+      "added": [
+        {
+          "from": "Eval_Layout/RoboDojo/arx_x5/0/organize_table_0.json",
+          "source_sha256": "e55e5cffef73b1967ad26dc0c7c8933ce05e68f329450ae0ac933abf386fa5ba",
+          "copied": [
+            "drawer"
+          ]
+        }
+      ],
+      "layout_sha256": "7f3384b4f4f5b821bbda07eb1e52520aeedf50d66f88ddd3e99f086426d4abb0"
+    },
+    {
+      "pilot_seed": 4,
+      "base": "Eval_Layout/RoboDojo/arx_x5/0/pour_liquid_into_cup_4.json",
+      "base_sha256": "c6bb2fa2042a311fbeb6f451be93bbc93e6d2a869421f3d77d10339a6213e529",
+      "added": [
+        {
+          "from": "Eval_Layout/RoboDojo/arx_x5/0/organize_table_0.json",
+          "source_sha256": "e55e5cffef73b1967ad26dc0c7c8933ce05e68f329450ae0ac933abf386fa5ba",
+          "copied": [
+            "drawer"
+          ]
+        }
+      ],
+      "layout_sha256": "751e209fa87a9fffa67a96ad34a399f47036daf0e81f5ea15f03132229188e57"
+    },
+    {
+      "pilot_seed": 5,
+      "base": "Eval_Layout/RoboDojo/arx_x5/0/pour_liquid_into_cup_5.json",
+      "base_sha256": "ff5bfa82d7d29361f8edb54710b6351fb21a86427719e83e43f4033264985e1f",
+      "added": [
+        {
+          "from": "Eval_Layout/RoboDojo/arx_x5/0/organize_table_0.json",
+          "source_sha256": "e55e5cffef73b1967ad26dc0c7c8933ce05e68f329450ae0ac933abf386fa5ba",
+          "copied": [
+            "drawer"
+          ]
+        }
+      ],
+      "layout_sha256": "9a62c63473484b7cb8def4b0ad6326292577acec2a145d6dcf82ea876769d853"
+    },
+    {
+      "pilot_seed": 6,
+      "base": "Eval_Layout/RoboDojo/arx_x5/0/pour_liquid_into_cup_6.json",
+      "base_sha256": "e469a2913bfc74e8c4b0f940417b76f86a04c612a7474cecdf068f059fac1bba",
+      "added": [
+        {
+          "from": "Eval_Layout/RoboDojo/arx_x5/0/organize_table_0.json",
+          "source_sha256": "e55e5cffef73b1967ad26dc0c7c8933ce05e68f329450ae0ac933abf386fa5ba",
+          "copied": [
+            "drawer"
+          ]
+        }
+      ],
+      "layout_sha256": "1eae14ebd39e9ba7f47850cc4f2d70a7a8a10b564c7fe4ba595db935f16f1b12"
+    },
+    {
+      "pilot_seed": 7,
+      "base": "Eval_Layout/RoboDojo/arx_x5/0/pour_liquid_into_cup_7.json",
+      "base_sha256": "2684f0c7d2a2ed1c47893fd1a74501d2b3e41e0b153c9831468fb5c78ec24a14",
+      "added": [
+        {
+          "from": "Eval_Layout/RoboDojo/arx_x5/0/organize_table_0.json",
+          "source_sha256": "e55e5cffef73b1967ad26dc0c7c8933ce05e68f329450ae0ac933abf386fa5ba",
+          "copied": [
+            "drawer"
+          ]
+        }
+      ],
+      "layout_sha256": "1c48c0ba2591f75a87591072686619e570c7a76fd6b0a4dd13052ef88f184044"
+    },
+    {
+      "pilot_seed": 8,
+      "base": "Eval_Layout/RoboDojo/arx_x5/0/pour_liquid_into_cup_8.json",
+      "base_sha256": "55e1c92072b99381f5416dbbb78deffaec9880813285d16933984998d55bb4fb",
+      "added": [
+        {
+          "from": "Eval_Layout/RoboDojo/arx_x5/0/organize_table_0.json",
+          "source_sha256": "e55e5cffef73b1967ad26dc0c7c8933ce05e68f329450ae0ac933abf386fa5ba",
+          "copied": [
+            "drawer"
+          ]
+        }
+      ],
+      "layout_sha256": "da0968636eae034e41c52826c7ee8f7d311aa5e8383175b68525c3efeba0e6cb"
+    },
+    {
+      "pilot_seed": 9,
+      "base": "Eval_Layout/RoboDojo/arx_x5/0/pour_liquid_into_cup_9.json",
+      "base_sha256": "a65133fc56d4289e6acaaa3ec1a1142b342dc433b7b0989c3205883a4358feac",
+      "added": [
+        {
+          "from": "Eval_Layout/RoboDojo/arx_x5/0/organize_table_0.json",
+          "source_sha256": "e55e5cffef73b1967ad26dc0c7c8933ce05e68f329450ae0ac933abf386fa5ba",
+          "copied": [
+            "drawer"
+          ]
+        }
+      ],
+      "layout_sha256": "980aeb1ff3eb7123b0aeb09662997eb8b38fc1a29ed7463de141be65be2dfadd"
+    },
+    {
+      "pilot_seed": 10,
+      "base": "Eval_Layout/RoboDojo/arx_x5/0/pour_liquid_into_cup_10.json",
+      "base_sha256": "51012607222a01ce5d40980027cd43c62baf9486b8583f823857c30654dba9ba",
+      "added": [
+        {
+          "from": "Eval_Layout/RoboDojo/arx_x5/0/organize_table_0.json",
+          "source_sha256": "e55e5cffef73b1967ad26dc0c7c8933ce05e68f329450ae0ac933abf386fa5ba",
+          "copied": [
+            "drawer"
+          ]
+        }
+      ],
+      "layout_sha256": "7ff75cdd3c4268ef7a9afc96f368e83ce1de99704ebce19af17f665aca8e6f61"
+    },
+    {
+      "pilot_seed": 11,
+      "base": "Eval_Layout/RoboDojo/arx_x5/0/pour_liquid_into_cup_11.json",
+      "base_sha256": "4187c17345bece4323bc1e45d0a775b6cb415b6d8745e1b05102673b6fc73657",
+      "added": [
+        {
+          "from": "Eval_Layout/RoboDojo/arx_x5/0/organize_table_0.json",
+          "source_sha256": "e55e5cffef73b1967ad26dc0c7c8933ce05e68f329450ae0ac933abf386fa5ba",
+          "copied": [
+            "drawer"
+          ]
+        }
+      ],
+      "layout_sha256": "856ca3dc936cfe085eecf37428c57e9c3e29729443617ae4a927a7493210070c"
+    },
+    {
+      "pilot_seed": 12,
+      "base": "Eval_Layout/RoboDojo/arx_x5/0/pour_liquid_into_cup_12.json",
+      "base_sha256": "06b6283a80d5ae951cf7f7d88b285a93fec76d57e5609b130195c3e22df815dc",
+      "added": [
+        {
+          "from": "Eval_Layout/RoboDojo/arx_x5/0/organize_table_0.json",
+          "source_sha256": "e55e5cffef73b1967ad26dc0c7c8933ce05e68f329450ae0ac933abf386fa5ba",
+          "copied": [
+            "drawer"
+          ]
+        }
+      ],
+      "layout_sha256": "c592db59d92ac49d1533f7d5feb58f3857e325edef9861cea092cb259bcbaca3"
+    },
+    {
+      "pilot_seed": 13,
+      "base": "Eval_Layout/RoboDojo/arx_x5/0/pour_liquid_into_cup_13.json",
+      "base_sha256": "b0026572f0e90bb2b3bb5d0d6de7f26b04654e5e56c739e11e588ace8d8c3cd9",
+      "added": [
+        {
+          "from": "Eval_Layout/RoboDojo/arx_x5/0/organize_table_0.json",
+          "source_sha256": "e55e5cffef73b1967ad26dc0c7c8933ce05e68f329450ae0ac933abf386fa5ba",
+          "copied": [
+            "drawer"
+          ]
+        }
+      ],
+      "layout_sha256": "cfe3c45ca6fb924e838b17b37770a178d2e5e92604d92232447c379c0b9cb065"
+    },
+    {
+      "pilot_seed": 14,
+      "base": "Eval_Layout/RoboDojo/arx_x5/0/pour_liquid_into_cup_14.json",
+      "base_sha256": "ce9cc90974ee516a89be03949b185d5a1e16631c3fde236ebc1d63babed001aa",
+      "added": [
+        {
+          "from": "Eval_Layout/RoboDojo/arx_x5/0/organize_table_0.json",
+          "source_sha256": "e55e5cffef73b1967ad26dc0c7c8933ce05e68f329450ae0ac933abf386fa5ba",
+          "copied": [
+            "drawer"
+          ]
+        }
+      ],
+      "layout_sha256": "30e85766e58808f79da62d74d88be262f79d233b1a9d69817366b0b6a81649bb"
+    },
+    {
+      "pilot_seed": 15,
+      "base": "Eval_Layout/RoboDojo/arx_x5/0/pour_liquid_into_cup_15.json",
+      "base_sha256": "b4dc06600c1c62b51f0c8549d94b4fce49c8a2a9155bac4289bdfbd663bafd73",
+      "added": [
+        {
+          "from": "Eval_Layout/RoboDojo/arx_x5/0/organize_table_0.json",
+          "source_sha256": "e55e5cffef73b1967ad26dc0c7c8933ce05e68f329450ae0ac933abf386fa5ba",
+          "copied": [
+            "drawer"
+          ]
+        }
+      ],
+      "layout_sha256": "03fb417bafcf66eb0a7d012b8b962505cdcf867480b690641dd2889d828d2d14"
+    },
+    {
+      "pilot_seed": 16,
+      "base": "Eval_Layout/RoboDojo/arx_x5/0/pour_liquid_into_cup_16.json",
+      "base_sha256": "4530e858094f380a07b7593c53dea64b2e29360f71d77b9687d1d0b072d0032b",
+      "added": [
+        {
+          "from": "Eval_Layout/RoboDojo/arx_x5/0/organize_table_0.json",
+          "source_sha256": "e55e5cffef73b1967ad26dc0c7c8933ce05e68f329450ae0ac933abf386fa5ba",
+          "copied": [
+            "drawer"
+          ]
+        }
+      ],
+      "layout_sha256": "eef94cebb5d4903783976d28d163fa5d267cd693a87063bf596d55926271a78f"
+    },
+    {
+      "pilot_seed": 17,
+      "base": "Eval_Layout/RoboDojo/arx_x5/0/pour_liquid_into_cup_17.json",
+      "base_sha256": "e9890c80eaee63e5ccf166ff110635d0741d79959c2b45337e6a70289ff77258",
+      "added": [
+        {
+          "from": "Eval_Layout/RoboDojo/arx_x5/0/organize_table_0.json",
+          "source_sha256": "e55e5cffef73b1967ad26dc0c7c8933ce05e68f329450ae0ac933abf386fa5ba",
+          "copied": [
+            "drawer"
+          ]
+        }
+      ],
+      "layout_sha256": "0824bf6d6bc27b888fb6ea195a63eb7e3422913b298ebd99db1e3fb69e2d1b8d"
+    },
+    {
+      "pilot_seed": 18,
+      "base": "Eval_Layout/RoboDojo/arx_x5/0/pour_liquid_into_cup_18.json",
+      "base_sha256": "27e1838870cceb9cdb6a76205e5101591ad01ac96cb1b057228221f25a2b9173",
+      "added": [
+        {
+          "from": "Eval_Layout/RoboDojo/arx_x5/0/organize_table_0.json",
+          "source_sha256": "e55e5cffef73b1967ad26dc0c7c8933ce05e68f329450ae0ac933abf386fa5ba",
+          "copied": [
+            "drawer"
+          ]
+        }
+      ],
+      "layout_sha256": "dae2fe26c7b345f8f83c35564f44a071296596bdf2e6be6dedb3466dee5e66c0"
+    },
+    {
+      "pilot_seed": 19,
+      "base": "Eval_Layout/RoboDojo/arx_x5/0/pour_liquid_into_cup_19.json",
+      "base_sha256": "e35d42adced5d8e97fd4836d245ce601e5c4cd7e9f0e3cba5b8fcc0fd7089237",
+      "added": [
+        {
+          "from": "Eval_Layout/RoboDojo/arx_x5/0/organize_table_0.json",
+          "source_sha256": "e55e5cffef73b1967ad26dc0c7c8933ce05e68f329450ae0ac933abf386fa5ba",
+          "copied": [
+            "drawer"
+          ]
+        }
+      ],
+      "layout_sha256": "fec465676ac1f01faa1bb8cb656f3b3e473539857413a2ef1aa5bc853851caa2"
+    },
+    {
+      "pilot_seed": 20,
+      "base": "Eval_Layout/RoboDojo/arx_x5/0/pour_liquid_into_cup_20.json",
+      "base_sha256": "851d2768fb6f305e369c654e6d6aa285fe2c9a3490694ebca2d16868740a80ba",
+      "added": [
+        {
+          "from": "Eval_Layout/RoboDojo/arx_x5/0/organize_table_0.json",
+          "source_sha256": "e55e5cffef73b1967ad26dc0c7c8933ce05e68f329450ae0ac933abf386fa5ba",
+          "copied": [
+            "drawer"
+          ]
+        }
+      ],
+      "layout_sha256": "d58261cb6a4addc470a9e4e0151cf13cd2125e6ae8dac98aa51749fa8cdc2807"
+    },
+    {
+      "pilot_seed": 21,
+      "base": "Eval_Layout/RoboDojo/arx_x5/0/pour_liquid_into_cup_21.json",
+      "base_sha256": "2edebf6129fed76c3213dd183af43c88dedf33efd3b94e82326a44e16d411bfc",
+      "added": [
+        {
+          "from": "Eval_Layout/RoboDojo/arx_x5/0/organize_table_0.json",
+          "source_sha256": "e55e5cffef73b1967ad26dc0c7c8933ce05e68f329450ae0ac933abf386fa5ba",
+          "copied": [
+            "drawer"
+          ]
+        }
+      ],
+      "layout_sha256": "4db1f19d2ec310555485f3232f11d9fdc2c2a8d7dcad7c16b94eec371c627842"
+    },
+    {
+      "pilot_seed": 22,
+      "base": "Eval_Layout/RoboDojo/arx_x5/0/pour_liquid_into_cup_22.json",
+      "base_sha256": "2dbc052fb8d43a5002042049542d390e377c8834270e61d94e04f78c7528b6e2",
+      "added": [
+        {
+          "from": "Eval_Layout/RoboDojo/arx_x5/0/organize_table_0.json",
+          "source_sha256": "e55e5cffef73b1967ad26dc0c7c8933ce05e68f329450ae0ac933abf386fa5ba",
+          "copied": [
+            "drawer"
+          ]
+        }
+      ],
+      "layout_sha256": "bcd6149f7e83fa1c23e86e711b124db719789b0f8544ea99a522786c06867958"
+    },
+    {
+      "pilot_seed": 23,
+      "base": "Eval_Layout/RoboDojo/arx_x5/0/pour_liquid_into_cup_23.json",
+      "base_sha256": "b91b982544929623a1e45cc3d0d2771116a99e2a6311962ed7c1b20ff51795dc",
+      "added": [
+        {
+          "from": "Eval_Layout/RoboDojo/arx_x5/0/organize_table_0.json",
+          "source_sha256": "e55e5cffef73b1967ad26dc0c7c8933ce05e68f329450ae0ac933abf386fa5ba",
+          "copied": [
+            "drawer"
+          ]
+        }
+      ],
+      "layout_sha256": "84dd22e4b70e9ee811456b54ebc6379d9a3d6f74d54e5a8eb40b6fa49e14426e"
+    },
+    {
+      "pilot_seed": 24,
+      "base": "Eval_Layout/RoboDojo/arx_x5/0/pour_liquid_into_cup_24.json",
+      "base_sha256": "372870972844ba31bdb8f390e107145e378177a6efd7bfbdee2a167bdd493e0c",
+      "added": [
+        {
+          "from": "Eval_Layout/RoboDojo/arx_x5/0/organize_table_0.json",
+          "source_sha256": "e55e5cffef73b1967ad26dc0c7c8933ce05e68f329450ae0ac933abf386fa5ba",
+          "copied": [
+            "drawer"
+          ]
+        }
+      ],
+      "layout_sha256": "981d2d376c41d01c01f3dc16290c337b3826aaead7ecf75c996d38b0cfbf8e35"
+    },
+    {
+      "pilot_seed": 25,
+      "base": "Eval_Layout/RoboDojo/arx_x5/0/pour_liquid_into_cup_25.json",
+      "base_sha256": "8482cbe7f036a2f299340c8282ea59048d8dd5c277aa7a766fa8fca850f80452",
+      "added": [
+        {
+          "from": "Eval_Layout/RoboDojo/arx_x5/0/organize_table_0.json",
+          "source_sha256": "e55e5cffef73b1967ad26dc0c7c8933ce05e68f329450ae0ac933abf386fa5ba",
+          "copied": [
+            "drawer"
+          ]
+        }
+      ],
+      "layout_sha256": "f691807c245b33ec005fc8b289a5576aef391b54b9efacfa3a88751f00758e6f"
+    }
+  ]
+}

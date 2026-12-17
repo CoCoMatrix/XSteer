@@ -1,0 +1,985 @@
+{
+ "chains": {
+  "left": [
+   {
+    "name": "mobilebase0_support",
+    "pos": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "quat": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "joints": []
+   },
+   {
+    "name": "robot0_whole_body",
+    "pos": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "quat": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "joints": []
+   },
+   {
+    "name": "robot0_torso_waist_yaw",
+    "pos": [
+     0.0,
+     0.0,
+     0.0065
+    ],
+    "quat": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "joints": [
+     {
+      "name": "robot0_torso_waist_yaw",
+      "var": [
+       "waist",
+       0
+      ],
+      "axis": [
+       0.0,
+       0.0,
+       1.0
+      ],
+      "pos": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "ref": 0.0
+     }
+    ]
+   },
+   {
+    "name": "robot0_torso_waist_pitch",
+    "pos": [
+     0.0,
+     0.0,
+     0.055
+    ],
+    "quat": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "joints": [
+     {
+      "name": "robot0_torso_waist_pitch",
+      "var": [
+       "waist",
+       1
+      ],
+      "axis": [
+       0.0,
+       1.0,
+       0.0
+      ],
+      "pos": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "ref": 0.0
+     }
+    ]
+   },
+   {
+    "name": "robot0_torso_waist_roll",
+    "pos": [
+     0.0,
+     0.0,
+     0.085
+    ],
+    "quat": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "joints": [
+     {
+      "name": "robot0_torso_waist_roll",
+      "var": [
+       "waist",
+       2
+      ],
+      "axis": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "pos": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "ref": 0.0
+     }
+    ]
+   },
+   {
+    "name": "robot0_left_arm_mount",
+    "pos": [
+     0.0,
+     0.12661,
+     0.21727
+    ],
+    "quat": [
+     0.9762886235187722,
+     0.2164729165226477,
+     0.0,
+     0.0
+    ],
+    "joints": []
+   },
+   {
+    "name": "robot0_l_upper_arm_pitch",
+    "pos": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "quat": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "joints": [
+     {
+      "name": "robot0_l_shoulder_pitch",
+      "var": [
+       "left_arm",
+       0
+      ],
+      "axis": [
+       0.0,
+       1.0,
+       0.0
+      ],
+      "pos": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "ref": 0.0
+     }
+    ]
+   },
+   {
+    "name": "robot0_l_upper_arm_roll",
+    "pos": [
+     0.0,
+     0.067,
+     0.0
+    ],
+    "quat": [
+     0.9762886235187722,
+     -0.2164729165226477,
+     0.0,
+     0.0
+    ],
+    "joints": [
+     {
+      "name": "robot0_l_shoulder_roll",
+      "var": [
+       "left_arm",
+       1
+      ],
+      "axis": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "pos": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "ref": 0.0
+     }
+    ]
+   },
+   {
+    "name": "robot0_l_upper_arm_yaw",
+    "pos": [
+     0.0,
+     0.040004,
+     -0.057502
+    ],
+    "quat": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "joints": [
+     {
+      "name": "robot0_l_shoulder_yaw",
+      "var": [
+       "left_arm",
+       2
+      ],
+      "axis": [
+       0.0,
+       0.0,
+       1.0
+      ],
+      "pos": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "ref": 0.0
+     }
+    ]
+   },
+   {
+    "name": "robot0_l_lower_arm_pitch",
+    "pos": [
+     0.0,
+     1.28869e-05,
+     -0.188546
+    ],
+    "quat": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "joints": [
+     {
+      "name": "robot0_l_elbow_pitch",
+      "var": [
+       "left_arm",
+       3
+      ],
+      "axis": [
+       0.0,
+       1.0,
+       0.0
+      ],
+      "pos": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "ref": 0.0
+     }
+    ]
+   },
+   {
+    "name": "robot0_l_hand_yaw",
+    "pos": [
+     0.0,
+     0.0,
+     -0.0405043
+    ],
+    "quat": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "joints": [
+     {
+      "name": "robot0_l_wrist_yaw",
+      "var": [
+       "left_arm",
+       4
+      ],
+      "axis": [
+       0.0,
+       0.0,
+       1.0
+      ],
+      "pos": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "ref": 0.0
+     }
+    ]
+   },
+   {
+    "name": "robot0_l_hand_roll",
+    "pos": [
+     0.0,
+     1.3775e-05,
+     -0.20155
+    ],
+    "quat": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "joints": [
+     {
+      "name": "robot0_l_wrist_roll",
+      "var": [
+       "left_arm",
+       5
+      ],
+      "axis": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "pos": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "ref": 0.0
+     }
+    ]
+   },
+   {
+    "name": "robot0_l_hand_pitch",
+    "pos": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "quat": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "joints": [
+     {
+      "name": "robot0_l_wrist_pitch",
+      "var": [
+       "left_arm",
+       6
+      ],
+      "axis": [
+       0.0,
+       1.0,
+       0.0
+      ],
+      "pos": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "ref": 0.0
+     }
+    ]
+   },
+   {
+    "name": "robot0_left_eef",
+    "pos": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "quat": [
+     0.7071067811865475,
+     0.0,
+     0.0,
+     0.7071067811865475
+    ],
+    "joints": []
+   },
+   {
+    "name": "gripper0_left_left_hand",
+    "pos": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "quat": [
+     0.7071067811865475,
+     0.7071067811865475,
+     0.0,
+     0.0
+    ],
+    "joints": []
+   },
+   {
+    "name": "gripper0_left_eef",
+    "pos": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "quat": [
+     0.7071067811865475,
+     0.0,
+     -0.7071067811865475,
+     0.0
+    ],
+    "joints": []
+   }
+  ],
+  "right": [
+   {
+    "name": "mobilebase0_support",
+    "pos": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "quat": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "joints": []
+   },
+   {
+    "name": "robot0_whole_body",
+    "pos": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "quat": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "joints": []
+   },
+   {
+    "name": "robot0_torso_waist_yaw",
+    "pos": [
+     0.0,
+     0.0,
+     0.0065
+    ],
+    "quat": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "joints": [
+     {
+      "name": "robot0_torso_waist_yaw",
+      "var": [
+       "waist",
+       0
+      ],
+      "axis": [
+       0.0,
+       0.0,
+       1.0
+      ],
+      "pos": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "ref": 0.0
+     }
+    ]
+   },
+   {
+    "name": "robot0_torso_waist_pitch",
+    "pos": [
+     0.0,
+     0.0,
+     0.055
+    ],
+    "quat": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "joints": [
+     {
+      "name": "robot0_torso_waist_pitch",
+      "var": [
+       "waist",
+       1
+      ],
+      "axis": [
+       0.0,
+       1.0,
+       0.0
+      ],
+      "pos": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "ref": 0.0
+     }
+    ]
+   },
+   {
+    "name": "robot0_torso_waist_roll",
+    "pos": [
+     0.0,
+     0.0,
+     0.085
+    ],
+    "quat": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "joints": [
+     {
+      "name": "robot0_torso_waist_roll",
+      "var": [
+       "waist",
+       2
+      ],
+      "axis": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "pos": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "ref": 0.0
+     }
+    ]
+   },
+   {
+    "name": "robot0_right_arm_mount",
+    "pos": [
+     0.0,
+     -0.12664,
+     0.21725
+    ],
+    "quat": [
+     0.9763028032310712,
+     -0.21640895638386123,
+     0.0,
+     0.0
+    ],
+    "joints": []
+   },
+   {
+    "name": "robot0_r_upper_arm_pitch",
+    "pos": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "quat": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "joints": [
+     {
+      "name": "robot0_r_shoulder_pitch",
+      "var": [
+       "right_arm",
+       0
+      ],
+      "axis": [
+       0.0,
+       1.0,
+       0.0
+      ],
+      "pos": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "ref": 0.0
+     }
+    ]
+   },
+   {
+    "name": "robot0_r_upper_arm_roll",
+    "pos": [
+     0.0,
+     -0.067,
+     0.0
+    ],
+    "quat": [
+     0.9763028032310712,
+     0.21640895638386123,
+     0.0,
+     0.0
+    ],
+    "joints": [
+     {
+      "name": "robot0_r_shoulder_roll",
+      "var": [
+       "right_arm",
+       1
+      ],
+      "axis": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "pos": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "ref": 0.0
+     }
+    ]
+   },
+   {
+    "name": "robot0_r_upper_arm_yaw",
+    "pos": [
+     0.0,
+     -0.039996,
+     -0.057473
+    ],
+    "quat": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "joints": [
+     {
+      "name": "robot0_r_shoulder_yaw",
+      "var": [
+       "right_arm",
+       2
+      ],
+      "axis": [
+       0.0,
+       0.0,
+       1.0
+      ],
+      "pos": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "ref": 0.0
+     }
+    ]
+   },
+   {
+    "name": "robot0_r_lower_arm_pitch",
+    "pos": [
+     0.0,
+     1.28859e-05,
+     -0.18853
+    ],
+    "quat": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "joints": [
+     {
+      "name": "robot0_r_elbow_pitch",
+      "var": [
+       "right_arm",
+       3
+      ],
+      "axis": [
+       0.0,
+       1.0,
+       0.0
+      ],
+      "pos": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "ref": 0.0
+     }
+    ]
+   },
+   {
+    "name": "robot0_r_hand_yaw",
+    "pos": [
+     0.0,
+     0.0,
+     -0.0405
+    ],
+    "quat": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "joints": [
+     {
+      "name": "robot0_r_wrist_yaw",
+      "var": [
+       "right_arm",
+       4
+      ],
+      "axis": [
+       0.0,
+       0.0,
+       1.0
+      ],
+      "pos": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "ref": 0.0
+     }
+    ]
+   },
+   {
+    "name": "robot0_r_hand_roll",
+    "pos": [
+     0.0,
+     1.3775e-05,
+     -0.20153
+    ],
+    "quat": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "joints": [
+     {
+      "name": "robot0_r_wrist_roll",
+      "var": [
+       "right_arm",
+       5
+      ],
+      "axis": [
+       1.0,
+       0.0,
+       0.0
+      ],
+      "pos": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "ref": 0.0
+     }
+    ]
+   },
+   {
+    "name": "robot0_r_hand_pitch",
+    "pos": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "quat": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "joints": [
+     {
+      "name": "robot0_r_wrist_pitch",
+      "var": [
+       "right_arm",
+       6
+      ],
+      "axis": [
+       0.0,
+       1.0,
+       0.0
+      ],
+      "pos": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "ref": 0.0
+     }
+    ]
+   },
+   {
+    "name": "robot0_right_eef",
+    "pos": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "quat": [
+     -0.7071067811865475,
+     0.0,
+     0.0,
+     0.7071067811865475
+    ],
+    "joints": []
+   },
+   {
+    "name": "gripper0_right_right_hand",
+    "pos": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "quat": [
+     0.7071067811865475,
+     0.7071067811865475,
+     0.0,
+     0.0
+    ],
+    "joints": []
+   },
+   {
+    "name": "gripper0_right_eef",
+    "pos": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "quat": [
+     0.7071067811865475,
+     0.0,
+     -0.7071067811865475,
+     0.0
+    ],
+    "joints": []
+   }
+  ]
+ },
+ "sites": {
+  "left": {
+   "name": "gripper0_left_grip_site",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  "right": {
+   "name": "gripper0_right_grip_site",
+   "pos": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "quat": [
+    1.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ },
+ "limits": {
+  "left_arm": [
+   [
+    -3.0,
+    3.0
+   ],
+   [
+    0.0,
+    3.0
+   ],
+   [
+    -3.0,
+    3.0
+   ],
+   [
+    -3.0,
+    0.0
+   ],
+   [
+    -3.0,
+    3.0
+   ],
+   [
+    -1.5,
+    1.5
+   ],
+   [
+    -1.5,
+    1.5
+   ]
+  ],
+  "right_arm": [
+   [
+    -3.0,
+    3.0
+   ],
+   [
+    -3.0,
+    0.0
+   ],
+   [
+    -3.0,
+    3.0
+   ],
+   [
+    -3.0,
+    0.0
+   ],
+   [
+    -3.0,
+    3.0
+   ],
+   [
+    -1.5,
+    1.5
+   ],
+   [
+    -1.5,
+    1.5
+   ]
+  ]
+ },
+ "joint_names": {
+  "left_arm": [
+   "robot0_l_shoulder_pitch",
+   "robot0_l_shoulder_roll",
+   "robot0_l_shoulder_yaw",
+   "robot0_l_elbow_pitch",
+   "robot0_l_wrist_yaw",
+   "robot0_l_wrist_roll",
+   "robot0_l_wrist_pitch"
+  ],
+  "right_arm": [
+   "robot0_r_shoulder_pitch",
+   "robot0_r_shoulder_roll",
+   "robot0_r_shoulder_yaw",
+   "robot0_r_elbow_pitch",
+   "robot0_r_wrist_yaw",
+   "robot0_r_wrist_roll",
+   "robot0_r_wrist_pitch"
+  ],
+  "waist": [
+   "robot0_torso_waist_yaw",
+   "robot0_torso_waist_pitch",
+   "robot0_torso_waist_roll"
+  ]
+ }
+}

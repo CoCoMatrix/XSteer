@@ -1,0 +1,138 @@
+train:
+  _target_: simpleicl.datasets.lerobot.robot_video_dataset.RobotVideoDataset
+  dataset_dirs:
+  - ${oc.env:SIMPLEICL_DATA}/robocasa365/CloseBlenderLid
+  - ${oc.env:SIMPLEICL_DATA}/robocasa365/CloseFridge
+  - ${oc.env:SIMPLEICL_DATA}/robocasa365/CloseToasterOvenDoor
+  - ${oc.env:SIMPLEICL_DATA}/robocasa365/CoffeeSetupMug
+  - ${oc.env:SIMPLEICL_DATA}/robocasa365/NavigateKitchen
+  - ${oc.env:SIMPLEICL_DATA}/robocasa365/OpenCabinet
+  - ${oc.env:SIMPLEICL_DATA}/robocasa365/OpenDrawer
+  - ${oc.env:SIMPLEICL_DATA}/robocasa365/OpenStandMixerHead
+  - ${oc.env:SIMPLEICL_DATA}/robocasa365/PickPlaceCounterToCabinet
+  - ${oc.env:SIMPLEICL_DATA}/robocasa365/PickPlaceCounterToStove
+  - ${oc.env:SIMPLEICL_DATA}/robocasa365/PickPlaceDrawerToCounter
+  - ${oc.env:SIMPLEICL_DATA}/robocasa365/PickPlaceSinkToCounter
+  - ${oc.env:SIMPLEICL_DATA}/robocasa365/PickPlaceToasterToCounter
+  - ${oc.env:SIMPLEICL_DATA}/robocasa365/SlideDishwasherRack
+  - ${oc.env:SIMPLEICL_DATA}/robocasa365/TurnOffStove
+  - ${oc.env:SIMPLEICL_DATA}/robocasa365/TurnOnElectricKettle
+  - ${oc.env:SIMPLEICL_DATA}/robocasa365/TurnOnMicrowave
+  - ${oc.env:SIMPLEICL_DATA}/robocasa365/TurnOnSinkFaucet
+  - ${oc.env:SIMPLEICL_DATA}/robocasa365/ArrangeBreadBasket
+  - ${oc.env:SIMPLEICL_DATA}/robocasa365/ArrangeTea
+  - ${oc.env:SIMPLEICL_DATA}/robocasa365/BreadSelection
+  - ${oc.env:SIMPLEICL_DATA}/robocasa365/CategorizeCondiments
+  - ${oc.env:SIMPLEICL_DATA}/robocasa365/CuttingToolSelection
+  - ${oc.env:SIMPLEICL_DATA}/robocasa365/DeliverStraw
+  - ${oc.env:SIMPLEICL_DATA}/robocasa365/GarnishPancake
+  - ${oc.env:SIMPLEICL_DATA}/robocasa365/GatherTableware
+  - ${oc.env:SIMPLEICL_DATA}/robocasa365/GetToastedBread
+  - ${oc.env:SIMPLEICL_DATA}/robocasa365/HeatKebabSandwich
+  - ${oc.env:SIMPLEICL_DATA}/robocasa365/KettleBoiling
+  - ${oc.env:SIMPLEICL_DATA}/robocasa365/LoadDishwasher
+  - ${oc.env:SIMPLEICL_DATA}/robocasa365/MakeIceLemonade
+  - ${oc.env:SIMPLEICL_DATA}/robocasa365/PackIdenticalLunches
+  - ${oc.env:SIMPLEICL_DATA}/robocasa365/PanTransfer
+  - ${oc.env:SIMPLEICL_DATA}/robocasa365/PortionHotDogs
+  - ${oc.env:SIMPLEICL_DATA}/robocasa365/PreSoakPan
+  - ${oc.env:SIMPLEICL_DATA}/robocasa365/PrepareCoffee
+  - ${oc.env:SIMPLEICL_DATA}/robocasa365/RecycleBottlesByType
+  - ${oc.env:SIMPLEICL_DATA}/robocasa365/RinseSinkBasin
+  - ${oc.env:SIMPLEICL_DATA}/robocasa365/ScrubCuttingBoard
+  - ${oc.env:SIMPLEICL_DATA}/robocasa365/SearingMeat
+  - ${oc.env:SIMPLEICL_DATA}/robocasa365/SeparateFreezerRack
+  - ${oc.env:SIMPLEICL_DATA}/robocasa365/SetUpCuttingStation
+  - ${oc.env:SIMPLEICL_DATA}/robocasa365/StackBowlsCabinet
+  - ${oc.env:SIMPLEICL_DATA}/robocasa365/SteamInMicrowave
+  - ${oc.env:SIMPLEICL_DATA}/robocasa365/StirVegetables
+  - ${oc.env:SIMPLEICL_DATA}/robocasa365/StoreLeftoversInBowl
+  - ${oc.env:SIMPLEICL_DATA}/robocasa365/WaffleReheat
+  - ${oc.env:SIMPLEICL_DATA}/robocasa365/WashFruitColander
+  - ${oc.env:SIMPLEICL_DATA}/robocasa365/WashLettuce
+  - ${oc.env:SIMPLEICL_DATA}/robocasa365/WeighIngredients
+  video_size:
+  - 384
+  - 320
+  video_all_size:
+  - 256
+  - 320
+  video_all_num_frames: 16
+  video_all_frame_percentage: null
+  video_all_max_num_frames: null
+  video_all_bucket_batching: true
+  shape_meta:
+    images:
+    - key: robot0_agentview_left
+      raw_shape:
+      - 3
+      - 256
+      - 256
+      shape:
+      - 3
+      - 240
+      - 320
+    - key: robot0_eye_in_hand
+      raw_shape:
+      - 3
+      - 256
+      - 256
+      shape:
+      - 3
+      - 240
+      - 320
+    - key: robot0_agentview_right
+      raw_shape:
+      - 3
+      - 256
+      - 256
+      shape:
+      - 3
+      - 240
+      - 320
+    action:
+    - key: default
+      raw_shape: 12
+      shape: 12
+    state:
+    - key: default
+      raw_shape: 16
+      shape: 16
+  num_frames: 33
+  global_sample_stride: 1
+  action_video_freq_ratio: 4
+  camera_key: null
+  val_set_proportion: 0.01
+  is_training_set: true
+  override_instruction: ${override_instruction}
+  pretrained_norm_stats:
+  - ${oc.env:SIMPLEICL_DATA}/robocasa365/dataset_stats.json
+  skip_padding_as_possible: false
+  concat_multi_camera: robotwin
+  processor:
+    _target_: simpleicl.datasets.lerobot.processors.simpleicl_processor.SimpleICLProcessor
+    shape_meta: ${data.train.shape_meta}
+    num_obs_steps: ${data.train.num_frames}
+    num_output_cameras: 3
+    action_output_dim: 12
+    proprio_output_dim: 16
+    action_state_transforms: null
+    use_stepwise_action_norm: false
+    norm_default_mode: z-score
+    norm_exception_mode: null
+    action_state_merger:
+      _target_: simpleicl.datasets.lerobot.transforms.action_state_merger.ConcatLeftAlign
+    train_transforms:
+    - _target_: simpleicl.datasets.lerobot.transforms.image.ToTensor
+    - _target_: torchvision.transforms.Resize
+      size:
+      - 240
+      - 320
+    val_transforms:
+    - _target_: simpleicl.datasets.lerobot.transforms.image.ToTensor
+    - _target_: torchvision.transforms.Resize
+      size:
+      - 240
+      - 320
+  text_embedding_cache_dir: ${oc.env:SIMPLEICL_CACHE}/text/robocasa365
+  context_len: 128

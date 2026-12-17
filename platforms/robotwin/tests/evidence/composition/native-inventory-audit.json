@@ -1,0 +1,864 @@
+{
+  "scope": "Native load_actors task-owned assets only; all model selections and orders. Assumes the supplied native task definitions and asset constructors; does not certify external D0 modifications, clutter manipulation, or additional task generators.",
+  "required_subjects": {
+    "RT-COMP-001": [
+      "047_mouse",
+      "048_stapler",
+      "077_phone"
+    ],
+    "RT-COMP-002": [
+      "021_cup",
+      "056_switch",
+      "002_bowl"
+    ],
+    "RT-COMP-003": [
+      "block",
+      "050_bell",
+      "047_mouse"
+    ],
+    "RT-COMP-004": [
+      "036_cabinet",
+      "056_switch",
+      "002_bowl"
+    ]
+  },
+  "upstream_commit": "ea8b21121ebb3cd201ff5b3fe361944ac94eda3f",
+  "tasks": {
+    "beat_block_hammer": {
+      "slots": [
+        [
+          "020_hammer"
+        ],
+        [
+          "block"
+        ]
+      ],
+      "unsupported_calls": [],
+      "source_sha256": "90269f15f9ce274fb5bcad703c47b0b552ff5a2f0a3ff62d12dbe9a553018014",
+      "matches_pinned_source": true,
+      "excluded_candidates": [
+        "RT-COMP-001",
+        "RT-COMP-002",
+        "RT-COMP-003",
+        "RT-COMP-004"
+      ]
+    },
+    "blocks_ranking_rgb": {
+      "slots": [
+        [
+          "block"
+        ],
+        [
+          "block"
+        ],
+        [
+          "block"
+        ]
+      ],
+      "unsupported_calls": [],
+      "source_sha256": "0e632df38d9024e7952c0df7a1f59e3d011b537724e6e6588455dee4d4e6074b",
+      "matches_pinned_source": true,
+      "excluded_candidates": [
+        "RT-COMP-001",
+        "RT-COMP-002",
+        "RT-COMP-003",
+        "RT-COMP-004"
+      ]
+    },
+    "blocks_ranking_size": {
+      "slots": [
+        [
+          "block"
+        ],
+        [
+          "block"
+        ],
+        [
+          "block"
+        ]
+      ],
+      "unsupported_calls": [],
+      "source_sha256": "18ddb8ca5465f450ef03db292bcfc22e8e795fcb397f104fc24213a5fa063696",
+      "matches_pinned_source": true,
+      "excluded_candidates": [
+        "RT-COMP-001",
+        "RT-COMP-002",
+        "RT-COMP-003",
+        "RT-COMP-004"
+      ]
+    },
+    "click_alarmclock": {
+      "slots": [
+        [
+          "046_alarm-clock"
+        ]
+      ],
+      "unsupported_calls": [],
+      "source_sha256": "f69a1ad4f1b483ab0dd82d8bad872e12047ed8d898f1fa4058de9e382ddeef49",
+      "matches_pinned_source": true,
+      "excluded_candidates": [
+        "RT-COMP-001",
+        "RT-COMP-002",
+        "RT-COMP-003",
+        "RT-COMP-004"
+      ]
+    },
+    "click_bell": {
+      "slots": [
+        [
+          "050_bell"
+        ]
+      ],
+      "unsupported_calls": [],
+      "source_sha256": "a0b7673e6ef842738999acbccaaa3d01f86d62a147bb8387cb92163218db48ac",
+      "matches_pinned_source": true,
+      "excluded_candidates": [
+        "RT-COMP-001",
+        "RT-COMP-002",
+        "RT-COMP-003",
+        "RT-COMP-004"
+      ]
+    },
+    "handover_block": {
+      "slots": [
+        [
+          "block"
+        ],
+        [
+          "block"
+        ]
+      ],
+      "unsupported_calls": [],
+      "source_sha256": "5439712296d7e143d41f8e78b4ab86cd4fad7fb98f40f5f5abb067a462d17650",
+      "matches_pinned_source": true,
+      "excluded_candidates": [
+        "RT-COMP-001",
+        "RT-COMP-002",
+        "RT-COMP-003",
+        "RT-COMP-004"
+      ]
+    },
+    "handover_mic": {
+      "slots": [
+        [
+          "018_microphone"
+        ]
+      ],
+      "unsupported_calls": [],
+      "source_sha256": "41ed0f2561cc8f1ae2449ba405decd4f5d7e3b80243b60921598657551891b17",
+      "matches_pinned_source": true,
+      "excluded_candidates": [
+        "RT-COMP-001",
+        "RT-COMP-002",
+        "RT-COMP-003",
+        "RT-COMP-004"
+      ]
+    },
+    "move_can_pot": {
+      "slots": [
+        [
+          "060_kitchenpot"
+        ],
+        [
+          "105_sauce-can"
+        ]
+      ],
+      "unsupported_calls": [],
+      "source_sha256": "ea838bb2502199610eea6cc058a4ba5fc7abb01c3d8ee0705c44854ddca20186",
+      "matches_pinned_source": true,
+      "excluded_candidates": [
+        "RT-COMP-001",
+        "RT-COMP-002",
+        "RT-COMP-003",
+        "RT-COMP-004"
+      ]
+    },
+    "move_pillbottle_pad": {
+      "slots": [
+        [
+          "080_pillbottle"
+        ],
+        [
+          "block"
+        ]
+      ],
+      "unsupported_calls": [],
+      "source_sha256": "a5db7c65db15c2273d1f9e99fab8fc00533a27b740a45161c9402d43b8aa6824",
+      "matches_pinned_source": true,
+      "excluded_candidates": [
+        "RT-COMP-001",
+        "RT-COMP-002",
+        "RT-COMP-003",
+        "RT-COMP-004"
+      ]
+    },
+    "move_playingcard_away": {
+      "slots": [
+        [
+          "081_playingcards"
+        ]
+      ],
+      "unsupported_calls": [],
+      "source_sha256": "edf557d5a29ab724860651e24398e03c400a71e4c82bdbf2cedd3958fbfb6cc2",
+      "matches_pinned_source": true,
+      "excluded_candidates": [
+        "RT-COMP-001",
+        "RT-COMP-002",
+        "RT-COMP-003",
+        "RT-COMP-004"
+      ]
+    },
+    "move_stapler_pad": {
+      "slots": [
+        [
+          "048_stapler"
+        ],
+        [
+          "block"
+        ]
+      ],
+      "unsupported_calls": [],
+      "source_sha256": "c2b7aa7bf4e896afc392a8cf1ac107b6982088a459c716de005a3412fcdedd6d",
+      "matches_pinned_source": true,
+      "excluded_candidates": [
+        "RT-COMP-001",
+        "RT-COMP-002",
+        "RT-COMP-003",
+        "RT-COMP-004"
+      ]
+    },
+    "pick_diverse_bottles": {
+      "slots": [
+        [
+          "001_bottle"
+        ],
+        [
+          "001_bottle"
+        ]
+      ],
+      "unsupported_calls": [],
+      "source_sha256": "95ebb80fa96eafd0b7ff5518251c2a7aa42f22ef9b7cfdda4e80eac511f06151",
+      "matches_pinned_source": true,
+      "excluded_candidates": [
+        "RT-COMP-001",
+        "RT-COMP-002",
+        "RT-COMP-003",
+        "RT-COMP-004"
+      ]
+    },
+    "pick_dual_bottles": {
+      "slots": [
+        [
+          "001_bottle"
+        ],
+        [
+          "001_bottle"
+        ]
+      ],
+      "unsupported_calls": [],
+      "source_sha256": "422f23510f3662405dcb5518d1ebe8a0270935849a4b02a2585615ff7bffc4ef",
+      "matches_pinned_source": true,
+      "excluded_candidates": [
+        "RT-COMP-001",
+        "RT-COMP-002",
+        "RT-COMP-003",
+        "RT-COMP-004"
+      ]
+    },
+    "place_a2b_left": {
+      "slots": [
+        [
+          "047_mouse",
+          "048_stapler",
+          "050_bell",
+          "057_toycar",
+          "073_rubikscube",
+          "075_bread",
+          "077_phone",
+          "081_playingcards",
+          "107_soap",
+          "112_tea-box",
+          "113_coffee-box",
+          "block"
+        ],
+        [
+          "047_mouse",
+          "048_stapler",
+          "050_bell",
+          "057_toycar",
+          "073_rubikscube",
+          "075_bread",
+          "077_phone",
+          "081_playingcards",
+          "107_soap",
+          "112_tea-box",
+          "113_coffee-box",
+          "block"
+        ]
+      ],
+      "unsupported_calls": [],
+      "source_sha256": "9d50d15b8461691484820a3de90b661feba31d8a164581d42b0f68142990e599",
+      "matches_pinned_source": true,
+      "excluded_candidates": [
+        "RT-COMP-001",
+        "RT-COMP-002",
+        "RT-COMP-003",
+        "RT-COMP-004"
+      ]
+    },
+    "place_a2b_right": {
+      "slots": [
+        [
+          "*"
+        ],
+        [
+          "*"
+        ]
+      ],
+      "unsupported_calls": [],
+      "source_sha256": "41f805f7d621038d38d06aafa7d27f6b1184217772cbe44314988c15a2409dbc",
+      "matches_pinned_source": true,
+      "excluded_candidates": [
+        "RT-COMP-001",
+        "RT-COMP-002",
+        "RT-COMP-003",
+        "RT-COMP-004"
+      ]
+    },
+    "place_bread_basket": {
+      "slots": [
+        [
+          "076_breadbasket"
+        ],
+        [
+          "075_bread"
+        ],
+        [
+          "075_bread"
+        ],
+        [
+          "075_bread"
+        ]
+      ],
+      "unsupported_calls": [],
+      "source_sha256": "50c433166301a7f0ac8615d041cc51aa673746b5b7d6fcc0b6f29790c560c053",
+      "matches_pinned_source": true,
+      "excluded_candidates": [
+        "RT-COMP-001",
+        "RT-COMP-002",
+        "RT-COMP-003",
+        "RT-COMP-004"
+      ]
+    },
+    "place_bread_skillet": {
+      "slots": [
+        [
+          "075_bread"
+        ],
+        [
+          "106_skillet"
+        ]
+      ],
+      "unsupported_calls": [],
+      "source_sha256": "b1fa08d7f23d8bcd933ea7d64904fea17f67dbe58101c66e42c6addbfdbbcd73",
+      "matches_pinned_source": true,
+      "excluded_candidates": [
+        "RT-COMP-001",
+        "RT-COMP-002",
+        "RT-COMP-003",
+        "RT-COMP-004"
+      ]
+    },
+    "place_burger_fries": {
+      "slots": [
+        [
+          "008_tray"
+        ],
+        [
+          "006_hamburg"
+        ],
+        [
+          "005_french-fries"
+        ]
+      ],
+      "unsupported_calls": [],
+      "source_sha256": "19e8a3428e677839e7e51ae6488752acc940a7d2bc8ee54587c354b422ba6d2c",
+      "matches_pinned_source": true,
+      "excluded_candidates": [
+        "RT-COMP-001",
+        "RT-COMP-002",
+        "RT-COMP-003",
+        "RT-COMP-004"
+      ]
+    },
+    "place_can_basket": {
+      "slots": [
+        [
+          "110_basket"
+        ],
+        [
+          "071_can"
+        ],
+        [
+          "110_basket"
+        ],
+        [
+          "071_can"
+        ]
+      ],
+      "unsupported_calls": [],
+      "source_sha256": "9f24e5ac98146babe93c68cb46baaf1d7bf21e38dbfc7c0b29e7020ae764e7f0",
+      "matches_pinned_source": true,
+      "excluded_candidates": [
+        "RT-COMP-001",
+        "RT-COMP-002",
+        "RT-COMP-003",
+        "RT-COMP-004"
+      ]
+    },
+    "place_cans_plasticbox": {
+      "slots": [
+        [
+          "062_plasticbox"
+        ],
+        [
+          "071_can"
+        ],
+        [
+          "071_can"
+        ]
+      ],
+      "unsupported_calls": [],
+      "source_sha256": "5d004110de53d95c7a6fc7721f9136d96b9792a61b97686f7b5489ff7ec48a5f",
+      "matches_pinned_source": true,
+      "excluded_candidates": [
+        "RT-COMP-001",
+        "RT-COMP-002",
+        "RT-COMP-003",
+        "RT-COMP-004"
+      ]
+    },
+    "place_container_plate": {
+      "slots": [
+        [
+          "002_bowl",
+          "021_cup"
+        ],
+        [
+          "003_plate"
+        ]
+      ],
+      "unsupported_calls": [],
+      "source_sha256": "7a288f27f61e96fe905d5cfb80eb0a4fd8e490c829f2f02149951266012a3aee",
+      "matches_pinned_source": true,
+      "excluded_candidates": [
+        "RT-COMP-001",
+        "RT-COMP-002",
+        "RT-COMP-003",
+        "RT-COMP-004"
+      ]
+    },
+    "place_dual_shoes": {
+      "slots": [
+        [
+          "007_shoe-box"
+        ],
+        [
+          "041_shoe"
+        ],
+        [
+          "041_shoe"
+        ]
+      ],
+      "unsupported_calls": [],
+      "source_sha256": "f35c4a133e1de567b274cbd15f158f585eb05e32aeb05be88839d249d0d7ab9e",
+      "matches_pinned_source": true,
+      "excluded_candidates": [
+        "RT-COMP-001",
+        "RT-COMP-002",
+        "RT-COMP-003",
+        "RT-COMP-004"
+      ]
+    },
+    "place_empty_cup": {
+      "slots": [
+        [
+          "021_cup"
+        ],
+        [
+          "019_coaster"
+        ]
+      ],
+      "unsupported_calls": [],
+      "source_sha256": "424bbd61f990ebfffb283eb152d17103c2a990edd20f68229203a96a2fd4d581",
+      "matches_pinned_source": true,
+      "excluded_candidates": [
+        "RT-COMP-001",
+        "RT-COMP-002",
+        "RT-COMP-003",
+        "RT-COMP-004"
+      ]
+    },
+    "place_fan": {
+      "slots": [
+        [
+          "099_fan"
+        ],
+        [
+          "block"
+        ]
+      ],
+      "unsupported_calls": [],
+      "source_sha256": "7e8be55f1f26ce6128c254b50464edc438a96f272581ccb19827521bc679c237",
+      "matches_pinned_source": true,
+      "excluded_candidates": [
+        "RT-COMP-001",
+        "RT-COMP-002",
+        "RT-COMP-003",
+        "RT-COMP-004"
+      ]
+    },
+    "place_mouse_pad": {
+      "slots": [
+        [
+          "047_mouse"
+        ],
+        [
+          "block"
+        ]
+      ],
+      "unsupported_calls": [],
+      "source_sha256": "369bf399d0fd6a2687abb7d80b8feb6101c8b5405d33f9de63bbbdaaea7b73d0",
+      "matches_pinned_source": true,
+      "excluded_candidates": [
+        "RT-COMP-001",
+        "RT-COMP-002",
+        "RT-COMP-003",
+        "RT-COMP-004"
+      ]
+    },
+    "place_object_basket": {
+      "slots": [
+        [
+          "110_basket"
+        ],
+        [
+          "057_toycar",
+          "081_playingcards"
+        ],
+        [
+          "110_basket"
+        ],
+        [
+          "057_toycar",
+          "081_playingcards"
+        ]
+      ],
+      "unsupported_calls": [],
+      "source_sha256": "e809bd3eabac48cb34589f164291b04b9e2fbf6cc1ebd8c4024c0af8e265ed48",
+      "matches_pinned_source": true,
+      "excluded_candidates": [
+        "RT-COMP-001",
+        "RT-COMP-002",
+        "RT-COMP-003",
+        "RT-COMP-004"
+      ]
+    },
+    "place_object_scale": {
+      "slots": [
+        [
+          "047_mouse",
+          "048_stapler",
+          "050_bell"
+        ],
+        [
+          "072_electronicscale"
+        ]
+      ],
+      "unsupported_calls": [],
+      "source_sha256": "541e5e89582b05f4a82f19712c6a2ad6fd884d8f98bb041072009784fbdf633e",
+      "matches_pinned_source": true,
+      "excluded_candidates": [
+        "RT-COMP-001",
+        "RT-COMP-002",
+        "RT-COMP-003",
+        "RT-COMP-004"
+      ]
+    },
+    "place_object_stand": {
+      "slots": [
+        [
+          "047_mouse",
+          "048_stapler",
+          "050_bell",
+          "057_toycar",
+          "073_rubikscube",
+          "079_remotecontrol"
+        ],
+        [
+          "074_displaystand"
+        ]
+      ],
+      "unsupported_calls": [],
+      "source_sha256": "62a6b5d93513d61ad67756a96c9375979249531b55ac0957d233f597826ee58e",
+      "matches_pinned_source": true,
+      "excluded_candidates": [
+        "RT-COMP-001",
+        "RT-COMP-002",
+        "RT-COMP-003",
+        "RT-COMP-004"
+      ]
+    },
+    "place_phone_stand": {
+      "slots": [
+        [
+          "077_phone"
+        ],
+        [
+          "078_phonestand"
+        ]
+      ],
+      "unsupported_calls": [],
+      "source_sha256": "719cf84ebf997b8d15d0ef9f997d439da62d64067a292b6008433da3536a0216",
+      "matches_pinned_source": true,
+      "excluded_candidates": [
+        "RT-COMP-001",
+        "RT-COMP-002",
+        "RT-COMP-003",
+        "RT-COMP-004"
+      ]
+    },
+    "place_shoe": {
+      "slots": [
+        [
+          "block"
+        ],
+        [
+          "041_shoe"
+        ]
+      ],
+      "unsupported_calls": [],
+      "source_sha256": "9e9b29eaca488f41617127070add87f33900c37db0d286a4c4b08e2138cbfc6f",
+      "matches_pinned_source": true,
+      "excluded_candidates": [
+        "RT-COMP-001",
+        "RT-COMP-002",
+        "RT-COMP-003",
+        "RT-COMP-004"
+      ]
+    },
+    "press_stapler": {
+      "slots": [
+        [
+          "048_stapler"
+        ]
+      ],
+      "unsupported_calls": [],
+      "source_sha256": "69274cf09aa1d4ba51469621461683b5225b8f98cf7837f821e848196ce51f9c",
+      "matches_pinned_source": true,
+      "excluded_candidates": [
+        "RT-COMP-001",
+        "RT-COMP-002",
+        "RT-COMP-003",
+        "RT-COMP-004"
+      ]
+    },
+    "put_bottles_dustbin": {
+      "slots": [
+        [
+          "011_dustbin"
+        ],
+        [
+          "114_bottle"
+        ],
+        [
+          "114_bottle"
+        ],
+        [
+          "114_bottle"
+        ]
+      ],
+      "unsupported_calls": [],
+      "source_sha256": "1c03a4b227daa7d285fa366944f1f75773e32dc6a7b73ab693217a13fcd42795",
+      "matches_pinned_source": true,
+      "excluded_candidates": [
+        "RT-COMP-001",
+        "RT-COMP-002",
+        "RT-COMP-003",
+        "RT-COMP-004"
+      ]
+    },
+    "put_object_cabinet": {
+      "slots": [
+        [
+          "036_cabinet"
+        ],
+        [
+          "047_mouse",
+          "048_stapler",
+          "057_toycar",
+          "073_rubikscube",
+          "075_bread",
+          "077_phone",
+          "081_playingcards",
+          "107_soap",
+          "112_tea-box",
+          "113_coffee-box"
+        ]
+      ],
+      "unsupported_calls": [],
+      "source_sha256": "ea3ffdb9fc1fef3b349beb874d2305f2217dfffa22a282845a93edff69423417",
+      "matches_pinned_source": true,
+      "excluded_candidates": [
+        "RT-COMP-001",
+        "RT-COMP-002",
+        "RT-COMP-003",
+        "RT-COMP-004"
+      ]
+    },
+    "scan_object": {
+      "slots": [
+        [
+          "024_scanner"
+        ],
+        [
+          "112_tea-box"
+        ]
+      ],
+      "unsupported_calls": [],
+      "source_sha256": "860dfe2cc86d180096089bc87502c7904f7ce2efb64fb32620c1720ca0178c2b",
+      "matches_pinned_source": true,
+      "excluded_candidates": [
+        "RT-COMP-001",
+        "RT-COMP-002",
+        "RT-COMP-003",
+        "RT-COMP-004"
+      ]
+    },
+    "stack_blocks_three": {
+      "slots": [
+        [
+          "block"
+        ],
+        [
+          "block"
+        ],
+        [
+          "block"
+        ]
+      ],
+      "unsupported_calls": [],
+      "source_sha256": "b19f1f1c5a3a2c7c7312a4e1b2e577ccd269ebb0c444c287fecbc16ff5b47fb9",
+      "matches_pinned_source": true,
+      "excluded_candidates": [
+        "RT-COMP-001",
+        "RT-COMP-002",
+        "RT-COMP-003",
+        "RT-COMP-004"
+      ]
+    },
+    "stack_blocks_two": {
+      "slots": [
+        [
+          "block"
+        ],
+        [
+          "block"
+        ],
+        [
+          "block"
+        ]
+      ],
+      "unsupported_calls": [],
+      "source_sha256": "4e92a679cb5be4ef87a1b842432c930560a2c9b539a4cbcee0161e2b2112f526",
+      "matches_pinned_source": true,
+      "excluded_candidates": [
+        "RT-COMP-001",
+        "RT-COMP-002",
+        "RT-COMP-003",
+        "RT-COMP-004"
+      ]
+    },
+    "stack_bowls_three": {
+      "slots": [
+        [
+          "002_bowl"
+        ],
+        [
+          "002_bowl"
+        ],
+        [
+          "002_bowl"
+        ]
+      ],
+      "unsupported_calls": [],
+      "source_sha256": "95848e9c2987e64fef2cfd928128d7a19967ba600c57dc7a6b7f1c9ea5b358e6",
+      "matches_pinned_source": true,
+      "excluded_candidates": [
+        "RT-COMP-001",
+        "RT-COMP-002",
+        "RT-COMP-003",
+        "RT-COMP-004"
+      ]
+    },
+    "stack_bowls_two": {
+      "slots": [
+        [
+          "002_bowl"
+        ],
+        [
+          "002_bowl"
+        ],
+        [
+          "002_bowl"
+        ]
+      ],
+      "unsupported_calls": [],
+      "source_sha256": "3e3217c277d84a0838739d55a0061a9acb3315240b5a99c6607d9637ea719637",
+      "matches_pinned_source": true,
+      "excluded_candidates": [
+        "RT-COMP-001",
+        "RT-COMP-002",
+        "RT-COMP-003",
+        "RT-COMP-004"
+      ]
+    },
+    "stamp_seal": {
+      "slots": [
+        [
+          "100_seal"
+        ],
+        [
+          "block"
+        ]
+      ],
+      "unsupported_calls": [],
+      "source_sha256": "28a159e27aa76459355fa1f81e962815c62ee6435727039d73664b7eb6731b82",
+      "matches_pinned_source": true,
+      "excluded_candidates": [
+        "RT-COMP-001",
+        "RT-COMP-002",
+        "RT-COMP-003",
+        "RT-COMP-004"
+      ]
+    },
+    "turn_switch": {
+      "slots": [
+        [
+          "056_switch"
+        ]
+      ],
+      "unsupported_calls": [],
+      "source_sha256": "035e108a861f94f61369ba2221431e123b7ac231e8de683d8bf38090bf021f9a",
+      "matches_pinned_source": true,
+      "excluded_candidates": [
+        "RT-COMP-001",
+        "RT-COMP-002",
+        "RT-COMP-003",
+        "RT-COMP-004"
+      ]
+    }
+  },
+  "passed": true,
+  "full_d0_verified": false
+}

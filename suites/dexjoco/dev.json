@@ -1,0 +1,519 @@
+{
+  "suite_version": "dev",
+  "platform": "dexjoco",
+  "interface_version": "0.6",
+  "entries": [
+    {
+      "entry_id": "DP-CO-01-A",
+      "platform": "dexjoco",
+      "track": "instruct",
+      "split": "composition",
+      "base_task": "bimanual_unlock_ipad",
+      "task": "OrderedIpad",
+      "task_kwargs": {
+        "condition": "A"
+      },
+      "factor": "button_order",
+      "factor_tags": [],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Grasp the iPad and unlock it by pressing one, then three, then two. Press only one button at a time.",
+      "counterfactual_group": "DP-CO-01",
+      "reference_plan": [
+        {
+          "subtask": "grasp_and_unlock",
+          "target_ids": [],
+          "predicate": "native_success"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Solver results: reports/check_task_final.json."
+    },
+    {
+      "entry_id": "DP-CO-01-B",
+      "platform": "dexjoco",
+      "track": "instruct",
+      "split": "composition",
+      "base_task": "bimanual_unlock_ipad",
+      "task": "OrderedIpad",
+      "task_kwargs": {
+        "condition": "B"
+      },
+      "factor": "button_order",
+      "factor_tags": [],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Grasp the iPad and unlock it by pressing two, then one, then three. Press only one button at a time.",
+      "counterfactual_group": "DP-CO-01",
+      "reference_plan": [
+        {
+          "subtask": "grasp_and_unlock",
+          "target_ids": [],
+          "predicate": "native_success"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Solver results: reports/check_task_final.json."
+    },
+    {
+      "entry_id": "DP-CO-02-A",
+      "platform": "dexjoco",
+      "track": "instruct",
+      "split": "composition",
+      "base_task": "fold_glasses",
+      "task": "OrderedGlasses",
+      "task_kwargs": {
+        "condition": "A"
+      },
+      "factor": "temple_order",
+      "factor_tags": [],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Fully fold the glasses arm that starts on the left before beginning to fold the other arm. Then place the folded glasses inside the case.",
+      "counterfactual_group": "DP-CO-02",
+      "reference_plan": [
+        {
+          "subtask": "fold_and_place",
+          "target_ids": [],
+          "predicate": "native_success"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Solver results: reports/check_task_final.json."
+    },
+    {
+      "entry_id": "DP-CO-02-B",
+      "platform": "dexjoco",
+      "track": "instruct",
+      "split": "composition",
+      "base_task": "fold_glasses",
+      "task": "OrderedGlasses",
+      "task_kwargs": {
+        "condition": "B"
+      },
+      "factor": "temple_order",
+      "factor_tags": [],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Fully fold the glasses arm that starts on the right before beginning to fold the other arm. Then place the folded glasses inside the case.",
+      "counterfactual_group": "DP-CO-02",
+      "reference_plan": [
+        {
+          "subtask": "fold_and_place",
+          "target_ids": [],
+          "predicate": "native_success"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Solver results: reports/check_task_final.json."
+    },
+    {
+      "entry_id": "DP-MO-01-A",
+      "platform": "dexjoco",
+      "track": "instruct",
+      "split": "motion",
+      "base_task": "fold_glasses",
+      "task": "GlassesBarrier",
+      "task_kwargs": {
+        "condition": "A"
+      },
+      "factor": "barrier_passage",
+      "factor_tags": [],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Fold the glasses, carry them over the barrier, and place them fully inside the case. Do not use the side passage.",
+      "counterfactual_group": "DP-MO-01",
+      "reference_plan": [
+        {
+          "subtask": "carry_and_complete",
+          "target_ids": [],
+          "predicate": "native_success"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Solver results: reports/check_task_final.json."
+    },
+    {
+      "entry_id": "DP-MO-01-B",
+      "platform": "dexjoco",
+      "track": "instruct",
+      "split": "motion",
+      "base_task": "fold_glasses",
+      "task": "GlassesBarrier",
+      "task_kwargs": {
+        "condition": "B"
+      },
+      "factor": "barrier_passage",
+      "factor_tags": [],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Fold the glasses, carry them around the barrier through the side passage, and place them fully inside the case. Do not go over the barrier.",
+      "counterfactual_group": "DP-MO-01",
+      "reference_plan": [
+        {
+          "subtask": "carry_and_complete",
+          "target_ids": [],
+          "predicate": "native_success"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Solver results: reports/check_task_final.json."
+    },
+    {
+      "entry_id": "DP-MO-02-A",
+      "platform": "dexjoco",
+      "track": "instruct",
+      "split": "motion",
+      "base_task": "hammer_nail",
+      "task": "HammerGuard",
+      "task_kwargs": {
+        "condition": "A"
+      },
+      "factor": "barrier_passage",
+      "factor_tags": [],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Bring the hammer into the striking area through the left opening of the guard, then drive the nail with downward strikes. Avoid the guard.",
+      "counterfactual_group": "DP-MO-02",
+      "reference_plan": [
+        {
+          "subtask": "carry_and_complete",
+          "target_ids": [],
+          "predicate": "native_success"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Solver results: reports/check_task_final.json."
+    },
+    {
+      "entry_id": "DP-MO-02-B",
+      "platform": "dexjoco",
+      "track": "instruct",
+      "split": "motion",
+      "base_task": "hammer_nail",
+      "task": "HammerGuard",
+      "task_kwargs": {
+        "condition": "B"
+      },
+      "factor": "barrier_passage",
+      "factor_tags": [],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Bring the hammer into the striking area through the right opening of the guard, then drive the nail with downward strikes. Avoid the guard.",
+      "counterfactual_group": "DP-MO-02",
+      "reference_plan": [
+        {
+          "subtask": "carry_and_complete",
+          "target_ids": [],
+          "predicate": "native_success"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Solver results: reports/check_task_final.json."
+    },
+    {
+      "entry_id": "DP-RE-01-A",
+      "platform": "dexjoco",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "fold_glasses",
+      "task": "GlassesContainers",
+      "task_kwargs": {
+        "condition": "A"
+      },
+      "factor": "receiving_container",
+      "factor_tags": [],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Fold both arms of the glasses, place them fully inside the case, and release them. Leave the bucket in place.",
+      "counterfactual_group": "DP-RE-01",
+      "reference_plan": [
+        {
+          "subtask": "fold_and_place",
+          "target_ids": [],
+          "predicate": "native_success"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "A passes 4/5; B fails at 3/5. See reports/check_task_final.json."
+    },
+    {
+      "entry_id": "DP-RE-01-B",
+      "platform": "dexjoco",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "fold_glasses",
+      "task": "GlassesContainers",
+      "task_kwargs": {
+        "condition": "B"
+      },
+      "factor": "receiving_container",
+      "factor_tags": [],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Fold both arms of the glasses, place them fully inside the bucket, and release them. Leave the case in place.",
+      "counterfactual_group": "DP-RE-01",
+      "reference_plan": [
+        {
+          "subtask": "fold_and_place",
+          "target_ids": [],
+          "predicate": "native_success"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "A passes 4/5; B fails at 3/5. See reports/check_task_final.json."
+    },
+    {
+      "entry_id": "DP-SE-01-A",
+      "platform": "dexjoco",
+      "track": "instruct",
+      "split": "semantic",
+      "base_task": "pick_bucket",
+      "task": "TwoFoods",
+      "task_kwargs": {
+        "condition": "A"
+      },
+      "factor": "food_pattern",
+      "factor_tags": [],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Place the striped food package into the bucket, then lift the bucket. Leave the checkered package on the table.",
+      "counterfactual_group": "DP-SE-01",
+      "reference_plan": [
+        {
+          "subtask": "place_and_lift",
+          "target_ids": [],
+          "predicate": "native_success"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Solver results: reports/check_task_final.json."
+    },
+    {
+      "entry_id": "DP-SE-01-B",
+      "platform": "dexjoco",
+      "track": "instruct",
+      "split": "semantic",
+      "base_task": "pick_bucket",
+      "task": "TwoFoods",
+      "task_kwargs": {
+        "condition": "B"
+      },
+      "factor": "food_pattern",
+      "factor_tags": [],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Place the checkered food package into the bucket, then lift the bucket. Leave the striped package on the table.",
+      "counterfactual_group": "DP-SE-01",
+      "reference_plan": [
+        {
+          "subtask": "place_and_lift",
+          "target_ids": [],
+          "predicate": "native_success"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Solver results: reports/check_task_final.json."
+    },
+    {
+      "entry_id": "DP-SP-01-A",
+      "platform": "dexjoco",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "fold_glasses",
+      "task": "GlassesRegion",
+      "task_kwargs": {
+        "condition": "A"
+      },
+      "factor": "case_region",
+      "factor_tags": [],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Fold both arms of the glasses and place the folded glasses in the front interior region of the case, as defined in the initial front view. Release them fully inside.",
+      "counterfactual_group": "DP-SP-01",
+      "reference_plan": [
+        {
+          "subtask": "fold_and_place",
+          "target_ids": [],
+          "predicate": "native_success"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Solver results: reports/check_task_final.json."
+    },
+    {
+      "entry_id": "DP-SP-01-B",
+      "platform": "dexjoco",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "fold_glasses",
+      "task": "GlassesRegion",
+      "task_kwargs": {
+        "condition": "B"
+      },
+      "factor": "case_region",
+      "factor_tags": [],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Fold both arms of the glasses and place the folded glasses in the rear interior region of the case, as defined in the initial front view. Release them fully inside.",
+      "counterfactual_group": "DP-SP-01",
+      "reference_plan": [
+        {
+          "subtask": "fold_and_place",
+          "target_ids": [],
+          "predicate": "native_success"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Solver results: reports/check_task_final.json."
+    },
+    {
+      "entry_id": "DP-SP-02-A",
+      "platform": "dexjoco",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "water_plant",
+      "task": "TwoPlants",
+      "task_kwargs": {
+        "condition": "A"
+      },
+      "factor": "plant_side",
+      "factor_tags": [],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Grasp the sprayer and water only the plant on the left. Do not activate the sprayer near the other plant.",
+      "counterfactual_group": "DP-SP-02",
+      "reference_plan": [
+        {
+          "subtask": "water_selected",
+          "target_ids": [],
+          "predicate": "native_success"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Solver results: reports/check_task_final.json."
+    },
+    {
+      "entry_id": "DP-SP-02-B",
+      "platform": "dexjoco",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "water_plant",
+      "task": "TwoPlants",
+      "task_kwargs": {
+        "condition": "B"
+      },
+      "factor": "plant_side",
+      "factor_tags": [],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Grasp the sprayer and water only the plant on the right. Do not activate the sprayer near the other plant.",
+      "counterfactual_group": "DP-SP-02",
+      "reference_plan": [
+        {
+          "subtask": "water_selected",
+          "target_ids": [],
+          "predicate": "native_success"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Solver results: reports/check_task_final.json."
+    }
+  ]
+}

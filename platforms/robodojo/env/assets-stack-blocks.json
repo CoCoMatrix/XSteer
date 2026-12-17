@@ -1,0 +1,106 @@
+{
+  "revision": "1127bda94f172d757386945af3eb3a6754d1a4e6",
+  "scope": "Additional files for stack_blocks layout set 0 / index 0; requires assets-stack-bowls.json common assets",
+  "files": [
+    {
+      "rfilename": "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_blocks_0.json",
+      "blobId": "6b694949bb6c34a09bb1571bf8fd3f165f3ef8bf",
+      "size": 5181,
+      "lfs": {
+        "sha256": "9a6b1ba160b2fc5420fd4aa858400b1ee0346d7d7449bdd85aa99d9f65418191",
+        "size": 5181,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/block/00009/description.json",
+      "blobId": "dd243ce76f9870c347c765fd9eb8b676cf516163",
+      "size": 6951,
+      "lfs": {
+        "sha256": "62c621540be0b5439154cb5cdbcca4defe6675eb4a2129b0d99f5e3c58399a66",
+        "size": 6951,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/block/00009/metadata.json",
+      "blobId": "8c86624f3be293c6b403147c8ace2e0ebf2c6312",
+      "size": 3992,
+      "lfs": {
+        "sha256": "22b7384bd96388fe70961f0a5d16e55d83d2a1314d42a2a919557fdbb4ce2e1e",
+        "size": 3992,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/block/00009/object.usdz",
+      "blobId": "83135b858b6013c4cbf1777ae6455a4be1ae2087",
+      "size": 9329025,
+      "lfs": {
+        "sha256": "edce904abea5428dbcc91972d3a26ac9bf6482511d962c9485d9c96ed7d1f46e",
+        "size": 9329025,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/block/00015/description.json",
+      "blobId": "52c863d013d0787c87ef48212c67e643ac9baf3a",
+      "size": 7020,
+      "lfs": {
+        "sha256": "9742cd9a72f2125fee2cac9e12594ccc9a62e6285ae8b646ce92f7ab74feafc9",
+        "size": 7020,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/block/00015/metadata.json",
+      "blobId": "00a02642b46cf452c5d414bf25ee92aae4337569",
+      "size": 3992,
+      "lfs": {
+        "sha256": "0fb0918b2b8e889aa74f0020ea114eeb731afc8aabc771048ee3f459d53b913f",
+        "size": 3992,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/block/00015/object.usdz",
+      "blobId": "8bdedaa7fd1b90fe2fb7a945e7aa5adb6e153ac2",
+      "size": 8602857,
+      "lfs": {
+        "sha256": "697f736c68fd7173ca54838b9f98dc5a4424d8dc567b6019d48bae6e5e7d99b0",
+        "size": 8602857,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/block/00018/description.json",
+      "blobId": "a8ed0a4ef0599a7cc2de444648157ff841e50112",
+      "size": 6952,
+      "lfs": {
+        "sha256": "a70a0b51294fda7870866948c1dff4ad41b7348139235e7cec52e92b4569597c",
+        "size": 6952,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/block/00018/metadata.json",
+      "blobId": "e17af796c3e01265766797e636acee68ee531616",
+      "size": 3992,
+      "lfs": {
+        "sha256": "d2be9c9a95dcd2c3337229aef0f878fea08652ba372fa40452a9c37580991cb2",
+        "size": 3992,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/block/00018/object.usdz",
+      "blobId": "c3cf904f612115c0084f2369bd25845f5f8afe07",
+      "size": 9402869,
+      "lfs": {
+        "sha256": "492383081d92e01aa1a760f62687bcdb45dfd9b337a7589e855e9bd619ad3233",
+        "size": 9402869,
+        "pointerSize": 132
+      }
+    }
+  ]
+}

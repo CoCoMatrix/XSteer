@@ -1,0 +1,105 @@
+diff --git a/env/camera_manager/capture/tiled_capture_manager.py b/env/camera_manager/capture/tiled_capture_manager.py
+index 079f3c7..da971c0 100644
+--- a/env/camera_manager/capture/tiled_capture_manager.py
++++ b/env/camera_manager/capture/tiled_capture_manager.py
+@@ -181,21 +181,31 @@ class TiledCaptureManager:
+         Only Hard Reset need which means if we reset simulation backend we need to initialize camera again
+         Since Render product change, we also need to attch a new writer maybe
+         """
++        self._release_render_products()
+         self.init_cameras()
+ 
++    def _release_render_products(self):
++        """Release only render resources; keep CameraManager-owned camera lists."""
++        for view in self.tiled_cameras:
++            for annotator in view._annotators.values():
++                annotator.detach([view._render_product_path])
++        for product in self.tiled_render_products:
++            product.destroy()
++        self.tiled_render_products.clear()
++        self.tiled_cameras.clear()
++        self.annotator.clear()
++        self.annotator_type.clear()
++        self.annotator_device.clear()
++        self._output_buffers.clear()
++        self.camera_prim_paths.clear()
++
+     def destroy(self):
+         """
+         Destroy the capture manager.
+         This function will be called when we close the environment.
+         """
+ 
+-        self.annotator.clear()
+-        self.annotator_type.clear()
+-        self.annotator_device.clear()
+-        self.tiled_cameras.clear()
++        self._release_render_products()
+         self.cameras.clear()
+         self.camera_names.clear()
+         self.sim = None
+-        for rp in self.tiled_render_products:
+-            rp.destroy()
+-        self.camera_prim_paths.clear()
+diff --git a/src/eval_client/eval_env.py b/src/eval_client/eval_env.py
+index d2af1c0..d3c787c 100644
+--- a/src/eval_client/eval_env.py
++++ b/src/eval_client/eval_env.py
+@@ -40,7 +40,7 @@ def _patch_websockets_proxy_compat():
+     websockets.connect = connect_without_proxy
+ 
+ 
+-def create_eval_env(config, app, resume_state=None, **kwargs):
++def create_eval_env(config, app, resume_state=None, model_client=None, **kwargs):
+     task_name = config.eval_cfg.get("task_name", None)
+     if task_name is None:
+         raise ValueError("Task name must be specified in eval_cfg!")
+@@ -175,25 +175,29 @@ def create_eval_env(config, app, resume_state=None, **kwargs):
+             )
+ 
+             self.deploy_cfg = config.deploy_cfg
+-            self.port = self.deploy_cfg.get("port", None)
+-            if self.port is None:
+-                raise ValueError("Port must be specified in deploy_cfg for the policy server!")
+-            self.host = self.deploy_cfg.get("host", "localhost")
+-            _patch_websockets_proxy_compat()
+-
+-            policy_server_url = self.deploy_cfg.get("policy_server_url") or f"ws://{self.host}:{self.port}"
+-            evaluation_id = self.deploy_cfg.get("evaluation_id", self.run_id)
+-            trial_id = self.deploy_cfg.get("trial_id", f"{self.task_name}-{self.run_id}")
+-            action_case_id = self.deploy_cfg.get("action_case_id", f"{self.task_name}_case")
+-            self.model_client = WsModelClient(
+-                url=policy_server_url,
+-                evaluation_id=evaluation_id,
+-                trial_id=trial_id,
+-                action_case_id=action_case_id,
+-                repeat_index=self.deploy_cfg.get("repeat_index"),
+-                ws_ping_interval_s=self.deploy_cfg.get("ws_ping_interval_s", 20.0),
+-                ws_ping_timeout_s=self.deploy_cfg.get("ws_ping_timeout_s", 20.0),
+-            )
++            if model_client is not None:
++                # External evaluators supply actions directly; no policy server needed.
++                self.model_client = model_client
++            else:
++                self.port = self.deploy_cfg.get("port", None)
++                if self.port is None:
++                    raise ValueError("Port must be specified in deploy_cfg for the policy server!")
++                self.host = self.deploy_cfg.get("host", "localhost")
++                _patch_websockets_proxy_compat()
++
++                policy_server_url = self.deploy_cfg.get("policy_server_url") or f"ws://{self.host}:{self.port}"
++                evaluation_id = self.deploy_cfg.get("evaluation_id", self.run_id)
++                trial_id = self.deploy_cfg.get("trial_id", f"{self.task_name}-{self.run_id}")
++                action_case_id = self.deploy_cfg.get("action_case_id", f"{self.task_name}_case")
++                self.model_client = WsModelClient(
++                    url=policy_server_url,
++                    evaluation_id=evaluation_id,
++                    trial_id=trial_id,
++                    action_case_id=action_case_id,
++                    repeat_index=self.deploy_cfg.get("repeat_index"),
++                    ws_ping_interval_s=self.deploy_cfg.get("ws_ping_interval_s", 20.0),
++                    ws_ping_timeout_s=self.deploy_cfg.get("ws_ping_timeout_s", 20.0),
++                )
+             self.robot_action_dim_info = get_robot_action_dim_info(env_cfg=self.eval_cfg)
+ 
+         def close(self):

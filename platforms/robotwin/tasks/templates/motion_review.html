@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RoboTwin Motion 开发验收</title>
+<style>
+:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#0b1320;color:#e5edf7;font:16px/1.65 system-ui,sans-serif}
+header,main{max-width:1200px;margin:auto;padding:24px}h1{font-size:28px;margin:0}p{color:#b9c8da}
+a{color:#8ecbff}main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;padding-top:0}
+article{border:1px solid #304157;border-radius:12px;overflow:hidden;background:#142134;padding:20px}
+h2{margin:0;font-size:20px}small{color:#afbed1}select{width:100%;margin:14px 0;padding:10px;background:#0b1320;color:white;border:1px solid #56718e}
+video{display:block;width:100%;background:#000;aspect-ratio:4/3}ul{font-size:14px;padding-left:22px}
+button{margin:12px 0;padding:9px 18px;background:#215c99;color:white;border:1px solid #8ecbff;border-radius:6px;cursor:pointer}.playback{font-size:14px;margin:0 0 12px}
+.ok{color:#8ce3ae}.fail{color:#ffaca1}.links{display:flex;gap:18px;flex-wrap:wrap}summary{cursor:pointer}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px;color:#ffaca1}.badge{background:#344057;padding:2px 8px;border-radius:4px}
+@media(max-width:750px){main{grid-template-columns:1fr}header,main{padding:16px}h1{font-size:24px}}
+</style><header>
+<h1>RoboTwin Motion · 开发验收</h1>
+<p>9 个 Motion 任务，轨迹、手臂、抓取位置各 3 项。当前为 <span class="badge">candidate</span>，供 main 复审。</p>
+<p id="run-summary"></p>
+<p>镜像改变场景几何；direct 执行默认/错误动作，open 移除新增障碍，open-direct 在无障碍场景执行同一错误动作。</p>
+<p>错误动作对照仍按完整变体判据评分，请结合原任务目标、实际碰撞与手臂/抓点分项阅读。每条录像的执行版本与文件摘要见运行报告。</p>
+<div class="links"><a href="review.jpg">查看总览图</a><a href="manifest.json" download>下载文件校验清单</a></div>
+</header><main id="tasks"></main>
+<script id="data" type="application/json">__DATA__</script><script>
+const tasks=JSON.parse(document.querySelector('#data').textContent);
+const runs=tasks.flatMap(t=>t.runs), positives=runs.filter(r=>r.mode==='guided');
+document.querySelector('#run-summary').textContent='正例录像：'+positives.filter(r=>r.result?.success).length+'/'+positives.length+' 条通过；对照录像：'+(runs.length-positives.length)+' 条。';
+function node(tag,text,cls){const el=document.createElement(tag);if(text!==undefined)el.textContent=text;if(cls)el.className=cls;return el;}
+for(const task of tasks){
+ const card=node('article');card.append(node('h2',task.task_id+' · '+task.title));
+ card.append(node('small',({trajectory:'轨迹约束',arm:'手臂选择',grasp_point:'抓取位置'}[task.primitive])+' · '+task.mother+' · candidate'));
+ const select=node('select');select.setAttribute('aria-label',task.task_id+' 运行记录');
+ for(const [i,r] of task.runs.entries()){
+  const option=node('option',r.name+' · '+r.mode+' · '+r.seed+' · '+(r.result?.success?'通过':'未通过'));
+  option.value=i;select.append(option);
+ }
+ card.append(select);const instruction=node('p');card.append(instruction);
+ const video=node('video');video.controls=true;video.preload='none';video.playsInline=true;card.append(video);
+ const play=node('button','播放视频');play.type='button';card.append(play);
+ const playback=node('p','点击播放视频','playback');playback.setAttribute('role','status');card.append(playback);
+ play.addEventListener('click',async()=>{playback.textContent='正在加载视频…';try{if(video.error)video.load();await video.play();}catch(e){playback.textContent='未能播放，请重试或使用下方“打开视频”链接。';}});
+ video.addEventListener('playing',()=>{playback.textContent='正在播放';});
+ video.addEventListener('waiting',()=>{playback.textContent='视频缓冲中…';});
+ video.addEventListener('ended',()=>{playback.textContent='播放结束，可以重播或切换录像。';});
+ video.addEventListener('error',()=>{playback.textContent='视频加载失败，请重试或使用下方“打开视频”链接。';});
+ const status=node('p');card.append(status);const list=node('ul');card.append(list);
+ const details=node('details');details.append(node('summary','查看运行详情'));const error=node('pre');details.append(error);card.append(details);
+ const links=node('div',undefined,'links');card.append(links);
+ function show(){
+  const r=task.runs[Number(select.value)],base='runs/'+r.name+'/';
+  video.pause();video.src=base+(r.playback_file||'oracle.mp4')+'?playback=3';video.poster=base+'initial.png';video.load();playback.textContent='点击播放视频';
+  instruction.textContent=r.instruction;
+  const rubric=r.result?.rubric||{}, native=rubric.native_goal??rubric.native_joint_goal;
+  status.textContent=(r.result?.success?'本条变体判据通过':'本条变体判据未通过')+' · seed '+r.seed+' · '+r.fps+' fps'+(native===undefined?'':' · 原任务目标判据：'+(native?'通过':'未通过'));
+  status.className=r.result?.success?'ok':'fail';list.replaceChildren();
+  for(const [key,value] of Object.entries(r.result?.rubric||{}))list.append(node('li',(value?'✓ ':'✗ ')+key,value?'ok':'fail'));
+  error.textContent='source commit: '+r.source_commit+'\n'+(r.oracle_error||r.error||'执行结束；详细接触事件及源码摘要见报告。');
+  links.replaceChildren();
+  for(const [name,file] of [['运行报告','result.json'],['逐帧判据','frames.json'],['轨迹','trace.npz'],['视频','oracle.mp4']]){
+   const a=node('a',name);a.href=base+file;a.download='';links.append(a);
+  }
+  const open=node('a','打开视频');open.href=video.src;open.target='_blank';open.rel='noopener';links.append(open);
+  if(r.source_archive){const a=node('a','运行源码');a.href=base+r.source_archive.file;a.download='';links.append(a);}
+ }
+ select.addEventListener('change',show);show();document.querySelector('#tasks').append(card);
+}
+</script></html>

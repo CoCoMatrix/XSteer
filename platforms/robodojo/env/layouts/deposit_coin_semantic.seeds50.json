@@ -1,0 +1,286 @@
+{
+  "revision": "1127bda94f172d757386945af3eb3a6754d1a4e6",
+  "skipped_official": [
+    0,
+    1
+  ],
+  "recipe": "silver_coin",
+  "layouts": [
+    {
+      "seed": 2,
+      "official_index": 2,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/deposit_coin_2.json",
+      "source_sha256": "cead76f03f6c425eae5bb486a210a346d1d1e6f681774d78b363098393485b2e",
+      "layout_sha256": "556b3c1b3cf560763083f4ef0089210094e3a9b4326227e60186fcc780934e3d",
+      "edit": {
+        "added_coin": "coin1",
+        "added_stand": "silver_coin_stand",
+        "offset_x_m": 0.1
+      }
+    },
+    {
+      "seed": 3,
+      "official_index": 3,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/deposit_coin_3.json",
+      "source_sha256": "d86c143d04dad41b4770be22527305df478e17838c7224c656b56677d75c7549",
+      "layout_sha256": "3bf3c01f8835713a9b5bf30e4e29feaf2d688b1dc0044d5552c3a2e4d4bd6e07",
+      "edit": {
+        "added_coin": "coin1",
+        "added_stand": "silver_coin_stand",
+        "offset_x_m": 0.1
+      }
+    },
+    {
+      "seed": 4,
+      "official_index": 4,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/deposit_coin_4.json",
+      "source_sha256": "6b17a2d69fae69ccefc6ff40715bbb5f1953dc48d80ea5c0f25861107b4a480d",
+      "layout_sha256": "d8485509a7da16e94f566eb17506f971bbb9420d8ad808cecd0b3627f44e998b",
+      "edit": {
+        "added_coin": "coin1",
+        "added_stand": "silver_coin_stand",
+        "offset_x_m": 0.1
+      }
+    },
+    {
+      "seed": 5,
+      "official_index": 5,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/deposit_coin_5.json",
+      "source_sha256": "aced78fd3846f4a2a9b4e638377924e557b3447f812f4b2a8ae7f9be41948993",
+      "layout_sha256": "f516f479c5677b1133c1c5a53f7bd88146cfd127e678627c4aca44e498107615",
+      "edit": {
+        "added_coin": "coin1",
+        "added_stand": "silver_coin_stand",
+        "offset_x_m": 0.1
+      }
+    },
+    {
+      "seed": 6,
+      "official_index": 6,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/deposit_coin_6.json",
+      "source_sha256": "cfd19d77e23c6007e3682bcd549a6989e0a4c9b4e44a3893840755ed2d3efc16",
+      "layout_sha256": "1f96e7494b5613d80f80c1144c2aded469a640368f131ed8dcabdbb3b3994fa3",
+      "edit": {
+        "added_coin": "coin1",
+        "added_stand": "silver_coin_stand",
+        "offset_x_m": 0.1
+      }
+    },
+    {
+      "seed": 7,
+      "official_index": 7,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/deposit_coin_7.json",
+      "source_sha256": "bea6562aea1d2555e099867e78642d535b86a6e8c7e76c18b8eb193e58b12500",
+      "layout_sha256": "3cac15083e5ad9505a3090342ad30756e728fab86945ba71a9bcf6650abcea8d",
+      "edit": {
+        "added_coin": "coin1",
+        "added_stand": "silver_coin_stand",
+        "offset_x_m": 0.1
+      }
+    },
+    {
+      "seed": 8,
+      "official_index": 8,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/deposit_coin_8.json",
+      "source_sha256": "e00a5472119327bf2bdd053e373e87fb74e73bc4bed11c0c81a9be0975571edc",
+      "layout_sha256": "beedd2d89002bbb8499284fbae81ab3d66f4c5a9cc78eda87e21c3d54559f0e8",
+      "edit": {
+        "added_coin": "coin1",
+        "added_stand": "silver_coin_stand",
+        "offset_x_m": 0.1
+      }
+    },
+    {
+      "seed": 9,
+      "official_index": 9,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/deposit_coin_9.json",
+      "source_sha256": "b0f8a0781ee047f693c362829d764191bd7a0782d64ee719724eda93fd0830fb",
+      "layout_sha256": "193edadc2206d95d0bf6da6db971dd76a64d44a2c5d68de1ece8e1fd9513b8c6",
+      "edit": {
+        "added_coin": "coin1",
+        "added_stand": "silver_coin_stand",
+        "offset_x_m": 0.1
+      }
+    },
+    {
+      "seed": 10,
+      "official_index": 10,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/deposit_coin_10.json",
+      "source_sha256": "cd068c3320fa5962240360b812666712b34865f8cc47c49f0100acf058a2ce07",
+      "layout_sha256": "ca3c4f87cc47b2e3ecd2abf34808ceaf581e15ef1eba6e36b72c40740331b858",
+      "edit": {
+        "added_coin": "coin1",
+        "added_stand": "silver_coin_stand",
+        "offset_x_m": 0.1
+      }
+    },
+    {
+      "seed": 11,
+      "official_index": 11,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/deposit_coin_11.json",
+      "source_sha256": "19e015e3505dde98d85fd4bb5c6e6b4adf28395a22e8c7b0bc51b5aee1a20618",
+      "layout_sha256": "383747ab5677cb074d4e1f7a9f56556c168b89ac18d06508f32ab7bca2b46742",
+      "edit": {
+        "added_coin": "coin1",
+        "added_stand": "silver_coin_stand",
+        "offset_x_m": 0.1
+      }
+    },
+    {
+      "seed": 12,
+      "official_index": 12,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/deposit_coin_12.json",
+      "source_sha256": "c2a132910e9dc4c502a1c45004a427241c974350f3a4afef48a486c4ff125882",
+      "layout_sha256": "93f060ebf5d29a4d407b3e1a2e0e696559c2fee0a7b1af37f9452325437fcd2f",
+      "edit": {
+        "added_coin": "coin1",
+        "added_stand": "silver_coin_stand",
+        "offset_x_m": 0.1
+      }
+    },
+    {
+      "seed": 13,
+      "official_index": 13,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/deposit_coin_13.json",
+      "source_sha256": "240ae4ff2c752489c183e7791d122ed8f7ca1384721d1fd178a2dfa4e36eaed4",
+      "layout_sha256": "1b0e905afadc96e7f552faadb71a97cd16c07f3bfdc6c9b069332ef00cc1bb85",
+      "edit": {
+        "added_coin": "coin1",
+        "added_stand": "silver_coin_stand",
+        "offset_x_m": 0.1
+      }
+    },
+    {
+      "seed": 14,
+      "official_index": 14,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/deposit_coin_14.json",
+      "source_sha256": "71660159e2517b4583c30c258f1da71527921e9cd3a9e63de983a2b589d5ea4b",
+      "layout_sha256": "1c4d2bffea7186e49dd837d02957dad5d012fd82642586f82d49a41243cc288c",
+      "edit": {
+        "added_coin": "coin1",
+        "added_stand": "silver_coin_stand",
+        "offset_x_m": 0.1
+      }
+    },
+    {
+      "seed": 15,
+      "official_index": 15,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/deposit_coin_15.json",
+      "source_sha256": "587e4cd3521e1fb12020ab6a711c03a7cf1310fdd9ec13bba90f0e62d5eb1675",
+      "layout_sha256": "9a2f45510bd320565f9306d690efbf31d95497ed9a664ff5a782acda91db2fd9",
+      "edit": {
+        "added_coin": "coin1",
+        "added_stand": "silver_coin_stand",
+        "offset_x_m": 0.1
+      }
+    },
+    {
+      "seed": 16,
+      "official_index": 16,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/deposit_coin_16.json",
+      "source_sha256": "8f6ecfba8cccea7c482fda186bafde4752db09444769b4fd1e3b0ee8abf8c8c4",
+      "layout_sha256": "04ba8b6611acb322cf5a17661b4e0e30a3ecf8ee66e43ca7e386789ae5fc39d1",
+      "edit": {
+        "added_coin": "coin1",
+        "added_stand": "silver_coin_stand",
+        "offset_x_m": 0.1
+      }
+    },
+    {
+      "seed": 17,
+      "official_index": 17,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/deposit_coin_17.json",
+      "source_sha256": "e562967b6d6c859cee2572bf361baea3eda327c432daed902625a422dcdc64a7",
+      "layout_sha256": "c9065e648cae29d13f1f3a69e97f95924ce7c5ae8b604d31e0680687eb002bd6",
+      "edit": {
+        "added_coin": "coin1",
+        "added_stand": "silver_coin_stand",
+        "offset_x_m": 0.1
+      }
+    },
+    {
+      "seed": 18,
+      "official_index": 18,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/deposit_coin_18.json",
+      "source_sha256": "3103e6b7aec3f00a7c521706358bfa2b58f2525667becafbfd9645d031c5d350",
+      "layout_sha256": "b6f9719b6166802ba92fa7d0c4aee71634499cbb3e6611e73a36c6bc4a4b0c6a",
+      "edit": {
+        "added_coin": "coin1",
+        "added_stand": "silver_coin_stand",
+        "offset_x_m": 0.1
+      }
+    },
+    {
+      "seed": 19,
+      "official_index": 19,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/deposit_coin_19.json",
+      "source_sha256": "016b5b2d972b45ce5eaa17fe1caf00a24e3656f28c244beb39ca734583bbe87d",
+      "layout_sha256": "f40be216a33398afc2c22e078fccee3ebc2302a91ff9138ea307d2b94734117a",
+      "edit": {
+        "added_coin": "coin1",
+        "added_stand": "silver_coin_stand",
+        "offset_x_m": 0.1
+      }
+    },
+    {
+      "seed": 20,
+      "official_index": 20,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/deposit_coin_20.json",
+      "source_sha256": "c197124b01f4bffa4a6aaef3846abe9b7750ad0f68a8e9e4f34f798b07cedad8",
+      "layout_sha256": "ec5ba32a945518f0159139ced6039fd43713c174772365084d8384ce78d8f009",
+      "edit": {
+        "added_coin": "coin1",
+        "added_stand": "silver_coin_stand",
+        "offset_x_m": 0.1
+      }
+    },
+    {
+      "seed": 21,
+      "official_index": 21,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/deposit_coin_21.json",
+      "source_sha256": "7b73ff950f5a3ea09024052befde4bf5b5141d6cb435bb25473b8baf05dcf789",
+      "layout_sha256": "c49647ea9f0e072e12c765f3b2f567a90bbddd52f5e77f57e642dfc7b2720570",
+      "edit": {
+        "added_coin": "coin1",
+        "added_stand": "silver_coin_stand",
+        "offset_x_m": 0.1
+      }
+    },
+    {
+      "seed": 22,
+      "official_index": 22,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/deposit_coin_22.json",
+      "source_sha256": "fe51d0170b91cbfa7017ae7e7af28bf863bc5b845372b2d0c639930178214617",
+      "layout_sha256": "33264798b0b48f22d2728993db053b32b71f98e8d2f76f17c4bc2057098c5754",
+      "edit": {
+        "added_coin": "coin1",
+        "added_stand": "silver_coin_stand",
+        "offset_x_m": 0.1
+      }
+    },
+    {
+      "seed": 23,
+      "official_index": 23,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/deposit_coin_23.json",
+      "source_sha256": "b1a649dbcc8def94484d18d73867118f0d9a170a7ea3d6f87cab14ac8f2d5276",
+      "layout_sha256": "cae251b2f4f84401be09eb518c53448e894f4ede203ad3252c6e1173f5050772",
+      "edit": {
+        "added_coin": "coin1",
+        "added_stand": "silver_coin_stand",
+        "offset_x_m": 0.1
+      }
+    },
+    {
+      "seed": 24,
+      "official_index": 24,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/deposit_coin_24.json",
+      "source_sha256": "82dbc02f7bec49354706c56adb197b910224bc94a3bd8268ede4c3cf3a7a34fd",
+      "layout_sha256": "054be601ba990d71b9a044bc4afa7a4639017e7443af5d1e91e8c6de208f7516",
+      "edit": {
+        "added_coin": "coin1",
+        "added_stand": "silver_coin_stand",
+        "offset_x_m": 0.1
+      }
+    }
+  ]
+}

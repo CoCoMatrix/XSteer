@@ -1,0 +1,131 @@
+{
+  "revision": "1127bda94f172d757386945af3eb3a6754d1a4e6",
+  "recipe": "verbatim copies of the official layouts the validated seeds resolved to (seed n = official file n); A: 25 seeds, B: 0 and 1",
+  "layouts": [
+    {
+      "seed": 0,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/store_laptop_and_headphones_0.json",
+      "sha256": "36c256352ba182181517141f659ba50513749d81bcf87f3297bafd0b320de214"
+    },
+    {
+      "seed": 1,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/store_laptop_and_headphones_1.json",
+      "sha256": "1d3f1943b7f0ce8d3bc87a56a0211023858c728192ef8414d415fc7819764bde"
+    },
+    {
+      "seed": 2,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/store_laptop_and_headphones_2.json",
+      "sha256": "46885154ba8559268cdf761b94b0f802c4a59fba4aea6ae9b44495f0c7a0a645"
+    },
+    {
+      "seed": 3,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/store_laptop_and_headphones_3.json",
+      "sha256": "4a44731ae3d53ae6480f804474d1b714423d5fdce60ce0bc18952ddccb8f76f0"
+    },
+    {
+      "seed": 5,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/store_laptop_and_headphones_5.json",
+      "sha256": "ac82cf6e6c08234992720d3cd90b0b703c975a23d708756a6c404b79965162a7"
+    },
+    {
+      "seed": 6,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/store_laptop_and_headphones_6.json",
+      "sha256": "8e3b85ffec95c0f2f77a290aff1daaba8d6ffc7d621c70ce6bf650de68a93eb6"
+    },
+    {
+      "seed": 7,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/store_laptop_and_headphones_7.json",
+      "sha256": "3d2728e68f254147f878c34a782a50c666e0e95e17eb91f747e64623e012994e"
+    },
+    {
+      "seed": 8,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/store_laptop_and_headphones_8.json",
+      "sha256": "76a3151eeb2f08344d722d69c9f9683446e03a30269c71b96ba51304ba66c5d2"
+    },
+    {
+      "seed": 9,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/store_laptop_and_headphones_9.json",
+      "sha256": "8166adffdbdc36501bd46b9dd13f1e4f25bb606151fbdba81fbc3223286490c6"
+    },
+    {
+      "seed": 10,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/store_laptop_and_headphones_10.json",
+      "sha256": "68d1d07fe7938133dc6a9610adb9ff4080591bc6e4794ec09ba915fb8a0a95e9"
+    },
+    {
+      "seed": 11,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/store_laptop_and_headphones_11.json",
+      "sha256": "1af4875b34aaf7a129dc1750b320953de26e4154ec257ce69309ccab1eeada87"
+    },
+    {
+      "seed": 12,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/store_laptop_and_headphones_12.json",
+      "sha256": "0a34fec4afba3f1f94b2f7fdae9941a64a56dea4b7dbc17fc4732f4240da2feb"
+    },
+    {
+      "seed": 13,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/store_laptop_and_headphones_13.json",
+      "sha256": "a266efae2aff4d7e94c8f79908d471957dfc73ada1f5372506828e0c549a3a64"
+    },
+    {
+      "seed": 14,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/store_laptop_and_headphones_14.json",
+      "sha256": "dfca5bf352ed7e6636cacff3c6c6bf5eb86339dd3cad065a68fdf1c88f1445bd"
+    },
+    {
+      "seed": 15,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/store_laptop_and_headphones_15.json",
+      "sha256": "cb991b53c1896a6aa2f95c6c59824b66ba0c5e90c33bf93be7af5a58dd8455a2"
+    },
+    {
+      "seed": 16,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/store_laptop_and_headphones_16.json",
+      "sha256": "a57f28097783d2620bf8ebbf3b63cfc01767f447fe9a4afb57d01849904670aa"
+    },
+    {
+      "seed": 17,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/store_laptop_and_headphones_17.json",
+      "sha256": "1f286c8e15a1750db7e126e1de03fa4a8b5e650786e35da7932ed733cc87e0e9"
+    },
+    {
+      "seed": 18,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/store_laptop_and_headphones_18.json",
+      "sha256": "04d11c338d761e45908f9f6b550a2c4183223a4989337b1db07ef1de70faf0ea"
+    },
+    {
+      "seed": 19,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/store_laptop_and_headphones_19.json",
+      "sha256": "bd7572dabf68e3edecaacd271c5219de4d135b277994b2c7b32af00ea448ed51"
+    },
+    {
+      "seed": 20,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/store_laptop_and_headphones_20.json",
+      "sha256": "4128de0b4bdd59bfd666dd4b6e2022c6166409ecfd4bc0f152ec68ac32f1355f"
+    },
+    {
+      "seed": 21,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/store_laptop_and_headphones_21.json",
+      "sha256": "515c2fbbb5541fdec77564683cfba168ca9b44ea6a4ba254b2506bc51edb4ff4"
+    },
+    {
+      "seed": 22,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/store_laptop_and_headphones_22.json",
+      "sha256": "0048f81c083c6e12417b424c5ac83db3448625ecf2de2bd4a8e505224bfd34ce"
+    },
+    {
+      "seed": 23,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/store_laptop_and_headphones_23.json",
+      "sha256": "f55ef294bb58bba2837660eb85eb3e1f18ab2b39cd23693e0220155782ac15cc"
+    },
+    {
+      "seed": 24,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/store_laptop_and_headphones_24.json",
+      "sha256": "2b9e5958d361e32b286080601f5826fc7e4ced04ceff5b6b7eacacf2b662cdeb"
+    },
+    {
+      "seed": 25,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/store_laptop_and_headphones_25.json",
+      "sha256": "b3b29e01ff57b85df08f13d8f18d7322838b06800f4cbe76bad548bb1f8ec71e"
+    }
+  ]
+}

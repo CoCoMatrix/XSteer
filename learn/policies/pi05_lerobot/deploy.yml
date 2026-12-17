@@ -1,0 +1,10 @@
+# pi0.5 checkpoints in LeRobot format. Runs in an environment with lerobot[pi], from an
+# the repository root:
+#   python scripts/serve_policy.py --policy learn/policies/pi05_lerobot --set robot=libero checkpoint_path=...
+robot: libero  # libero | robotwin | robocasa365 | gr1_untrained: which platform's data the weights were trained on
+# A local snapshot of the LeRobot-format weights (here lerobot/pi05_libero_finetuned, v0.4.4).
+checkpoint_path: <path/to/lerobot__pi05_libero_finetuned_v044>
+# A directory with the PaliGemma tokenizer (google/paligemma-3b-pt-224 is gated).
+tokenizer_path: <path/to/DAVIAN-Robotics__pi05-robocasa-H50>/tokenizer
+device: cuda
+replan_steps: 10  # executed steps of each predicted chunk of 50

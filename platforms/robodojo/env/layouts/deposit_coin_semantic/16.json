@@ -1,0 +1,406 @@
+{
+  "Rigid": {
+    "coin": [
+      {
+        "category": "coin",
+        "category_idx": 0,
+        "xlim": [
+          0.0,
+          0.0
+        ],
+        "ylim": [
+          0.0,
+          0.0
+        ],
+        "zlim": null,
+        "qpos": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "rotate_deg": 0,
+        "rotate_rand": false,
+        "relative_plane": "vertical_coin_stand/vertical_coin_stand/0",
+        "place_tag": null,
+        "margin": 0.01,
+        "check_mode": "point",
+        "need_check_stable": true,
+        "label": "coin0",
+        "default_pos": [
+          0.13227902352809906,
+          -0.19154641032218933,
+          0.7803999822616577
+        ],
+        "default_ori": [
+          0.08730229994599883,
+          0.08730229994599882,
+          -0.7016967353665959,
+          -0.701696735366596
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "physics": {
+          "size": [
+            0.0209,
+            0.0209,
+            0.001
+          ],
+          "mass": 0.005,
+          "friction": 0.0,
+          "type": "rigid"
+        },
+        "visual": {}
+      },
+      {
+        "category": "coin",
+        "category_idx": 0,
+        "xlim": [
+          0.0,
+          0.0
+        ],
+        "ylim": [
+          0.0,
+          0.0
+        ],
+        "zlim": null,
+        "qpos": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "rotate_deg": 0,
+        "rotate_rand": false,
+        "relative_plane": "silver_coin_stand/vertical_coin_stand/0",
+        "place_tag": null,
+        "margin": 0.01,
+        "check_mode": "point",
+        "need_check_stable": true,
+        "label": "coin1",
+        "default_pos": [
+          0.23227902352809907,
+          -0.19154641032218933,
+          0.7803999822616577
+        ],
+        "default_ori": [
+          0.08730229994599883,
+          0.08730229994599882,
+          -0.7016967353665959,
+          -0.701696735366596
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "physics": {
+          "size": [
+            0.0209,
+            0.0209,
+            0.001
+          ],
+          "mass": 0.005,
+          "friction": 0.0,
+          "type": "rigid"
+        },
+        "visual": {}
+      }
+    ]
+  },
+  "Geometry": {
+    "vertical_coin_stand": [
+      {
+        "category": "vertical_coin_stand",
+        "category_idx": 0,
+        "xlim": [
+          -0.43,
+          0.43
+        ],
+        "ylim": [
+          -0.2,
+          -0.05
+        ],
+        "zlim": null,
+        "qpos": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "rotate_deg": 30,
+        "rotate_rand": true,
+        "relative_plane": "Table",
+        "place_tag": null,
+        "margin": 0.01,
+        "check_mode": "bbox",
+        "need_check_stable": true,
+        "label": "vertical_coin_stand",
+        "default_pos": [
+          0.13227903041860029,
+          -0.19154641193044922,
+          0.7736000000000001
+        ],
+        "default_ori": [
+          0.9923490401757064,
+          0.0,
+          0.0,
+          0.12346409381822047
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "physics": {
+          "mass": 0.85,
+          "friction": 0.45,
+          "size": [
+            0.0324,
+            0.0251,
+            0.023
+          ],
+          "type": "geometry"
+        },
+        "visual": {}
+      },
+      {
+        "category": "vertical_coin_stand",
+        "category_idx": 0,
+        "xlim": [
+          -0.43,
+          0.43
+        ],
+        "ylim": [
+          -0.2,
+          -0.05
+        ],
+        "zlim": null,
+        "qpos": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "rotate_deg": 30,
+        "rotate_rand": true,
+        "relative_plane": "Table",
+        "place_tag": null,
+        "margin": 0.01,
+        "check_mode": "bbox",
+        "need_check_stable": true,
+        "label": "silver_coin_stand",
+        "default_pos": [
+          0.2322790304186003,
+          -0.19154641193044922,
+          0.7736000000000001
+        ],
+        "default_ori": [
+          0.9923490401757064,
+          0.0,
+          0.0,
+          0.12346409381822047
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "physics": {
+          "mass": 0.85,
+          "friction": 0.45,
+          "size": [
+            0.0324,
+            0.0251,
+            0.023
+          ],
+          "type": "geometry"
+        },
+        "visual": {}
+      }
+    ],
+    "piggy_bank": [
+      {
+        "category": "piggy_bank",
+        "category_idx": 0,
+        "xlim": [
+          [
+            -0.4,
+            -0.3
+          ],
+          [
+            0.3,
+            0.4
+          ]
+        ],
+        "ylim": [
+          -0.2,
+          -0.15
+        ],
+        "zlim": null,
+        "qpos": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "rotate_deg": 15,
+        "rotate_rand": true,
+        "relative_plane": "Table",
+        "place_tag": null,
+        "margin": 0.04,
+        "check_mode": "bbox",
+        "need_check_stable": true,
+        "label": "piggy_bank",
+        "default_pos": [
+          0.3973371031575933,
+          -0.1673496485457342,
+          0.765418286267589
+        ],
+        "default_ori": [
+          0.6735124639076007,
+          -0.0022451007348375856,
+          -0.0030329764483385652,
+          -0.7391662340351237
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "physics": {
+          "size": [
+            0.159,
+            0.2041,
+            0.146
+          ],
+          "mass": 0.0,
+          "friction": 0.0,
+          "type": "geometry"
+        },
+        "visual": {}
+      }
+    ],
+    "camera_stand": [
+      {
+        "category": "camera_stand",
+        "category_idx": 0,
+        "xlim": [
+          0.0,
+          0.0
+        ],
+        "ylim": [
+          -0.47,
+          -0.47
+        ],
+        "zlim": [
+          0.715,
+          0.715
+        ],
+        "qpos": [
+          0.707,
+          -0.707,
+          0.0,
+          0.0
+        ],
+        "rotate_deg": 0,
+        "rotate_rand": false,
+        "relative_plane": "Ground",
+        "place_tag": null,
+        "margin": 0.01,
+        "check_mode": "bbox",
+        "need_check_stable": true,
+        "label": "camera_stand",
+        "default_pos": [
+          0.0,
+          -0.47,
+          0.765
+        ],
+        "default_ori": [
+          0.707,
+          -0.707,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "physics": {
+          "type": "geometry"
+        },
+        "visual": {}
+      }
+    ]
+  },
+  "Room": {
+    "default": "Simple_Room_nolight",
+    "default_pos": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "default_rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  "Table": {
+    "default": "material_0122",
+    "scale": [
+      1.4,
+      1.1,
+      0.05
+    ],
+    "default_pos": [
+      0.0,
+      -0.05,
+      0.74
+    ],
+    "default_ori": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "Ground": {
+    "geometry": "cube",
+    "thickness": 0.1,
+    "axis": "Z",
+    "default_pos": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "materials": {
+      "type": "mdl",
+      "default": "material_0564",
+      "random": false
+    },
+    "physics_material": {
+      "static_friction": 1.0,
+      "dynamic_friction": 1.0,
+      "restitution": 0.0,
+      "friction_combine_mode": "multiply",
+      "restitution_combine_mode": "multiply",
+      "compliant_contact_stiffness": 0.0,
+      "compliant_contact_damping": 0.0
+    }
+  },
+  "Background": {
+    "intensity": 1000,
+    "category_name": "brown_photostudio_02_4k.hdr"
+  }
+}

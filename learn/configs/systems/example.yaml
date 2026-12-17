@@ -1,0 +1,8 @@
+# A system = brain (S2) + executor (S1). Each part is either a Python object built in the
+# evaluation process (target + kwargs) or a model served from its own environment (url).
+name: example-flat
+brain:
+  target: xsteer_learn.system:PassThrough   # forwards the task text: a flat system
+executor:
+  url: ws://localhost:8000                  # python scripts/serve.py <package.module:Class> ...
+query_every: null                           # steps between re-queries; null = start only

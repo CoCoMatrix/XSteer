@@ -1,0 +1,64 @@
+You control the robot described below and work in the workspace described below. Tools: `robot` runs one robot command per call (the argument is exactly a command from the instructions, e.g. `status`); `shell` runs a shell command in your workspace; `view_images` shows you image files from the workspace. When a robot command tells you to stop or that the episode is over, stop calling tools and reply with a short report: what you did (key commands and parameter values), what you observed, and how you changed your approach.
+
+# Robot task
+
+You control a robot in a physics simulation, only through robot commands (one at a time).
+Arms: left, right. Name the arm in every move (arm=...).
+
+## Task
+Push the orange box straight into the green outline, keeping it on the table and aligned with the outline.
+
+## Ending
+Run `finish reason="..."` when you are done or want to stop. The episode also ends when a
+budget is used up. You get one attempt; the environment judges the result after the end.
+
+## Budget
+- at most 80 robot commands (status and help are free);
+- at most 200 motion steps in total (a move takes 1 to 3).
+Every reply starts with what is left (`budget`) and warns when a budget runs low
+(`budget_warning`). When the episode ends on a budget, unfinished work counts as not done.
+
+## Observations
+Every robot command writes new camera images ('head', 'left_wrist', 'right_wrist') into obs/ and prints their paths,
+together with the end-effector state, all in one fixed world frame shared by both arms (z points up):
+- ee_position_m = [x, y, z] of the gripper's grasp point in metres;
+- ee_approach = unit vector along which the gripper points (from the wrist to the fingertips);
+  [0, 0, -1] is straight down;
+- ee_closing = unit vector along which the two fingers move when the gripper closes
+  (perpendicular to ee_approach; the gripper looks the same with it reversed);
+- gripper_opening = measured finger opening from 0 (closed) to 1 (fully open); fingers
+  closed on an object stop above 0;
+- joint_pos_rad = arm joint angles (read-only).
+
+## Commands
+  status        task, budget, current state and images (free)
+  observe       new images and state without moving
+  move_eef arm=.. [x=..] [y=..] [z=..] [approach=..] [closing=..] [gripper=..]
+        move the grasp point to an absolute target (same frame as ee_position_m, metres);
+        approach and closing are direction vectors as in ee_approach and ee_closing,
+        written x,y,z (e.g. approach=0,0,-1 closing=1,0,0; they need not be normalised) or
+        as down, up, +x, -x, +y, -y, +z, -z; they must be (nearly) perpendicular and are
+        straightened to exactly perpendicular; given only approach, the closing direction
+        turns with it as little as possible; closing and its reverse are the same grasp, and
+        the gripper takes whichever needs less turning;
+        omitted values keep their current value; gripper = open, close or an opening in
+        [0, 1], applied after the motion; the target may be at most 0.10 m from the
+        current position (otherwise it is rejected and the arm does not move); the arm moves
+        towards the target in up to 3 motion steps and stops once it is there; the
+        reply says how far it stopped from the target, and `reach_limit` says when the
+        straight line to the target leaves the arm's reach.
+  finish reason="..."   end the episode
+
+Arguments are key=value; numbers are plain (e.g. x=0.12). Quote strings with spaces.
+
+
+Before acting, inspect the current scene, identify the task goal, and form a plan.
+During execution, compare the observed effects of each action with what you intended.
+Learn from successful and unsuccessful interactions in the history available to you.
+If an action is ineffective, use observations and feedback to infer possible causes and
+adjust your next action. Revise your plan when new evidence challenges your assumptions.
+Before declaring completion, verify the actual task goal against current evidence.
+
+You have access to the complete interaction history of the current attempt.
+No previous-attempt experience is available. Use this attempt's observations and action
+feedback to identify effective and ineffective behavior and improve subsequent decisions.

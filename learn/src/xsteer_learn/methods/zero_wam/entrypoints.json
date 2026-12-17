@@ -1,0 +1,47 @@
+[
+  {
+    "benchmark": "libero",
+    "workers": 3,
+    "devices_per_worker": 16,
+    "launch": "benchmarks/libero/code/launch.sh",
+    "trainer": "benchmarks/libero/code/job80.py",
+    "config": "benchmarks/libero/job.template.json",
+    "mode": "resume"
+  },
+  {
+    "benchmark": "robotwin",
+    "workers": 5,
+    "devices_per_worker": 8,
+    "launch": "benchmarks/robotwin/code/launch.sh",
+    "trainer": "benchmarks/robotwin/code/job.py",
+    "config": "benchmarks/robotwin/job.template.json",
+    "mode": "resume"
+  },
+  {
+    "benchmark": "robodojo",
+    "workers": 10,
+    "devices_per_worker": 8,
+    "launch": "benchmarks/robodojo/code/launch.sh",
+    "trainer": "benchmarks/robodojo/code/job.py",
+    "config": "benchmarks/robodojo/job.template.json",
+    "mode": "train"
+  },
+  {
+    "benchmark": "robocasa365",
+    "workers": 3,
+    "devices_per_worker": 8,
+    "launch": "benchmarks/robocasa365/code/launch.sh",
+    "trainer": "benchmarks/robocasa365/code/job.py",
+    "config": "benchmarks/robocasa365/job.template.json",
+    "mode": "train"
+  },
+  {
+    "benchmark": "robocasa_gr1",
+    "workers": 5,
+    "devices_per_worker": 16,
+    "launch": "benchmarks/robocasa_gr1/code/launch.sh",
+    "trainer": "benchmarks/robocasa_gr1/code/job.py",
+    "config": "benchmarks/robocasa_gr1/job.template.json",
+    "mode": "train"
+  }
+]

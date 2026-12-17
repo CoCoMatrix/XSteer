@@ -1,0 +1,40 @@
+{
+  "WorkspaceId": "<WORKSPACE>",
+  "ResourceId": "<RESOURCE_POOL>",
+  "DisplayName": "zero-wam-libero",
+  "JobType": "PyTorchJob",
+  "Priority": 9,
+  "Accessibility": "PRIVATE",
+  "UserCommand": "bash \"<PACKAGE>/benchmarks/libero/code/launch.sh\"",
+  "JobSpecs": [
+    {
+      "Type": "Worker",
+      "Image": "<TRAINING_IMAGE>",
+      "PodCount": 3,
+      "ResourceConfig": {
+        "CPU": "48",
+        "GPU": "16",
+        "Memory": "1280Gi",
+        "SharedMemory": "320Gi"
+      }
+    }
+  ],
+  "DataSources": [
+    {
+      "MountPath": "<MOUNT_PATH>",
+      "DataSourceId": "<DATA_SOURCE>"
+    }
+  ],
+  "Envs": {
+    "MODEL": "<MODEL>",
+    "RUN": "<RUN>",
+    "EMPTY_TEXT_EMB": "<EMPTY_TEXT_EMB>",
+    "RUNTIME": "<RUNTIME>",
+    "WANDB_RUN_ID": "<WANDB_RUN_ID>",
+    "INPUT_ROOT": "<INPUT_ROOT>",
+    "ROBOT_DATA": "<ROBOT_DATA>",
+    "PARENT_JOB_ID": "<PARENT_JOB_ID>",
+    "LATENTS_SHA256": "<LATENTS_SHA256>"
+  },
+  "JobMaxRunningTimeMinutes": 43200
+}

@@ -1,0 +1,19 @@
+{
+  "platform": "robotwin",
+  "passed": true,
+  "entries": [
+    {
+      "entry_id": "RT-COMP-004-B",
+      "seeds": [
+        100000
+      ],
+      "solved_seeds": [
+        100000
+      ],
+      "unsolved_seeds": [],
+      "review_seed": 100000,
+      "failures": [],
+      "warnings": []
+    }
+  ]
+}

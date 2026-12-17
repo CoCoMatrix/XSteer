@@ -1,0 +1,12 @@
+# Dual Piper, fold the towel: subtask text (one sentence per annotated stage).
+# One model per annotated task; its data is the --prepared-root made by prepare_real.py.
+# ~47k annotated frames, so 20k steps x batch 64 is about 27 epochs.
+platform: piper
+condition: subtask
+steps: 20000
+batch: 64
+devices: 8
+save_every: 5000
+seed: 42
+read_workers: 16
+prefetch: 2

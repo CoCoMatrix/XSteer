@@ -1,0 +1,40 @@
+{
+  "url": "https://utexas.box.com/shared/static/nwi1vrn5pgbo95kushkasa3nx1i012ff.zip",
+  "ranges": [
+    {
+      "category": "lobster",
+      "start": 2898914989,
+      "end": 2955744290,
+      "sha256": "bb449d40ddf9256cef4ead4528eff61be4341add42210496e3c5ca964432efd6"
+    },
+    {
+      "category": "artichoke",
+      "start": 4388552038,
+      "end": 4447664114,
+      "sha256": "b62325a2d0edcf9274aed3c323bc186c83bce952ab1620d19776fcc26e82affa"
+    },
+    {
+      "category": "pomegranate",
+      "start": 4059209180,
+      "end": 4079318377,
+      "sha256": "187a51c1d8ba4ddb81d51193e9eb9731751520ed4abc2f3020aebd5c4bb6f9b1"
+    },
+    {
+      "category": "apricot",
+      "start": 4215202974,
+      "end": 4237834935,
+      "sha256": "1103ae644d5b9215a2650c11747e5340db3826fecb49e30bad7bdca056c9488b"
+    },
+    {
+      "category": "radish",
+      "start": 4285724814,
+      "end": 4331077332,
+      "sha256": "d1ff2d23de3741e447d558679f4e5262e2ba25d9188ee4a1313f597efd8865f8"
+    },
+    {
+      "start": 5764251054,
+      "end": 5773223038,
+      "sha256": "5f9a7fe6adad4c1a0d9e960ed182242d7c85df5d4a0ecc12f40ed6049288c50a"
+    }
+  ]
+}

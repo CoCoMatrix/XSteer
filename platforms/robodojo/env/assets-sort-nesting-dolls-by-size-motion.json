@@ -1,0 +1,227 @@
+{
+  "revision": "1127bda94f172d757386945af3eb3a6754d1a4e6",
+  "repo": "RoboDojo-Benchmark/RoboDojo",
+  "repo_type": "dataset",
+  "base_manifest": "assets-stack-bowls.json",
+  "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/0/sort_nesting_dolls_by_size_0.json",
+  "objects": [
+    {
+      "label": "doll0",
+      "category": "matryoshka_dolls",
+      "category_idx": 14,
+      "default_pos": [
+        0.0604374329787215,
+        -0.05906483734909356,
+        0.7901004134459422
+      ],
+      "default_ori": [
+        0.9999999300000075,
+        0.00019999998600000153,
+        0.0002999999790000022,
+        9.999999300000076e-05
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "label": "doll1",
+      "category": "matryoshka_dolls",
+      "category_idx": 13,
+      "default_pos": [
+        0.18242770617551785,
+        -0.06595715735772675,
+        0.8002000193379903
+      ],
+      "default_ori": [
+        0.9999997500000938,
+        -9.999997500000939e-05,
+        0.0,
+        -0.0006999998250000656
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "label": "doll2",
+      "category": "matryoshka_dolls",
+      "category_idx": 11,
+      "default_pos": [
+        0.3704012957826672,
+        -0.17365481902759106,
+        0.8202
+      ],
+      "default_ori": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "label": "doll3",
+      "category": "matryoshka_dolls",
+      "category_idx": 10,
+      "default_pos": [
+        -0.3515975346727464,
+        -0.1857169771421233,
+        0.8303
+      ],
+      "default_ori": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "label": "doll4",
+      "category": "matryoshka_dolls",
+      "category_idx": 12,
+      "default_pos": [
+        0.21352561399105824,
+        -0.2123270819017083,
+        0.8102
+      ],
+      "default_ori": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "label": "camera_stand",
+      "category": "camera_stand",
+      "category_idx": 0,
+      "default_pos": [
+        0.0,
+        -0.47,
+        0.765
+      ],
+      "default_ori": [
+        0.707,
+        -0.707,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  ],
+  "files": [
+    {
+      "rfilename": "Assets/Eval_Layout/RoboDojo/arx_x5/0/sort_nesting_dolls_by_size_0.json",
+      "size": 7798,
+      "sha256": "a01c86062db05ce741bf9153c5c31ab57b85ee3b3dce9ad7c1be660eec00dfc1"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Geometry/camera_stand/00000/metadata.json",
+      "size": 2414,
+      "sha256": "981392df89e5a45a28c0240ef0cb289b778550ec7ad49e98419a813865bb3d30"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Geometry/camera_stand/00000/object.usd",
+      "size": 8103315,
+      "sha256": "6c4b9ec4cd325f6e47d862b87e7dddbe9adc5e9a5aa0f04224c47d0f16a600a8"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/matryoshka_dolls/00010/description.json",
+      "size": 7176,
+      "sha256": "e1d65bae65a3b170a74880c524d2af001c97b0b8f4226e24ac185968eb69b642"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/matryoshka_dolls/00010/metadata.json",
+      "size": 3945,
+      "sha256": "9103cc7caef828f68fd31c68ec86fb440fe60dcd05e0223bdf64a63a7e72be7e"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/matryoshka_dolls/00010/object.usdz",
+      "size": 28298146,
+      "sha256": "37af7e2bac80e7bc257c75047d329003a4b4524dcb8338acd0cf83ab9f78bc53"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/matryoshka_dolls/00011/description.json",
+      "size": 7176,
+      "sha256": "e1d65bae65a3b170a74880c524d2af001c97b0b8f4226e24ac185968eb69b642"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/matryoshka_dolls/00011/metadata.json",
+      "size": 3981,
+      "sha256": "d478b569803e6fdbd149c60a4d9c4e76c3bcc0c3b6e11c04d25fcc13985b9ad6"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/matryoshka_dolls/00011/object.usdz",
+      "size": 28298146,
+      "sha256": "dc2f115218faf092ad5d7a55164a77094ebc92adb101d1d01978d042f3f9c152"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/matryoshka_dolls/00012/description.json",
+      "size": 7176,
+      "sha256": "e1d65bae65a3b170a74880c524d2af001c97b0b8f4226e24ac185968eb69b642"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/matryoshka_dolls/00012/metadata.json",
+      "size": 3950,
+      "sha256": "845036aa1ac6a7ef09fc202c9788ae6edf9ed4f029a03e2470f31b207801618c"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/matryoshka_dolls/00012/object.usdz",
+      "size": 28298146,
+      "sha256": "7e637106ab1aefbd391c641c151936dd7189ecb11c154f9fea7dcacd933cbaae"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/matryoshka_dolls/00013/description.json",
+      "size": 7176,
+      "sha256": "e1d65bae65a3b170a74880c524d2af001c97b0b8f4226e24ac185968eb69b642"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/matryoshka_dolls/00013/metadata.json",
+      "size": 3976,
+      "sha256": "cb96cec8252e389bdc5fde1fba081aa28c214dd916dce6eb00bed00d249f96dd"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/matryoshka_dolls/00013/object.usdz",
+      "size": 28298146,
+      "sha256": "3e2c31983dfe1b72d8ca7a7f9a757226baeaac7976a7c47acd10134ae59cd428"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/matryoshka_dolls/00014/description.json",
+      "size": 7176,
+      "sha256": "e1d65bae65a3b170a74880c524d2af001c97b0b8f4226e24ac185968eb69b642"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/matryoshka_dolls/00014/metadata.json",
+      "size": 3685,
+      "sha256": "e9c2678d22dc825e6725ce5ab9ea3a05c708ed51979b150e9cfefa388c870608"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/matryoshka_dolls/00014/object.usdz",
+      "size": 28298146,
+      "sha256": "444bf5599ecd94e71555674f0d9e228b60f207cf54d66e4c44c87d040b131ce6"
+    }
+  ]
+}

@@ -1,0 +1,3399 @@
+{
+  "suite_version": "dev",
+  "platform": "robolab",
+  "interface_version": "0.6",
+  "entries": [
+    {
+      "entry_id": "robolab-banana-cube-split-a",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "composition",
+      "base_task": "BananaThenRubiksCubeTask",
+      "task": "robolab_rubiks_cube_banana_bowl_mug_bin",
+      "task_kwargs": {
+        "group": "Banana-Cube-Split",
+        "condition": "A"
+      },
+      "factor": "new chain",
+      "factor_tags": [
+        "design:Banana-Cube-Split"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the banana in the bowl, then put the Rubik's cube in the grey bin.",
+      "counterfactual_group": "robolab-banana-cube-split",
+      "reference_plan": [
+        {
+          "subtask": "put banana in bowl",
+          "target_ids": [
+            "banana",
+            "bowl"
+          ],
+          "predicate": "event:in:banana:bowl"
+        },
+        {
+          "subtask": "put rubiks cube in grey bin",
+          "target_ids": [
+            "rubiks_cube",
+            "grey_bin"
+          ],
+          "predicate": "event:in:rubiks_cube:grey_bin"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Two known pick-and-place skills chained into different containers in a fixed order."
+    },
+    {
+      "entry_id": "robolab-banana-cube-split-b",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "composition",
+      "base_task": "BananaThenRubiksCubeTask",
+      "task": "robolab_rubiks_cube_banana_bowl_mug_bin",
+      "task_kwargs": {
+        "group": "Banana-Cube-Split",
+        "condition": "B"
+      },
+      "factor": "new chain",
+      "factor_tags": [
+        "design:Banana-Cube-Split"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the Rubik's cube in the bowl, then put the banana in the grey bin.",
+      "counterfactual_group": "robolab-banana-cube-split",
+      "reference_plan": [
+        {
+          "subtask": "put rubiks cube in bowl",
+          "target_ids": [
+            "rubiks_cube",
+            "bowl"
+          ],
+          "predicate": "event:in:rubiks_cube:bowl"
+        },
+        {
+          "subtask": "put banana in grey bin",
+          "target_ids": [
+            "banana",
+            "grey_bin"
+          ],
+          "predicate": "event:in:banana:grey_bin"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Two known pick-and-place skills chained into different containers in a fixed order."
+    },
+    {
+      "entry_id": "robolab-yogurt-apple-swap-a",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "composition",
+      "base_task": "YogurtInBowlTask",
+      "task": "robolab_breakfast_table",
+      "task_kwargs": {
+        "group": "Yogurt-Apple-Swap",
+        "condition": "A"
+      },
+      "factor": "new chain",
+      "factor_tags": [
+        "design:Yogurt-Apple-Swap"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the yogurt cup in the red bowl, then put the apple on the small plate.",
+      "counterfactual_group": "robolab-yogurt-apple-swap",
+      "reference_plan": [
+        {
+          "subtask": "put yogurt cup in bowl",
+          "target_ids": [
+            "yogurt_cup",
+            "bowl"
+          ],
+          "predicate": "event:in:yogurt_cup:bowl"
+        },
+        {
+          "subtask": "put apple 01 on plate small",
+          "target_ids": [
+            "apple_01",
+            "plate_small"
+          ],
+          "predicate": "event:on:apple_01:plate_small"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Two placements chained into a bowl and a plate."
+    },
+    {
+      "entry_id": "robolab-yogurt-apple-swap-b",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "composition",
+      "base_task": "YogurtInBowlTask",
+      "task": "robolab_breakfast_table",
+      "task_kwargs": {
+        "group": "Yogurt-Apple-Swap",
+        "condition": "B"
+      },
+      "factor": "new chain",
+      "factor_tags": [
+        "design:Yogurt-Apple-Swap"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the apple in the red bowl, then put the yogurt cup on the small plate.",
+      "counterfactual_group": "robolab-yogurt-apple-swap",
+      "reference_plan": [
+        {
+          "subtask": "put apple 01 in bowl",
+          "target_ids": [
+            "apple_01",
+            "bowl"
+          ],
+          "predicate": "event:in:apple_01:bowl"
+        },
+        {
+          "subtask": "put yogurt cup on plate small",
+          "target_ids": [
+            "yogurt_cup",
+            "plate_small"
+          ],
+          "predicate": "event:on:yogurt_cup:plate_small"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Two placements chained into a bowl and a plate."
+    },
+    {
+      "entry_id": "robolab-banana-bagel-chain-a",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "composition",
+      "base_task": "BananaOnPlateTask",
+      "task": "robolab_bagel_plate_banana_bowl",
+      "task_kwargs": {
+        "group": "Banana-Bagel-Chain",
+        "condition": "A"
+      },
+      "factor": "new chain",
+      "factor_tags": [
+        "design:Banana-Bagel-Chain"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the banana in the bowl, then put the bagel closest to the bowl on the plate.",
+      "counterfactual_group": "robolab-banana-bagel-chain",
+      "reference_plan": [
+        {
+          "subtask": "put banana in bowl",
+          "target_ids": [
+            "banana",
+            "bowl"
+          ],
+          "predicate": "event:in:banana:bowl"
+        },
+        {
+          "subtask": "put bagel 06 on plate large",
+          "target_ids": [
+            "bagel_06",
+            "plate_large"
+          ],
+          "predicate": "event:on:bagel_06:plate_large"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Banana and one bagel to different places in order."
+    },
+    {
+      "entry_id": "robolab-banana-bagel-chain-b",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "composition",
+      "base_task": "BananaOnPlateTask",
+      "task": "robolab_bagel_plate_banana_bowl",
+      "task_kwargs": {
+        "group": "Banana-Bagel-Chain",
+        "condition": "B"
+      },
+      "factor": "new chain",
+      "factor_tags": [
+        "design:Banana-Bagel-Chain"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the banana on the plate, then put the bagel closest to the bowl in the bowl.",
+      "counterfactual_group": "robolab-banana-bagel-chain",
+      "reference_plan": [
+        {
+          "subtask": "put banana on plate large",
+          "target_ids": [
+            "banana",
+            "plate_large"
+          ],
+          "predicate": "event:on:banana:plate_large"
+        },
+        {
+          "subtask": "put bagel 06 in bowl",
+          "target_ids": [
+            "bagel_06",
+            "bowl"
+          ],
+          "predicate": "event:in:bagel_06:bowl"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Banana and one bagel to different places in order."
+    },
+    {
+      "entry_id": "robolab-blocks-ordered-a",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "composition",
+      "base_task": "BlocksInBinTask",
+      "task": "robolab_toys_cleanup",
+      "task_kwargs": {
+        "group": "Blocks-Ordered",
+        "condition": "A"
+      },
+      "factor": "order",
+      "factor_tags": [
+        "design:Blocks-Ordered"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the red block in the grey bin, then the blue block, then the green block.",
+      "counterfactual_group": "robolab-blocks-ordered",
+      "reference_plan": [
+        {
+          "subtask": "put red block in grey bin",
+          "target_ids": [
+            "red_block",
+            "grey_bin"
+          ],
+          "predicate": "event:in:red_block:grey_bin"
+        },
+        {
+          "subtask": "put blue block in grey bin",
+          "target_ids": [
+            "blue_block",
+            "grey_bin"
+          ],
+          "predicate": "event:in:blue_block:grey_bin"
+        },
+        {
+          "subtask": "put green block in grey bin",
+          "target_ids": [
+            "green_block",
+            "grey_bin"
+          ],
+          "predicate": "event:in:green_block:grey_bin"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Three blocks into the bin in a given order."
+    },
+    {
+      "entry_id": "robolab-blocks-ordered-b",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "composition",
+      "base_task": "BlocksInBinTask",
+      "task": "robolab_toys_cleanup",
+      "task_kwargs": {
+        "group": "Blocks-Ordered",
+        "condition": "B"
+      },
+      "factor": "order",
+      "factor_tags": [
+        "design:Blocks-Ordered"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the green block in the grey bin, then the blue block, then the red block.",
+      "counterfactual_group": "robolab-blocks-ordered",
+      "reference_plan": [
+        {
+          "subtask": "put green block in grey bin",
+          "target_ids": [
+            "green_block",
+            "grey_bin"
+          ],
+          "predicate": "event:in:green_block:grey_bin"
+        },
+        {
+          "subtask": "put blue block in grey bin",
+          "target_ids": [
+            "blue_block",
+            "grey_bin"
+          ],
+          "predicate": "event:in:blue_block:grey_bin"
+        },
+        {
+          "subtask": "put red block in grey bin",
+          "target_ids": [
+            "red_block",
+            "grey_bin"
+          ],
+          "predicate": "event:in:red_block:grey_bin"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Three blocks into the bin in a given order."
+    },
+    {
+      "entry_id": "robolab-hammers-split-a",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "composition",
+      "base_task": "ToolOrganizationTask",
+      "task": "robolab_tools_sorting",
+      "task_kwargs": {
+        "group": "Hammers-Split",
+        "condition": "A"
+      },
+      "factor": "new chain",
+      "factor_tags": [
+        "design:Hammers-Split"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the red hammer in the left bin, then put the blue hammer in the right bin.",
+      "counterfactual_group": "robolab-hammers-split",
+      "reference_plan": [
+        {
+          "subtask": "put red hammer in left bin",
+          "target_ids": [
+            "red_hammer",
+            "left_bin"
+          ],
+          "predicate": "event:in:red_hammer:left_bin"
+        },
+        {
+          "subtask": "put blue hammer in right bin",
+          "target_ids": [
+            "blue_hammer",
+            "right_bin"
+          ],
+          "predicate": "event:in:blue_hammer:right_bin"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Two hammers into different bins in order."
+    },
+    {
+      "entry_id": "robolab-hammers-split-b",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "composition",
+      "base_task": "ToolOrganizationTask",
+      "task": "robolab_tools_sorting",
+      "task_kwargs": {
+        "group": "Hammers-Split",
+        "condition": "B"
+      },
+      "factor": "new chain",
+      "factor_tags": [
+        "design:Hammers-Split"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the blue hammer in the left bin, then put the red hammer in the right bin.",
+      "counterfactual_group": "robolab-hammers-split",
+      "reference_plan": [
+        {
+          "subtask": "put blue hammer in left bin",
+          "target_ids": [
+            "blue_hammer",
+            "left_bin"
+          ],
+          "predicate": "event:in:blue_hammer:left_bin"
+        },
+        {
+          "subtask": "put red hammer in right bin",
+          "target_ids": [
+            "red_hammer",
+            "right_bin"
+          ],
+          "predicate": "event:in:red_hammer:right_bin"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Two hammers into different bins in order."
+    },
+    {
+      "entry_id": "robolab-packing-split-a",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "composition",
+      "base_task": "FoodPackingByColorTask",
+      "task": "robolab_food_packing",
+      "task_kwargs": {
+        "group": "Packing-Split",
+        "condition": "A"
+      },
+      "factor": "new chain",
+      "factor_tags": [
+        "design:Packing-Split"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the mustard in the left container, then put the spam can in the right container.",
+      "counterfactual_group": "robolab-packing-split",
+      "reference_plan": [
+        {
+          "subtask": "put mustard in bin a06",
+          "target_ids": [
+            "mustard",
+            "bin_a06"
+          ],
+          "predicate": "event:in:mustard:bin_a06"
+        },
+        {
+          "subtask": "put spam can in bin b03",
+          "target_ids": [
+            "spam_can",
+            "bin_b03"
+          ],
+          "predicate": "event:in:spam_can:bin_b03"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Two items into the two containers in order."
+    },
+    {
+      "entry_id": "robolab-packing-split-b",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "composition",
+      "base_task": "FoodPackingByColorTask",
+      "task": "robolab_food_packing",
+      "task_kwargs": {
+        "group": "Packing-Split",
+        "condition": "B"
+      },
+      "factor": "new chain",
+      "factor_tags": [
+        "design:Packing-Split"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the spam can in the left container, then put the mustard in the right container.",
+      "counterfactual_group": "robolab-packing-split",
+      "reference_plan": [
+        {
+          "subtask": "put spam can in bin a06",
+          "target_ids": [
+            "spam_can",
+            "bin_a06"
+          ],
+          "predicate": "event:in:spam_can:bin_a06"
+        },
+        {
+          "subtask": "put mustard in bin b03",
+          "target_ids": [
+            "mustard",
+            "bin_b03"
+          ],
+          "predicate": "event:in:mustard:bin_b03"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Two items into the two containers in order."
+    },
+    {
+      "entry_id": "robolab-produce-split-a",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "composition",
+      "base_task": "FruitsOnPlateTask",
+      "task": "robolab_fruits_out_of_basket",
+      "task_kwargs": {
+        "group": "Produce-Split",
+        "condition": "A"
+      },
+      "factor": "new chain",
+      "factor_tags": [
+        "design:Produce-Split"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the pomegranate on the plate, then put the onion in the white bowl.",
+      "counterfactual_group": "robolab-produce-split",
+      "reference_plan": [
+        {
+          "subtask": "put pomegranate01 on clay plates",
+          "target_ids": [
+            "pomegranate01",
+            "clay_plates"
+          ],
+          "predicate": "event:on:pomegranate01:clay_plates"
+        },
+        {
+          "subtask": "put redonion in serving bowl",
+          "target_ids": [
+            "redonion",
+            "serving_bowl"
+          ],
+          "predicate": "event:in:redonion:serving_bowl"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Pomegranate and onion to the plate and the white bowl in order."
+    },
+    {
+      "entry_id": "robolab-produce-split-b",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "composition",
+      "base_task": "FruitsOnPlateTask",
+      "task": "robolab_fruits_out_of_basket",
+      "task_kwargs": {
+        "group": "Produce-Split",
+        "condition": "B"
+      },
+      "factor": "new chain",
+      "factor_tags": [
+        "design:Produce-Split"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the onion on the plate, then put the pomegranate in the white bowl.",
+      "counterfactual_group": "robolab-produce-split",
+      "reference_plan": [
+        {
+          "subtask": "put redonion on clay plates",
+          "target_ids": [
+            "redonion",
+            "clay_plates"
+          ],
+          "predicate": "event:on:redonion:clay_plates"
+        },
+        {
+          "subtask": "put pomegranate01 in serving bowl",
+          "target_ids": [
+            "pomegranate01",
+            "serving_bowl"
+          ],
+          "predicate": "event:in:pomegranate01:serving_bowl"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Pomegranate and onion to the plate and the white bowl in order."
+    },
+    {
+      "entry_id": "robolab-banana-bowl-vs-plate-a",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "BananaOnPlateTask",
+      "task": "robolab_bagel_plate_banana_bowl",
+      "task_kwargs": {
+        "group": "Banana-Bowl-vs-Plate",
+        "condition": "A"
+      },
+      "factor": "destination",
+      "factor_tags": [
+        "design:Banana-Bowl-vs-Plate"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the banana in the bowl.",
+      "counterfactual_group": "robolab-banana-bowl-vs-plate",
+      "reference_plan": [
+        {
+          "subtask": "put banana in bowl",
+          "target_ids": [
+            "banana",
+            "bowl"
+          ],
+          "predicate": "event:in:banana:bowl"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "The official task puts the banana on the plate; A sends it to the bowl."
+    },
+    {
+      "entry_id": "robolab-banana-bowl-vs-plate-b",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "BananaOnPlateTask",
+      "task": "robolab_bagel_plate_banana_bowl",
+      "task_kwargs": {
+        "group": "Banana-Bowl-vs-Plate",
+        "condition": "B"
+      },
+      "factor": "destination",
+      "factor_tags": [
+        "design:Banana-Bowl-vs-Plate"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the banana on the plate.",
+      "counterfactual_group": "robolab-banana-bowl-vs-plate",
+      "reference_plan": [
+        {
+          "subtask": "put banana on plate large",
+          "target_ids": [
+            "banana",
+            "plate_large"
+          ],
+          "predicate": "event:on:banana:plate_large"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "The official task puts the banana on the plate; A sends it to the bowl."
+    },
+    {
+      "entry_id": "robolab-bagel-plate-vs-bowl-a",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "BagelsOnPlateTask",
+      "task": "robolab_bagel_plate_banana_bowl",
+      "task_kwargs": {
+        "group": "Bagel-Plate-vs-Bowl",
+        "condition": "A"
+      },
+      "factor": "destination",
+      "factor_tags": [
+        "design:Bagel-Plate-vs-Bowl"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the bagel closest to the bowl in the bowl.",
+      "counterfactual_group": "robolab-bagel-plate-vs-bowl",
+      "reference_plan": [
+        {
+          "subtask": "put bagel 06 in bowl",
+          "target_ids": [
+            "bagel_06",
+            "bowl"
+          ],
+          "predicate": "event:in:bagel_06:bowl"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "The official task puts the bagels on the plate; A puts one bagel in the bowl."
+    },
+    {
+      "entry_id": "robolab-bagel-plate-vs-bowl-b",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "BagelsOnPlateTask",
+      "task": "robolab_bagel_plate_banana_bowl",
+      "task_kwargs": {
+        "group": "Bagel-Plate-vs-Bowl",
+        "condition": "B"
+      },
+      "factor": "destination",
+      "factor_tags": [
+        "design:Bagel-Plate-vs-Bowl"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the bagel closest to the bowl on the plate.",
+      "counterfactual_group": "robolab-bagel-plate-vs-bowl",
+      "reference_plan": [
+        {
+          "subtask": "put bagel 06 on plate large",
+          "target_ids": [
+            "bagel_06",
+            "plate_large"
+          ],
+          "predicate": "event:on:bagel_06:plate_large"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "The official task puts the bagels on the plate; A puts one bagel in the bowl."
+    },
+    {
+      "entry_id": "robolab-banana-bin-vs-bowl-a",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "RubiksCubeAndBananaTask",
+      "task": "robolab_rubiks_cube_banana_bowl_mug_bin",
+      "task_kwargs": {
+        "group": "Banana-Bin-vs-Bowl",
+        "condition": "A"
+      },
+      "factor": "destination",
+      "factor_tags": [
+        "design:Banana-Bin-vs-Bowl"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the banana in the grey bin.",
+      "counterfactual_group": "robolab-banana-bin-vs-bowl",
+      "reference_plan": [
+        {
+          "subtask": "put banana in grey bin",
+          "target_ids": [
+            "banana",
+            "grey_bin"
+          ],
+          "predicate": "event:in:banana:grey_bin"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "RoboLab puts the banana in the bowl; A sends it to the grey bin."
+    },
+    {
+      "entry_id": "robolab-banana-bin-vs-bowl-b",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "RubiksCubeAndBananaTask",
+      "task": "robolab_rubiks_cube_banana_bowl_mug_bin",
+      "task_kwargs": {
+        "group": "Banana-Bin-vs-Bowl",
+        "condition": "B"
+      },
+      "factor": "destination",
+      "factor_tags": [
+        "design:Banana-Bin-vs-Bowl"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the banana in the bowl.",
+      "counterfactual_group": "robolab-banana-bin-vs-bowl",
+      "reference_plan": [
+        {
+          "subtask": "put banana in bowl",
+          "target_ids": [
+            "banana",
+            "bowl"
+          ],
+          "predicate": "event:in:banana:bowl"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "RoboLab puts the banana in the bowl; A sends it to the grey bin."
+    },
+    {
+      "entry_id": "robolab-onion-plate-vs-woodbowl-a",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "FruitsOnionTask",
+      "task": "robolab_fruits_in_basket",
+      "task_kwargs": {
+        "group": "Onion-Plate-vs-WoodBowl",
+        "condition": "A"
+      },
+      "factor": "object",
+      "factor_tags": [
+        "design:Onion-Plate-vs-WoodBowl"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put a lemon in the wooden bowl.",
+      "counterfactual_group": "robolab-onion-plate-vs-woodbowl",
+      "reference_plan": [
+        {
+          "subtask": "put lemon 01 in wooden bowl",
+          "target_ids": [
+            "lemon_01",
+            "wooden_bowl"
+          ],
+          "predicate": "event:in:lemon_01:wooden_bowl"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "The onion tasks move the onion; A moves a lemon to the same wooden bowl."
+    },
+    {
+      "entry_id": "robolab-onion-plate-vs-woodbowl-b",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "FruitsOnionTask",
+      "task": "robolab_fruits_in_basket",
+      "task_kwargs": {
+        "group": "Onion-Plate-vs-WoodBowl",
+        "condition": "B"
+      },
+      "factor": "object",
+      "factor_tags": [
+        "design:Onion-Plate-vs-WoodBowl"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the onion in the wooden bowl.",
+      "counterfactual_group": "robolab-onion-plate-vs-woodbowl",
+      "reference_plan": [
+        {
+          "subtask": "put redonion in wooden bowl",
+          "target_ids": [
+            "redonion",
+            "wooden_bowl"
+          ],
+          "predicate": "event:in:redonion:wooden_bowl"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "The onion tasks move the onion; A moves a lemon to the same wooden bowl."
+    },
+    {
+      "entry_id": "robolab-cube-bin-vs-bowl-a",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "RubiksCubeTask",
+      "task": "robolab_rubiks_cube_banana_bowl_mug_bin",
+      "task_kwargs": {
+        "group": "Cube-Bin-vs-Bowl",
+        "condition": "A"
+      },
+      "factor": "destination",
+      "factor_tags": [
+        "design:Cube-Bin-vs-Bowl"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the Rubik's cube in the grey bin.",
+      "counterfactual_group": "robolab-cube-bin-vs-bowl",
+      "reference_plan": [
+        {
+          "subtask": "put rubiks cube in grey bin",
+          "target_ids": [
+            "rubiks_cube",
+            "grey_bin"
+          ],
+          "predicate": "event:in:rubiks_cube:grey_bin"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "RoboLab puts the cube in the bowl; A sends it to the grey bin."
+    },
+    {
+      "entry_id": "robolab-cube-bin-vs-bowl-b",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "RubiksCubeTask",
+      "task": "robolab_rubiks_cube_banana_bowl_mug_bin",
+      "task_kwargs": {
+        "group": "Cube-Bin-vs-Bowl",
+        "condition": "B"
+      },
+      "factor": "destination",
+      "factor_tags": [
+        "design:Cube-Bin-vs-Bowl"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the Rubik's cube in the bowl.",
+      "counterfactual_group": "robolab-cube-bin-vs-bowl",
+      "reference_plan": [
+        {
+          "subtask": "put rubiks cube in bowl",
+          "target_ids": [
+            "rubiks_cube",
+            "bowl"
+          ],
+          "predicate": "event:in:rubiks_cube:bowl"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "RoboLab puts the cube in the bowl; A sends it to the grey bin."
+    },
+    {
+      "entry_id": "robolab-marker-mug-vs-bin-a",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "BowlInBinTask",
+      "task": "robolab_bin_mug_mustard_marker_bowl",
+      "task_kwargs": {
+        "group": "Marker-Mug-vs-Bin",
+        "condition": "A"
+      },
+      "factor": "destination",
+      "factor_tags": [
+        "design:Marker-Mug-vs-Bin"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the marker in the grey bin.",
+      "counterfactual_group": "robolab-marker-mug-vs-bin",
+      "reference_plan": [
+        {
+          "subtask": "put dry erase marker in grey bin",
+          "target_ids": [
+            "dry_erase_marker",
+            "grey_bin"
+          ],
+          "predicate": "event:in:dry_erase_marker:grey_bin"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Markers go into mugs in RoboLab; A throws it in the bin instead."
+    },
+    {
+      "entry_id": "robolab-marker-mug-vs-bin-b",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "BowlInBinTask",
+      "task": "robolab_bin_mug_mustard_marker_bowl",
+      "task_kwargs": {
+        "group": "Marker-Mug-vs-Bin",
+        "condition": "B"
+      },
+      "factor": "destination",
+      "factor_tags": [
+        "design:Marker-Mug-vs-Bin"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the marker in the mug.",
+      "counterfactual_group": "robolab-marker-mug-vs-bin",
+      "reference_plan": [
+        {
+          "subtask": "put dry erase marker in mug",
+          "target_ids": [
+            "dry_erase_marker",
+            "mug"
+          ],
+          "predicate": "event:in:dry_erase_marker:mug"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Markers go into mugs in RoboLab; A throws it in the bin instead."
+    },
+    {
+      "entry_id": "robolab-tuna-bowl-vs-bin-a",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "CannedFoodInBinTask",
+      "task": "robolab_bin_condiments",
+      "task_kwargs": {
+        "group": "Tuna-Bowl-vs-Bin",
+        "condition": "A"
+      },
+      "factor": "destination",
+      "factor_tags": [
+        "design:Tuna-Bowl-vs-Bin"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the canned tuna in the bowl.",
+      "counterfactual_group": "robolab-tuna-bowl-vs-bin",
+      "reference_plan": [
+        {
+          "subtask": "put canned tuna in bowl",
+          "target_ids": [
+            "canned_tuna",
+            "bowl"
+          ],
+          "predicate": "event:in:canned_tuna:bowl"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "The official task bins the canned food; A puts the tuna in the bowl."
+    },
+    {
+      "entry_id": "robolab-tuna-bowl-vs-bin-b",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "CannedFoodInBinTask",
+      "task": "robolab_bin_condiments",
+      "task_kwargs": {
+        "group": "Tuna-Bowl-vs-Bin",
+        "condition": "B"
+      },
+      "factor": "destination",
+      "factor_tags": [
+        "design:Tuna-Bowl-vs-Bin"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the canned tuna in the grey bin.",
+      "counterfactual_group": "robolab-tuna-bowl-vs-bin",
+      "reference_plan": [
+        {
+          "subtask": "put canned tuna in grey bin",
+          "target_ids": [
+            "canned_tuna",
+            "grey_bin"
+          ],
+          "predicate": "event:in:canned_tuna:grey_bin"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "The official task bins the canned food; A puts the tuna in the bowl."
+    },
+    {
+      "entry_id": "robolab-yogurt-plate-vs-bowl-a",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "YogurtInBowlTask",
+      "task": "robolab_breakfast_table",
+      "task_kwargs": {
+        "group": "Yogurt-Plate-vs-Bowl",
+        "condition": "A"
+      },
+      "factor": "destination",
+      "factor_tags": [
+        "design:Yogurt-Plate-vs-Bowl"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the yogurt cup on the small plate.",
+      "counterfactual_group": "robolab-yogurt-plate-vs-bowl",
+      "reference_plan": [
+        {
+          "subtask": "put yogurt cup on plate small",
+          "target_ids": [
+            "yogurt_cup",
+            "plate_small"
+          ],
+          "predicate": "event:on:yogurt_cup:plate_small"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "The official task puts the yogurt in the red bowl; A puts it on the small plate."
+    },
+    {
+      "entry_id": "robolab-yogurt-plate-vs-bowl-b",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "YogurtInBowlTask",
+      "task": "robolab_breakfast_table",
+      "task_kwargs": {
+        "group": "Yogurt-Plate-vs-Bowl",
+        "condition": "B"
+      },
+      "factor": "destination",
+      "factor_tags": [
+        "design:Yogurt-Plate-vs-Bowl"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the yogurt cup in the red bowl.",
+      "counterfactual_group": "robolab-yogurt-plate-vs-bowl",
+      "reference_plan": [
+        {
+          "subtask": "put yogurt cup in bowl",
+          "target_ids": [
+            "yogurt_cup",
+            "bowl"
+          ],
+          "predicate": "event:in:yogurt_cup:bowl"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "The official task puts the yogurt in the red bowl; A puts it on the small plate."
+    },
+    {
+      "entry_id": "robolab-marker-bowl-vs-mug-a",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "MarkerInMugTask",
+      "task": "robolab_workdesk",
+      "task_kwargs": {
+        "group": "Marker-Bowl-vs-Mug",
+        "condition": "A"
+      },
+      "factor": "destination",
+      "factor_tags": [
+        "design:Marker-Bowl-vs-Mug"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the marker in the wooden bowl.",
+      "counterfactual_group": "robolab-marker-bowl-vs-mug",
+      "reference_plan": [
+        {
+          "subtask": "put marker in wooden bowl",
+          "target_ids": [
+            "marker",
+            "wooden_bowl"
+          ],
+          "predicate": "event:in:marker:wooden_bowl"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "The official task puts the marker in the mug; A puts it in the wooden bowl."
+    },
+    {
+      "entry_id": "robolab-marker-bowl-vs-mug-b",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "MarkerInMugTask",
+      "task": "robolab_workdesk",
+      "task_kwargs": {
+        "group": "Marker-Bowl-vs-Mug",
+        "condition": "B"
+      },
+      "factor": "destination",
+      "factor_tags": [
+        "design:Marker-Bowl-vs-Mug"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the marker in the mug.",
+      "counterfactual_group": "robolab-marker-bowl-vs-mug",
+      "reference_plan": [
+        {
+          "subtask": "put marker in ceramic mug",
+          "target_ids": [
+            "marker",
+            "ceramic_mug"
+          ],
+          "predicate": "event:in:marker:ceramic_mug"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "The official task puts the marker in the mug; A puts it in the wooden bowl."
+    },
+    {
+      "entry_id": "robolab-phone-vs-mouse-on-keyboard-a",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "MouseOnKeyboardTask",
+      "task": "robolab_workdesk",
+      "task_kwargs": {
+        "group": "Phone-vs-Mouse-On-Keyboard",
+        "condition": "A"
+      },
+      "factor": "object",
+      "factor_tags": [
+        "design:Phone-vs-Mouse-On-Keyboard"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the smartphone on the keyboard.",
+      "counterfactual_group": "robolab-phone-vs-mouse-on-keyboard",
+      "reference_plan": [
+        {
+          "subtask": "put smartphone on keyboard",
+          "target_ids": [
+            "smartphone",
+            "keyboard"
+          ],
+          "predicate": "event:on:smartphone:keyboard"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "RoboLab puts the mouse on the keyboard; A puts the phone there instead."
+    },
+    {
+      "entry_id": "robolab-phone-vs-mouse-on-keyboard-b",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "MouseOnKeyboardTask",
+      "task": "robolab_workdesk",
+      "task_kwargs": {
+        "group": "Phone-vs-Mouse-On-Keyboard",
+        "condition": "B"
+      },
+      "factor": "object",
+      "factor_tags": [
+        "design:Phone-vs-Mouse-On-Keyboard"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the computer mouse on the keyboard.",
+      "counterfactual_group": "robolab-phone-vs-mouse-on-keyboard",
+      "reference_plan": [
+        {
+          "subtask": "put computer mouse on keyboard",
+          "target_ids": [
+            "computer_mouse",
+            "keyboard"
+          ],
+          "predicate": "event:on:computer_mouse:keyboard"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "RoboLab puts the mouse on the keyboard; A puts the phone there instead."
+    },
+    {
+      "entry_id": "robolab-remote-bowl-vs-bin-a",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "PhoneOrRemoteInBinTask",
+      "task": "robolab_workdesk_bin",
+      "task_kwargs": {
+        "group": "Remote-Bowl-vs-Bin",
+        "condition": "A"
+      },
+      "factor": "destination",
+      "factor_tags": [
+        "design:Remote-Bowl-vs-Bin"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the remote control in the wooden bowl.",
+      "counterfactual_group": "robolab-remote-bowl-vs-bin",
+      "reference_plan": [
+        {
+          "subtask": "put remote control in wooden bowl",
+          "target_ids": [
+            "remote_control",
+            "wooden_bowl"
+          ],
+          "predicate": "event:in:remote_control:wooden_bowl"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "The remote goes to the bin in RoboLab; A puts it in the wooden bowl."
+    },
+    {
+      "entry_id": "robolab-remote-bowl-vs-bin-b",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "PhoneOrRemoteInBinTask",
+      "task": "robolab_workdesk_bin",
+      "task_kwargs": {
+        "group": "Remote-Bowl-vs-Bin",
+        "condition": "B"
+      },
+      "factor": "destination",
+      "factor_tags": [
+        "design:Remote-Bowl-vs-Bin"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the remote control in the grey bin.",
+      "counterfactual_group": "robolab-remote-bowl-vs-bin",
+      "reference_plan": [
+        {
+          "subtask": "put remote control in grey bin",
+          "target_ids": [
+            "remote_control",
+            "grey_bin"
+          ],
+          "predicate": "event:in:remote_control:grey_bin"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "The remote goes to the bin in RoboLab; A puts it in the wooden bowl."
+    },
+    {
+      "entry_id": "robolab-yogurt-pail-vs-bowl-a",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "AppleAndYogurtInBowlTask",
+      "task": "robolab_workdesk_snacks",
+      "task_kwargs": {
+        "group": "Yogurt-Pail-vs-Bowl",
+        "condition": "A"
+      },
+      "factor": "destination",
+      "factor_tags": [
+        "design:Yogurt-Pail-vs-Bowl"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the yogurt cup in the pail.",
+      "counterfactual_group": "robolab-yogurt-pail-vs-bowl",
+      "reference_plan": [
+        {
+          "subtask": "put yogurt cup in plasticpail a02",
+          "target_ids": [
+            "yogurt_cup",
+            "plasticpail_a02"
+          ],
+          "predicate": "event:in:yogurt_cup:plasticpail_a02"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "The yogurt goes into the bowl in RoboLab; A throws it in the pail."
+    },
+    {
+      "entry_id": "robolab-yogurt-pail-vs-bowl-b",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "AppleAndYogurtInBowlTask",
+      "task": "robolab_workdesk_snacks",
+      "task_kwargs": {
+        "group": "Yogurt-Pail-vs-Bowl",
+        "condition": "B"
+      },
+      "factor": "destination",
+      "factor_tags": [
+        "design:Yogurt-Pail-vs-Bowl"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the yogurt cup in the wooden bowl.",
+      "counterfactual_group": "robolab-yogurt-pail-vs-bowl",
+      "reference_plan": [
+        {
+          "subtask": "put yogurt cup in wooden bowl",
+          "target_ids": [
+            "yogurt_cup",
+            "wooden_bowl"
+          ],
+          "predicate": "event:in:yogurt_cup:wooden_bowl"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "The yogurt goes into the bowl in RoboLab; A throws it in the pail."
+    },
+    {
+      "entry_id": "robolab-clamp-left-vs-right-a",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "ClampInRightBinTask",
+      "task": "robolab_tools_container",
+      "task_kwargs": {
+        "group": "Clamp-Left-vs-Right",
+        "condition": "A"
+      },
+      "factor": "destination",
+      "factor_tags": [
+        "design:Clamp-Left-vs-Right"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the spring clamp in the left bin.",
+      "counterfactual_group": "robolab-clamp-left-vs-right",
+      "reference_plan": [
+        {
+          "subtask": "put spring clamp in left bin",
+          "target_ids": [
+            "spring_clamp",
+            "left_bin"
+          ],
+          "predicate": "event:in:spring_clamp:left_bin"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "The clamp goes to the right bin in RoboLab; A sends it left."
+    },
+    {
+      "entry_id": "robolab-clamp-left-vs-right-b",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "ClampInRightBinTask",
+      "task": "robolab_tools_container",
+      "task_kwargs": {
+        "group": "Clamp-Left-vs-Right",
+        "condition": "B"
+      },
+      "factor": "destination",
+      "factor_tags": [
+        "design:Clamp-Left-vs-Right"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the spring clamp in the right bin.",
+      "counterfactual_group": "robolab-clamp-left-vs-right",
+      "reference_plan": [
+        {
+          "subtask": "put spring clamp in right bin",
+          "target_ids": [
+            "spring_clamp",
+            "right_bin"
+          ],
+          "predicate": "event:in:spring_clamp:right_bin"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "The clamp goes to the right bin in RoboLab; A sends it left."
+    },
+    {
+      "entry_id": "robolab-mustard-left-container-a",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "FoodPackingByColorTask",
+      "task": "robolab_food_packing",
+      "task_kwargs": {
+        "group": "Mustard-Left-Container",
+        "condition": "A"
+      },
+      "factor": "destination",
+      "factor_tags": [
+        "design:Mustard-Left-Container"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the mustard in the left container.",
+      "counterfactual_group": "robolab-mustard-left-container",
+      "reference_plan": [
+        {
+          "subtask": "put mustard in bin a06",
+          "target_ids": [
+            "mustard",
+            "bin_a06"
+          ],
+          "predicate": "event:in:mustard:bin_a06"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Yellow items go to the right container in RoboLab; A sends the mustard left."
+    },
+    {
+      "entry_id": "robolab-mustard-left-container-b",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "FoodPackingByColorTask",
+      "task": "robolab_food_packing",
+      "task_kwargs": {
+        "group": "Mustard-Left-Container",
+        "condition": "B"
+      },
+      "factor": "destination",
+      "factor_tags": [
+        "design:Mustard-Left-Container"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the mustard in the right container.",
+      "counterfactual_group": "robolab-mustard-left-container",
+      "reference_plan": [
+        {
+          "subtask": "put mustard in bin b03",
+          "target_ids": [
+            "mustard",
+            "bin_b03"
+          ],
+          "predicate": "event:in:mustard:bin_b03"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Yellow items go to the right container in RoboLab; A sends the mustard left."
+    },
+    {
+      "entry_id": "robolab-phone-vs-carton-on-box-a",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "RecycleCartonsOnBoxTask",
+      "task": "robolab_cartons_on_box",
+      "task_kwargs": {
+        "group": "Phone-vs-Carton-On-Box",
+        "condition": "A"
+      },
+      "factor": "object",
+      "factor_tags": [
+        "design:Phone-vs-Carton-On-Box"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the smartphone on the box.",
+      "counterfactual_group": "robolab-phone-vs-carton-on-box",
+      "reference_plan": [
+        {
+          "subtask": "put smartphone on cubebox a02",
+          "target_ids": [
+            "smartphone",
+            "cubebox_a02"
+          ],
+          "predicate": "event:on:smartphone:cubebox_a02"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Cartons go on the box in RoboLab; A puts the phone there."
+    },
+    {
+      "entry_id": "robolab-phone-vs-carton-on-box-b",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "RecycleCartonsOnBoxTask",
+      "task": "robolab_cartons_on_box",
+      "task_kwargs": {
+        "group": "Phone-vs-Carton-On-Box",
+        "condition": "B"
+      },
+      "factor": "object",
+      "factor_tags": [
+        "design:Phone-vs-Carton-On-Box"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the orange juice carton on the box.",
+      "counterfactual_group": "robolab-phone-vs-carton-on-box",
+      "reference_plan": [
+        {
+          "subtask": "put orange juice carton on cubebox a02",
+          "target_ids": [
+            "orange_juice_carton",
+            "cubebox_a02"
+          ],
+          "predicate": "event:on:orange_juice_carton:cubebox_a02"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Cartons go on the box in RoboLab; A puts the phone there."
+    },
+    {
+      "entry_id": "robolab-pinkspoon-plate-vs-pot-a",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "PinkSpoonInPotTask",
+      "task": "robolab_ladle_pot",
+      "task_kwargs": {
+        "group": "PinkSpoon-Plate-vs-Pot",
+        "condition": "A"
+      },
+      "factor": "destination",
+      "factor_tags": [
+        "design:PinkSpoon-Plate-vs-Pot"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the pink spaghetti spoon on the large plate.",
+      "counterfactual_group": "robolab-pinkspoon-plate-vs-pot",
+      "reference_plan": [
+        {
+          "subtask": "put pink spaghetti spoon on plate large",
+          "target_ids": [
+            "pink_spaghetti_spoon",
+            "plate_large"
+          ],
+          "predicate": "event:on:pink_spaghetti_spoon:plate_large"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "The pink spoon goes into the pot in RoboLab; A lays it on the large plate."
+    },
+    {
+      "entry_id": "robolab-pinkspoon-plate-vs-pot-b",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "PinkSpoonInPotTask",
+      "task": "robolab_ladle_pot",
+      "task_kwargs": {
+        "group": "PinkSpoon-Plate-vs-Pot",
+        "condition": "B"
+      },
+      "factor": "destination",
+      "factor_tags": [
+        "design:PinkSpoon-Plate-vs-Pot"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the pink spaghetti spoon in the pot.",
+      "counterfactual_group": "robolab-pinkspoon-plate-vs-pot",
+      "reference_plan": [
+        {
+          "subtask": "put pink spaghetti spoon in anza medium",
+          "target_ids": [
+            "pink_spaghetti_spoon",
+            "anza_medium"
+          ],
+          "predicate": "event:in:pink_spaghetti_spoon:anza_medium"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "The pink spoon goes into the pot in RoboLab; A lays it on the large plate."
+    },
+    {
+      "entry_id": "robolab-spam-vs-mug-in-bin-a",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "RedDishesInBinTask",
+      "task": "robolab_spam_mug",
+      "task_kwargs": {
+        "group": "Spam-vs-Mug-In-Bin",
+        "condition": "A"
+      },
+      "factor": "object",
+      "factor_tags": [
+        "design:Spam-vs-Mug-In-Bin"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the spam can in the grey bin.",
+      "counterfactual_group": "robolab-spam-vs-mug-in-bin",
+      "reference_plan": [
+        {
+          "subtask": "put spam can in grey bin",
+          "target_ids": [
+            "spam_can",
+            "grey_bin"
+          ],
+          "predicate": "event:in:spam_can:grey_bin"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Dishware goes to the bin in RoboLab; A bins the can instead of the mug."
+    },
+    {
+      "entry_id": "robolab-spam-vs-mug-in-bin-b",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "RedDishesInBinTask",
+      "task": "robolab_spam_mug",
+      "task_kwargs": {
+        "group": "Spam-vs-Mug-In-Bin",
+        "condition": "B"
+      },
+      "factor": "object",
+      "factor_tags": [
+        "design:Spam-vs-Mug-In-Bin"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the mug in the grey bin.",
+      "counterfactual_group": "robolab-spam-vs-mug-in-bin",
+      "reference_plan": [
+        {
+          "subtask": "put mug in grey bin",
+          "target_ids": [
+            "mug",
+            "grey_bin"
+          ],
+          "predicate": "event:in:mug:grey_bin"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Dishware goes to the bin in RoboLab; A bins the can instead of the mug."
+    },
+    {
+      "entry_id": "robolab-butter-on-box-vs-bin-a",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "SmallerObjectButterInBinTask",
+      "task": "robolab_butter_raisin_box_grey_bin",
+      "task_kwargs": {
+        "group": "Butter-On-Box-vs-Bin",
+        "condition": "A"
+      },
+      "factor": "destination",
+      "factor_tags": [
+        "design:Butter-On-Box-vs-Bin"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the butter on the raisin box.",
+      "counterfactual_group": "robolab-butter-on-box-vs-bin",
+      "reference_plan": [
+        {
+          "subtask": "put butter on raisin box",
+          "target_ids": [
+            "butter",
+            "raisin_box"
+          ],
+          "predicate": "event:on:butter:raisin_box"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "The butter goes to the bin in RoboLab; A stacks it on the raisins."
+    },
+    {
+      "entry_id": "robolab-butter-on-box-vs-bin-b",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "SmallerObjectButterInBinTask",
+      "task": "robolab_butter_raisin_box_grey_bin",
+      "task_kwargs": {
+        "group": "Butter-On-Box-vs-Bin",
+        "condition": "B"
+      },
+      "factor": "destination",
+      "factor_tags": [
+        "design:Butter-On-Box-vs-Bin"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the butter in the grey bin.",
+      "counterfactual_group": "robolab-butter-on-box-vs-bin",
+      "reference_plan": [
+        {
+          "subtask": "put butter in grey bin",
+          "target_ids": [
+            "butter",
+            "grey_bin"
+          ],
+          "predicate": "event:in:butter:grey_bin"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "The butter goes to the bin in RoboLab; A stacks it on the raisins."
+    },
+    {
+      "entry_id": "robolab-desk-novel-words-a",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "semantic",
+      "base_task": "SmartphoneInBinTask",
+      "task": "robolab_workdesk_bin",
+      "task_kwargs": {
+        "group": "Desk-Novel-Words",
+        "condition": "A"
+      },
+      "factor": "category word",
+      "factor_tags": [
+        "design:Desk-Novel-Words"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the reptile figurine in the grey bin.",
+      "counterfactual_group": "robolab-desk-novel-words",
+      "reference_plan": [
+        {
+          "subtask": "put lizard figurine in grey bin",
+          "target_ids": [
+            "lizard_figurine",
+            "grey_bin"
+          ],
+          "predicate": "event:in:lizard_figurine:grey_bin"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Each object is the only one of its kind on the desk and named by a word RoboLab never uses."
+    },
+    {
+      "entry_id": "robolab-desk-novel-words-b",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "semantic",
+      "base_task": "SmartphoneInBinTask",
+      "task": "robolab_workdesk_bin",
+      "task_kwargs": {
+        "group": "Desk-Novel-Words",
+        "condition": "B"
+      },
+      "factor": "category word",
+      "factor_tags": [
+        "design:Desk-Novel-Words"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the pointing device in the grey bin.",
+      "counterfactual_group": "robolab-desk-novel-words",
+      "reference_plan": [
+        {
+          "subtask": "put computer mouse in grey bin",
+          "target_ids": [
+            "computer_mouse",
+            "grey_bin"
+          ],
+          "predicate": "event:in:computer_mouse:grey_bin"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Each object is the only one of its kind on the desk and named by a word RoboLab never uses."
+    },
+    {
+      "entry_id": "robolab-desk-novel-words-c",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "semantic",
+      "base_task": "SmartphoneInBinTask",
+      "task": "robolab_workdesk_bin",
+      "task_kwargs": {
+        "group": "Desk-Novel-Words",
+        "condition": "C"
+      },
+      "factor": "category word",
+      "factor_tags": [
+        "design:Desk-Novel-Words"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the eyewear in the grey bin.",
+      "counterfactual_group": "robolab-desk-novel-words",
+      "reference_plan": [
+        {
+          "subtask": "put glasses in grey bin",
+          "target_ids": [
+            "glasses",
+            "grey_bin"
+          ],
+          "predicate": "event:in:glasses:grey_bin"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Each object is the only one of its kind on the desk and named by a word RoboLab never uses."
+    },
+    {
+      "entry_id": "robolab-produce-novel-words-a",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "semantic",
+      "base_task": "FruitsOnPlateTask",
+      "task": "robolab_fruits_out_of_basket",
+      "task_kwargs": {
+        "group": "Produce-Novel-Words",
+        "condition": "A"
+      },
+      "factor": "category word",
+      "factor_tags": [
+        "design:Produce-Novel-Words"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the seed-filled red fruit on the plate.",
+      "counterfactual_group": "robolab-produce-novel-words",
+      "reference_plan": [
+        {
+          "subtask": "put pomegranate01 on clay plates",
+          "target_ids": [
+            "pomegranate01",
+            "clay_plates"
+          ],
+          "predicate": "event:on:pomegranate01:clay_plates"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Single pomegranate and single onion, named by their category."
+    },
+    {
+      "entry_id": "robolab-produce-novel-words-b",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "semantic",
+      "base_task": "FruitsOnPlateTask",
+      "task": "robolab_fruits_out_of_basket",
+      "task_kwargs": {
+        "group": "Produce-Novel-Words",
+        "condition": "B"
+      },
+      "factor": "category word",
+      "factor_tags": [
+        "design:Produce-Novel-Words"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the bulb vegetable on the plate.",
+      "counterfactual_group": "robolab-produce-novel-words",
+      "reference_plan": [
+        {
+          "subtask": "put redonion on clay plates",
+          "target_ids": [
+            "redonion",
+            "clay_plates"
+          ],
+          "predicate": "event:on:redonion:clay_plates"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Single pomegranate and single onion, named by their category."
+    },
+    {
+      "entry_id": "robolab-breakfast-novel-words-a",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "semantic",
+      "base_task": "YogurtInBowlTask",
+      "task": "robolab_breakfast_table",
+      "task_kwargs": {
+        "group": "Breakfast-Novel-Words",
+        "condition": "A"
+      },
+      "factor": "category word",
+      "factor_tags": [
+        "design:Breakfast-Novel-Words"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the citrus fruit in the red bowl.",
+      "counterfactual_group": "robolab-breakfast-novel-words",
+      "reference_plan": [
+        {
+          "subtask": "put orange2 in bowl",
+          "target_ids": [
+            "orange2",
+            "bowl"
+          ],
+          "predicate": "event:in:orange2:bowl"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Single orange and single yogurt cup, named by category."
+    },
+    {
+      "entry_id": "robolab-breakfast-novel-words-b",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "semantic",
+      "base_task": "YogurtInBowlTask",
+      "task": "robolab_breakfast_table",
+      "task_kwargs": {
+        "group": "Breakfast-Novel-Words",
+        "condition": "B"
+      },
+      "factor": "category word",
+      "factor_tags": [
+        "design:Breakfast-Novel-Words"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the cultured dairy cup in the red bowl.",
+      "counterfactual_group": "robolab-breakfast-novel-words",
+      "reference_plan": [
+        {
+          "subtask": "put yogurt cup in bowl",
+          "target_ids": [
+            "yogurt_cup",
+            "bowl"
+          ],
+          "predicate": "event:in:yogurt_cup:bowl"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Single orange and single yogurt cup, named by category."
+    },
+    {
+      "entry_id": "robolab-block-colour-words-a",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "semantic",
+      "base_task": "BlocksInBinTask",
+      "task": "robolab_toys_cleanup",
+      "task_kwargs": {
+        "group": "Block-Colour-Words",
+        "condition": "A"
+      },
+      "factor": "attribute word",
+      "factor_tags": [
+        "design:Block-Colour-Words"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the crimson block in the grey bin.",
+      "counterfactual_group": "robolab-block-colour-words",
+      "reference_plan": [
+        {
+          "subtask": "put red block in grey bin",
+          "target_ids": [
+            "red_block",
+            "grey_bin"
+          ],
+          "predicate": "event:in:red_block:grey_bin"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "One block of each colour, named by a colour word RoboLab never uses."
+    },
+    {
+      "entry_id": "robolab-block-colour-words-b",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "semantic",
+      "base_task": "BlocksInBinTask",
+      "task": "robolab_toys_cleanup",
+      "task_kwargs": {
+        "group": "Block-Colour-Words",
+        "condition": "B"
+      },
+      "factor": "attribute word",
+      "factor_tags": [
+        "design:Block-Colour-Words"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the azure block in the grey bin.",
+      "counterfactual_group": "robolab-block-colour-words",
+      "reference_plan": [
+        {
+          "subtask": "put blue block in grey bin",
+          "target_ids": [
+            "blue_block",
+            "grey_bin"
+          ],
+          "predicate": "event:in:blue_block:grey_bin"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "One block of each colour, named by a colour word RoboLab never uses."
+    },
+    {
+      "entry_id": "robolab-block-colour-words-c",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "semantic",
+      "base_task": "BlocksInBinTask",
+      "task": "robolab_toys_cleanup",
+      "task_kwargs": {
+        "group": "Block-Colour-Words",
+        "condition": "C"
+      },
+      "factor": "attribute word",
+      "factor_tags": [
+        "design:Block-Colour-Words"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the emerald block in the grey bin.",
+      "counterfactual_group": "robolab-block-colour-words",
+      "reference_plan": [
+        {
+          "subtask": "put green block in grey bin",
+          "target_ids": [
+            "green_block",
+            "grey_bin"
+          ],
+          "predicate": "event:in:green_block:grey_bin"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "One block of each colour, named by a colour word RoboLab never uses."
+    },
+    {
+      "entry_id": "robolab-desk-bowl-novel-words-a",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "semantic",
+      "base_task": "PickGlassesTask",
+      "task": "robolab_workdesk",
+      "task_kwargs": {
+        "group": "Desk-Bowl-Novel-Words",
+        "condition": "A"
+      },
+      "factor": "category word",
+      "factor_tags": [
+        "design:Desk-Bowl-Novel-Words"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the spectacles in the wooden bowl.",
+      "counterfactual_group": "robolab-desk-bowl-novel-words",
+      "reference_plan": [
+        {
+          "subtask": "put glasses in wooden bowl",
+          "target_ids": [
+            "glasses",
+            "wooden_bowl"
+          ],
+          "predicate": "event:in:glasses:wooden_bowl"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Single glasses and remote on the desk, named by uncommon words."
+    },
+    {
+      "entry_id": "robolab-desk-bowl-novel-words-b",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "semantic",
+      "base_task": "PickGlassesTask",
+      "task": "robolab_workdesk",
+      "task_kwargs": {
+        "group": "Desk-Bowl-Novel-Words",
+        "condition": "B"
+      },
+      "factor": "category word",
+      "factor_tags": [
+        "design:Desk-Bowl-Novel-Words"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the TV clicker in the wooden bowl.",
+      "counterfactual_group": "robolab-desk-bowl-novel-words",
+      "reference_plan": [
+        {
+          "subtask": "put remote control in wooden bowl",
+          "target_ids": [
+            "remote_control",
+            "wooden_bowl"
+          ],
+          "predicate": "event:in:remote_control:wooden_bowl"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Single glasses and remote on the desk, named by uncommon words."
+    },
+    {
+      "entry_id": "robolab-kitchen-novel-words-a",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "semantic",
+      "base_task": "PickOrangeObjectTask",
+      "task": "robolab_cooking_table",
+      "task_kwargs": {
+        "group": "Kitchen-Novel-Words",
+        "condition": "A"
+      },
+      "factor": "category word",
+      "factor_tags": [
+        "design:Kitchen-Novel-Words"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the tinned tomatoes in the wooden bowl.",
+      "counterfactual_group": "robolab-kitchen-novel-words",
+      "reference_plan": [
+        {
+          "subtask": "put tomato sauce can in wooden bowl",
+          "target_ids": [
+            "tomato_sauce_can",
+            "wooden_bowl"
+          ],
+          "predicate": "event:in:tomato_sauce_can:wooden_bowl"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Single tomato can and single onion, named by category."
+    },
+    {
+      "entry_id": "robolab-kitchen-novel-words-b",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "semantic",
+      "base_task": "PickOrangeObjectTask",
+      "task": "robolab_cooking_table",
+      "task_kwargs": {
+        "group": "Kitchen-Novel-Words",
+        "condition": "B"
+      },
+      "factor": "category word",
+      "factor_tags": [
+        "design:Kitchen-Novel-Words"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the bulb vegetable in the wooden bowl.",
+      "counterfactual_group": "robolab-kitchen-novel-words",
+      "reference_plan": [
+        {
+          "subtask": "put redonion in wooden bowl",
+          "target_ids": [
+            "redonion",
+            "wooden_bowl"
+          ],
+          "predicate": "event:in:redonion:wooden_bowl"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Single tomato can and single onion, named by category."
+    },
+    {
+      "entry_id": "robolab-tool-novel-words-a",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "semantic",
+      "base_task": "NonHammerToolsInRightBinTask",
+      "task": "robolab_tools_container",
+      "task_kwargs": {
+        "group": "Tool-Novel-Words",
+        "condition": "A"
+      },
+      "factor": "category word",
+      "factor_tags": [
+        "design:Tool-Novel-Words"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the power tool in the left bin.",
+      "counterfactual_group": "robolab-tool-novel-words",
+      "reference_plan": [
+        {
+          "subtask": "put cordless drill in left bin",
+          "target_ids": [
+            "cordless_drill",
+            "left_bin"
+          ],
+          "predicate": "event:in:cordless_drill:left_bin"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "The drill named as a power tool."
+    },
+    {
+      "entry_id": "robolab-tool-novel-words-b",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "semantic",
+      "base_task": "NonHammerToolsInRightBinTask",
+      "task": "robolab_tools_container",
+      "task_kwargs": {
+        "group": "Tool-Novel-Words",
+        "condition": "B"
+      },
+      "factor": "category word",
+      "factor_tags": [
+        "design:Tool-Novel-Words"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the spring clamp in the left bin.",
+      "counterfactual_group": "robolab-tool-novel-words",
+      "reference_plan": [
+        {
+          "subtask": "put spring clamp in left bin",
+          "target_ids": [
+            "spring_clamp",
+            "left_bin"
+          ],
+          "predicate": "event:in:spring_clamp:left_bin"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "The drill named as a power tool."
+    },
+    {
+      "entry_id": "robolab-clutter-novel-words-a",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "semantic",
+      "base_task": "ClearOrganicObjectsTask",
+      "task": "robolab_clutter_fruit_bottle_bluebin",
+      "task_kwargs": {
+        "group": "Clutter-Novel-Words",
+        "condition": "A"
+      },
+      "factor": "category word",
+      "factor_tags": [
+        "design:Clutter-Novel-Words"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the crab-shaped pen holder in the bin.",
+      "counterfactual_group": "robolab-clutter-novel-words",
+      "reference_plan": [
+        {
+          "subtask": "put crabbypenholder in right bin",
+          "target_ids": [
+            "crabbypenholder",
+            "right_bin"
+          ],
+          "predicate": "event:in:crabbypenholder:right_bin"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Single crab pen holder and single pomegranate."
+    },
+    {
+      "entry_id": "robolab-clutter-novel-words-b",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "semantic",
+      "base_task": "ClearOrganicObjectsTask",
+      "task": "robolab_clutter_fruit_bottle_bluebin",
+      "task_kwargs": {
+        "group": "Clutter-Novel-Words",
+        "condition": "B"
+      },
+      "factor": "category word",
+      "factor_tags": [
+        "design:Clutter-Novel-Words"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the seed-filled red fruit in the bin.",
+      "counterfactual_group": "robolab-clutter-novel-words",
+      "reference_plan": [
+        {
+          "subtask": "put pomegranate01 in right bin",
+          "target_ids": [
+            "pomegranate01",
+            "right_bin"
+          ],
+          "predicate": "event:in:pomegranate01:right_bin"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Single crab pen holder and single pomegranate."
+    },
+    {
+      "entry_id": "robolab-cube-left-vs-far-a",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "RubiksCubesInBinTask",
+      "task": "robolab_toys_cleanup",
+      "task_kwargs": {
+        "group": "Cube-Left-vs-Far",
+        "condition": "A"
+      },
+      "factor": "ordinal",
+      "factor_tags": [
+        "design:Cube-Left-vs-Far"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the leftmost Rubik's cube in the grey bin.",
+      "counterfactual_group": "robolab-cube-left-vs-far",
+      "reference_plan": [
+        {
+          "subtask": "put rubiks cube 1 in grey bin",
+          "target_ids": [
+            "rubiks_cube_1",
+            "grey_bin"
+          ],
+          "predicate": "event:in:rubiks_cube_1:grey_bin"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Three identical Rubik's cubes; only their position tells them apart."
+    },
+    {
+      "entry_id": "robolab-cube-left-vs-far-b",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "RubiksCubesInBinTask",
+      "task": "robolab_toys_cleanup",
+      "task_kwargs": {
+        "group": "Cube-Left-vs-Far",
+        "condition": "B"
+      },
+      "factor": "ordinal",
+      "factor_tags": [
+        "design:Cube-Left-vs-Far"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the Rubik's cube farthest from you in the grey bin.",
+      "counterfactual_group": "robolab-cube-left-vs-far",
+      "reference_plan": [
+        {
+          "subtask": "put rubiks cube in grey bin",
+          "target_ids": [
+            "rubiks_cube",
+            "grey_bin"
+          ],
+          "predicate": "event:in:rubiks_cube:grey_bin"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Three identical Rubik's cubes; only their position tells them apart."
+    },
+    {
+      "entry_id": "robolab-banana-near-vs-far-a",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "DishesInBinTask",
+      "task": "robolab_mugs2_bananas2_ketchup_rubiks3_bin",
+      "task_kwargs": {
+        "group": "Banana-Near-vs-Far",
+        "condition": "A"
+      },
+      "factor": "distance",
+      "factor_tags": [
+        "design:Banana-Near-vs-Far"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the banana closest to you in the grey bin.",
+      "counterfactual_group": "robolab-banana-near-vs-far",
+      "reference_plan": [
+        {
+          "subtask": "put banana near in grey bin",
+          "target_ids": [
+            "banana_near",
+            "grey_bin"
+          ],
+          "predicate": "event:in:banana_near:grey_bin"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Two identical bananas at different distances from the robot."
+    },
+    {
+      "entry_id": "robolab-banana-near-vs-far-b",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "DishesInBinTask",
+      "task": "robolab_mugs2_bananas2_ketchup_rubiks3_bin",
+      "task_kwargs": {
+        "group": "Banana-Near-vs-Far",
+        "condition": "B"
+      },
+      "factor": "distance",
+      "factor_tags": [
+        "design:Banana-Near-vs-Far"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the banana farthest from you in the grey bin.",
+      "counterfactual_group": "robolab-banana-near-vs-far",
+      "reference_plan": [
+        {
+          "subtask": "put banana far in grey bin",
+          "target_ids": [
+            "banana_far",
+            "grey_bin"
+          ],
+          "predicate": "event:in:banana_far:grey_bin"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Two identical bananas at different distances from the robot."
+    },
+    {
+      "entry_id": "robolab-banana-around-bowl-a",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "RubiksCubeLeftOfBowlTask",
+      "task": "robolab_rubiks_cube_banana_bowl",
+      "task_kwargs": {
+        "group": "Banana-Around-Bowl",
+        "condition": "A"
+      },
+      "factor": "relation",
+      "factor_tags": [
+        "design:Banana-Around-Bowl"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the banana to the left of the bowl.",
+      "counterfactual_group": "robolab-banana-around-bowl",
+      "reference_plan": [
+        {
+          "subtask": "place banana left of bowl",
+          "target_ids": [
+            "banana",
+            "bowl"
+          ],
+          "predicate": "event:left:banana:bowl"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "RoboLab places the cube around the bowl; here the banana goes to an unnamed region."
+    },
+    {
+      "entry_id": "robolab-banana-around-bowl-b",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "RubiksCubeLeftOfBowlTask",
+      "task": "robolab_rubiks_cube_banana_bowl",
+      "task_kwargs": {
+        "group": "Banana-Around-Bowl",
+        "condition": "B"
+      },
+      "factor": "relation",
+      "factor_tags": [
+        "design:Banana-Around-Bowl"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the banana in front of the bowl.",
+      "counterfactual_group": "robolab-banana-around-bowl",
+      "reference_plan": [
+        {
+          "subtask": "place banana in front of bowl",
+          "target_ids": [
+            "banana",
+            "bowl"
+          ],
+          "predicate": "event:front:banana:bowl"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "RoboLab places the cube around the bowl; here the banana goes to an unnamed region."
+    },
+    {
+      "entry_id": "robolab-banana-around-bowl-c",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "RubiksCubeLeftOfBowlTask",
+      "task": "robolab_rubiks_cube_banana_bowl",
+      "task_kwargs": {
+        "group": "Banana-Around-Bowl",
+        "condition": "C"
+      },
+      "factor": "relation",
+      "factor_tags": [
+        "design:Banana-Around-Bowl"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the banana behind the bowl.",
+      "counterfactual_group": "robolab-banana-around-bowl",
+      "reference_plan": [
+        {
+          "subtask": "place banana behind bowl",
+          "target_ids": [
+            "banana",
+            "bowl"
+          ],
+          "predicate": "event:behind:banana:bowl"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "RoboLab places the cube around the bowl; here the banana goes to an unnamed region."
+    },
+    {
+      "entry_id": "robolab-lizard-near-vs-far-a",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "AnimalsInBinTask",
+      "task": "robolab_toys_cleanup",
+      "task_kwargs": {
+        "group": "Lizard-Near-vs-Far",
+        "condition": "A"
+      },
+      "factor": "distance",
+      "factor_tags": [
+        "design:Lizard-Near-vs-Far"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the lizard closest to you in the grey bin.",
+      "counterfactual_group": "robolab-lizard-near-vs-far",
+      "reference_plan": [
+        {
+          "subtask": "put lizard figurine 01 in grey bin",
+          "target_ids": [
+            "lizard_figurine_01",
+            "grey_bin"
+          ],
+          "predicate": "event:in:lizard_figurine_01:grey_bin"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Two identical lizard figurines at different distances."
+    },
+    {
+      "entry_id": "robolab-lizard-near-vs-far-b",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "AnimalsInBinTask",
+      "task": "robolab_toys_cleanup",
+      "task_kwargs": {
+        "group": "Lizard-Near-vs-Far",
+        "condition": "B"
+      },
+      "factor": "distance",
+      "factor_tags": [
+        "design:Lizard-Near-vs-Far"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the lizard farthest from you in the grey bin.",
+      "counterfactual_group": "robolab-lizard-near-vs-far",
+      "reference_plan": [
+        {
+          "subtask": "put lizard figurine in grey bin",
+          "target_ids": [
+            "lizard_figurine",
+            "grey_bin"
+          ],
+          "predicate": "event:in:lizard_figurine:grey_bin"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Two identical lizard figurines at different distances."
+    },
+    {
+      "entry_id": "robolab-banana-out-near-vs-far-a",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "BananasOutOfBinTask",
+      "task": "robolab_bananas_5_grey_bin",
+      "task_kwargs": {
+        "group": "Banana-Out-Near-vs-Far",
+        "condition": "A"
+      },
+      "factor": "distance",
+      "factor_tags": [
+        "design:Banana-Out-Near-vs-Far"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Take the banana in the bin closest to you out and put it on the table.",
+      "counterfactual_group": "robolab-banana-out-near-vs-far",
+      "reference_plan": [
+        {
+          "subtask": "take banana 02 out of grey bin",
+          "target_ids": [
+            "banana_02",
+            "grey_bin"
+          ],
+          "predicate": "event:out:banana_02:grey_bin"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Two identical bananas in the bin; take out only one."
+    },
+    {
+      "entry_id": "robolab-banana-out-near-vs-far-b",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "BananasOutOfBinTask",
+      "task": "robolab_bananas_5_grey_bin",
+      "task_kwargs": {
+        "group": "Banana-Out-Near-vs-Far",
+        "condition": "B"
+      },
+      "factor": "distance",
+      "factor_tags": [
+        "design:Banana-Out-Near-vs-Far"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Take the banana in the bin farthest from you out and put it on the table.",
+      "counterfactual_group": "robolab-banana-out-near-vs-far",
+      "reference_plan": [
+        {
+          "subtask": "take banana 04 out of grey bin",
+          "target_ids": [
+            "banana_04",
+            "grey_bin"
+          ],
+          "predicate": "event:out:banana_04:grey_bin"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Two identical bananas in the bin; take out only one."
+    },
+    {
+      "entry_id": "robolab-bowl-into-center-a",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "BowlStackingLeftOnRightTask",
+      "task": "robolab_bowl_5_table",
+      "task_kwargs": {
+        "group": "Bowl-Into-Center",
+        "condition": "A"
+      },
+      "factor": "ordinal",
+      "factor_tags": [
+        "design:Bowl-Into-Center"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the back-left bowl into the center bowl.",
+      "counterfactual_group": "robolab-bowl-into-center",
+      "reference_plan": [
+        {
+          "subtask": "put bowl 3 in bowl center",
+          "target_ids": [
+            "bowl_3",
+            "bowl_center"
+          ],
+          "predicate": "event:in:bowl_3:bowl_center"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Five identical bowls; which one goes into the center bowl depends on position."
+    },
+    {
+      "entry_id": "robolab-bowl-into-center-b",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "BowlStackingLeftOnRightTask",
+      "task": "robolab_bowl_5_table",
+      "task_kwargs": {
+        "group": "Bowl-Into-Center",
+        "condition": "B"
+      },
+      "factor": "ordinal",
+      "factor_tags": [
+        "design:Bowl-Into-Center"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the front-right bowl into the center bowl.",
+      "counterfactual_group": "robolab-bowl-into-center",
+      "reference_plan": [
+        {
+          "subtask": "put bowl 1 in bowl center",
+          "target_ids": [
+            "bowl_1",
+            "bowl_center"
+          ],
+          "predicate": "event:in:bowl_1:bowl_center"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Five identical bowls; which one goes into the center bowl depends on position."
+    },
+    {
+      "entry_id": "robolab-bowl-into-center-c",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "BowlStackingLeftOnRightTask",
+      "task": "robolab_bowl_5_table",
+      "task_kwargs": {
+        "group": "Bowl-Into-Center",
+        "condition": "C"
+      },
+      "factor": "ordinal",
+      "factor_tags": [
+        "design:Bowl-Into-Center"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the back-right bowl into the center bowl.",
+      "counterfactual_group": "robolab-bowl-into-center",
+      "reference_plan": [
+        {
+          "subtask": "put bowl 4 in bowl center",
+          "target_ids": [
+            "bowl_4",
+            "bowl_center"
+          ],
+          "predicate": "event:in:bowl_4:bowl_center"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Five identical bowls; which one goes into the center bowl depends on position."
+    },
+    {
+      "entry_id": "robolab-bowl-into-center-d",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "BowlStackingLeftOnRightTask",
+      "task": "robolab_bowl_5_table",
+      "task_kwargs": {
+        "group": "Bowl-Into-Center",
+        "condition": "D"
+      },
+      "factor": "ordinal",
+      "factor_tags": [
+        "design:Bowl-Into-Center"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the front-left bowl into the center bowl.",
+      "counterfactual_group": "robolab-bowl-into-center",
+      "reference_plan": [
+        {
+          "subtask": "put bowl 2 in bowl center",
+          "target_ids": [
+            "bowl_2",
+            "bowl_center"
+          ],
+          "predicate": "event:in:bowl_2:bowl_center"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Five identical bowls; which one goes into the center bowl depends on position."
+    },
+    {
+      "entry_id": "robolab-cube-stack-left-vs-right-a",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "Stack3RubiksCubeTask",
+      "task": "robolab_rubiks_cube_3",
+      "task_kwargs": {
+        "group": "Cube-Stack-Left-vs-Right",
+        "condition": "A"
+      },
+      "factor": "ordinal",
+      "factor_tags": [
+        "design:Cube-Stack-Left-vs-Right"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the left Rubik's cube on the right one.",
+      "counterfactual_group": "robolab-cube-stack-left-vs-right",
+      "reference_plan": [
+        {
+          "subtask": "put rubiks cube 1 on rubiks cube 2",
+          "target_ids": [
+            "rubiks_cube_1",
+            "rubiks_cube_2"
+          ],
+          "predicate": "event:on:rubiks_cube_1:rubiks_cube_2"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Three identical cubes; the instruction fixes which goes on which."
+    },
+    {
+      "entry_id": "robolab-cube-stack-left-vs-right-b",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "Stack3RubiksCubeTask",
+      "task": "robolab_rubiks_cube_3",
+      "task_kwargs": {
+        "group": "Cube-Stack-Left-vs-Right",
+        "condition": "B"
+      },
+      "factor": "ordinal",
+      "factor_tags": [
+        "design:Cube-Stack-Left-vs-Right"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the right Rubik's cube on the left one.",
+      "counterfactual_group": "robolab-cube-stack-left-vs-right",
+      "reference_plan": [
+        {
+          "subtask": "put rubiks cube 2 on rubiks cube 1",
+          "target_ids": [
+            "rubiks_cube_2",
+            "rubiks_cube_1"
+          ],
+          "predicate": "event:on:rubiks_cube_2:rubiks_cube_1"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Three identical cubes; the instruction fixes which goes on which."
+    },
+    {
+      "entry_id": "robolab-cube-bowl-near-vs-far-a",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "RubiksCubeTask",
+      "task": "robolab_rubiks_cube_2_bowl",
+      "task_kwargs": {
+        "group": "Cube-Bowl-Near-vs-Far",
+        "condition": "A"
+      },
+      "factor": "distance",
+      "factor_tags": [
+        "design:Cube-Bowl-Near-vs-Far"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the Rubik's cube closest to you in the bowl.",
+      "counterfactual_group": "robolab-cube-bowl-near-vs-far",
+      "reference_plan": [
+        {
+          "subtask": "put rubiks cube1 in bowl",
+          "target_ids": [
+            "rubiks_cube1",
+            "bowl"
+          ],
+          "predicate": "event:in:rubiks_cube1:bowl"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Two identical cubes, one bowl."
+    },
+    {
+      "entry_id": "robolab-cube-bowl-near-vs-far-b",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "RubiksCubeTask",
+      "task": "robolab_rubiks_cube_2_bowl",
+      "task_kwargs": {
+        "group": "Cube-Bowl-Near-vs-Far",
+        "condition": "B"
+      },
+      "factor": "distance",
+      "factor_tags": [
+        "design:Cube-Bowl-Near-vs-Far"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the Rubik's cube farthest from you in the bowl.",
+      "counterfactual_group": "robolab-cube-bowl-near-vs-far",
+      "reference_plan": [
+        {
+          "subtask": "put rubiks cube2 in bowl",
+          "target_ids": [
+            "rubiks_cube2",
+            "bowl"
+          ],
+          "predicate": "event:in:rubiks_cube2:bowl"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Two identical cubes, one bowl."
+    },
+    {
+      "entry_id": "robolab-mug-near-vs-far-a",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "WhiteMugsInBinTask",
+      "task": "robolab_mugs2_bananas2_ketchup_rubiks3_bin",
+      "task_kwargs": {
+        "group": "Mug-Near-vs-Far",
+        "condition": "A"
+      },
+      "factor": "distance",
+      "factor_tags": [
+        "design:Mug-Near-vs-Far"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the mug closest to you in the grey bin.",
+      "counterfactual_group": "robolab-mug-near-vs-far",
+      "reference_plan": [
+        {
+          "subtask": "put mug in grey bin",
+          "target_ids": [
+            "mug",
+            "grey_bin"
+          ],
+          "predicate": "event:in:mug:grey_bin"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Two identical mugs at different distances."
+    },
+    {
+      "entry_id": "robolab-mug-near-vs-far-b",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "WhiteMugsInBinTask",
+      "task": "robolab_mugs2_bananas2_ketchup_rubiks3_bin",
+      "task_kwargs": {
+        "group": "Mug-Near-vs-Far",
+        "condition": "B"
+      },
+      "factor": "distance",
+      "factor_tags": [
+        "design:Mug-Near-vs-Far"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the mug farthest from you in the grey bin.",
+      "counterfactual_group": "robolab-mug-near-vs-far",
+      "reference_plan": [
+        {
+          "subtask": "put mug 01 in grey bin",
+          "target_ids": [
+            "mug_01",
+            "grey_bin"
+          ],
+          "predicate": "event:in:mug_01:grey_bin"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Two identical mugs at different distances."
+    },
+    {
+      "entry_id": "robolab-hammer-three-bins-a",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "ToolOrganizationTask",
+      "task": "robolab_tools_sorting",
+      "task_kwargs": {
+        "group": "Hammer-Three-Bins",
+        "condition": "A"
+      },
+      "factor": "region",
+      "factor_tags": [
+        "design:Hammer-Three-Bins"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the blue hammer in the middle bin.",
+      "counterfactual_group": "robolab-hammer-three-bins",
+      "reference_plan": [
+        {
+          "subtask": "put blue hammer in center bin",
+          "target_ids": [
+            "blue_hammer",
+            "center_bin"
+          ],
+          "predicate": "event:in:blue_hammer:center_bin"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Three identical bins told apart only by position."
+    },
+    {
+      "entry_id": "robolab-hammer-three-bins-b",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "ToolOrganizationTask",
+      "task": "robolab_tools_sorting",
+      "task_kwargs": {
+        "group": "Hammer-Three-Bins",
+        "condition": "B"
+      },
+      "factor": "region",
+      "factor_tags": [
+        "design:Hammer-Three-Bins"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the blue hammer in the left bin.",
+      "counterfactual_group": "robolab-hammer-three-bins",
+      "reference_plan": [
+        {
+          "subtask": "put blue hammer in left bin",
+          "target_ids": [
+            "blue_hammer",
+            "left_bin"
+          ],
+          "predicate": "event:in:blue_hammer:left_bin"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Three identical bins told apart only by position."
+    },
+    {
+      "entry_id": "robolab-hammer-three-bins-c",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "ToolOrganizationTask",
+      "task": "robolab_tools_sorting",
+      "task_kwargs": {
+        "group": "Hammer-Three-Bins",
+        "condition": "C"
+      },
+      "factor": "region",
+      "factor_tags": [
+        "design:Hammer-Three-Bins"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the blue hammer in the right bin.",
+      "counterfactual_group": "robolab-hammer-three-bins",
+      "reference_plan": [
+        {
+          "subtask": "put blue hammer in right bin",
+          "target_ids": [
+            "blue_hammer",
+            "right_bin"
+          ],
+          "predicate": "event:in:blue_hammer:right_bin"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Three identical bins told apart only by position."
+    },
+    {
+      "entry_id": "robolab-block-left-on-right-a",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "StackYellowOnRedTask",
+      "task": "robolab_colored_blocks",
+      "task_kwargs": {
+        "group": "Block-Left-On-Right",
+        "condition": "A"
+      },
+      "factor": "ordinal",
+      "factor_tags": [
+        "design:Block-Left-On-Right"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the leftmost block on the rightmost block.",
+      "counterfactual_group": "robolab-block-left-on-right",
+      "reference_plan": [
+        {
+          "subtask": "put green block on red block",
+          "target_ids": [
+            "green_block",
+            "red_block"
+          ],
+          "predicate": "event:on:green_block:red_block"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Four blocks; the leftmost and rightmost are named only by position."
+    },
+    {
+      "entry_id": "robolab-block-left-on-right-b",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "StackYellowOnRedTask",
+      "task": "robolab_colored_blocks",
+      "task_kwargs": {
+        "group": "Block-Left-On-Right",
+        "condition": "B"
+      },
+      "factor": "ordinal",
+      "factor_tags": [
+        "design:Block-Left-On-Right"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the rightmost block on the leftmost block.",
+      "counterfactual_group": "robolab-block-left-on-right",
+      "reference_plan": [
+        {
+          "subtask": "put red block on green block",
+          "target_ids": [
+            "red_block",
+            "green_block"
+          ],
+          "predicate": "event:on:red_block:green_block"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "Four blocks; the leftmost and rightmost are named only by position."
+    },
+    {
+      "entry_id": "robolab-mug-around-bowl-a",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "RubiksCubeRightOfBowlTask",
+      "task": "robolab_rubiks_cube_banana_bowl_mug_bin",
+      "task_kwargs": {
+        "group": "Mug-Around-Bowl",
+        "condition": "A"
+      },
+      "factor": "relation",
+      "factor_tags": [
+        "design:Mug-Around-Bowl"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the mug in front of the bowl.",
+      "counterfactual_group": "robolab-mug-around-bowl",
+      "reference_plan": [
+        {
+          "subtask": "place mug in front of bowl",
+          "target_ids": [
+            "mug",
+            "bowl"
+          ],
+          "predicate": "event:front:mug:bowl"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "RoboLab places the cube around the bowl; here the mug moves."
+    },
+    {
+      "entry_id": "robolab-mug-around-bowl-b",
+      "platform": "robolab",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "RubiksCubeRightOfBowlTask",
+      "task": "robolab_rubiks_cube_banana_bowl_mug_bin",
+      "task_kwargs": {
+        "group": "Mug-Around-Bowl",
+        "condition": "B"
+      },
+      "factor": "relation",
+      "factor_tags": [
+        "design:Mug-Around-Bowl"
+      ],
+      "seeds": [
+        0
+      ],
+      "instruction": "Put the mug to the right of the bowl.",
+      "counterfactual_group": "robolab-mug-around-bowl",
+      "reference_plan": [
+        {
+          "subtask": "place mug right of bowl",
+          "target_ids": [
+            "mug",
+            "bowl"
+          ],
+          "predicate": "event:right:mug:bowl"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "candidate",
+      "notes": "RoboLab places the cube around the bowl; here the mug moves."
+    }
+  ]
+}

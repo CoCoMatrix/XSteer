@@ -1,0 +1,242 @@
+{
+  "PnPBottleToCabinetClose": {
+    "hdf5": {
+      "bytes": 696107344,
+      "sha256": "10cc13519319ed35383d39424a21b2784d33e8d7677e7a2e711560f58bc72528"
+    },
+    "episodes": {
+      "bytes": 276890,
+      "git_blob": "7b3f8fcfad9c491b18499fd083aee2cd468fc57d"
+    }
+  },
+  "PnPCanToDrawerClose": {
+    "hdf5": {
+      "bytes": 650417696,
+      "sha256": "d1674fff707c4c3e957b2de005f3e795e602130d978fd91568d23d070114bcc5"
+    },
+    "episodes": {
+      "bytes": 252890,
+      "git_blob": "014dfe8e314a0bd279a3683892d5bf6439d49201"
+    }
+  },
+  "PnPCupToDrawerClose": {
+    "hdf5": {
+      "bytes": 641766039,
+      "sha256": "5fa409e9ab159e7d72b65f3cfa5d0e9665f2ab094d2e2974790d27833a57c378"
+    },
+    "episodes": {
+      "bytes": 252891,
+      "git_blob": "e3d4f035a0f5646417e854c7a8a1dd2d9b757b16"
+    }
+  },
+  "PnPMilkToMicrowaveClose": {
+    "hdf5": {
+      "bytes": 739832282,
+      "sha256": "5677ad3ff4dd6fad0c8288916dfcf43633687d82308e73aab11935176254860f"
+    },
+    "episodes": {
+      "bytes": 271896,
+      "git_blob": "e2c64edcd578af4c253dcd1ff818f51795fba0cf"
+    }
+  },
+  "PnPPotatoToMicrowaveClose": {
+    "hdf5": {
+      "bytes": 725598846,
+      "sha256": "ba70f905bc7c81a14479b760e6872d5a9aeb4372529897225631b0b7ff183fa7"
+    },
+    "episodes": {
+      "bytes": 279894,
+      "git_blob": "5618dd02cade8e90d773602b3630f7115d673388"
+    }
+  },
+  "PnPWineToCabinetClose": {
+    "hdf5": {
+      "bytes": 815958362,
+      "sha256": "5de641a81c141d486adc8efc2a28a7faf344903f5d806f21cc04302e202dd8a2"
+    },
+    "episodes": {
+      "bytes": 261907,
+      "git_blob": "79755ee4b05c7f5ca5242c2968f0517d62adfecf"
+    }
+  },
+  "PosttrainPnPNovelFromCuttingboardToBasketSplitA": {
+    "hdf5": {
+      "bytes": 538530846,
+      "sha256": "0222a95c3d8dc418adc63dd42e9e2e88cf69257eb3718ad022c2872a8126ad29"
+    },
+    "episodes": {
+      "bytes": 340992,
+      "git_blob": "ae328e42d941b51fa184f4416eb24c9352347970"
+    }
+  },
+  "PosttrainPnPNovelFromCuttingboardToCardboardboxSplitA": {
+    "hdf5": {
+      "bytes": 503615463,
+      "sha256": "38ac208cee85ab78f1db18f1aa318cf737d4c45c6ba5e5b3f6e6e3ab4960520c"
+    },
+    "episodes": {
+      "bytes": 366051,
+      "git_blob": "2111b1665729b46bcf7e5034cae58201ec220b16"
+    }
+  },
+  "PosttrainPnPNovelFromCuttingboardToPanSplitA": {
+    "hdf5": {
+      "bytes": 485449695,
+      "sha256": "c38f0f3e49416e43511e4a22f075c65e6768b3e5fa88d888f9de624b23a4750f"
+    },
+    "episodes": {
+      "bytes": 328994,
+      "git_blob": "51e2ee26af87d15684fd7a97d51b1e950d9cf766"
+    }
+  },
+  "PosttrainPnPNovelFromCuttingboardToPotSplitA": {
+    "hdf5": {
+      "bytes": 517555718,
+      "sha256": "e8b9879b1588766e70d7086ba7c15153d9fa923d2071a6f3c9e56400c450ba3f"
+    },
+    "episodes": {
+      "bytes": 328853,
+      "git_blob": "8adb4d88be26fcf469942b73b54240efebc5f3ee"
+    }
+  },
+  "PosttrainPnPNovelFromCuttingboardToTieredbasketSplitA": {
+    "hdf5": {
+      "bytes": 563031484,
+      "sha256": "d3c9b2b4a0e7191bf03fb9d4c598f3e99b83ff814a2a064663a89aa35aa31f5f"
+    },
+    "episodes": {
+      "bytes": 365965,
+      "git_blob": "a3ad3c566bdde924b9cbfb54790966cb0cf9d098"
+    }
+  },
+  "PosttrainPnPNovelFromPlacematToBasketSplitA": {
+    "hdf5": {
+      "bytes": 441348160,
+      "sha256": "526e46fae32e8de3c7e7427797e9eb4a05e91373c615be953de9076a56c4c34f"
+    },
+    "episodes": {
+      "bytes": 323975,
+      "git_blob": "44b93cb4699d8daac7729fc1d261a05eb344b5fa"
+    }
+  },
+  "PosttrainPnPNovelFromPlacematToBowlSplitA": {
+    "hdf5": {
+      "bytes": 508267133,
+      "sha256": "85fbb41f8046c525146dec1cfa657322144f5d9415109cab3cebac0ca0a291d6"
+    },
+    "episodes": {
+      "bytes": 315874,
+      "git_blob": "952d4b622274f9e7113d46aad173091dfd842401"
+    }
+  },
+  "PosttrainPnPNovelFromPlacematToPlateSplitA": {
+    "hdf5": {
+      "bytes": 462867986,
+      "sha256": "64884adfea6072f492c3b8c6eddb364a1afa00385b28918ca32e028f9a7134c0"
+    },
+    "episodes": {
+      "bytes": 319855,
+      "git_blob": "dfe92092cdc9eaf2f91c812ae92ade86d8c11d90"
+    }
+  },
+  "PosttrainPnPNovelFromPlacematToTieredshelfSplitA": {
+    "hdf5": {
+      "bytes": 727750618,
+      "sha256": "1676e4fb0fe13a6813b828fde2365608d676bc062af37a44be8a03408e09ed5b"
+    },
+    "episodes": {
+      "bytes": 344968,
+      "git_blob": "d6fd7d863fee38416d2e2b680752af36655aa68e"
+    }
+  },
+  "PosttrainPnPNovelFromPlateToBowlSplitA": {
+    "hdf5": {
+      "bytes": 532743060,
+      "sha256": "a228c570cb3b05abb7821e15f85e84cfd90bce3d3ac4feebf5f48e9d70cfaac2"
+    },
+    "episodes": {
+      "bytes": 303992,
+      "git_blob": "75d41c7d58017859ab5d4e6c5ba2089ff86b07e6"
+    }
+  },
+  "PosttrainPnPNovelFromPlateToCardboardboxSplitA": {
+    "hdf5": {
+      "bytes": 543779741,
+      "sha256": "faa3bb0a59336abe34e3aa0d5a858322b13b0cd3bdc36be53d5cae85d4387493"
+    },
+    "episodes": {
+      "bytes": 336946,
+      "git_blob": "2ce682f85471b5215a57a8ac179efb6a7fc971ab"
+    }
+  },
+  "PosttrainPnPNovelFromPlateToPanSplitA": {
+    "hdf5": {
+      "bytes": 541169010,
+      "sha256": "716469695d39e89e32ade4199da46d2e12a52aa6f20c1e89e569d1c40d8bf42d"
+    },
+    "episodes": {
+      "bytes": 299882,
+      "git_blob": "edbb9f9f6260855b491d849fa5abacf68c0071bc"
+    }
+  },
+  "PosttrainPnPNovelFromPlateToPlateSplitA": {
+    "hdf5": {
+      "bytes": 497364935,
+      "sha256": "3c92e164b076c17cacd8de53cfc2da643cc9357de16282d4098973162a61ab35"
+    },
+    "episodes": {
+      "bytes": 307844,
+      "git_blob": "606f13fc774f50784a7897d2f3a045ff41df0709"
+    }
+  },
+  "PosttrainPnPNovelFromTrayToCardboardboxSplitA": {
+    "hdf5": {
+      "bytes": 458426223,
+      "sha256": "7640ea46b610fa36b4ebbd7c93373f0c4a45dc60333b07592b48ae3c810557a1"
+    },
+    "episodes": {
+      "bytes": 333003,
+      "git_blob": "173588588c2c4495e60b6e4debac84d0288b1c22"
+    }
+  },
+  "PosttrainPnPNovelFromTrayToPlateSplitA": {
+    "hdf5": {
+      "bytes": 538545637,
+      "sha256": "4c9ff4d72f20b52c8bfe007eab0f2e960b2341d253a2263c42650a26abd21df3"
+    },
+    "episodes": {
+      "bytes": 303972,
+      "git_blob": "40bac7675cfd03ad24d948ea87ed481f9e345d63"
+    }
+  },
+  "PosttrainPnPNovelFromTrayToPotSplitA": {
+    "hdf5": {
+      "bytes": 453117102,
+      "sha256": "3f4fe2fc5d2fe8742140d8eed1abe1df98cc19296a072bdef77678e4a03ac706"
+    },
+    "episodes": {
+      "bytes": 296095,
+      "git_blob": "e29aaa1c083bf6f16023f598f21fb8869b65334b"
+    }
+  },
+  "PosttrainPnPNovelFromTrayToTieredbasketSplitA": {
+    "hdf5": {
+      "bytes": 641294479,
+      "sha256": "f8d2cf29412251e67fc3525406d7ef6cee1b882a1f1362fac6f56568b907537f"
+    },
+    "episodes": {
+      "bytes": 332806,
+      "git_blob": "c355f398c063d909c0910c573bef38fe237d8ea0"
+    }
+  },
+  "PosttrainPnPNovelFromTrayToTieredshelfSplitA": {
+    "hdf5": {
+      "bytes": 752018796,
+      "sha256": "d9688f3c2ec1d162b3f67396854cb6783d109a5ad1c0c8afdf325823d84759fd"
+    },
+    "episodes": {
+      "bytes": 329004,
+      "git_blob": "dbb4d39c4525eb67f58def03b94b0fe8a3ebc47c"
+    }
+  }
+}

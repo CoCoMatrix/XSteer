@@ -1,0 +1,36 @@
+{
+  "WorkspaceId": "<WORKSPACE>",
+  "ResourceId": "<RESOURCE_POOL>",
+  "DisplayName": "zero-wam-robocasa365",
+  "JobType": "PyTorchJob",
+  "Priority": 9,
+  "Accessibility": "PRIVATE",
+  "UserCommand": "bash \"<PACKAGE>/benchmarks/robocasa365/code/launch.sh\"",
+  "JobSpecs": [
+    {
+      "Type": "Worker",
+      "Image": "<TRAINING_IMAGE>",
+      "PodCount": 3,
+      "ResourceConfig": {
+        "CPU": "24",
+        "GPU": "8",
+        "Memory": "430Gi",
+        "SharedMemory": "48Gi"
+      }
+    }
+  ],
+  "DataSources": [
+    {
+      "MountPath": "<MOUNT_PATH>",
+      "DataSourceId": "<DATA_SOURCE>"
+    }
+  ],
+  "Envs": {
+    "MODEL": "<MODEL>",
+    "RUN": "<RUN>",
+    "EMPTY_TEXT_EMB": "<EMPTY_TEXT_EMB>",
+    "RUNTIME": "<RUNTIME>",
+    "WANDB_RUN_ID": "<WANDB_RUN_ID>",
+    "INPUT_ROOT": "<INPUT_ROOT>"
+  }
+}

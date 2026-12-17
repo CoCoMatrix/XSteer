@@ -1,0 +1,385 @@
+{
+  "scope": "Supplied annotated training sample only; full D0 must be provided separately before freezing.",
+  "training_tasks": 40,
+  "covered_tasks": 40,
+  "missing_tasks": [],
+  "episodes": 154,
+  "segment_witnesses": {
+    "place_mouse_pad": [
+      {
+        "task": "place_mouse_pad",
+        "episode": "21"
+      },
+      {
+        "task": "place_mouse_pad",
+        "episode": "34"
+      },
+      {
+        "task": "place_mouse_pad",
+        "episode": "38"
+      }
+    ],
+    "press_stapler": [
+      {
+        "task": "press_stapler",
+        "episode": "8"
+      },
+      {
+        "task": "press_stapler",
+        "episode": "21"
+      },
+      {
+        "task": "press_stapler",
+        "episode": "30"
+      },
+      {
+        "task": "press_stapler",
+        "episode": "33"
+      }
+    ],
+    "place_phone_stand": [
+      {
+        "task": "place_phone_stand",
+        "episode": "10"
+      },
+      {
+        "task": "place_phone_stand",
+        "episode": "11"
+      },
+      {
+        "task": "place_phone_stand",
+        "episode": "28"
+      },
+      {
+        "task": "place_phone_stand",
+        "episode": "35"
+      }
+    ],
+    "place_empty_cup": [
+      {
+        "task": "place_empty_cup",
+        "episode": "20"
+      },
+      {
+        "task": "place_empty_cup",
+        "episode": "26"
+      },
+      {
+        "task": "place_empty_cup",
+        "episode": "38"
+      },
+      {
+        "task": "place_empty_cup",
+        "episode": "39"
+      }
+    ],
+    "turn_switch": [
+      {
+        "task": "turn_switch",
+        "episode": "0"
+      },
+      {
+        "task": "turn_switch",
+        "episode": "27"
+      }
+    ],
+    "place_container_plate": [
+      {
+        "task": "place_container_plate",
+        "episode": "28"
+      },
+      {
+        "task": "place_container_plate",
+        "episode": "45"
+      },
+      {
+        "task": "place_container_plate",
+        "episode": "49"
+      }
+    ],
+    "handover_block": [
+      {
+        "task": "handover_block",
+        "episode": "3"
+      },
+      {
+        "task": "handover_block",
+        "episode": "10"
+      },
+      {
+        "task": "handover_block",
+        "episode": "20"
+      },
+      {
+        "task": "handover_block",
+        "episode": "24"
+      }
+    ],
+    "click_bell": [
+      {
+        "task": "click_bell",
+        "episode": "1"
+      },
+      {
+        "task": "click_bell",
+        "episode": "31"
+      },
+      {
+        "task": "click_bell",
+        "episode": "32"
+      },
+      {
+        "task": "click_bell",
+        "episode": "38"
+      }
+    ],
+    "put_object_cabinet": [
+      {
+        "task": "put_object_cabinet",
+        "episode": "31"
+      },
+      {
+        "task": "put_object_cabinet",
+        "episode": "36"
+      }
+    ]
+  },
+  "variants": [
+    {
+      "entry_id": "RT-COMP-001",
+      "sequence": [
+        [
+          "pick",
+          "mouse"
+        ],
+        [
+          "place",
+          "mouse"
+        ],
+        [
+          "interact",
+          "stapler"
+        ],
+        [
+          "pick",
+          "phone"
+        ],
+        [
+          "place",
+          "phone"
+        ]
+      ],
+      "matching_training_episodes": []
+    },
+    {
+      "entry_id": "RT-COMP-001-B",
+      "sequence": [
+        [
+          "pick",
+          "phone"
+        ],
+        [
+          "place",
+          "phone"
+        ],
+        [
+          "interact",
+          "stapler"
+        ],
+        [
+          "pick",
+          "mouse"
+        ],
+        [
+          "place",
+          "mouse"
+        ]
+      ],
+      "matching_training_episodes": []
+    },
+    {
+      "entry_id": "RT-COMP-002",
+      "sequence": [
+        [
+          "pick",
+          "cup"
+        ],
+        [
+          "place",
+          "cup"
+        ],
+        [
+          "interact",
+          "switch"
+        ],
+        [
+          "pick",
+          "bowl"
+        ],
+        [
+          "place",
+          "bowl"
+        ]
+      ],
+      "matching_training_episodes": []
+    },
+    {
+      "entry_id": "RT-COMP-002-B",
+      "sequence": [
+        [
+          "pick",
+          "bowl"
+        ],
+        [
+          "place",
+          "bowl"
+        ],
+        [
+          "interact",
+          "switch"
+        ],
+        [
+          "pick",
+          "cup"
+        ],
+        [
+          "place",
+          "cup"
+        ]
+      ],
+      "matching_training_episodes": []
+    },
+    {
+      "entry_id": "RT-COMP-003",
+      "sequence": [
+        [
+          "pick",
+          "block"
+        ],
+        [
+          "place",
+          "block"
+        ],
+        [
+          "pick",
+          "block"
+        ],
+        [
+          "place",
+          "block"
+        ],
+        [
+          "interact",
+          "bell"
+        ],
+        [
+          "pick",
+          "mouse"
+        ],
+        [
+          "place",
+          "mouse"
+        ]
+      ],
+      "matching_training_episodes": []
+    },
+    {
+      "entry_id": "RT-COMP-003-B",
+      "sequence": [
+        [
+          "pick",
+          "mouse"
+        ],
+        [
+          "place",
+          "mouse"
+        ],
+        [
+          "interact",
+          "bell"
+        ],
+        [
+          "pick",
+          "block"
+        ],
+        [
+          "place",
+          "block"
+        ],
+        [
+          "pick",
+          "block"
+        ],
+        [
+          "place",
+          "block"
+        ]
+      ],
+      "matching_training_episodes": []
+    },
+    {
+      "entry_id": "RT-COMP-004",
+      "sequence": [
+        [
+          "pick",
+          "rubikscube"
+        ],
+        [
+          "interact",
+          "cabinet"
+        ],
+        [
+          "place",
+          "rubikscube"
+        ],
+        [
+          "interact",
+          "switch"
+        ],
+        [
+          "pick",
+          "bowl"
+        ],
+        [
+          "place",
+          "bowl"
+        ]
+      ],
+      "matching_training_episodes": []
+    },
+    {
+      "entry_id": "RT-COMP-004-B",
+      "sequence": [
+        [
+          "pick",
+          "bowl"
+        ],
+        [
+          "place",
+          "bowl"
+        ],
+        [
+          "interact",
+          "switch"
+        ],
+        [
+          "pick",
+          "rubikscube"
+        ],
+        [
+          "interact",
+          "cabinet"
+        ],
+        [
+          "place",
+          "rubikscube"
+        ]
+      ],
+      "matching_training_episodes": []
+    }
+  ],
+  "passed": true,
+  "full_d0_verified": false,
+  "manifest_sha256": "2c5bb8b89b4304445ead78313672683e9d32200708307c68d4b3a49a128f5f43",
+  "train_split_sha256": "a84ed6096cf8de172545879a625acae015b2a443d38c1654bcbaac1ed7956598"
+}

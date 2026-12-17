@@ -1,0 +1,119 @@
+{
+  "revision": "1127bda94f172d757386945af3eb3a6754d1a4e6",
+  "repo": "RoboDojo-Benchmark/RoboDojo",
+  "repo_type": "dataset",
+  "base_manifest": "assets-stack-bowls.json",
+  "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/0/push_T_0.json",
+  "objects": [
+    {
+      "label": "t",
+      "category": "t",
+      "category_idx": 0,
+      "default_pos": [
+        -0.41749571445048334,
+        -0.11693272251755801,
+        0.7725
+      ],
+      "default_ori": [
+        -0.9894193365550858,
+        0.0,
+        0.0,
+        -0.14508403237742568
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "label": "target_t",
+      "category": "t_cushion",
+      "category_idx": 0,
+      "default_pos": [
+        -0.11133503448175883,
+        -0.19408636138063962,
+        0.765
+      ],
+      "default_ori": [
+        0.37255282262781525,
+        0.0,
+        0.0,
+        0.9280109882711776
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "label": "camera_stand",
+      "category": "camera_stand",
+      "category_idx": 0,
+      "default_pos": [
+        0.0,
+        -0.47,
+        0.765
+      ],
+      "default_ori": [
+        0.707,
+        -0.707,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  ],
+  "files": [
+    {
+      "rfilename": "Assets/Eval_Layout/RoboDojo/arx_x5/0/push_T_0.json",
+      "size": 4181,
+      "sha256": "5d6c4c37b2715479cb6a16f6d1200c5de740f1fbbaa216640b3b8828295f0b07"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Geometry/camera_stand/00000/metadata.json",
+      "size": 2414,
+      "sha256": "981392df89e5a45a28c0240ef0cb289b778550ec7ad49e98419a813865bb3d30"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Geometry/camera_stand/00000/object.usd",
+      "size": 8103315,
+      "sha256": "6c4b9ec4cd325f6e47d862b87e7dddbe9adc5e9a5aa0f04224c47d0f16a600a8"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Geometry/t_cushion/00000/description.json",
+      "size": 8385,
+      "sha256": "6f3070ef0e54033e478c32f896597857fa0ebd6bf14702f4d7ca19020773858e"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Geometry/t_cushion/00000/metadata.json",
+      "size": 3874,
+      "sha256": "5db39d764136c7aa8fc506e529322f5fcb1901349eeb5f6bf53d227b36215e9c"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Geometry/t_cushion/00000/object.usdz",
+      "size": 8862,
+      "sha256": "4823fa3cfaf1a41cd26dd29deca0f5549da20f1211284d5d944618701a2115bf"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/t/00000/description.json",
+      "size": 7748,
+      "sha256": "42886211c6b212f6b274a58f56245a898d344e7f41869859edce07402f6bc663"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/t/00000/metadata.json",
+      "size": 3420,
+      "sha256": "4b40f7225308b3bede5b33947853800b86b20266ff2a0c5947b1a884182e1a25"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/t/00000/object.usdz",
+      "size": 10357,
+      "sha256": "98bae9ae3dddf67e58004695930c09f3d36f715dfa2bf5d65d1ed2b7179fa493"
+    }
+  ]
+}

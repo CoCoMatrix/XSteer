@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+
+# Data, checkpoints and run outputs never go into git (see README: 数据与大文件)
+data/
+outputs/
+results/
+checkpoints/
+wandb/
+*.hdf5
+*.h5
+*.npz
+*.zarr/
+*.mp4
+*.pt
+*.ckpt
+*.safetensors
+
+# Local settings
+.env
+.vscode/
+.idea/
+.DS_Store
+._*
+
+# Recorded settled start states of the RoboDojo pour-chain layouts (small, versioned).
+!platforms/robodojo/env/layouts/*/*.state.npz
+
+# Small initial-state corrections for LIBERO object replacements.
+!platforms/libero/tasks/instruct_states/xsteer_*.npz
+
+# Reviewed Iterate tables and paired outcomes.
+!iterate/results/

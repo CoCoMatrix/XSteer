@@ -1,0 +1,673 @@
+{
+  "revision": "1127bda94f172d757386945af3eb3a6754d1a4e6",
+  "robodojo_commit": "fbfbbcb3801397fa00dcffaef3ca64d97c3fe76f",
+  "scope": "Official eval set 0/index 0; inspected development pilot, not held-out",
+  "task": "put_bottles_into_dustbin_motion",
+  "base_task": "put_bottles_into_dustbin",
+  "asset_manifests": [
+    "assets-stack-bowls.json",
+    "assets-put-bottles-into-dustbin-motion.json"
+  ],
+  "runtime_layout_source": "Official mother-task SeedManager; SHA-256 checked by existing task implementation. This copy preserves upstream bytes for review and installation; it is not raised a second time.",
+  "layouts": [
+    {
+      "pilot_seed": 0,
+      "layout_set": 0,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/put_bottles_into_dustbin_0.json",
+      "sha256": "3c2168f460d48dde2d72d55429f1af7e850725b642dfcb8c8d5e31ed2ec25537",
+      "layout_sha256": "3c2168f460d48dde2d72d55429f1af7e850725b642dfcb8c8d5e31ed2ec25537",
+      "local_path": "put_bottles_into_dustbin_motion/0.json",
+      "runtime_changes": {
+        "added_geometry": "static pedestal for each raised object",
+        "z_offset_m": 0.04,
+        "labels": [
+          "bottle0",
+          "bottle1",
+          "bottle2",
+          "bottle3"
+        ]
+      }
+    }
+  ],
+  "seeds": {
+    "0": {
+      "local_path": "put_bottles_into_dustbin_motion/0.json",
+      "sha256": "3c2168f460d48dde2d72d55429f1af7e850725b642dfcb8c8d5e31ed2ec25537",
+      "made_by": "official copy",
+      "official_layout_index": 0,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/put_bottles_into_dustbin_0.json"
+    },
+    "8": {
+      "local_path": "put_bottles_into_dustbin_motion/8.json",
+      "sha256": "c74eca9abeab775b24f25b7f664c79dd840b1bcab5af69ca35a51113c9403cef",
+      "made_by": "official copy",
+      "official_layout_index": 8,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/put_bottles_into_dustbin_8.json"
+    },
+    "42": {
+      "local_path": "put_bottles_into_dustbin_motion/42.json",
+      "sha256": "a92fb7ee55457fef9a854dbcc5957e9f345e84abd7c29ae88a68f75562c5e464",
+      "made_by": "official copy",
+      "official_layout_index": 42,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/put_bottles_into_dustbin_42.json"
+    },
+    "2001": {
+      "local_path": "put_bottles_into_dustbin_motion/level1.json",
+      "sha256": "1b1eb149fadf79a5882a77f7a3cbf383d19d8dd3fca116bad2d701d2a8e5a241",
+      "made_by": "level_bottles",
+      "level_of_official_index": 1,
+      "bottles": {
+        "bottle0": {
+          "pose": "lying",
+          "z_from": 0.793307339414651,
+          "z_to": 0.7925
+        },
+        "bottle1": {
+          "pose": "upright",
+          "z_from": 0.86,
+          "z_to": 0.86
+        },
+        "bottle2": {
+          "pose": "lying",
+          "z_from": 0.7918083141232688,
+          "z_to": 0.7914
+        },
+        "bottle3": {
+          "pose": "upright",
+          "z_from": 0.85,
+          "z_to": 0.85
+        }
+      }
+    },
+    "2003": {
+      "local_path": "put_bottles_into_dustbin_motion/level3.json",
+      "sha256": "b246d79491b2adf9ca5b5cc5cea01e0ffde60a07c07a30cb990d8d598a295e6c",
+      "made_by": "level_bottles",
+      "level_of_official_index": 3,
+      "bottles": {
+        "bottle0": {
+          "pose": "lying",
+          "z_from": 0.7962835187746121,
+          "z_to": 0.7963
+        },
+        "bottle1": {
+          "pose": "upright",
+          "z_from": 0.8851,
+          "z_to": 0.8851
+        },
+        "bottle2": {
+          "pose": "upright",
+          "z_from": 0.86,
+          "z_to": 0.86
+        },
+        "bottle3": {
+          "pose": "lying",
+          "z_from": 0.797645186264693,
+          "z_to": 0.7969
+        }
+      }
+    },
+    "2005": {
+      "local_path": "put_bottles_into_dustbin_motion/level5.json",
+      "sha256": "f2f514e3f4e69b7acd5d0868898ecf56d55c2ec2909fdf3fb48e7068c2ef572c",
+      "made_by": "level_bottles",
+      "level_of_official_index": 5,
+      "bottles": {
+        "bottle0": {
+          "pose": "upright",
+          "z_from": 0.86,
+          "z_to": 0.86
+        },
+        "bottle1": {
+          "pose": "lying",
+          "z_from": 0.797645186264693,
+          "z_to": 0.7969
+        },
+        "bottle2": {
+          "pose": "upright",
+          "z_from": 0.8851,
+          "z_to": 0.8851
+        },
+        "bottle3": {
+          "pose": "lying",
+          "z_from": 0.7966146924876869,
+          "z_to": 0.7965
+        }
+      }
+    },
+    "2006": {
+      "local_path": "put_bottles_into_dustbin_motion/level6.json",
+      "sha256": "a03cc016c6fc815e8cb5055c631e20a862aa0ec9d79447a61e987e6c1715bf5b",
+      "made_by": "level_bottles",
+      "level_of_official_index": 6,
+      "bottles": {
+        "bottle0": {
+          "pose": "upright",
+          "z_from": 0.852200594906065,
+          "z_to": 0.852
+        },
+        "bottle1": {
+          "pose": "lying",
+          "z_from": 0.7927498595573493,
+          "z_to": 0.7925
+        },
+        "bottle2": {
+          "pose": "upright",
+          "z_from": 0.8799999954000013,
+          "z_to": 0.8875
+        },
+        "bottle3": {
+          "pose": "lying",
+          "z_from": 0.8000921888764982,
+          "z_to": 0.7999
+        }
+      }
+    },
+    "2007": {
+      "local_path": "put_bottles_into_dustbin_motion/level7.json",
+      "sha256": "815ef3672acf2a47617e4c9170dfebe597fb4d71d382cbfe0698dcbc02502128",
+      "made_by": "level_bottles",
+      "level_of_official_index": 7,
+      "bottles": {
+        "bottle0": {
+          "pose": "lying",
+          "z_from": 0.793307339414651,
+          "z_to": 0.7925
+        },
+        "bottle1": {
+          "pose": "upright",
+          "z_from": 0.8851,
+          "z_to": 0.8851
+        },
+        "bottle2": {
+          "pose": "lying",
+          "z_from": 0.8058180747094109,
+          "z_to": 0.805
+        },
+        "bottle3": {
+          "pose": "upright",
+          "z_from": 0.8799999954000013,
+          "z_to": 0.8875
+        }
+      }
+    },
+    "2009": {
+      "local_path": "put_bottles_into_dustbin_motion/level9.json",
+      "sha256": "01ebec747657c907bae05e76c661ada6806281f1b37ebacc9d95efe00d5f87dc",
+      "made_by": "level_bottles",
+      "level_of_official_index": 9,
+      "bottles": {
+        "bottle0": {
+          "pose": "lying",
+          "z_from": 0.7968999987239755,
+          "z_to": 0.7969
+        },
+        "bottle1": {
+          "pose": "upright",
+          "z_from": 0.852200594906065,
+          "z_to": 0.852
+        },
+        "bottle2": {
+          "pose": "upright",
+          "z_from": 0.8779573174773021,
+          "z_to": 0.8775
+        },
+        "bottle3": {
+          "pose": "upright",
+          "z_from": 0.8799999885000016,
+          "z_to": 0.8875
+        }
+      }
+    },
+    "2010": {
+      "local_path": "put_bottles_into_dustbin_motion/level10.json",
+      "sha256": "6c95487645825dcd139a26cd1fb69cf1403a01e59e6612e1a3f0d7bfa0733478",
+      "made_by": "level_bottles",
+      "level_of_official_index": 10,
+      "bottles": {
+        "bottle0": {
+          "pose": "lying",
+          "z_from": 0.7965050653781365,
+          "z_to": 0.7965
+        },
+        "bottle1": {
+          "pose": "upright",
+          "z_from": 0.852200594906065,
+          "z_to": 0.852
+        },
+        "bottle2": {
+          "pose": "lying",
+          "z_from": 0.7927498595573493,
+          "z_to": 0.7925
+        },
+        "bottle3": {
+          "pose": "lying",
+          "z_from": 0.7918083141232688,
+          "z_to": 0.7914
+        }
+      }
+    },
+    "2011": {
+      "local_path": "put_bottles_into_dustbin_motion/level11.json",
+      "sha256": "1662aa4a0875667386542d51ddd61799cf81d685ca040e578fa499cf753d3548",
+      "made_by": "level_bottles",
+      "level_of_official_index": 11,
+      "bottles": {
+        "bottle0": {
+          "pose": "upright",
+          "z_from": 0.85,
+          "z_to": 0.85
+        },
+        "bottle1": {
+          "pose": "upright",
+          "z_from": 0.8799999954000013,
+          "z_to": 0.8875
+        },
+        "bottle2": {
+          "pose": "upright",
+          "z_from": 0.8799999885000016,
+          "z_to": 0.8875
+        },
+        "bottle3": {
+          "pose": "lying",
+          "z_from": 0.793307339414651,
+          "z_to": 0.7925
+        }
+      }
+    },
+    "2012": {
+      "local_path": "put_bottles_into_dustbin_motion/level12.json",
+      "sha256": "1c652a8487c9e4459ae020818b626e01ae45ceb940138c425dd9eeb99ef1b9e7",
+      "made_by": "level_bottles",
+      "level_of_official_index": 12,
+      "bottles": {
+        "bottle0": {
+          "pose": "lying",
+          "z_from": 0.8058180747094109,
+          "z_to": 0.805
+        },
+        "bottle1": {
+          "pose": "upright",
+          "z_from": 0.8851,
+          "z_to": 0.8851
+        },
+        "bottle2": {
+          "pose": "upright",
+          "z_from": 0.8799999954000013,
+          "z_to": 0.8875
+        },
+        "bottle3": {
+          "pose": "upright",
+          "z_from": 0.86,
+          "z_to": 0.86
+        }
+      }
+    },
+    "2013": {
+      "local_path": "put_bottles_into_dustbin_motion/level13.json",
+      "sha256": "6fec4382ce737fb6fde8866aaf9e58bf383264fbc91859c6541d57e5b0c95b70",
+      "made_by": "level_bottles",
+      "level_of_official_index": 13,
+      "bottles": {
+        "bottle0": {
+          "pose": "upright",
+          "z_from": 0.8799999954000013,
+          "z_to": 0.8875
+        },
+        "bottle1": {
+          "pose": "lying",
+          "z_from": 0.7927498595573493,
+          "z_to": 0.7925
+        },
+        "bottle2": {
+          "pose": "upright",
+          "z_from": 0.8799999885000016,
+          "z_to": 0.8875
+        },
+        "bottle3": {
+          "pose": "lying",
+          "z_from": 0.8000921888764982,
+          "z_to": 0.7999
+        }
+      }
+    },
+    "2014": {
+      "local_path": "put_bottles_into_dustbin_motion/level14.json",
+      "sha256": "27cd75071d34deb5aef0d7ccbe6c0ca970e29690588d70d0adab0462a6e2ecc4",
+      "made_by": "level_bottles",
+      "level_of_official_index": 14,
+      "bottles": {
+        "bottle0": {
+          "pose": "upright",
+          "z_from": 0.8799999885000016,
+          "z_to": 0.8875
+        },
+        "bottle1": {
+          "pose": "upright",
+          "z_from": 0.852200594906065,
+          "z_to": 0.852
+        },
+        "bottle2": {
+          "pose": "lying",
+          "z_from": 0.793307339414651,
+          "z_to": 0.7925
+        },
+        "bottle3": {
+          "pose": "lying",
+          "z_from": 0.7916087335955346,
+          "z_to": 0.7925
+        }
+      }
+    },
+    "2015": {
+      "local_path": "put_bottles_into_dustbin_motion/level15.json",
+      "sha256": "326ad02aeac109418e28aa092682edbd09f7f8c23701d8b70393767f942d09a0",
+      "made_by": "level_bottles",
+      "level_of_official_index": 15,
+      "bottles": {
+        "bottle0": {
+          "pose": "lying",
+          "z_from": 0.7916087335955346,
+          "z_to": 0.7925
+        },
+        "bottle1": {
+          "pose": "upright",
+          "z_from": 0.8799999954000013,
+          "z_to": 0.8875
+        },
+        "bottle2": {
+          "pose": "upright",
+          "z_from": 0.8576,
+          "z_to": 0.8576
+        },
+        "bottle3": {
+          "pose": "lying",
+          "z_from": 0.7962835187746121,
+          "z_to": 0.7963
+        }
+      }
+    },
+    "2016": {
+      "local_path": "put_bottles_into_dustbin_motion/level16.json",
+      "sha256": "1438fb61834661dade9ddc7c3b404110a9fd86da7074a0c4ee41e9b9d083b984",
+      "made_by": "level_bottles",
+      "level_of_official_index": 16,
+      "bottles": {
+        "bottle0": {
+          "pose": "upright",
+          "z_from": 0.852200594906065,
+          "z_to": 0.852
+        },
+        "bottle1": {
+          "pose": "lying",
+          "z_from": 0.797645186264693,
+          "z_to": 0.7969
+        },
+        "bottle2": {
+          "pose": "upright",
+          "z_from": 0.86,
+          "z_to": 0.86
+        },
+        "bottle3": {
+          "pose": "upright",
+          "z_from": 0.8779573174773021,
+          "z_to": 0.8775
+        }
+      }
+    },
+    "2017": {
+      "local_path": "put_bottles_into_dustbin_motion/level17.json",
+      "sha256": "5ae1aa2c247e71f24662527276d0cf97eacba684e45bba64d496cb7bee40a8c5",
+      "made_by": "level_bottles",
+      "level_of_official_index": 17,
+      "bottles": {
+        "bottle0": {
+          "pose": "upright",
+          "z_from": 0.8576,
+          "z_to": 0.8576
+        },
+        "bottle1": {
+          "pose": "lying",
+          "z_from": 0.7962835187746121,
+          "z_to": 0.7963
+        },
+        "bottle2": {
+          "pose": "lying",
+          "z_from": 0.7968999987239755,
+          "z_to": 0.7969
+        },
+        "bottle3": {
+          "pose": "upright",
+          "z_from": 0.86,
+          "z_to": 0.86
+        }
+      }
+    },
+    "2018": {
+      "local_path": "put_bottles_into_dustbin_motion/level18.json",
+      "sha256": "0c80e84fffda344a631e277911659c9d53c39ce72f0ac7693b58616c1bfc0eed",
+      "made_by": "level_bottles",
+      "level_of_official_index": 18,
+      "bottles": {
+        "bottle0": {
+          "pose": "lying",
+          "z_from": 0.793307339414651,
+          "z_to": 0.7925
+        },
+        "bottle1": {
+          "pose": "upright",
+          "z_from": 0.8779573174773021,
+          "z_to": 0.8775
+        },
+        "bottle2": {
+          "pose": "upright",
+          "z_from": 0.86,
+          "z_to": 0.86
+        },
+        "bottle3": {
+          "pose": "upright",
+          "z_from": 0.8799999885000016,
+          "z_to": 0.8875
+        }
+      }
+    },
+    "2019": {
+      "local_path": "put_bottles_into_dustbin_motion/level19.json",
+      "sha256": "9842ad5110539125ce3bdca8cb2fa5f5f227bee7a4ad08a1703788bf5ceadd4c",
+      "made_by": "level_bottles",
+      "level_of_official_index": 19,
+      "bottles": {
+        "bottle0": {
+          "pose": "lying",
+          "z_from": 0.7927498595573493,
+          "z_to": 0.7925
+        },
+        "bottle1": {
+          "pose": "lying",
+          "z_from": 0.7966146924876869,
+          "z_to": 0.7965
+        },
+        "bottle2": {
+          "pose": "lying",
+          "z_from": 0.8000921888764982,
+          "z_to": 0.7999
+        },
+        "bottle3": {
+          "pose": "lying",
+          "z_from": 0.797645186264693,
+          "z_to": 0.7969
+        }
+      }
+    },
+    "2020": {
+      "local_path": "put_bottles_into_dustbin_motion/level20.json",
+      "sha256": "399fe2d97d6246dd5172eae14398f48b039a7131ae4896c59c986985b63ebf3d",
+      "made_by": "level_bottles",
+      "level_of_official_index": 20,
+      "bottles": {
+        "bottle0": {
+          "pose": "lying",
+          "z_from": 0.793307339414651,
+          "z_to": 0.7925
+        },
+        "bottle1": {
+          "pose": "upright",
+          "z_from": 0.8779573174773021,
+          "z_to": 0.8775
+        },
+        "bottle2": {
+          "pose": "lying",
+          "z_from": 0.7968999987239755,
+          "z_to": 0.7969
+        },
+        "bottle3": {
+          "pose": "upright",
+          "z_from": 0.8799999954000013,
+          "z_to": 0.8875
+        }
+      }
+    },
+    "2021": {
+      "local_path": "put_bottles_into_dustbin_motion/level21.json",
+      "sha256": "48edcc4763308a5257e7b5b97f139cc1e52a661d1f9f639766b92408722c6ce1",
+      "made_by": "level_bottles",
+      "level_of_official_index": 21,
+      "bottles": {
+        "bottle0": {
+          "pose": "upright",
+          "z_from": 0.8799999885000016,
+          "z_to": 0.8875
+        },
+        "bottle1": {
+          "pose": "lying",
+          "z_from": 0.793307339414651,
+          "z_to": 0.7925
+        },
+        "bottle2": {
+          "pose": "upright",
+          "z_from": 0.852200594906065,
+          "z_to": 0.852
+        },
+        "bottle3": {
+          "pose": "upright",
+          "z_from": 0.86,
+          "z_to": 0.86
+        }
+      }
+    },
+    "2023": {
+      "local_path": "put_bottles_into_dustbin_motion/level23.json",
+      "sha256": "79e67b6b3152a35ceb750d0a16bea1517ba1f9c0e67e42075aff3d6ed06474ab",
+      "made_by": "level_bottles",
+      "level_of_official_index": 23,
+      "bottles": {
+        "bottle0": {
+          "pose": "upright",
+          "z_from": 0.8851,
+          "z_to": 0.8851
+        },
+        "bottle1": {
+          "pose": "lying",
+          "z_from": 0.7927498595573493,
+          "z_to": 0.7925
+        },
+        "bottle2": {
+          "pose": "upright",
+          "z_from": 0.8799999954000013,
+          "z_to": 0.8875
+        },
+        "bottle3": {
+          "pose": "lying",
+          "z_from": 0.7966146924876869,
+          "z_to": 0.7965
+        }
+      }
+    },
+    "2024": {
+      "local_path": "put_bottles_into_dustbin_motion/level24.json",
+      "sha256": "575f3acfc8c2232a845ecf0da68c5114908eb57be1af862c2aa87e43cd84293d",
+      "made_by": "level_bottles",
+      "level_of_official_index": 24,
+      "bottles": {
+        "bottle0": {
+          "pose": "upright",
+          "z_from": 0.8779573174773021,
+          "z_to": 0.8775
+        },
+        "bottle1": {
+          "pose": "upright",
+          "z_from": 0.8799999954000013,
+          "z_to": 0.8875
+        },
+        "bottle2": {
+          "pose": "upright",
+          "z_from": 0.85,
+          "z_to": 0.85
+        },
+        "bottle3": {
+          "pose": "upright",
+          "z_from": 0.8799999885000016,
+          "z_to": 0.8875
+        }
+      }
+    },
+    "2025": {
+      "local_path": "put_bottles_into_dustbin_motion/level25.json",
+      "sha256": "4a2809039310a52a9395a647b71993fefebe2ae067a36b700425fd79a813d98c",
+      "made_by": "level_bottles",
+      "level_of_official_index": 25,
+      "bottles": {
+        "bottle0": {
+          "pose": "upright",
+          "z_from": 0.8799999885000016,
+          "z_to": 0.8875
+        },
+        "bottle1": {
+          "pose": "upright",
+          "z_from": 0.86,
+          "z_to": 0.86
+        },
+        "bottle2": {
+          "pose": "lying",
+          "z_from": 0.797645186264693,
+          "z_to": 0.7969
+        },
+        "bottle3": {
+          "pose": "lying",
+          "z_from": 0.7927498595573493,
+          "z_to": 0.7925
+        }
+      }
+    },
+    "2028": {
+      "local_path": "put_bottles_into_dustbin_motion/level28.json",
+      "sha256": "43e549f428b2f8d7e98b50799a1bc1ecda02067f245e22a75bd97fa95a60f791",
+      "made_by": "level_bottles",
+      "level_of_official_index": 28,
+      "bottles": {
+        "bottle0": {
+          "pose": "lying",
+          "z_from": 0.797645186264693,
+          "z_to": 0.7969
+        },
+        "bottle1": {
+          "pose": "upright",
+          "z_from": 0.852200594906065,
+          "z_to": 0.852
+        },
+        "bottle2": {
+          "pose": "lying",
+          "z_from": 0.7918083141232688,
+          "z_to": 0.7914
+        },
+        "bottle3": {
+          "pose": "upright",
+          "z_from": 0.86,
+          "z_to": 0.86
+        }
+      }
+    }
+  },
+  "seed_recipe": "seed 0 = approved official file 0; seed k>=1 (k != 0) = official file k, byte copy. Runtime scene changes (pedestals / obstacle) are applied by the task as for seed 0; obstacles keep their seed-0 relation to the anchor objects (obstacle_anchors).",
+  "level_bottles_recipe": "level_bottles: official put_bottles_into_dustbin layouts with the bottles set down level.\n\nFor each bottle: keep x, y and heading; remove tilt. A bottle whose long axis is within 45 deg\nof vertical stands upright (yaw-only orientation); otherwise it lies flat on its side along\nthe same horizontal direction. z is then set so the bottle's box rests on the table top, with\nthe same clearance seed 0's upright bottles have. All other records and fields are unchanged.\nNew seed 2000 + k = leveled official file k (only for official layouts that fail the build\ncheck as-is; the demo layouts 44 and 50 are skipped). Each kept seed must pass prefilter\nand check_task. usage: level_bottles.py"
+}

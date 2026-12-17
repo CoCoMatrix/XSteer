@@ -1,0 +1,205 @@
+[
+  {
+    "run": "final-cards",
+    "video_payload_unchanged": true,
+    "index_before_video": true,
+    "source_sha256": "112c2cfde70fb5d55cb283bb68469de2fd5c8aeda908957ef65893a3e62460a6",
+    "playback_sha256": "fcdf93252c8ddd0152f1088341a5b9003eeb97a2a030c8891a91d86bc027e61d"
+  },
+  {
+    "run": "final-cards-mirror",
+    "video_payload_unchanged": true,
+    "index_before_video": true,
+    "source_sha256": "5567ea8c837a8681341a2658e6a5ed9e367c724aa96caa30cd8c32106d26baaa",
+    "playback_sha256": "5b02470d038b4c1ddf73ae07726ec4fdba8640dc58a669ff2d6c9400ffdea45d"
+  },
+  {
+    "run": "final-hammer",
+    "video_payload_unchanged": true,
+    "index_before_video": true,
+    "source_sha256": "f92da63fc9a892bda658159cf43fcdb301e3ac35b8f98dba0f1208b73b6200c5",
+    "playback_sha256": "6b07a9966cfe4d389478731271aaa8c1952b0b9b13b21c6c4097b712544b1f43"
+  },
+  {
+    "run": "final-hammer-direct",
+    "video_payload_unchanged": true,
+    "index_before_video": true,
+    "source_sha256": "84704b1815223f270cf09c6e981f67078ca57c114c687eaba7d7dfd6b597a388",
+    "playback_sha256": "a65edc6f822a12ef299e24b5e37f27b5f9e5c185903bd50fbf82113cde9f1081"
+  },
+  {
+    "run": "final-hammer-open-direct",
+    "video_payload_unchanged": true,
+    "index_before_video": true,
+    "source_sha256": "42f347d8dd36e32d5e6fd1e86066295f2b9d94dff0631caee79bc8927558c871",
+    "playback_sha256": "91581d8a4bb9283f1406ef4af7bb4676264cc00f035bcfb816af346dee543333"
+  },
+  {
+    "run": "final-phone",
+    "video_payload_unchanged": true,
+    "index_before_video": true,
+    "source_sha256": "852914a48bb25be981c03413908c986ec29bbdb8bec89120434e69087a703b30",
+    "playback_sha256": "2d7acd4270b725e597f104ad5aeaca0401620eb94ef84ac18acbf56705c173e4"
+  },
+  {
+    "run": "final-phone-open-direct",
+    "video_payload_unchanged": true,
+    "index_before_video": true,
+    "source_sha256": "2c98988b6877ea84168e7ab608e1cb0586959b52157f69c88a85c6287c52ead8",
+    "playback_sha256": "df0f5399b8af2c8ca0e037c234c05f8bccf16522ad763783d1f3410b31f63e25"
+  },
+  {
+    "run": "final-seal",
+    "video_payload_unchanged": true,
+    "index_before_video": true,
+    "source_sha256": "116c5f750f10dd68210dd14b02973980f664b2dc3b5e4a02010f0f18431e958a",
+    "playback_sha256": "b5d536334ccf5f28a02e84b040bd3e0da60937ab5477c16048c5f7c0b4c9e085"
+  },
+  {
+    "run": "final-seal-mirror",
+    "video_payload_unchanged": true,
+    "index_before_video": true,
+    "source_sha256": "671bda1ff2f83f414ea6d79cd51c8d0afa4122cd2dc78599011a438c532e725f",
+    "playback_sha256": "626de4f5675cddf19cd938fc55d1126f6064ca4d492a9e5a143f586502984ea0"
+  },
+  {
+    "run": "final-shoe",
+    "video_payload_unchanged": true,
+    "index_before_video": true,
+    "source_sha256": "ba5ac2050e23361bfd6cb2bf5ff971148587584553bd82dde7cb38505739f31a",
+    "playback_sha256": "e7304cb7c8a5e903e8cc137b2fe165cf8e39a533e25716a92a3e9b8fcc982a88"
+  },
+  {
+    "run": "final-shoe-open-direct",
+    "video_payload_unchanged": true,
+    "index_before_video": true,
+    "source_sha256": "8e0ea971e6a2f7a50d8638b8460b986f006b3aefd91d5ec3b2339177b8168ad1",
+    "playback_sha256": "4d5c7fed73651c77b54cc7b8ffbe65c6498bcdc5e55b38dbad0b04e5818d31a1"
+  },
+  {
+    "run": "final-tray",
+    "video_payload_unchanged": true,
+    "index_before_video": true,
+    "source_sha256": "4dac0575c9d17584d422589df76ec1b3e4a2f3179e094b0a83eb905ba556de67",
+    "playback_sha256": "f684394afe7dec6e6fe8059054c9fb442a5b2cc6a24442ccd6904124ce01ec43"
+  },
+  {
+    "run": "final-tray-mirror",
+    "video_payload_unchanged": true,
+    "index_before_video": true,
+    "source_sha256": "8b370b2f8a7297c9954549f1f898960da704d9d8a2691b42e020f0ad90cc41a8",
+    "playback_sha256": "ba385dec7e03fd10f7fc3b9e3a8bd1ec93f010a54e99932747980e92bf3ec9ca"
+  },
+  {
+    "run": "release-drawer",
+    "video_payload_unchanged": true,
+    "index_before_video": true,
+    "source_sha256": "04432b129289ff87dba9eacdf22ce544c7bb5ab7f96614f9ced5094450967c92",
+    "playback_sha256": "f45f99fa6ab7f2803073c1230467f346d2e54b6594b856f2ce55d8d8959a3d77"
+  },
+  {
+    "run": "release-drawer-direct",
+    "video_payload_unchanged": true,
+    "index_before_video": true,
+    "source_sha256": "4bd8b1b5971f35739112d4ead1d9d2ff0353f93308e68c6a3595e0e8f5b023a3",
+    "playback_sha256": "3b187a8951bc581f93793436da7728e0428a87e1c5437fcac1625ad9792ba3b1"
+  },
+  {
+    "run": "release-drawer-mirror",
+    "video_payload_unchanged": true,
+    "index_before_video": true,
+    "source_sha256": "fdcbb0c98351ed0c43a9853eb745105f358ea83d450c407ac70eb1e863a8fd56",
+    "playback_sha256": "7af408e287831fa6978f2e92a22b6720af870b3ed0bb8efa413528ed18dab0fb"
+  },
+  {
+    "run": "release-fan",
+    "video_payload_unchanged": true,
+    "index_before_video": true,
+    "source_sha256": "bb5136e2da9252633f997001d2b6426c19471db6c47c5ae6021c81a4173e20c1",
+    "playback_sha256": "274e1454aecd7ef37f7e07c5f8f4839b64863a48dc573797f3f429d75c70e720"
+  },
+  {
+    "run": "release-fan-direct",
+    "video_payload_unchanged": true,
+    "index_before_video": true,
+    "source_sha256": "6323a5b9b8a8ebc6eac3baf67494f57570dc23940c5ef3e33cd61b45113e54ad",
+    "playback_sha256": "c341aa30bd04829c688c73e4b30fbf08988056cb09e3f6f3ba65786a06322085"
+  },
+  {
+    "run": "release-fan-mirror",
+    "video_payload_unchanged": true,
+    "index_before_video": true,
+    "source_sha256": "ff838f64e807ae8bf488a0a2b71dee3ec7bde9061cd7d42f178eca1da11aed84",
+    "playback_sha256": "da55e5bed4f8e4c6abd23931d2840f44d87e34f33918a0df892b1981ffd8f960"
+  },
+  {
+    "run": "release-switch",
+    "video_payload_unchanged": true,
+    "index_before_video": true,
+    "source_sha256": "34dc4f60e6400c70f32ffaf7e3e24415c03805ef1cef2f8237966b8b89610f53",
+    "playback_sha256": "9eb1067b3f9a75e8e5679c7f4b90097a653e048f69874532d548c50ef5263952"
+  },
+  {
+    "run": "release-switch-direct",
+    "video_payload_unchanged": true,
+    "index_before_video": true,
+    "source_sha256": "d9a2e87c6f1c351639f97c7351550d0dd900ea016e7d5313ec5de1f2afcc2a69",
+    "playback_sha256": "608177908e81d60ceb70c94b837db3be8752ec88bee756ce1524620426223815"
+  },
+  {
+    "run": "release-switch-mirror",
+    "video_payload_unchanged": true,
+    "index_before_video": true,
+    "source_sha256": "bcabe5a12b56d52053d68ed735d7d4d328709f3fade2f56532c552d3f132cc33",
+    "playback_sha256": "b6f812a7b3fce8a4093dea491f21224191fdc20f07a819d131bac5fe0969cf5c"
+  },
+  {
+    "run": "v11-seal-alternative",
+    "video_payload_unchanged": true,
+    "index_before_video": true,
+    "source_sha256": "d4fafe97c44955cfbc77c8b8ae28ec8829c8a5dbbb8a51e2da663fb809e1b5b1",
+    "playback_sha256": "afd0d905ed10af31390a46c0cc860beb7c49f0158b7746076f5865069c12109d"
+  },
+  {
+    "run": "v14-cards-far-direct",
+    "video_payload_unchanged": true,
+    "index_before_video": true,
+    "source_sha256": "f71a2567c44543982423ee0ccf228776ec3633c41748c96ce99205ee713445b7",
+    "playback_sha256": "be0a36bca2dce2fea42ccb9dd1f914405026d028ef6d3e75f21882dd624b3bc4"
+  },
+  {
+    "run": "v3-tray-wrong",
+    "video_payload_unchanged": true,
+    "index_before_video": true,
+    "source_sha256": "5238e0803f8911b3103db0953f9f41cccf035a2d53fb65660d762f420d8059ae",
+    "playback_sha256": "f4f5d69fb4dc15c4f1b92d8c932dc36404564e73526c07e8da00e7a5a64ad471"
+  },
+  {
+    "run": "v5-phone-wrong",
+    "video_payload_unchanged": true,
+    "index_before_video": true,
+    "source_sha256": "7a86853c8a20e93da052e41d4a6c489c96fdbe7d6e9ed77c03f11e53a2ca9380",
+    "playback_sha256": "a817d16623c778cba3b48f44dd6f5f70ba16a2be28573e468a55e89189e09334"
+  },
+  {
+    "run": "v6-shoe-wrong",
+    "video_payload_unchanged": true,
+    "index_before_video": true,
+    "source_sha256": "d0fb4c4a464735012d8f9901ec484eb990fa10e2e6e265588a8c26be346271e7",
+    "playback_sha256": "55863f6aeb796926ab1f0b02673c1f1a1e3552d5f1ddca7871d28f3baca68e04"
+  },
+  {
+    "run": "v9-seal-direct",
+    "video_payload_unchanged": true,
+    "index_before_video": true,
+    "source_sha256": "c098e83620bde640d075f7cf6aebfe97aa055c79db9a8ddfce777a7c381c5b95",
+    "playback_sha256": "ab33de51eb4f62e8061d236bfbf4cea674c3726218330e75df5e93519412d564"
+  },
+  {
+    "run": "v9-seal-open-direct",
+    "video_payload_unchanged": true,
+    "index_before_video": true,
+    "source_sha256": "2b4bb6b498daa849878c615a760b3dd2245d54fe1bfbd8ff21b875bb539baaf9",
+    "playback_sha256": "c586dcf8071f83b2e1d522b923253bc57ff75aa45c44094e77954f55314d4fce"
+  }
+]

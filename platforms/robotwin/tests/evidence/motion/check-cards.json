@@ -1,0 +1,36 @@
+{
+  "platform": "robotwin",
+  "passed": true,
+  "entries": [
+    {
+      "entry_id": "RT-MOT-002",
+      "seeds": [
+        100000,
+        100001
+      ],
+      "solved_seeds": [
+        100000,
+        100001
+      ],
+      "unsolved_seeds": [],
+      "review_seed": 100000,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "entry_id": "RT-MOT-002-mirror",
+      "seeds": [
+        100000,
+        100001
+      ],
+      "solved_seeds": [
+        100000,
+        100001
+      ],
+      "unsolved_seeds": [],
+      "review_seed": 100000,
+      "failures": [],
+      "warnings": []
+    }
+  ]
+}

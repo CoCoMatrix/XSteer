@@ -1,0 +1,317 @@
+{
+  "schema_version": 1,
+  "task": "deposit_coin_motion",
+  "base_task": "deposit_coin",
+  "integration_baseline": "fd9385a6bab06938757bb74ef330c8f2686ce572",
+  "organization_date": "2026-11-20",
+  "scope": "Official file deposit_coin_2, pilot seed 0. Right pickup and left insertion. Physical privileged reference only.",
+  "source_snapshot": "<storage>/xsteer/composition_batch/20261120_01/code_snapshots/code_v14.tar.gz",
+  "runtime_source_sha256": {
+    "platforms/robodojo/tasks/deposit_coin_motion.py": "3455147669a2433aa47ae9e27794ca30a106d946292fff5bc9952667da607f80",
+    "platforms/robodojo/adapter.py": "981c4562fd0fccba3dc00f8c468c096564c4cfa44136bc631f7a145984c980a2",
+    "platforms/robodojo/snapshot.py": "a11ddcdce41d1c2a25b43c18b3c91b458c860a71814e34acd363cdf0b82966d7",
+    "platforms/robodojo/tasks/_motion_robot.py": "07fe1c2bc4476447e2143df8fb9a994087be90dcb3543a70e5b7dfd79b055b9a",
+    "platforms/robodojo/tasks/_motion_geometry.py": "d93c50363e1447f1173e1beb9074deda2e60b7b40098de6c5d0aede79286726f",
+    "platforms/robodojo/tasks/_motion_scene.py": "0b9171d5890f83f384d99c73245c90391b5909d7b1ea9d02410db7e9d9c369f1",
+    "platforms/robodojo/tasks/_motion_layout.py": "34406d0161b7333a9a43dd22dc10cf1866ed3bdef17bda08d7c8587e0a110c49",
+    "platforms/robodojo/tasks/_seed_layouts.py": "ab3d44bff245ea501339669b5fe08087769c0ed528f21620f821fdb3fc20f328"
+  },
+  "organization_only": false,
+  "physical_rerun_during_organization": true,
+  "asset_manifests": [
+    "assets-stack-bowls.json",
+    "assets-deposit-coin-motion.json"
+  ],
+  "pinned_layout_source": "env/layouts/deposit_coin_motion.sources.json",
+  "entries": [
+    {
+      "entry": {
+        "entry_id": "robodojo-motion-deposit-coin-obstacle-l02_w06_h30",
+        "platform": "robodojo",
+        "track": "instruct",
+        "split": "motion",
+        "base_task": "deposit_coin",
+        "task": "deposit_coin_motion",
+        "task_kwargs": {
+          "layout_set": 0,
+          "official_layout_index": 2,
+          "obstacle_length": 0.02,
+          "obstacle_width": 0.06,
+          "obstacle_height": 0.3
+        },
+        "factor": "fixed_obstacle_dimensions",
+        "factor_tags": [
+          "trajectory",
+          "obstacle_avoidance"
+        ],
+        "seeds": [
+          0,
+          7,
+          9,
+          11,
+          12,
+          19,
+          24,
+          25,
+          27,
+          30,
+          32,
+          35,
+          40,
+          42,
+          44,
+          45,
+          55,
+          58,
+          3,
+          4,
+          6,
+          10,
+          13,
+          14,
+          15
+        ],
+        "instruction": "Pick up the coin from the holder and insert it precisely into the coin bank, while avoiding the obstacle.",
+        "reference_plan": [
+          {
+            "subtask": "deposit the coin while avoiding the obstacle and return both arms",
+            "target_ids": [
+              "coin0",
+              "piggy_bank"
+            ],
+            "predicate": "native_deposit_coin"
+          }
+        ],
+        "heldout_tasks": [],
+        "acceptance": "candidate",
+        "notes": "Revision candidate, official layout set 0 / file deposit_coin_2.json; pilot seed 0 explicitly maps to that pinned official file. Right-hand pickup, physical handover, left-hand insertion requested. New layout requires fresh physical and frozen-action validation. Native reward unchanged."
+      },
+      "variant": "default",
+      "physical_result": {
+        "path": "<storage>/xsteer/motion_review/20261120_revision_02/outputs/coin_layout2_obstacle_01/result.json",
+        "sha256": "040ac744b9a186bd85dcafeaaddf252dce6cbde0a34045b4c6180d6142f34755",
+        "success": true,
+        "actions": 285,
+        "native_budget": 300,
+        "video": "<storage>/xsteer/motion_review/20261120_revision_02/outputs/coin_layout2_obstacle_01/head.mp4",
+        "video_kind": "robot_rollout"
+      },
+      "shared_check": {
+        "path": "<workspace>/experiments/robodojo-seeds50-990/seed0_evidence/robodojo-motion-deposit-coin-obstacle-l02_w06_h30/summary.json",
+        "sha256": "9bad4aa7fa38a8a3420c7d40ca91a572fcc1744ed0e2c8069fab1043ef9ddef8",
+        "summary": {
+          "platform": "robodojo",
+          "passed": true,
+          "entries": [
+            {
+              "entry_id": "robodojo-motion-deposit-coin-obstacle-l02_w06_h30",
+              "seeds": [
+                0
+              ],
+              "solved_seeds": [
+                0
+              ],
+              "unsolved_seeds": [],
+              "review_seed": 0,
+              "failures": [],
+              "warnings": []
+            }
+          ]
+        },
+        "review_image": "<workspace>/experiments/robodojo-seeds50-990/seed0_evidence/robodojo-motion-deposit-coin-obstacle-l02_w06_h30/review.jpg"
+      },
+      "counterfactual": "not applicable: no mutually exclusive instruction goals",
+      "scene_contrast": {
+        "path": "<storage>/xsteer/motion_review/20261120_revision_02/analysis/coin_layout2_comparison_02/result.json",
+        "sha256": "9f331475aa01ff82d2f24517a5f59c2dd33b68512427e544128a41c2d0308a33",
+        "qualifies": true
+      },
+      "previous_shared_check": {
+        "path": "<storage>/xsteer/motion_review/20261120_revision_02/outputs/coin_layout2_check_02/summary.json",
+        "sha256": "d902ecb417f1c6247b22022c5e76f8a06af9b100770ff4da88154becdcd2292a",
+        "summary": {
+          "platform": "robodojo",
+          "passed": true,
+          "entries": [
+            {
+              "entry_id": "robodojo-motion-deposit-coin-obstacle-l02_w06_h30",
+              "seeds": [
+                0
+              ],
+              "solved_seeds": [
+                0
+              ],
+              "unsolved_seeds": [],
+              "review_seed": 0,
+              "failures": []
+            }
+          ]
+        },
+        "review_image": "<storage>/xsteer/motion_review/20261120_revision_02/outputs/coin_layout2_check_02/review.jpg"
+      },
+      "pre_composition_shared_check": {
+        "path": "<storage>/xsteer/motion_cleanup/20261120_single_file_01/outputs/check_gpu0_01/summary.json",
+        "sha256": "586041b75e760e2dce8246538e298217e364a87e17a6e0f5243cbef5a69b7574",
+        "summary": {
+          "platform": "robodojo",
+          "passed": true,
+          "entries": [
+            {
+              "entry_id": "robodojo-motion-deposit-coin-obstacle-l02_w06_h30",
+              "seeds": [
+                0
+              ],
+              "solved_seeds": [
+                0
+              ],
+              "unsolved_seeds": [],
+              "review_seed": 0,
+              "failures": []
+            },
+            {
+              "entry_id": "robodojo-motion-insert-key",
+              "seeds": [
+                0
+              ],
+              "solved_seeds": [
+                0
+              ],
+              "unsolved_seeds": [],
+              "review_seed": 0,
+              "failures": []
+            },
+            {
+              "entry_id": "robodojo-motion-plug-in-charger",
+              "seeds": [
+                0
+              ],
+              "solved_seeds": [
+                0
+              ],
+              "unsolved_seeds": [],
+              "review_seed": 0,
+              "failures": []
+            },
+            {
+              "entry_id": "robodojo-motion-stack-bowls",
+              "seeds": [
+                0
+              ],
+              "solved_seeds": [
+                0
+              ],
+              "unsolved_seeds": [],
+              "review_seed": 0,
+              "failures": []
+            }
+          ]
+        },
+        "review_image": "<storage>/xsteer/motion_cleanup/20261120_single_file_01/outputs/check_gpu0_01/review.jpg"
+      },
+      "pre_seeds50_shared_check": {
+        "path": "<storage>/xsteer/composition_batch/20261120_01/outputs/deposit_coin_motion_snapshot_regression_v1/summary.json",
+        "sha256": "d902ecb417f1c6247b22022c5e76f8a06af9b100770ff4da88154becdcd2292a",
+        "summary": {
+          "platform": "robodojo",
+          "passed": true,
+          "entries": [
+            {
+              "entry_id": "robodojo-motion-deposit-coin-obstacle-l02_w06_h30",
+              "seeds": [
+                0
+              ],
+              "solved_seeds": [
+                0
+              ],
+              "unsolved_seeds": [],
+              "review_seed": 0,
+              "failures": []
+            }
+          ]
+        },
+        "review_image": "<storage>/xsteer/composition_batch/20261120_01/outputs/deposit_coin_motion_snapshot_regression_v1/review.jpg"
+      },
+      "eval_seeds": {
+        "seeds": [
+          0,
+          7,
+          9,
+          11,
+          12,
+          19,
+          24,
+          25,
+          27,
+          30,
+          32,
+          35,
+          40,
+          42,
+          44,
+          45,
+          55,
+          58,
+          3,
+          4,
+          6,
+          10,
+          13,
+          14,
+          15
+        ],
+        "policy": "user 2026-11-29: a seed is valid when it builds with all assets, passes reset validity, is not trivially successful under the no-op, and its scene matches the entry's intent (prefilter.py); the solver is not required to solve it",
+        "evidence": [
+          {
+            "path": "<workspace>/experiments/robodojo-seeds50-990/seed0_evidence/eval_seeds/final_seeds_25.json",
+            "sha256": "1ea529d3a672fccd3937c72ba0523c0252001df5b78c38447ebb4ca099fb6b27"
+          },
+          {
+            "path": "<workspace>/experiments/robodojo-seeds50-990/seed0_evidence/eval_seeds/pass_table.json",
+            "sha256": "34c22db41363cf261e50f97b4d06f66fba0eb356f3767d8c36c96b4aa1ec2311"
+          }
+        ]
+      }
+    }
+  ],
+  "provenance_note": "Current runtime hashes refer to the single-file solver checked by the new shared simulator reports. Physical_result/video are unchanged historical Motion recordings; their own source hashes still describe the original recording. Previous validation is retained in the immutable backup archive.",
+  "physical_source_snapshot": "<storage>/xsteer/motion_review/20261120_revision_02/code_snapshots/code_revision_v12.tar.gz",
+  "previous_validation": {
+    "archive": "<storage>/xsteer/motion_cleanup/20261120_single_file_01/backup/before.tar.gz",
+    "member": "xsteer_bench/platforms/robodojo/tasks/docs/deposit_coin_motion/VALIDATION.json",
+    "sha256": "112f6bc2d3e47696282653ee5caa6f9b2244357efb63c22bdcd0396c11930ea8"
+  },
+  "env_naming": {
+    "manifest_pattern": "assets-<base-task>-motion.json",
+    "layout_pattern": "layouts/<task_motion>/<index>.json",
+    "report": "<storage>/xsteer/motion_cleanup/20261120_single_file_01/delivery/env_manifest_renames.json",
+    "asset_bytes_unchanged": true
+  },
+  "single_file_cleanup": {
+    "implementation": "tasks/deposit_coin_motion.py",
+    "native_class_loading": "module __getattr__, requested by native task_registry",
+    "active_scene": "motion only; no disabling or base replay",
+    "physical_video_rerecorded": false,
+    "validation": "New shared checker physically executes the consolidated solver. Prior videos retain their original provenance.",
+    "method_equivalence_report": "<storage>/xsteer/motion_cleanup/20261120_single_file_01/delivery/method_equivalence.json"
+  },
+  "previous_composition_integration_validation": {
+    "archive": "<storage>/xsteer/composition_batch/20261120_01/backup/before.tar.gz",
+    "member": "platforms/robodojo/tasks/docs/deposit_coin_motion/VALIDATION.json",
+    "sha256": "2f354ec5f07042e5ca22d7a22aa61a1301559d78009f104bd10b946401825ab8"
+  },
+  "shared_snapshot_regression": {
+    "reason": "Add explicit articulated object joint/drive snapshots for Composition; preserve existing Motion controls, scenes and scoring.",
+    "source_snapshot": "<storage>/xsteer/composition_batch/20261120_01/code_snapshots/code_v14.tar.gz",
+    "physical_solver_rerun": true,
+    "new_motion_video": false,
+    "scope": "Pilot seed 0 using the unmodified shared check_task runner; original physical videos retain their original source provenance."
+  },
+  "seeds50_revalidation": {
+    "date": "2026-11-29",
+    "reason": "Seed -> pinned-layout map (tasks/_seed_layouts.py); obstacles keep their seed-0 relation to anchor objects; 25 evaluation seeds per entry. Seed-0 scene and layout bytes unchanged.",
+    "physical_solver_rerun": true,
+    "scope": "Pilot seed 0 with the unmodified shared check_task runner and reference solver (999); physical_result videos keep their original provenance.",
+    "workdir": "<workspace>/experiments/robodojo-seeds50-990"
+  },
+  "runtime_source_note": "2026-12-16: platforms/robodojo/adapter.py hash refreshed after an additive change for the end-to-end harness (ik_guard_rad, off by default; finish_requirements, success_without_finish). The joint and ee step paths used here are unchanged; physical evidence was not re-run. Previous hash: 28e5034a297b65f7666e574513b8c6d22e546986576ab7de264f897e882b271c."
+}

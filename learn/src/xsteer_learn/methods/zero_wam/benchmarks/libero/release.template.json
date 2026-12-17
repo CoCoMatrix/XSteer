@@ -1,0 +1,11 @@
+{
+  "parent": "<PARENT_JOB_ID>",
+  "parent_status": "Stopped",
+  "epoch": 5,
+  "step": 6675,
+  "committed": 6675,
+  "world": 80,
+  "cursor": 0,
+  "checkpoint": "<RUN>/checkpoints/epoch-05-step-006675",
+  "successor": "<CURRENT_JOB_ID>"
+}

@@ -1,0 +1,48 @@
+# Fast checks only: no simulator is installed in CI. Runs on the self-hosted TK5 runner (label xsteer).
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  core:
+    runs-on: [self-hosted, xsteer]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.10"
+      - name: Create an isolated environment
+        run: |
+          venv="$(mktemp -d "$RUNNER_TEMP/xsteer-venv.XXXXXX")"
+          python -m venv "$venv"
+          "$venv/bin/python" -m pip install -e ".[dev,canvas]"
+          echo "$venv/bin" >> "$GITHUB_PATH"
+      - run: ruff check .
+      - run: ruff format --check .
+      - run: pytest -q -rs
+
+  learn:
+    # Baselines in learn/: their own lint config and tests, against the benchmark at the root.
+    runs-on: [self-hosted, xsteer]
+    defaults:
+      run:
+        working-directory: learn
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.10"
+      - name: Create an isolated environment
+        run: |
+          venv="$(mktemp -d "$RUNNER_TEMP/xsteer-learn-venv.XXXXXX")"
+          python -m venv "$venv"
+          "$venv/bin/python" -m pip install -e "..[serve]" -e ".[dev]"
+          echo "$venv/bin" >> "$GITHUB_PATH"
+      - run: ruff check .
+      - run: ruff format --check .
+      - run: pytest -q

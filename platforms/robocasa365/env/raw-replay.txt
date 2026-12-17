@@ -1,0 +1,6 @@
+# Isolated raw-state replay environment; do not install into the lightweight core CI.
+# install.sh checks out RoboCasa and robosuite at the data-generation commits.
+numpy==2.2.5
+mujoco==3.3.1
+pyarrow==25.0.1
+Pillow==12.3.0

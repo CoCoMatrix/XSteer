@@ -1,0 +1,219 @@
+{
+  "task_count": 24,
+  "tasks": {
+    "PnPBottleToCabinetClose": {
+      "path": "<HUMAN_ROOT>/PnPBottleToCabinetClose.mp4",
+      "size": null,
+      "sha256": "<VIDEO_SHA256>"
+    },
+    "PnPCanToDrawerClose": {
+      "path": "<HUMAN_ROOT>/PnPCanToDrawerClose.mp4",
+      "size": null,
+      "sha256": "<VIDEO_SHA256>"
+    },
+    "PnPCupToDrawerClose": {
+      "path": "<HUMAN_ROOT>/PnPCupToDrawerClose.mp4",
+      "size": null,
+      "sha256": "<VIDEO_SHA256>"
+    },
+    "PnPMilkToMicrowaveClose": {
+      "path": "<HUMAN_ROOT>/PnPMilkToMicrowaveClose.mp4",
+      "size": null,
+      "sha256": "<VIDEO_SHA256>"
+    },
+    "PnPPotatoToMicrowaveClose": {
+      "path": "<HUMAN_ROOT>/PnPPotatoToMicrowaveClose.mp4",
+      "size": null,
+      "sha256": "<VIDEO_SHA256>"
+    },
+    "PnPWineToCabinetClose": {
+      "path": "<HUMAN_ROOT>/PnPWineToCabinetClose.mp4",
+      "size": null,
+      "sha256": "<VIDEO_SHA256>"
+    },
+    "PosttrainPnPNovelFromCuttingboardToBasketSplitA": {
+      "path": "<HUMAN_ROOT>/PosttrainPnPNovelFromCuttingboardToBasketSplitA.mp4",
+      "size": null,
+      "sha256": "<VIDEO_SHA256>"
+    },
+    "PosttrainPnPNovelFromCuttingboardToCardboardboxSplitA": {
+      "path": "<HUMAN_ROOT>/PosttrainPnPNovelFromCuttingboardToCardboardboxSplitA.mp4",
+      "size": null,
+      "sha256": "<VIDEO_SHA256>"
+    },
+    "PosttrainPnPNovelFromCuttingboardToPanSplitA": {
+      "path": "<HUMAN_ROOT>/PosttrainPnPNovelFromCuttingboardToPanSplitA.mp4",
+      "size": null,
+      "sha256": "<VIDEO_SHA256>"
+    },
+    "PosttrainPnPNovelFromCuttingboardToPotSplitA": {
+      "path": "<HUMAN_ROOT>/PosttrainPnPNovelFromCuttingboardToPotSplitA.mp4",
+      "size": null,
+      "sha256": "<VIDEO_SHA256>"
+    },
+    "PosttrainPnPNovelFromCuttingboardToTieredbasketSplitA": {
+      "path": "<HUMAN_ROOT>/PosttrainPnPNovelFromCuttingboardToTieredbasketSplitA.mp4",
+      "size": null,
+      "sha256": "<VIDEO_SHA256>"
+    },
+    "PosttrainPnPNovelFromPlacematToBasketSplitA": {
+      "path": "<HUMAN_ROOT>/PosttrainPnPNovelFromPlacematToBasketSplitA.mp4",
+      "size": null,
+      "sha256": "<VIDEO_SHA256>"
+    },
+    "PosttrainPnPNovelFromPlacematToBowlSplitA": {
+      "path": "<HUMAN_ROOT>/PosttrainPnPNovelFromPlacematToBowlSplitA.mp4",
+      "size": null,
+      "sha256": "<VIDEO_SHA256>"
+    },
+    "PosttrainPnPNovelFromPlacematToPlateSplitA": {
+      "path": "<HUMAN_ROOT>/PosttrainPnPNovelFromPlacematToPlateSplitA.mp4",
+      "size": null,
+      "sha256": "<VIDEO_SHA256>"
+    },
+    "PosttrainPnPNovelFromPlacematToTieredshelfSplitA": {
+      "path": "<HUMAN_ROOT>/PosttrainPnPNovelFromPlacematToTieredshelfSplitA.mp4",
+      "size": null,
+      "sha256": "<VIDEO_SHA256>"
+    },
+    "PosttrainPnPNovelFromPlateToBowlSplitA": {
+      "path": "<HUMAN_ROOT>/PosttrainPnPNovelFromPlateToBowlSplitA.mp4",
+      "size": null,
+      "sha256": "<VIDEO_SHA256>"
+    },
+    "PosttrainPnPNovelFromPlateToCardboardboxSplitA": {
+      "path": "<HUMAN_ROOT>/PosttrainPnPNovelFromPlateToCardboardboxSplitA.mp4",
+      "size": null,
+      "sha256": "<VIDEO_SHA256>"
+    },
+    "PosttrainPnPNovelFromPlateToPanSplitA": {
+      "path": "<HUMAN_ROOT>/PosttrainPnPNovelFromPlateToPanSplitA.mp4",
+      "size": null,
+      "sha256": "<VIDEO_SHA256>"
+    },
+    "PosttrainPnPNovelFromPlateToPlateSplitA": {
+      "path": "<HUMAN_ROOT>/PosttrainPnPNovelFromPlateToPlateSplitA.mp4",
+      "size": null,
+      "sha256": "<VIDEO_SHA256>"
+    },
+    "PosttrainPnPNovelFromTrayToCardboardboxSplitA": {
+      "path": "<HUMAN_ROOT>/PosttrainPnPNovelFromTrayToCardboardboxSplitA.mp4",
+      "size": null,
+      "sha256": "<VIDEO_SHA256>"
+    },
+    "PosttrainPnPNovelFromTrayToPlateSplitA": {
+      "path": "<HUMAN_ROOT>/PosttrainPnPNovelFromTrayToPlateSplitA.mp4",
+      "size": null,
+      "sha256": "<VIDEO_SHA256>"
+    },
+    "PosttrainPnPNovelFromTrayToPotSplitA": {
+      "path": "<HUMAN_ROOT>/PosttrainPnPNovelFromTrayToPotSplitA.mp4",
+      "size": null,
+      "sha256": "<VIDEO_SHA256>"
+    },
+    "PosttrainPnPNovelFromTrayToTieredbasketSplitA": {
+      "path": "<HUMAN_ROOT>/PosttrainPnPNovelFromTrayToTieredbasketSplitA.mp4",
+      "size": null,
+      "sha256": "<VIDEO_SHA256>"
+    },
+    "PosttrainPnPNovelFromTrayToTieredshelfSplitA": {
+      "path": "<HUMAN_ROOT>/PosttrainPnPNovelFromTrayToTieredshelfSplitA.mp4",
+      "size": null,
+      "sha256": "<VIDEO_SHA256>"
+    }
+  },
+  "episodes": 24000,
+  "frames": 5820277,
+  "windows": 1080054,
+  "histogram": {
+    "7": 1,
+    "8": 1,
+    "13": 1,
+    "15": 1,
+    "16": 2,
+    "17": 23994,
+    "18": 23994,
+    "19": 23994,
+    "20": 23994,
+    "21": 23993,
+    "22": 23993,
+    "23": 23991,
+    "24": 23988,
+    "25": 23980,
+    "26": 23945,
+    "27": 23890,
+    "28": 23803,
+    "29": 23657,
+    "30": 23452,
+    "31": 23194,
+    "32": 22858,
+    "33": 22460,
+    "34": 22049,
+    "35": 21569,
+    "36": 21032,
+    "37": 20534,
+    "38": 19985,
+    "39": 19419,
+    "40": 18859,
+    "41": 18280,
+    "42": 17709,
+    "43": 17134,
+    "44": 16599,
+    "45": 16065,
+    "46": 15530,
+    "47": 14991,
+    "48": 14499,
+    "49": 14034,
+    "50": 13551,
+    "51": 13078,
+    "52": 12648,
+    "53": 12245,
+    "54": 11870,
+    "55": 11503,
+    "56": 11157,
+    "57": 10768,
+    "58": 10416,
+    "59": 10027,
+    "60": 9637,
+    "61": 9291,
+    "62": 8934,
+    "63": 8610,
+    "64": 234845
+  },
+  "supervised_actions_per_epoch": 177514632,
+  "total_steps": 54004,
+  "steps_per_epoch": 27002,
+  "epochs": 2,
+  "global_batch": 40,
+  "scope": "paired_demonstrations",
+  "revision": "09c6de8af50168090e7e9cc01e1ec3bce788de24",
+  "robot_root": "<ROBOT_DATA>",
+  "instructions": {
+    "PnPBottleToCabinetClose": "pick up the bottled water, place it into the cabinet and close the cabinet",
+    "PnPCanToDrawerClose": "pick up the can, place it into the drawer and close the drawer",
+    "PnPCupToDrawerClose": "pick up the object, place it into the drawer and close the drawer",
+    "PnPMilkToMicrowaveClose": "pick up the milk, place it into the microwave and close the microwave",
+    "PnPPotatoToMicrowaveClose": "pick up the potato, place it into the microwave and close the microwave",
+    "PnPWineToCabinetClose": "pick up the wine, place it into the cabinet and close the cabinet",
+    "PosttrainPnPNovelFromCuttingboardToBasketSplitA": "pick the object from the cutting board and place it in the basket",
+    "PosttrainPnPNovelFromCuttingboardToCardboardboxSplitA": "pick the object from the cutting board and place it in the cardboard box",
+    "PosttrainPnPNovelFromCuttingboardToPanSplitA": "pick the object from the cutting board and place it in the pan",
+    "PosttrainPnPNovelFromCuttingboardToPotSplitA": "pick the object from the cutting board and place it in the pot",
+    "PosttrainPnPNovelFromCuttingboardToTieredbasketSplitA": "pick the object from the cutting board and place it in the tiered basket",
+    "PosttrainPnPNovelFromPlacematToBasketSplitA": "pick the object from the placemat and place it in the basket",
+    "PosttrainPnPNovelFromPlacematToBowlSplitA": "pick the object from the placemat and place it in the bowl",
+    "PosttrainPnPNovelFromPlacematToPlateSplitA": "pick the object from the placemat and place it in the plate",
+    "PosttrainPnPNovelFromPlacematToTieredshelfSplitA": "pick the object from the placemat and place it in the tiered shelf",
+    "PosttrainPnPNovelFromPlateToBowlSplitA": "pick the object from the plate and place it in the bowl",
+    "PosttrainPnPNovelFromPlateToCardboardboxSplitA": "pick the object from the plate and place it in the cardboard box",
+    "PosttrainPnPNovelFromPlateToPanSplitA": "pick the object from the plate and place it in the pan",
+    "PosttrainPnPNovelFromPlateToPlateSplitA": "pick the object from the plate and place it in the plate",
+    "PosttrainPnPNovelFromTrayToCardboardboxSplitA": "pick the object from the tray and place it in the cardboard box",
+    "PosttrainPnPNovelFromTrayToPlateSplitA": "pick the object from the tray and place it in the plate",
+    "PosttrainPnPNovelFromTrayToPotSplitA": "pick the object from the tray and place it in the pot",
+    "PosttrainPnPNovelFromTrayToTieredbasketSplitA": "pick the object from the tray and place it in the tiered basket",
+    "PosttrainPnPNovelFromTrayToTieredshelfSplitA": "pick the object from the tray and place it in the tiered shelf"
+  },
+  "per_task_episodes": 1000,
+  "human_root": "<HUMAN_ROOT>"
+}

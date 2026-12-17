@@ -1,0 +1,90 @@
+{
+  "base_main": "5f1eb13fd18eeb1405ed27af9c9b43d1202c86b4",
+  "integrated_main": "1d9cd7f0d370387d35302fb5b7c317c705370367",
+  "integration_commit": "05d39d6",
+  "branch": "robotwin/instruct",
+  "date": "2026-11-23",
+  "implementation_commit": "ba2ded579b20ff50c32fe016b625677ca996fa29",
+  "pytest": {
+    "command": "<workspace>/envs/robotwin/bin/python -m pytest -q",
+    "passed": 675,
+    "skipped": 43,
+    "warnings": 1
+  },
+  "ruff_check": "passed",
+  "ruff_format": "passed",
+  "suite": {
+    "entries": 39,
+    "accepted": 24,
+    "candidate": 15,
+    "logical_tasks": 27
+  },
+  "motion_check_task": {
+    "report": "check-motion.json",
+    "passed": true,
+    "entries": 15,
+    "solved_seeds": 30,
+    "total_seeds": 30,
+    "scope": "Aggregate of separate check_task runs with two development seeds per scene"
+  },
+  "accepted_regression": {
+    "report": "check-selected.json",
+    "scope": "Historical checks of one Semantic, Spatial and Rebind entry; two seeds each passed. The old Motion shoe failure was subsequently fixed."
+  },
+  "web": {
+    "tasks": 9,
+    "videos": 29,
+    "qa_report": "playback-fix-qa.json",
+    "url": "https://analyst-asks-gradually-sought.trycloudflare.com/",
+    "temporary": true,
+    "password_required": false,
+    "archive": {
+      "file": "robotwin-motion-review-v3.zip",
+      "bytes": 59710683,
+      "sha256": "355a9eeddec5ec2d38c04985418ab03c95557ddb40f03a3e19f4b6ba7d6aa2f7"
+    },
+    "public_http_report": "playback-public-http.json",
+    "initial_qa_report": "browser-qa.json",
+    "initial_public_http_report": "public-web-check.json",
+    "playback_fix": {
+      "byte_range_support": true,
+      "faststart_copies": 29,
+      "encoded_video_payload_unchanged": 29,
+      "public_playback_and_seek_passed": 29,
+      "mobile_playback": true,
+      "report": "playback-fix-qa.json",
+      "remux_report": "playback-remux-check.json"
+    }
+  },
+  "formal_motion_acceptance": false,
+  "fresh_render": {
+    "runs": [
+      "release-fan",
+      "release-fan-mirror",
+      "final-cards",
+      "final-cards-mirror",
+      "release-drawer",
+      "release-drawer-mirror",
+      "final-tray",
+      "final-tray-mirror",
+      "release-switch",
+      "release-switch-mirror",
+      "final-seal",
+      "final-seal-mirror",
+      "final-phone",
+      "final-shoe",
+      "final-hammer"
+    ],
+    "seed": 100000,
+    "passed": 15,
+    "snapshot_restore_passed": 15
+  },
+  "wheel": {
+    "command": "python -m pip wheel . --no-deps --no-build-isolation",
+    "passed": true,
+    "checks": [
+      "HTML template, review selection and upstream lock are packaged",
+      "review_motion imports from extracted wheel and --help succeeds"
+    ]
+  }
+}

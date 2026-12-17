@@ -1,0 +1,542 @@
+{
+  "revision": "1127bda94f172d757386945af3eb3a6754d1a4e6",
+  "skipped_official": [
+    0,
+    1
+  ],
+  "recipe": "pumpkin; filter mug_roles_ok (other two mugs brown 7 + other 4/5)",
+  "layouts": [
+    {
+      "seed": 7,
+      "official_index": 7,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/hang_mugs_7.json",
+      "source_sha256": "4bc4c44a4c6ec73a6041c5a2c59fe4bd611118645f75b6202139f097f0f009c3",
+      "layout_sha256": "c8ec1f50e03829f3006f33eef77282aebe99ef8d17de872ffb9a413ab73bc54a",
+      "edit": {
+        "label": "mug0",
+        "old_asset": 8,
+        "new_asset": 14,
+        "mass": 0.22,
+        "friction": 0.38
+      }
+    },
+    {
+      "seed": 16,
+      "official_index": 16,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/hang_mugs_16.json",
+      "source_sha256": "2dc1e085904ea04be1dff6d093f6a4b94c1b079a4d4eecaa24c13b613fb6a42a",
+      "layout_sha256": "317d5772ca3b4a738b53c611b67aa7a8cf56afa974e02279a3705c33592f3cc8",
+      "edit": {
+        "label": "mug0",
+        "old_asset": 3,
+        "new_asset": 14,
+        "mass": 0.22,
+        "friction": 0.38
+      }
+    },
+    {
+      "seed": 200,
+      "recipe": "jitter",
+      "source": "hang_mugs_semantic/0.json",
+      "source_sha256": "3e90fa88f059abc7d08d0270c7cc8788c3755669bab1c71b9bc2410592056842",
+      "layout_sha256": "7ef6e30109250e25a9bd6d3d4c7149477516f1c9d375f4e2bb8dcc0d7dc5ded4",
+      "offsets": [
+        {
+          "label": "mug0",
+          "dx": 0.01117,
+          "dy": 0.03079
+        },
+        {
+          "label": "mug1",
+          "dx": 0.05352,
+          "dy": -0.00744
+        },
+        {
+          "label": "mug2",
+          "dx": 0.01019,
+          "dy": 0.05746
+        }
+      ]
+    },
+    {
+      "seed": 201,
+      "recipe": "jitter",
+      "source": "hang_mugs_semantic/0.json",
+      "source_sha256": "3e90fa88f059abc7d08d0270c7cc8788c3755669bab1c71b9bc2410592056842",
+      "layout_sha256": "ec9fb6fe83675720e217e6ea3f1aac2accdf72418c57e261d04d71090d8daf74",
+      "offsets": [
+        {
+          "label": "mug0",
+          "dx": 0.00828,
+          "dy": 0.03124
+        },
+        {
+          "label": "mug1",
+          "dx": 0.04286,
+          "dy": 0.03152
+        },
+        {
+          "label": "mug2",
+          "dx": 0.03144,
+          "dy": -0.01974
+        }
+      ]
+    },
+    {
+      "seed": 202,
+      "recipe": "jitter",
+      "source": "hang_mugs_semantic/0.json",
+      "source_sha256": "3e90fa88f059abc7d08d0270c7cc8788c3755669bab1c71b9bc2410592056842",
+      "layout_sha256": "e2488b1921abe36f32d35882aaa9e0541f586e1bab770143d1d704d69a5dc617",
+      "offsets": [
+        {
+          "label": "mug0",
+          "dx": -0.02586,
+          "dy": -0.03377
+        },
+        {
+          "label": "mug1",
+          "dx": -0.01416,
+          "dy": 0.02899
+        },
+        {
+          "label": "mug2",
+          "dx": 0.03698,
+          "dy": 0.0152
+        }
+      ]
+    },
+    {
+      "seed": 203,
+      "recipe": "jitter",
+      "source": "hang_mugs_semantic/0.json",
+      "source_sha256": "3e90fa88f059abc7d08d0270c7cc8788c3755669bab1c71b9bc2410592056842",
+      "layout_sha256": "44a263bc725fcfa4c55f2883628b48a6d5b3883f6da6d6f40edf09afbfa28af2",
+      "offsets": [
+        {
+          "label": "mug0",
+          "dx": 0.03163,
+          "dy": -0.00935
+        },
+        {
+          "label": "mug1",
+          "dx": 0.04056,
+          "dy": 0.0123
+        },
+        {
+          "label": "mug2",
+          "dx": -0.03496,
+          "dy": -0.02327
+        }
+      ]
+    },
+    {
+      "seed": 204,
+      "recipe": "jitter",
+      "source": "hang_mugs_semantic/0.json",
+      "source_sha256": "3e90fa88f059abc7d08d0270c7cc8788c3755669bab1c71b9bc2410592056842",
+      "layout_sha256": "b12adcac33d84d5c3631ebbffd64391d2e39d473a00b069c476de76171d37543",
+      "offsets": [
+        {
+          "label": "mug0",
+          "dx": 0.01906,
+          "dy": 0.02877
+        },
+        {
+          "label": "mug1",
+          "dx": -0.0155,
+          "dy": 0.02614
+        },
+        {
+          "label": "mug2",
+          "dx": 0.02199,
+          "dy": -0.02844
+        }
+      ]
+    },
+    {
+      "seed": 205,
+      "recipe": "jitter",
+      "source": "hang_mugs_semantic/0.json",
+      "source_sha256": "3e90fa88f059abc7d08d0270c7cc8788c3755669bab1c71b9bc2410592056842",
+      "layout_sha256": "b23d07a6af546a8edf5eae92e2d5e8456a3f1bfc29d10aeb7f965889a055526e",
+      "offsets": [
+        {
+          "label": "mug0",
+          "dx": 0.04108,
+          "dy": -0.01243
+        },
+        {
+          "label": "mug1",
+          "dx": 0.00097,
+          "dy": -0.04209
+        },
+        {
+          "label": "mug2",
+          "dx": -0.02576,
+          "dy": -0.02482
+        }
+      ]
+    },
+    {
+      "seed": 206,
+      "recipe": "jitter",
+      "source": "hang_mugs_semantic/1.json",
+      "source_sha256": "d4a1822fabbb16537360da7963425bb76b0a231c6d877ff25930a48baa56c200",
+      "layout_sha256": "3d65805d167d7e72188321c4daf4830771919b3c1a6e77137e7fe85492197f26",
+      "offsets": [
+        {
+          "label": "mug1",
+          "dx": 0.03331,
+          "dy": -0.00198
+        },
+        {
+          "label": "mug0",
+          "dx": 0.03299,
+          "dy": -0.02103
+        },
+        {
+          "label": "mug2",
+          "dx": 0.01438,
+          "dy": -0.02865
+        }
+      ]
+    },
+    {
+      "seed": 207,
+      "recipe": "jitter",
+      "source": "hang_mugs_semantic/1.json",
+      "source_sha256": "d4a1822fabbb16537360da7963425bb76b0a231c6d877ff25930a48baa56c200",
+      "layout_sha256": "048820f123d761b8129b9bca50b0552903f0e3cee3d70de37ee3c4a3fae918d3",
+      "offsets": [
+        {
+          "label": "mug1",
+          "dx": -0.01736,
+          "dy": -0.05452
+        },
+        {
+          "label": "mug0",
+          "dx": -0.00022,
+          "dy": 0.03489
+        },
+        {
+          "label": "mug2",
+          "dx": 0.03578,
+          "dy": 0.04653
+        }
+      ]
+    },
+    {
+      "seed": 208,
+      "recipe": "jitter",
+      "source": "hang_mugs_semantic/1.json",
+      "source_sha256": "d4a1822fabbb16537360da7963425bb76b0a231c6d877ff25930a48baa56c200",
+      "layout_sha256": "ec5e9b7425814bc0116e06cfb4002e9491e6795e80fb47e95b8902c47339f591",
+      "offsets": [
+        {
+          "label": "mug1",
+          "dx": 0.0377,
+          "dy": -0.03804
+        },
+        {
+          "label": "mug0",
+          "dx": -0.0311,
+          "dy": 0.04316
+        },
+        {
+          "label": "mug2",
+          "dx": 0.04967,
+          "dy": 0.01576
+        }
+      ]
+    },
+    {
+      "seed": 209,
+      "recipe": "jitter",
+      "source": "hang_mugs_semantic/1.json",
+      "source_sha256": "d4a1822fabbb16537360da7963425bb76b0a231c6d877ff25930a48baa56c200",
+      "layout_sha256": "b56ce24d96bc4ce37f314e7373f3bb31d199cda93024b4758a60d057dfc46c22",
+      "offsets": [
+        {
+          "label": "mug1",
+          "dx": 0.02509,
+          "dy": -0.05
+        },
+        {
+          "label": "mug0",
+          "dx": 0.00404,
+          "dy": 0.03043
+        },
+        {
+          "label": "mug2",
+          "dx": 0.02672,
+          "dy": 0.02751
+        }
+      ]
+    },
+    {
+      "seed": 210,
+      "recipe": "jitter",
+      "source": "hang_mugs_semantic/1.json",
+      "source_sha256": "d4a1822fabbb16537360da7963425bb76b0a231c6d877ff25930a48baa56c200",
+      "layout_sha256": "d0c65b122744bb5d4f52f058cfc35e865255b396ac2fd7d69bb420b48ca1f8d5",
+      "offsets": [
+        {
+          "label": "mug1",
+          "dx": -0.0154,
+          "dy": -0.03846
+        },
+        {
+          "label": "mug0",
+          "dx": -0.00373,
+          "dy": 0.0401
+        },
+        {
+          "label": "mug2",
+          "dx": -0.03718,
+          "dy": 0.03785
+        }
+      ]
+    },
+    {
+      "seed": 211,
+      "recipe": "jitter",
+      "source": "hang_mugs_semantic/1.json",
+      "source_sha256": "d4a1822fabbb16537360da7963425bb76b0a231c6d877ff25930a48baa56c200",
+      "layout_sha256": "688f874a34133b7ff5d0c9f1759b41d65559517cd23c31faaa1176629cb1b55e",
+      "offsets": [
+        {
+          "label": "mug1",
+          "dx": -0.04842,
+          "dy": -0.03474
+        },
+        {
+          "label": "mug0",
+          "dx": -0.0336,
+          "dy": -0.00146
+        },
+        {
+          "label": "mug2",
+          "dx": 0.01726,
+          "dy": -0.03232
+        }
+      ]
+    },
+    {
+      "seed": 212,
+      "recipe": "jitter",
+      "source": "hang_mugs_semantic/7.json",
+      "source_sha256": "c8ec1f50e03829f3006f33eef77282aebe99ef8d17de872ffb9a413ab73bc54a",
+      "layout_sha256": "5cc202dee87f5348d05a18fd7906ff1c253d768837d7573e7ea26f74a9462c17",
+      "offsets": [
+        {
+          "label": "mug2",
+          "dx": 0.04415,
+          "dy": -0.03077
+        },
+        {
+          "label": "mug1",
+          "dx": 0.02884,
+          "dy": 0.01886
+        },
+        {
+          "label": "mug0",
+          "dx": 0.02952,
+          "dy": -0.03401
+        }
+      ]
+    },
+    {
+      "seed": 213,
+      "recipe": "jitter",
+      "source": "hang_mugs_semantic/7.json",
+      "source_sha256": "c8ec1f50e03829f3006f33eef77282aebe99ef8d17de872ffb9a413ab73bc54a",
+      "layout_sha256": "0c0e849213421ca15de524aa5f681a070a3f9096a6d22a23bae14c5de093e8f7",
+      "offsets": [
+        {
+          "label": "mug2",
+          "dx": -0.04009,
+          "dy": 0.00961
+        },
+        {
+          "label": "mug1",
+          "dx": 0.02491,
+          "dy": -0.02056
+        },
+        {
+          "label": "mug0",
+          "dx": 0.03051,
+          "dy": -0.00299
+        }
+      ]
+    },
+    {
+      "seed": 214,
+      "recipe": "jitter",
+      "source": "hang_mugs_semantic/7.json",
+      "source_sha256": "c8ec1f50e03829f3006f33eef77282aebe99ef8d17de872ffb9a413ab73bc54a",
+      "layout_sha256": "ebc91a55e137acfd585ba3265a8cb5477f513bdbee75fa76c07c2768edc7c067",
+      "offsets": [
+        {
+          "label": "mug2",
+          "dx": -0.03522,
+          "dy": 0.02172
+        },
+        {
+          "label": "mug1",
+          "dx": -0.01205,
+          "dy": -0.05418
+        },
+        {
+          "label": "mug0",
+          "dx": -0.01808,
+          "dy": -0.02593
+        }
+      ]
+    },
+    {
+      "seed": 215,
+      "recipe": "jitter",
+      "source": "hang_mugs_semantic/7.json",
+      "source_sha256": "c8ec1f50e03829f3006f33eef77282aebe99ef8d17de872ffb9a413ab73bc54a",
+      "layout_sha256": "01a89b72ccf2fc423957d1cf3480e6be7624b8b41f2670caff0502c54f8f961c",
+      "offsets": [
+        {
+          "label": "mug2",
+          "dx": -0.03631,
+          "dy": 0.01025
+        },
+        {
+          "label": "mug1",
+          "dx": -0.02185,
+          "dy": 0.05009
+        },
+        {
+          "label": "mug0",
+          "dx": -0.00301,
+          "dy": 0.04781
+        }
+      ]
+    },
+    {
+      "seed": 216,
+      "recipe": "jitter",
+      "source": "hang_mugs_semantic/7.json",
+      "source_sha256": "c8ec1f50e03829f3006f33eef77282aebe99ef8d17de872ffb9a413ab73bc54a",
+      "layout_sha256": "1558063819b88b6799750d19dd6c1380068ea5545958e3bf55614e5e76f3af2e",
+      "offsets": [
+        {
+          "label": "mug2",
+          "dx": -0.03068,
+          "dy": 0.02256
+        },
+        {
+          "label": "mug1",
+          "dx": -0.01904,
+          "dy": -0.02751
+        },
+        {
+          "label": "mug0",
+          "dx": 0.01361,
+          "dy": -0.03513
+        }
+      ]
+    },
+    {
+      "seed": 217,
+      "recipe": "jitter",
+      "source": "hang_mugs_semantic/7.json",
+      "source_sha256": "c8ec1f50e03829f3006f33eef77282aebe99ef8d17de872ffb9a413ab73bc54a",
+      "layout_sha256": "f366547f1b77288feffb3958099d522f1b3e3886b0defe310e8395c4d07056be",
+      "offsets": [
+        {
+          "label": "mug2",
+          "dx": 0.04781,
+          "dy": -0.00257
+        },
+        {
+          "label": "mug1",
+          "dx": 0.03614,
+          "dy": -0.00773
+        },
+        {
+          "label": "mug0",
+          "dx": 0.03387,
+          "dy": -0.03403
+        }
+      ]
+    },
+    {
+      "seed": 218,
+      "recipe": "jitter",
+      "source": "hang_mugs_semantic/16.json",
+      "source_sha256": "317d5772ca3b4a738b53c611b67aa7a8cf56afa974e02279a3705c33592f3cc8",
+      "layout_sha256": "b7a5c4402fbd4c826a53bd84e91f9fa6ef8d2e8aa820935eca2107ca4875d193",
+      "offsets": [
+        {
+          "label": "mug1",
+          "dx": -0.02427,
+          "dy": 0.01977
+        },
+        {
+          "label": "mug2",
+          "dx": -0.03452,
+          "dy": 0.01676
+        },
+        {
+          "label": "mug0",
+          "dx": -0.0316,
+          "dy": 0.02669
+        }
+      ]
+    },
+    {
+      "seed": 219,
+      "recipe": "jitter",
+      "source": "hang_mugs_semantic/16.json",
+      "source_sha256": "317d5772ca3b4a738b53c611b67aa7a8cf56afa974e02279a3705c33592f3cc8",
+      "layout_sha256": "d38a288e4b17e376c3e0487b5011e3f2f9677020f7935d5109d5c47878acb639",
+      "offsets": [
+        {
+          "label": "mug1",
+          "dx": 0.05228,
+          "dy": -0.00941
+        },
+        {
+          "label": "mug2",
+          "dx": 0.0268,
+          "dy": -0.03977
+        },
+        {
+          "label": "mug0",
+          "dx": 0.0535,
+          "dy": -0.01298
+        }
+      ]
+    },
+    {
+      "seed": 220,
+      "recipe": "jitter",
+      "source": "hang_mugs_semantic/16.json",
+      "source_sha256": "317d5772ca3b4a738b53c611b67aa7a8cf56afa974e02279a3705c33592f3cc8",
+      "layout_sha256": "e585b87cb6e627ce41fc5c31aed5876333cbe68c31dd2e681af855b4a3bb3914",
+      "offsets": [
+        {
+          "label": "mug1",
+          "dx": 0.02103,
+          "dy": -0.03316
+        },
+        {
+          "label": "mug2",
+          "dx": -0.00482,
+          "dy": -0.05233
+        },
+        {
+          "label": "mug0",
+          "dx": -0.03976,
+          "dy": 0.04223
+        }
+      ]
+    }
+  ]
+}

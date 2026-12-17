@@ -1,0 +1,100 @@
+{
+  "source": "DexJoCo/DexJoCo-Datasets-v1.1 rand_obj",
+  "scope": "official training demonstrations; steering variants excluded",
+  "status": "generic exporter implemented; fixed 220-episode local validation; semantic acceptance remains pending",
+  "tasks": [
+    {
+      "task": "hammer_nail",
+      "episodes": 100,
+      "native_camera": "front",
+      "arms": [
+        "main"
+      ]
+    },
+    {
+      "task": "pick_bucket",
+      "episodes": 100,
+      "native_camera": "front",
+      "arms": [
+        "main"
+      ]
+    },
+    {
+      "task": "pinch_tongs",
+      "episodes": 100,
+      "native_camera": "front",
+      "arms": [
+        "main"
+      ]
+    },
+    {
+      "task": "water_plant",
+      "episodes": 100,
+      "native_camera": "left",
+      "arms": [
+        "main"
+      ]
+    },
+    {
+      "task": "click_mouse",
+      "episodes": 100,
+      "native_camera": "left",
+      "arms": [
+        "main"
+      ]
+    },
+    {
+      "task": "fold_glasses",
+      "episodes": 100,
+      "native_camera": "front",
+      "arms": [
+        "main"
+      ]
+    },
+    {
+      "task": "bimanual_unlock_ipad",
+      "episodes": 100,
+      "native_camera": "back",
+      "arms": [
+        "left",
+        "right"
+      ]
+    },
+    {
+      "task": "bimanual_assembly",
+      "episodes": 100,
+      "native_camera": "back",
+      "arms": [
+        "left",
+        "right"
+      ]
+    },
+    {
+      "task": "bimanual_hanoi",
+      "episodes": 100,
+      "native_camera": "back",
+      "arms": [
+        "left",
+        "right"
+      ]
+    },
+    {
+      "task": "bimanual_photograph",
+      "episodes": 100,
+      "native_camera": "back",
+      "arms": [
+        "left",
+        "right"
+      ]
+    },
+    {
+      "task": "bimanual_microwave_cook",
+      "episodes": 100,
+      "native_camera": "back",
+      "arms": [
+        "left",
+        "right"
+      ]
+    }
+  ]
+}

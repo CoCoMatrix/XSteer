@@ -1,0 +1,265 @@
+{
+  "suite_version": "example",
+  "platform": "robocasa365",
+  "interface_version": "0.4",
+  "entries": [
+    {
+      "entry_id": "rc365-standard-PickPlaceCounterToCabinet",
+      "platform": "robocasa365",
+      "track": "instruct",
+      "split": "standard",
+      "base_task": "PickPlaceCounterToCabinet",
+      "task": "PickPlaceCounterToCabinet",
+      "seeds": [
+        1000,
+        1001
+      ],
+      "instruction": "pick the mug from the counter and place it in the cabinet",
+      "reference_plan": [
+        {
+          "subtask": "pick the mug",
+          "target_ids": [
+            "obj"
+          ],
+          "predicate": "obj_grasped"
+        },
+        {
+          "subtask": "place it in the cabinet",
+          "target_ids": [
+            "obj"
+          ],
+          "region": "cabinet",
+          "predicate": "obj_in_cabinet"
+        }
+      ]
+    },
+    {
+      "entry_id": "rc365-spatial-left-mug",
+      "platform": "robocasa365",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "PickPlaceCounterToCabinet",
+      "task": "TwoMugs",
+      "task_kwargs": {
+        "side": "left"
+      },
+      "factor": "two_identical_mugs_pick_left",
+      "factor_tags": [
+        "multi_instance",
+        "relation:left"
+      ],
+      "seeds": [
+        2000,
+        2001
+      ],
+      "instruction": "put the left mug in the cabinet",
+      "counterfactual_group": "rc365-spatial-two-mugs",
+      "reference_plan": [
+        {
+          "subtask": "pick the left mug",
+          "target_ids": [
+            "mug_left"
+          ],
+          "predicate": "mug_left_grasped"
+        },
+        {
+          "subtask": "place it in the cabinet",
+          "target_ids": [
+            "mug_left"
+          ],
+          "region": "cabinet",
+          "predicate": "mug_left_in_cabinet"
+        }
+      ]
+    },
+    {
+      "entry_id": "rc365-spatial-right-mug",
+      "platform": "robocasa365",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "PickPlaceCounterToCabinet",
+      "task": "TwoMugs",
+      "task_kwargs": {
+        "side": "right"
+      },
+      "factor": "two_identical_mugs_pick_right",
+      "factor_tags": [
+        "multi_instance",
+        "relation:right"
+      ],
+      "seeds": [
+        2000,
+        2001
+      ],
+      "instruction": "put the right mug in the cabinet",
+      "counterfactual_group": "rc365-spatial-two-mugs",
+      "reference_plan": [
+        {
+          "subtask": "pick the right mug",
+          "target_ids": [
+            "mug_right"
+          ],
+          "predicate": "mug_right_grasped"
+        },
+        {
+          "subtask": "place it in the cabinet",
+          "target_ids": [
+            "mug_right"
+          ],
+          "region": "cabinet",
+          "predicate": "mug_right_in_cabinet"
+        }
+      ]
+    },
+    {
+      "entry_id": "rc365-novel-ArrangeBreadBasket",
+      "platform": "robocasa365",
+      "track": "instruct",
+      "split": "novel",
+      "base_task": "ArrangeBreadBasket",
+      "task": "ArrangeBreadBasket",
+      "seeds": [
+        3000
+      ],
+      "instruction": "put the bread from the cabinet into the basket and move the basket to the dining counter",
+      "reference_plan": [
+        {
+          "subtask": "open the cabinet",
+          "predicate": "cabinet_open"
+        },
+        {
+          "subtask": "put the bread in the basket",
+          "target_ids": [
+            "bread"
+          ],
+          "region": "basket",
+          "predicate": "bread_in_basket"
+        },
+        {
+          "subtask": "move the basket to the dining counter",
+          "target_ids": [
+            "basket"
+          ],
+          "region": "dining_counter",
+          "predicate": "basket_on_dining_counter"
+        }
+      ],
+      "novel_audit": {
+        "tier": "task",
+        "nearest_seen_task": "PickPlaceCabinetToCounter"
+      },
+      "heldout_tasks": [
+        "ArrangeBreadBasket"
+      ]
+    },
+    {
+      "entry_id": "rc365-imitate-target-left-mug",
+      "platform": "robocasa365",
+      "track": "imitate",
+      "split": "imitate_target",
+      "base_task": "PickPlaceCounterToCabinet",
+      "task": "TwoMugs",
+      "task_kwargs": {
+        "side": "left"
+      },
+      "seeds": [
+        4000
+      ],
+      "instruction": "do what the demonstration shows",
+      "counterfactual_group": "rc365-imitate-two-mugs",
+      "reference_plan": [
+        {
+          "subtask": "pick the mug shown in the demo",
+          "target_ids": [
+            "mug_left"
+          ],
+          "predicate": "mug_left_grasped"
+        },
+        {
+          "subtask": "place it in the cabinet",
+          "target_ids": [
+            "mug_left"
+          ],
+          "region": "cabinet",
+          "predicate": "mug_left_in_cabinet"
+        }
+      ],
+      "demo": {
+        "uri": "demos/rc365/pick_left_mug_seed17.mp4",
+        "source": "self",
+        "source_seed": 17
+      }
+    },
+    {
+      "entry_id": "rc365-imitate-target-right-mug",
+      "platform": "robocasa365",
+      "track": "imitate",
+      "split": "imitate_target",
+      "base_task": "PickPlaceCounterToCabinet",
+      "task": "TwoMugs",
+      "task_kwargs": {
+        "side": "right"
+      },
+      "seeds": [
+        4000
+      ],
+      "instruction": "do what the demonstration shows",
+      "counterfactual_group": "rc365-imitate-two-mugs",
+      "reference_plan": [
+        {
+          "subtask": "pick the mug shown in the demo",
+          "target_ids": [
+            "mug_right"
+          ],
+          "predicate": "mug_right_grasped"
+        },
+        {
+          "subtask": "place it in the cabinet",
+          "target_ids": [
+            "mug_right"
+          ],
+          "region": "cabinet",
+          "predicate": "mug_right_in_cabinet"
+        }
+      ],
+      "demo": {
+        "uri": "demos/rc365/pick_right_mug_seed18.mp4",
+        "source": "self",
+        "source_seed": 18
+      }
+    },
+    {
+      "entry_id": "rc365-retry-PickPlaceCounterToSink",
+      "platform": "robocasa365",
+      "track": "iterate",
+      "split": "retry",
+      "base_task": "PickPlaceCounterToSink",
+      "task": "PickPlaceCounterToSink",
+      "seeds": [
+        5000
+      ],
+      "instruction": "pick the object from the counter and place it in the sink",
+      "reference_plan": [
+        {
+          "subtask": "pick the object",
+          "target_ids": [
+            "obj"
+          ],
+          "predicate": "obj_grasped"
+        },
+        {
+          "subtask": "place it in the sink",
+          "target_ids": [
+            "obj"
+          ],
+          "region": "sink",
+          "predicate": "obj_in_sink"
+        }
+      ],
+      "iterate": {
+        "max_attempts": 3,
+        "protocol": "reset"
+      }
+    }
+  ]
+}

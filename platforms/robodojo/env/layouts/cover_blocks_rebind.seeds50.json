@@ -1,0 +1,131 @@
+{
+  "revision": "1127bda94f172d757386945af3eb3a6754d1a4e6",
+  "recipe": "verbatim copies of the official layouts the validated seeds resolved to (seed n = official file n); A: 25 seeds, B: 0 and 1",
+  "layouts": [
+    {
+      "seed": 0,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/cover_blocks_0.json",
+      "sha256": "10a84eed03be80f3ba31bca0cf07c96f34a7143b0670ba0262957add36a1161c"
+    },
+    {
+      "seed": 1,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/cover_blocks_1.json",
+      "sha256": "4d7f51a24edfa3c3bd7279f84c36b2151ef0c8528a96bc62ec3453b59c2c2382"
+    },
+    {
+      "seed": 3,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/cover_blocks_3.json",
+      "sha256": "10a84eed03be80f3ba31bca0cf07c96f34a7143b0670ba0262957add36a1161c"
+    },
+    {
+      "seed": 4,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/cover_blocks_4.json",
+      "sha256": "928d04a3aca4af63c2ef66ecef79836a355579b8f06d2891af759e9de92e4e41"
+    },
+    {
+      "seed": 5,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/cover_blocks_5.json",
+      "sha256": "928d04a3aca4af63c2ef66ecef79836a355579b8f06d2891af759e9de92e4e41"
+    },
+    {
+      "seed": 6,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/cover_blocks_6.json",
+      "sha256": "928d04a3aca4af63c2ef66ecef79836a355579b8f06d2891af759e9de92e4e41"
+    },
+    {
+      "seed": 7,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/cover_blocks_7.json",
+      "sha256": "d0d9a4f120ab5be327851a068b1c0c9ddced4815da273fab04f7339546e54776"
+    },
+    {
+      "seed": 8,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/cover_blocks_8.json",
+      "sha256": "4d7f51a24edfa3c3bd7279f84c36b2151ef0c8528a96bc62ec3453b59c2c2382"
+    },
+    {
+      "seed": 9,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/cover_blocks_9.json",
+      "sha256": "4d7f51a24edfa3c3bd7279f84c36b2151ef0c8528a96bc62ec3453b59c2c2382"
+    },
+    {
+      "seed": 10,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/cover_blocks_10.json",
+      "sha256": "10a84eed03be80f3ba31bca0cf07c96f34a7143b0670ba0262957add36a1161c"
+    },
+    {
+      "seed": 11,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/cover_blocks_11.json",
+      "sha256": "10a84eed03be80f3ba31bca0cf07c96f34a7143b0670ba0262957add36a1161c"
+    },
+    {
+      "seed": 12,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/cover_blocks_12.json",
+      "sha256": "955f98148bc56d06e4d599f9947ccfd70d169a8eec71bee0937d0e5409003ab5"
+    },
+    {
+      "seed": 13,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/cover_blocks_13.json",
+      "sha256": "928d04a3aca4af63c2ef66ecef79836a355579b8f06d2891af759e9de92e4e41"
+    },
+    {
+      "seed": 14,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/cover_blocks_14.json",
+      "sha256": "f3b1faf723b9be56d65cbcfe1e5e263561c36ec1d8e1c77c98b9ac4dab0aa5e6"
+    },
+    {
+      "seed": 15,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/cover_blocks_15.json",
+      "sha256": "d0d9a4f120ab5be327851a068b1c0c9ddced4815da273fab04f7339546e54776"
+    },
+    {
+      "seed": 16,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/cover_blocks_16.json",
+      "sha256": "f3b1faf723b9be56d65cbcfe1e5e263561c36ec1d8e1c77c98b9ac4dab0aa5e6"
+    },
+    {
+      "seed": 17,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/cover_blocks_17.json",
+      "sha256": "955f98148bc56d06e4d599f9947ccfd70d169a8eec71bee0937d0e5409003ab5"
+    },
+    {
+      "seed": 18,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/cover_blocks_18.json",
+      "sha256": "4d7f51a24edfa3c3bd7279f84c36b2151ef0c8528a96bc62ec3453b59c2c2382"
+    },
+    {
+      "seed": 19,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/cover_blocks_19.json",
+      "sha256": "f3b1faf723b9be56d65cbcfe1e5e263561c36ec1d8e1c77c98b9ac4dab0aa5e6"
+    },
+    {
+      "seed": 20,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/cover_blocks_20.json",
+      "sha256": "928d04a3aca4af63c2ef66ecef79836a355579b8f06d2891af759e9de92e4e41"
+    },
+    {
+      "seed": 21,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/cover_blocks_21.json",
+      "sha256": "10a84eed03be80f3ba31bca0cf07c96f34a7143b0670ba0262957add36a1161c"
+    },
+    {
+      "seed": 22,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/cover_blocks_22.json",
+      "sha256": "d0d9a4f120ab5be327851a068b1c0c9ddced4815da273fab04f7339546e54776"
+    },
+    {
+      "seed": 23,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/cover_blocks_23.json",
+      "sha256": "d0d9a4f120ab5be327851a068b1c0c9ddced4815da273fab04f7339546e54776"
+    },
+    {
+      "seed": 24,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/cover_blocks_24.json",
+      "sha256": "d0d9a4f120ab5be327851a068b1c0c9ddced4815da273fab04f7339546e54776"
+    },
+    {
+      "seed": 25,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/cover_blocks_25.json",
+      "sha256": "d0d9a4f120ab5be327851a068b1c0c9ddced4815da273fab04f7339546e54776"
+    }
+  ]
+}

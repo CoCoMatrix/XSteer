@@ -1,0 +1,35 @@
+{
+  "robodojo": {
+    "url": "https://github.com/RoboDojo-Benchmark/RoboDojo.git",
+    "commit": "fbfbbcb3801397fa00dcffaef3ca64d97c3fe76f"
+  },
+  "submodules": {
+    "XPolicyLab": "5d0be1499634d3176258c8f2e31f5fe816497b0a",
+    "third_party/IsaacLab": "afca7b09d60d8beb9c1cb28b43066499940b969b",
+    "third_party/curobo": "d17b54ce32cba095c0b000c4c58777075d11de0e"
+  },
+  "assets": {
+    "repo": "RoboDojo-Benchmark/RoboDojo",
+    "repo_type": "dataset",
+    "revision": "1127bda94f172d757386945af3eb3a6754d1a4e6"
+  },
+  "tested": {
+    "python": "3.11.16",
+    "isaacsim": "5.1.0.0",
+    "torch": "2.7.0+cu128",
+    "gpu": "NVIDIA RTX PRO 5000 72GB Blackwell",
+    "driver": "580.126.09"
+  },
+  "patches": [
+    {
+      "file": "patches/robodojo-interface.patch",
+      "target": ".",
+      "sha256": "c58b2587ffdc5298e486b04c91de17a595e63c0d5637bdae7ccee41bf0851127"
+    },
+    {
+      "file": "patches/isaaclab-starlette.patch",
+      "target": "third_party/IsaacLab",
+      "sha256": "15322b590844d4dd77d730e8793e1ed42a3e4464e7ac20f4e1faa0fcc2f91e0e"
+    }
+  ]
+}

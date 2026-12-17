@@ -1,0 +1,227 @@
+{
+  "revision": "1127bda94f172d757386945af3eb3a6754d1a4e6",
+  "repo": "RoboDojo-Benchmark/RoboDojo",
+  "repo_type": "dataset",
+  "base_manifest": "assets-stack-bowls.json",
+  "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/0/put_bottles_into_dustbin_0.json",
+  "objects": [
+    {
+      "label": "bottle0",
+      "category": "bottle",
+      "category_idx": 41,
+      "default_pos": [
+        0.11593046379227918,
+        -0.24349302397665637,
+        0.8576
+      ],
+      "default_ori": [
+        0.9668075962754984,
+        0.0,
+        0.0,
+        -0.25550552202250554
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "label": "bottle1",
+      "category": "bottle",
+      "category_idx": 60,
+      "default_pos": [
+        0.435356355761182,
+        -0.04122814738045946,
+        0.86
+      ],
+      "default_ori": [
+        0.8639109881248862,
+        0.0,
+        0.0,
+        0.5036445220560656
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "label": "bottle2",
+      "category": "bottle",
+      "category_idx": 25,
+      "default_pos": [
+        0.37091577530092856,
+        -0.14557239108037454,
+        0.7968999987239755
+      ],
+      "default_ori": [
+        0.7035727338769286,
+        0.07080642223321608,
+        0.7035527347473902,
+        -0.0706074227326328
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "label": "bottle3",
+      "category": "bottle",
+      "category_idx": 22,
+      "default_pos": [
+        -0.22222430205438,
+        -0.0695965720878458,
+        0.8851
+      ],
+      "default_ori": [
+        0.976817603401208,
+        0.0,
+        0.0,
+        -0.2140732811107457
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "label": "dustbin",
+      "category": "dustbin",
+      "category_idx": 0,
+      "default_pos": [
+        -0.63,
+        -0.1,
+        0.39999999999999997
+      ],
+      "default_ori": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "label": "camera_stand",
+      "category": "camera_stand",
+      "category_idx": 0,
+      "default_pos": [
+        0.0,
+        -0.47,
+        0.765
+      ],
+      "default_ori": [
+        0.707,
+        -0.707,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  ],
+  "files": [
+    {
+      "rfilename": "Assets/Eval_Layout/RoboDojo/arx_x5/0/put_bottles_into_dustbin_0.json",
+      "size": 7560,
+      "sha256": "3c2168f460d48dde2d72d55429f1af7e850725b642dfcb8c8d5e31ed2ec25537"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Geometry/camera_stand/00000/metadata.json",
+      "size": 2414,
+      "sha256": "981392df89e5a45a28c0240ef0cb289b778550ec7ad49e98419a813865bb3d30"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Geometry/camera_stand/00000/object.usd",
+      "size": 8103315,
+      "sha256": "6c4b9ec4cd325f6e47d862b87e7dddbe9adc5e9a5aa0f04224c47d0f16a600a8"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Geometry/dustbin/00000/description.json",
+      "size": 7353,
+      "sha256": "01d418242bbcb0dc22049e0b905f87d38893d29ce33570c0b9aabec38037d0b2"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Geometry/dustbin/00000/metadata.json",
+      "size": 3935,
+      "sha256": "41295bf8b6fc831e21f10aac32697c5009dd317ed10fa4629b854c0765de0a5e"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Geometry/dustbin/00000/object.usdz",
+      "size": 5915111,
+      "sha256": "74810fdf0cf1f000732cbcdc304676b7294ac606cad364880426430eb2abd0b2"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/bottle/00022/description.json",
+      "size": 7923,
+      "sha256": "7874db0dad281128ffa1e1350dfc946e65d58f5e21ba106f31423fe8ff253912"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/bottle/00022/metadata.json",
+      "size": 4440,
+      "sha256": "421aba4cfe465eec17c9fa6064d9b099afa841b6a10f5fab9f6c10a777b496ef"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/bottle/00022/object.usdz",
+      "size": 8499555,
+      "sha256": "f353f09b4ff29b86385eaa09a32f2ccfe37d32c08dc3a3836efc1ed4107b1eb4"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/bottle/00025/description.json",
+      "size": 8123,
+      "sha256": "af9debef5583516aa0dab3b4b8fac2f7f4814053f9eedf8bd6126acaeac73778"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/bottle/00025/metadata.json",
+      "size": 4465,
+      "sha256": "7a9ab0555f8f30caba6e97d147540e6cf0f48027b934724f996e1bcffe0173dd"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/bottle/00025/object.usdz",
+      "size": 10497549,
+      "sha256": "3a85f2de30fc3dc68684d03520abb8efc220225c9f271dfd32d79e9be5adf9d5"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/bottle/00041/description.json",
+      "size": 7643,
+      "sha256": "5ed35c7629e11e17991d0ccdda1388da57fa50d1dcd91efbb8e246f14de704be"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/bottle/00041/metadata.json",
+      "size": 4444,
+      "sha256": "9ad91a5a25c7e8ce0746e68f1e1849cbb656a819bee06f2c20e7c1e08ff40972"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/bottle/00041/object.usdz",
+      "size": 8427257,
+      "sha256": "94cb6ca014712f65d9e2a98a29f709e85eedf4c3d5251a1d94e3606817ee07bd"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/bottle/00060/description.json",
+      "size": 6834,
+      "sha256": "328d0b7905e9bc676bcb8f04dc74e4b5f84a0c27ede76580a0025a465b7a3683"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/bottle/00060/metadata.json",
+      "size": 4338,
+      "sha256": "d3a59a806e9aff26327ec96f73013cce13b21f116fda23a265d38f16af0d7fd5"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/bottle/00060/object.usdz",
+      "size": 1038749,
+      "sha256": "08b47c2f2f708e04cc87abf11ffdf14042b4ec1f6faea5b30d2070dc967b9fc0"
+    }
+  ]
+}

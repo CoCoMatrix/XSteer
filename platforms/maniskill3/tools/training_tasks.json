@@ -1,0 +1,30 @@
+{
+  "format": "maniskill3-training-tasks-v1",
+  "note": "Language and object names for the six official parent tasks. Data only: the exporter reads labels from here and never branches on the task name. Instructions follow the official task descriptions in mani_skill/envs/tasks/tabletop/*.py and platforms/maniskill3/README.md.",
+  "tasks": {
+    "PickCube-v1": {
+      "instruction": "pick up the red cube and move it to the green goal",
+      "labels": {"cube": "red cube", "goal_site": "green goal"}
+    },
+    "StackCube-v1": {
+      "instruction": "stack the red cube on the green cube",
+      "labels": {"cubeA": "red cube", "cubeB": "green cube"}
+    },
+    "PlaceSphere-v1": {
+      "instruction": "place the blue ball in the bin",
+      "labels": {"sphere": "blue ball", "bin": "bin"}
+    },
+    "PushCube-v1": {
+      "instruction": "push the blue cube to the red and white target",
+      "labels": {"cube": "blue cube", "goal_region": "red and white target"}
+    },
+    "PullCube-v1": {
+      "instruction": "pull the blue cube to the red and white target",
+      "labels": {"cube": "blue cube", "goal_region": "red and white target"}
+    },
+    "StackPyramid-v1": {
+      "instruction": "put the red cube next to the green cube, then stack the blue cube on top of both",
+      "labels": {"cubeA": "red cube", "cubeB": "green cube", "cubeC": "blue cube"}
+    }
+  }
+}

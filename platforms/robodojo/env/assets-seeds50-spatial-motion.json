@@ -1,0 +1,289 @@
+{
+  "revision": "1127bda94f172d757386945af3eb3a6754d1a4e6",
+  "repo": "RoboDojo-Benchmark/RoboDojo",
+  "repo_type": "dataset",
+  "base_manifest": "assets-stack-bowls.json",
+  "purpose": "Object instances used by the extra Spatial-a / Motion evaluation seeds (env/layouts/*_spatial, *_motion) that the earlier manifests did not pin.",
+  "files": [
+    {
+      "rfilename": "Assets/Object/RoboDojo/Articulation/toaster/00000/metadata.json",
+      "size": 6974,
+      "sha256": "476c1f9f7325c449fe8ea826a4aefcde86f8487905f767ab50d5dc1d0a651410"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Articulation/toaster/00000/object.usdz",
+      "size": 141621,
+      "sha256": "0d80971f2a3d310e2fc65bc6ad624bab9866303099038ecbef91fe37b02e8e82"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/bottle/00000/description.json",
+      "size": 7519,
+      "sha256": "9c98ea57af26b90fcf9556ba2e5150cd788ef30e21c6e6ece8ae21eec450bad6"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/bottle/00000/metadata.json",
+      "size": 4469,
+      "sha256": "97aa47eadb3d1251bb5841c0eb0c467be48d9ac287bdbb58fbbcdbd0948f584c"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/bottle/00000/object.usdz",
+      "size": 30579391,
+      "sha256": "3a2ea65ba9d44eaab2f1916b8ddf599d9d4a8a62181bc28ed3036062073aac57"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/bottle/00055/description.json",
+      "size": 6877,
+      "sha256": "9aeeff51b0639ab233a49162e3846598c425e744743072824ecaf040f74c0a9d"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/bottle/00055/metadata.json",
+      "size": 4412,
+      "sha256": "1d5b08cc40ea1c05eabae98924c0dde061ea183a89379a31fb631746e4984135"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/bottle/00055/object.usdz",
+      "size": 580682,
+      "sha256": "5c2f62fa09c548723ccd5a0b2ce8ec2d367fb2872f824a03c79da8bacd3779b9"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/matryoshka_dolls/00000/description.json",
+      "size": 7545,
+      "sha256": "2974ce49d717871e201cca55671bd45bfc80a7b0e59db9fedc5a9a83e7408bff"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/matryoshka_dolls/00000/metadata.json",
+      "size": 3971,
+      "sha256": "4d31305d08d6a4309673cb70199952dbcb05dd721a8834a673bd4183b644fbd6"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/matryoshka_dolls/00000/object.usdz",
+      "size": 39968333,
+      "sha256": "036d27b0e285be9919e0c661d888a8a77fea833fbe97b8701ccfe2cdd3016d13"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/matryoshka_dolls/00001/description.json",
+      "size": 7545,
+      "sha256": "2974ce49d717871e201cca55671bd45bfc80a7b0e59db9fedc5a9a83e7408bff"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/matryoshka_dolls/00001/metadata.json",
+      "size": 4000,
+      "sha256": "e0bd738d0ef9877372d884315033754884920c835c2d199ededd4f8cfaf50c6f"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/matryoshka_dolls/00001/object.usdz",
+      "size": 39968333,
+      "sha256": "b0522ca5216765856d0b6a0274db59fa304b56b022aeeb4a1dcc373933892fbd"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/matryoshka_dolls/00002/description.json",
+      "size": 7545,
+      "sha256": "2974ce49d717871e201cca55671bd45bfc80a7b0e59db9fedc5a9a83e7408bff"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/matryoshka_dolls/00002/metadata.json",
+      "size": 3938,
+      "sha256": "fe262371474227b9a3bcf00083b608cb8241213e2df24e0bfdc1aef345289bdf"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/matryoshka_dolls/00002/object.usdz",
+      "size": 39968333,
+      "sha256": "978f9517855927e325304b44215c086373f3f02cedb2cd0425137811ca2e8877"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/matryoshka_dolls/00003/description.json",
+      "size": 7545,
+      "sha256": "2974ce49d717871e201cca55671bd45bfc80a7b0e59db9fedc5a9a83e7408bff"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/matryoshka_dolls/00003/metadata.json",
+      "size": 3972,
+      "sha256": "cfc7a27c6e6f61bf520cf11e9508bacdcaa72cf6090b82a5de095c409fcfdc71"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/matryoshka_dolls/00003/object.usdz",
+      "size": 39968333,
+      "sha256": "ad3a50c44e91bf9c30800e38e5988db460eea5ce49540eb6d66a97c143e82598"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/matryoshka_dolls/00004/description.json",
+      "size": 7545,
+      "sha256": "2974ce49d717871e201cca55671bd45bfc80a7b0e59db9fedc5a9a83e7408bff"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/matryoshka_dolls/00004/metadata.json",
+      "size": 3964,
+      "sha256": "004b1a8dc6e6b8ed6b203b905abbc789001c3530d205774f816a04f519003afc"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/matryoshka_dolls/00004/object.usdz",
+      "size": 39968333,
+      "sha256": "1e8a4fd085580f315cc6ef59e20134b94838717160bfca55973e881a1db89ff7"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/matryoshka_dolls/00005/description.json",
+      "size": 7553,
+      "sha256": "a31327162db66610c587789fd1a8bc3a1accbe0097fc9dfa44c4a3f116a5f546"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/matryoshka_dolls/00005/metadata.json",
+      "size": 3983,
+      "sha256": "2aed546cd9c926fba2d12b6e62d7307d5a7ecfffae289f1533f7447426bb9341"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/matryoshka_dolls/00005/object.usdz",
+      "size": 45491637,
+      "sha256": "a90a98c1ff511292d8856ce0d621cb314f42c87a46de107881d9ebc49d784073"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/matryoshka_dolls/00006/description.json",
+      "size": 7553,
+      "sha256": "a31327162db66610c587789fd1a8bc3a1accbe0097fc9dfa44c4a3f116a5f546"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/matryoshka_dolls/00006/metadata.json",
+      "size": 4010,
+      "sha256": "bd61ec16fa0ad9d0bd9c10c5302926a58649145d94f19412429b309cf6d0d8e9"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/matryoshka_dolls/00006/object.usdz",
+      "size": 45491637,
+      "sha256": "92170ae1063d5334e5ff19fa8c0ed33a9ac7ca82dd87f2d7b600c4ea322076ad"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/matryoshka_dolls/00007/description.json",
+      "size": 7553,
+      "sha256": "a31327162db66610c587789fd1a8bc3a1accbe0097fc9dfa44c4a3f116a5f546"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/matryoshka_dolls/00007/metadata.json",
+      "size": 3975,
+      "sha256": "e4eb0a5f80fca60e14516ccf5b4101bdc0e06ff9139002fa21d653f3365f5daa"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/matryoshka_dolls/00007/object.usdz",
+      "size": 45491637,
+      "sha256": "e1d895cf720d033135654ce9188bc3757171b9a9f32adf8de3c29bcc2e6ea886"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/matryoshka_dolls/00008/description.json",
+      "size": 7553,
+      "sha256": "a31327162db66610c587789fd1a8bc3a1accbe0097fc9dfa44c4a3f116a5f546"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/matryoshka_dolls/00008/metadata.json",
+      "size": 3985,
+      "sha256": "b1cc588a51ff542b0c347721345f15b6e1e7084addbee0e52ae34a80d58ddd9e"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/matryoshka_dolls/00008/object.usdz",
+      "size": 45491637,
+      "sha256": "b371c45e3781faad4fadbb88e7288ca1c2f373f45849011fef4e467da890987f"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/matryoshka_dolls/00009/description.json",
+      "size": 7553,
+      "sha256": "a31327162db66610c587789fd1a8bc3a1accbe0097fc9dfa44c4a3f116a5f546"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/matryoshka_dolls/00009/metadata.json",
+      "size": 3977,
+      "sha256": "b11deebcc03040b79c93294dcb27b7703512a64d2df0185e8354d9afc41d5d4e"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/matryoshka_dolls/00009/object.usdz",
+      "size": 45491637,
+      "sha256": "c7a72c8fe2bc4574be9fc444a62b2e687abfef68cd9443e4ffd8685c0b63ab18"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/mug/00000/description.json",
+      "size": 6723,
+      "sha256": "2b0dcd466e9fcf979905a9d3fae48f1a61d6f1e8647f27d8b361cf25e43629c0"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/mug/00000/metadata.json",
+      "size": 4646,
+      "sha256": "2cc169f5c8e93e8ed373500cf4b48814fdcf535e38cfb18f020603e32455eef0"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/mug/00000/object.usdz",
+      "size": 9231530,
+      "sha256": "899efbe9d6720e73dc3e2d1d572e0a3c3478094519067c44a489461fed1a1696"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/mug/00001/description.json",
+      "size": 6974,
+      "sha256": "6e5502b19bb2db69aaa059375af117d8387633dcc9dac762cdb24f1b0f8277a5"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/mug/00001/metadata.json",
+      "size": 4678,
+      "sha256": "a1f285e2de5397833de86a986102dd7e85c613b5307dbe2286f014712ffb40c0"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/mug/00001/object.usdz",
+      "size": 29406290,
+      "sha256": "d512527b12dafaa5cbe4ee2aa289a1b47e05deeafb9fc96d82256d4651513783"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/mug/00002/description.json",
+      "size": 7157,
+      "sha256": "63ffe2e22a2b509c72dee9984bb5592fb0fec38c4b06cac3561e0ba65d39dbb0"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/mug/00002/metadata.json",
+      "size": 4673,
+      "sha256": "d1e9be0d3630e0cbe6c011defd474e270b8ec828be7b169f038ad3cd4b86b1ee"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/mug/00002/object.usdz",
+      "size": 34477526,
+      "sha256": "902852aeb65d6d99beb3273192a83fb97d59bb2190d5abed6c9f8af9fc3839ef"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/mug/00003/description.json",
+      "size": 6766,
+      "sha256": "8db32d0a2c7820dc71bdf5e3ea6e986e51f64a644e40dc3654de6a6c86cd020c"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/mug/00003/metadata.json",
+      "size": 4662,
+      "sha256": "3c7c793b922c681cdeaab8267e33400fd93e9c999baab59108c9520f16c5cb0a"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/mug/00003/object.usdz",
+      "size": 29695156,
+      "sha256": "3373a5cf2ebd5dd16acc080122b6f0be7f2573ef06721cafb4f6a51a24b7945a"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/mug/00006/description.json",
+      "size": 7913,
+      "sha256": "b2ef10c8484bd54a3ff5793f586f3cdfaaf18898b0b0198385338746e9cb7dc3"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/mug/00006/metadata.json",
+      "size": 4671,
+      "sha256": "ea3b6613741a9b8ef2c32f970fe69c93d16fee576180d0a92790eb3684ca8378"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/mug/00006/object.usdz",
+      "size": 32506747,
+      "sha256": "5825e05cd89ddf10e81f1f2c517fa6b16cc2eb8763439376b2387d3acc2c2bb7"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/mug/00009/description.json",
+      "size": 7255,
+      "sha256": "876bb38285d46eeb773d7ffa0096225cdc5c31166d85bcde794e836e8efd1c8a"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/mug/00009/metadata.json",
+      "size": 4663,
+      "sha256": "8e5b30b8908d9de36ce1251478180d749bd1d99093a8a852376624904ece8660"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/mug/00009/object.usdz",
+      "size": 17613669,
+      "sha256": "259705cfcd723f2186b8ff16d1b88179836de18d736122fa4b8109b671bfb8a3"
+    }
+  ]
+}

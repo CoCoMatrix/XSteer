@@ -1,0 +1,112 @@
+{
+  "platform": "robotwin",
+  "passed": false,
+  "entries": [
+    {
+      "entry_id": "RT-MOT-001",
+      "seeds": [
+        100000,
+        100001
+      ],
+      "solved_seeds": [
+        100000,
+        100001
+      ],
+      "unsolved_seeds": [],
+      "review_seed": 100000,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "entry_id": "RT-MOT-001-mirror",
+      "seeds": [
+        100000,
+        100001
+      ],
+      "solved_seeds": [
+        100000,
+        100001
+      ],
+      "unsolved_seeds": [],
+      "review_seed": 100000,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "entry_id": "RT-MOT-007",
+      "seeds": [
+        100000,
+        100001
+      ],
+      "solved_seeds": [
+        100000,
+        100001
+      ],
+      "unsolved_seeds": [],
+      "review_seed": 100000,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "entry_id": "RT-MOT-008",
+      "seeds": [
+        100000,
+        100001
+      ],
+      "solved_seeds": [
+        100000
+      ],
+      "unsolved_seeds": [],
+      "review_seed": 100000,
+      "failures": [
+        "RT-MOT-008, seed 100001 [solvable] Robot primitive failed: {'step': 29874, 'event': 'planning_failure', 'actions': ['left: move([0.2679392479175224, -0.08210945098813605, 0.9130830427255919, 0.7164753973588615, 0.007411461186287497, 0.6975319761039572, -0.007564227326989872])']}"
+      ],
+      "warnings": []
+    },
+    {
+      "entry_id": "RT-SEM-004",
+      "seeds": [
+        100000,
+        100001
+      ],
+      "solved_seeds": [
+        100000,
+        100001
+      ],
+      "unsolved_seeds": [],
+      "review_seed": 100000,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "entry_id": "RT-SPA-001",
+      "seeds": [
+        100000,
+        100001
+      ],
+      "solved_seeds": [
+        100000,
+        100001
+      ],
+      "unsolved_seeds": [],
+      "review_seed": 100000,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "entry_id": "RT-REB-001",
+      "seeds": [
+        100000,
+        100001
+      ],
+      "solved_seeds": [
+        100000,
+        100001
+      ],
+      "unsolved_seeds": [],
+      "review_seed": 100000,
+      "failures": [],
+      "warnings": []
+    }
+  ]
+}

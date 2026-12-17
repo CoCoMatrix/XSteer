@@ -1,0 +1,219 @@
+{
+  "revision": "1127bda94f172d757386945af3eb3a6754d1a4e6",
+  "robodojo_commit": "fbfbbcb3801397fa00dcffaef3ca64d97c3fe76f",
+  "scope": "Official eval set 0 / file index 1, explicitly mapped to pilot seed 0; user-selected right-pickup layout, not held-out",
+  "task": "plug_in_charger_motion",
+  "base_task": "plug_in_charger",
+  "asset_manifests": [
+    "assets-stack-bowls.json",
+    "assets-plug-in-charger-motion.json"
+  ],
+  "runtime_layout_source": "Byte-pinned official file selected by task-local SeedManager mapping; no edits to original layout records or shared assets.",
+  "layouts": [
+    {
+      "pilot_seed": 0,
+      "layout_set": 0,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_1.json",
+      "sha256": "d1a08fed73617bad21504e4ec1a897ccb8684b96b1cdfd9d8c1203a445b5c41d",
+      "layout_sha256": "d1a08fed73617bad21504e4ec1a897ccb8684b96b1cdfd9d8c1203a445b5c41d",
+      "local_path": "plug_in_charger_motion/1.json",
+      "runtime_changes": {
+        "added_geometry": "one static obstacle",
+        "original_layout_fields_changed": []
+      },
+      "official_layout_index": 1
+    }
+  ],
+  "previous_layouts": [
+    {
+      "pilot_seed": 0,
+      "layout_set": 0,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_0.json",
+      "sha256": "0fb33f8293090054014dc47c943d6388aa529acd2f2d4a5e2499834515012003",
+      "layout_sha256": "0fb33f8293090054014dc47c943d6388aa529acd2f2d4a5e2499834515012003",
+      "local_path": "plug_in_charger_motion/0.json",
+      "runtime_changes": {
+        "added_geometry": "one static obstacle",
+        "original_layout_fields_changed": []
+      }
+    }
+  ],
+  "seeds": {
+    "0": {
+      "local_path": "plug_in_charger_motion/1.json",
+      "sha256": "d1a08fed73617bad21504e4ec1a897ccb8684b96b1cdfd9d8c1203a445b5c41d",
+      "made_by": "official copy",
+      "official_layout_index": 1,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_1.json"
+    },
+    "2": {
+      "local_path": "plug_in_charger_motion/2.json",
+      "sha256": "41181916fdd01a6553bfab10249d77c507c7f1a76893e0418e7b1407ddab2f91",
+      "made_by": "official copy",
+      "official_layout_index": 2,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_2.json"
+    },
+    "4": {
+      "local_path": "plug_in_charger_motion/4.json",
+      "sha256": "9ba12663c1712fb7290ff66fb89958f66e795093eb87e758000367b69e001c30",
+      "made_by": "official copy",
+      "official_layout_index": 4,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_4.json"
+    },
+    "6": {
+      "local_path": "plug_in_charger_motion/6.json",
+      "sha256": "13dc1d9d6f6536da0a179c3c95f317fe4a8609315e9a9f2b37c013c121069e3b",
+      "made_by": "official copy",
+      "official_layout_index": 6,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_6.json"
+    },
+    "8": {
+      "local_path": "plug_in_charger_motion/8.json",
+      "sha256": "03d60fd0f1055810d4318b941eef141f7d25ddec10a0dc8434727406b5b3dd39",
+      "made_by": "official copy",
+      "official_layout_index": 8,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_8.json"
+    },
+    "10": {
+      "local_path": "plug_in_charger_motion/10.json",
+      "sha256": "3d3778145a05ce80c455368230e8dd04ea9502f585bffb53b17047b57b8e95e3",
+      "made_by": "official copy",
+      "official_layout_index": 10,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_10.json"
+    },
+    "12": {
+      "local_path": "plug_in_charger_motion/12.json",
+      "sha256": "bf56c2490cc89a4f68da60de68c6f3eca00e8f1b01a8143f47abd7e226621928",
+      "made_by": "official copy",
+      "official_layout_index": 12,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_12.json"
+    },
+    "13": {
+      "local_path": "plug_in_charger_motion/13.json",
+      "sha256": "2488b78a4ee7d247aadd57b31fefd63d6dc152e5c2c7ba1ed3b93924c7e82009",
+      "made_by": "official copy",
+      "official_layout_index": 13,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_13.json"
+    },
+    "14": {
+      "local_path": "plug_in_charger_motion/14.json",
+      "sha256": "751c88cf8955126a9ae793be9186aa946490eb9289e5c2501c90f2c4be7cae5d",
+      "made_by": "official copy",
+      "official_layout_index": 14,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_14.json"
+    },
+    "16": {
+      "local_path": "plug_in_charger_motion/16.json",
+      "sha256": "fb43dc70b9a40d832b0300de46c763238e9c7b0410f49c9e9b859e3ed2ede451",
+      "made_by": "official copy",
+      "official_layout_index": 16,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_16.json"
+    },
+    "17": {
+      "local_path": "plug_in_charger_motion/17.json",
+      "sha256": "e84a679c356a3f1c4770564ab7b4d29a72f93b8b5e3a4e88a13aee91f055ca19",
+      "made_by": "official copy",
+      "official_layout_index": 17,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_17.json"
+    },
+    "18": {
+      "local_path": "plug_in_charger_motion/18.json",
+      "sha256": "b08692649dcb3a0f1bf92986a14c48cc019f6defd230cf1d1e55a14c0d79d6fa",
+      "made_by": "official copy",
+      "official_layout_index": 18,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_18.json"
+    },
+    "20": {
+      "local_path": "plug_in_charger_motion/20.json",
+      "sha256": "e3445f21c3bead452bc962ebd16c0f32e3bd1e065f112ee947d777445e71c1c6",
+      "made_by": "official copy",
+      "official_layout_index": 20,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_20.json"
+    },
+    "21": {
+      "local_path": "plug_in_charger_motion/21.json",
+      "sha256": "dc790aaebcd2657efa2efd07dbbc7ddac6ffc0ff8357beccd8ec9aa00d216b15",
+      "made_by": "official copy",
+      "official_layout_index": 21,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_21.json"
+    },
+    "23": {
+      "local_path": "plug_in_charger_motion/23.json",
+      "sha256": "dfa31acda00c7acc7d752d6d08d4c3f01e891185f13994d861a4bdbd79680b7d",
+      "made_by": "official copy",
+      "official_layout_index": 23,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_23.json"
+    },
+    "25": {
+      "local_path": "plug_in_charger_motion/25.json",
+      "sha256": "9a7f44a82f87fd28af16835369683791fd3e7303a8a961488639943e63a49bea",
+      "made_by": "official copy",
+      "official_layout_index": 25,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_25.json"
+    },
+    "28": {
+      "local_path": "plug_in_charger_motion/28.json",
+      "sha256": "b7bea4bb0b3f26a8ac44a6b3e3a883c0aea1b33ced322a3170be62f3435f7aaf",
+      "made_by": "official copy",
+      "official_layout_index": 28,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_28.json"
+    },
+    "30": {
+      "local_path": "plug_in_charger_motion/30.json",
+      "sha256": "64e3f72a99c1af9c6b1b50ef29930722e67a6f082dfaccf1f59d234fddb886e5",
+      "made_by": "official copy",
+      "official_layout_index": 30,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_30.json"
+    },
+    "31": {
+      "local_path": "plug_in_charger_motion/31.json",
+      "sha256": "047dd7b29c0a7e42956d8eb359e4c5c9f6db5edbb3b889cfb9ec88b47d37ec5f",
+      "made_by": "official copy",
+      "official_layout_index": 31,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_31.json"
+    },
+    "32": {
+      "local_path": "plug_in_charger_motion/32.json",
+      "sha256": "176174d448a76fd5e4e259e92d33182b71a6eb28ee1c33158f727f89d08527bd",
+      "made_by": "official copy",
+      "official_layout_index": 32,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_32.json"
+    },
+    "34": {
+      "local_path": "plug_in_charger_motion/34.json",
+      "sha256": "71cc6d4f0b5f9c9939861f0dfa710e5b0ac14e7d7b2cfceb7b27993b012a266a",
+      "made_by": "official copy",
+      "official_layout_index": 34,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_34.json"
+    },
+    "35": {
+      "local_path": "plug_in_charger_motion/35.json",
+      "sha256": "89a26ab698a3ce7ad0790595b70f68c2bc3406fb7c34a902e13fd56f7233c3a2",
+      "made_by": "official copy",
+      "official_layout_index": 35,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_35.json"
+    },
+    "37": {
+      "local_path": "plug_in_charger_motion/37.json",
+      "sha256": "60aeb1f993b47804ee8603f8c02639cefd42e48eedc9e0c9793568c9185783ec",
+      "made_by": "official copy",
+      "official_layout_index": 37,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_37.json"
+    },
+    "46": {
+      "local_path": "plug_in_charger_motion/46.json",
+      "sha256": "feca397bf2a3254980de361b784576edf7848b350c2e816d683cecc642f7b1eb",
+      "made_by": "official copy",
+      "official_layout_index": 46,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_46.json"
+    },
+    "52": {
+      "local_path": "plug_in_charger_motion/52.json",
+      "sha256": "61e014d1c40221d0d43cbe4d6d4cc76cd654775bfd72857ab3ba2c8b0b62023d",
+      "made_by": "official copy",
+      "official_layout_index": 52,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_52.json"
+    }
+  },
+  "seed_recipe": "seed 0 = approved official file 1; seed k>=1 (k != 1) = official file k, byte copy. Runtime scene changes (pedestals / obstacle) are applied by the task as for seed 0; obstacles keep their seed-0 relation to the anchor objects (obstacle_anchors)."
+}

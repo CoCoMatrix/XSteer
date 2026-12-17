@@ -1,0 +1,17 @@
+{
+  "dataset": "robodojo",
+  "views": [
+    "cam_high",
+    "cam_left_wrist",
+    "cam_right_wrist"
+  ],
+  "preprocess": "native 128x128 RGB by area",
+  "frame_chunk_size": 1,
+  "attn_window": 64,
+  "action_per_frame": 4,
+  "control_rate_hz": 25,
+  "action_space": "absolute bilateral 6 joints + gripper",
+  "action_stats": "manifest/actions/meta/action_stats.json",
+  "train_text_dropout": 0.4,
+  "drop_icl": 0
+}

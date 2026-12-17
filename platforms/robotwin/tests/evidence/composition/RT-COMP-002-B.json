@@ -1,0 +1,264 @@
+{
+  "entry": {
+    "entry_id": "RT-COMP-002-B",
+    "platform": "robotwin",
+    "track": "instruct",
+    "split": "composition",
+    "base_task": "place_empty_cup",
+    "task": "Composition_tableware",
+    "task_kwargs": {
+      "condition": "B",
+      "step_budget": 4500
+    },
+    "factor": "subtask_sequence",
+    "factor_tags": [
+      "tableware",
+      "B"
+    ],
+    "seeds": [
+      100000,
+      100001
+    ],
+    "instruction": "First, place the bowl on the plate; then press the switch to its target position; finally place the empty cup on its coaster. Complete each operation before starting the next.",
+    "counterfactual_group": "RT-COMP-002",
+    "success_predicate": null,
+    "reference_plan": [
+      {
+        "subtask": "place the bowl on the plate",
+        "target_ids": [],
+        "region": null,
+        "predicate": "composition_stage_2"
+      },
+      {
+        "subtask": "press the switch to its target position",
+        "target_ids": [],
+        "region": null,
+        "predicate": "composition_stage_1"
+      },
+      {
+        "subtask": "place the empty cup on its coaster",
+        "target_ids": [],
+        "region": null,
+        "predicate": "composition_stage_0"
+      }
+    ],
+    "demo": null,
+    "recover": null,
+    "novel_audit": null,
+    "heldout_tasks": [
+      "adjust_bottle",
+      "grab_roller",
+      "hanging_mug",
+      "lift_pot",
+      "open_laptop",
+      "open_microwave",
+      "dump_bin_bigbin",
+      "rotate_qrcode",
+      "shake_bottle",
+      "shake_bottle_horizontally"
+    ],
+    "acceptance": "candidate",
+    "notes": "native segments=place_empty_cup,turn_switch,place_container_plate; same initial scene for both orders; events sampled from physics; development candidates; excluded from D0"
+  },
+  "entry_id": "RT-COMP-002-B",
+  "seed": 100000,
+  "mode": "guided",
+  "stage": null,
+  "source_commit": "1d177065c12380b2dcb1e734496e4d4078cdfc32",
+  "source_files": {
+    "adapter.py": "4b3e65e14d4a0221cf6f520e33f8532e2d32f0ffe271f2ad8ddf257046251c85",
+    "predicates.py": "64e48259c97bbd4fab578713e5a1f75504052adfc4248b894495bb997430aed9",
+    "tasks/__init__.py": "2f657f5dcd7eaad982dd74760c046f045233ae6d95d64419f5dc78e4c37aaedb",
+    "tasks/assets.py": "8fcc0cd8e65524bf4dd38e7620840cda26fb2f349ebb0636bdb38ee86240859f",
+    "tasks/audit_composition.py": "f388a118fad4369b8d4ebb9025cc1f53e83344da56fc0abe4eb90c136e344849",
+    "tasks/audit_composition_inventory.py": "c225fb504939685dd214313afdcead3e5dbfc9dbfb398227d381f48a889d3581",
+    "tasks/audit_motion_reachability.py": "991ecf4945f1f172c69b6d9b88dabfeeb046805c55b59d05500fbd52f1b80ed2",
+    "tasks/catalog.py": "f27c5f2ba3ebe51cddf2d6168822bb41ac191128852794b6a9ac045929ac10fc",
+    "tasks/checker_config.py": "dedd840d0e392f70af69bb9193ecfb5ccc853620069f17a4c21a1a79f62ddb6c",
+    "tasks/checkers.py": "11430136b1898cfef2e49604b80ec9cc6e84f961f7d3c3eebd4bfd0a5da2fdee",
+    "tasks/composition.py": "f181b4be6d4571c4afb84c78b7e1d683b74629a95f5c217e99e3184bc4381b00",
+    "tasks/composition_catalog.py": "2dc75577a02b6a1493e66a1b7564f3ec78b2d6e5f6fe413f2d8fc95cb70ab90a",
+    "tasks/composition_metrics.py": "35d94dde303ceb72239d534f30634f5d939fd3fc6cd7db09bde609484cd3d7f5",
+    "tasks/composition_oracles.py": "4c7c4d26a39599f5ede9a982fc561dde71ee2b232aeb091312beff879338eac3",
+    "tasks/composition_sequence.py": "897bb60b7fe6029dd6e6d9a99e0faf47d88c2f8fa5e01142c95bef5343286c49",
+    "tasks/control.py": "7965c3dc8884acc4d4ac3f212b7d69338109b549d1ea8e9dc42976f616bba253",
+    "tasks/geometry.py": "49c9bb9cc04e9022afb6212bf001be8afb6798e0056f6d5d8107ee741ce6f761",
+    "tasks/motion.py": "6cb95cc01c3890bdc1e9ed36d00edad95e2ea200843739946e928e2be8fb58a7",
+    "tasks/motion_arm.py": "50fbc8b8258ee4c1bb744effb6f7429afc4d91655942922f4e99b58246f5b516",
+    "tasks/motion_catalog.py": "82a11ef00c87e2edde9ae7383ae046788ebbd171d8f8e794068cfaee26158bb8",
+    "tasks/motion_drawer.py": "303fe4ef1bfdf2830cafe0cf94488f0a6941be8e92295017bfd05943ee2d7468",
+    "tasks/motion_evidence.py": "5d0df460e60a9ac0924d43e2ecdf2f63f15eb37870b5450357f87c6fd7f7f5b6",
+    "tasks/motion_grasp.py": "8e93acb88ebac035b0bc1b3bff53a74a3ee36ad803f4e4e7a4fbb21c08c73f00",
+    "tasks/motion_hammer.py": "9c836700883d50d743fce10f4566fed2bb3e8997855918f6a9a5a0b99b05618e",
+    "tasks/motion_tray.py": "d7e6d7bcef8bf1886559ad788ccaff91de2c9744d704f250d15ed2f5766f4c70",
+    "tasks/motion_waisted.py": "67ad835783b8ad99f06d9179bb5a1e9195c20305f4335423b0fe2a2abfe81e07",
+    "tasks/motion_wall.py": "74340d8da8e08f3526bc26066e842a273bd105d542d65ef32e5e1f2aeaca2886",
+    "tasks/pair_catalog.py": "46bdaeac1ade08882c56080674c258ed8bce1560571f785e70b1d45ba00f4f94",
+    "tasks/paired.py": "428cb771b4f9d27b0ed9e5e27c4e8c27636169a77192a082d9281d80062292a4",
+    "tasks/planner.py": "21acb5b4cffb8ad68c66294e63ff899bdc2a3da77a7af5e4d983219ed5ba5002",
+    "tasks/rebind.py": "b45e6e2d48d0a61ee115b56490376697dc38dcc5a699cf2add05d4b871fb4f79",
+    "tasks/review_motion.py": "bc93b14836ab8c435eb45f9b13f23013474ab7abcc400975a937411f7fad0696",
+    "tasks/semantic.py": "cb767d7dbb3dee65d380de1da7cb4345beb3b00ff80e5c4c4cd20ef5eed154ee",
+    "tasks/serve_review.py": "a9857a9824c6474c69e40bd91f4f283582fbf9f4698ff92cb4ad77bca7658757",
+    "tasks/spatial.py": "47f9592e7efb404ad846234314e0b74ef20692129ed759388c234d0881bbbe06",
+    "tasks/upstream.lock.json": "8018a2f236a8bf8cb225561378124bf6ac7c868646edae3f1f1da9d208754034",
+    "tasks/verify_composition.py": "7bca7d779cd54d8719038f4cb27e56be6d0332aa1d78a34ecef6ee0e92d6c7e4",
+    "tasks/verify_motion.py": "93dc703e2b4105847cf8c1e815a8f2f6c4b6c94ba9e79de47cd82e94cb27d657",
+    "variants/instruct/__init__.py": "b6280e2cd4c749a4091a360e2ca089cc1803bc0632e32fc6b87bc0c6af27772e",
+    "variants/instruct/composition.py": "b8f082b5d477a32d2d9e69f8f4e31a84ce3000fc767dc157b03c38774a2d4563",
+    "variants/instruct/motion.py": "05dc1e4d88a5578995989fad9d90d47ea41058e10943c235120ea380b43361de",
+    "variants/instruct/rebind.py": "edc03761cad0a2b0124e0428e7be6c5a8b772749b0eed1e70504261c5b4a46a1",
+    "variants/instruct/semantic.py": "9f5fbd66ed11b6a6b1430823f24084822b1e51d30eae13c096907157ec916ae2",
+    "variants/instruct/spatial.py": "d204caac73a26ff452b986792fa130efe560ece293fed4155159a2452df65762"
+  },
+  "initial_physics_sha256": "d6738a76afb2dffb55582cea72b177cbfa22cc722c5ffcae20c1bce51112d24c",
+  "initial_result": {
+    "success": false,
+    "rubric": {
+      "order": true,
+      "sequence_complete": false,
+      "stage_0_complete": false,
+      "stage_1_complete": false,
+      "stage_2_complete": false,
+      "stage_0_goal": false,
+      "stage_1_goal": false,
+      "stage_2_goal": false
+    }
+  },
+  "result": {
+    "success": true,
+    "rubric": {
+      "order": true,
+      "sequence_complete": true,
+      "stage_0_complete": true,
+      "stage_1_complete": true,
+      "stage_2_complete": true,
+      "stage_0_goal": true,
+      "stage_1_goal": true,
+      "stage_2_goal": true
+    }
+  },
+  "peer_result": {
+    "success": false,
+    "rubric": {
+      "order": false,
+      "sequence_complete": false,
+      "stage_0_complete": false,
+      "stage_1_complete": false,
+      "stage_2_complete": false,
+      "stage_0_goal": true,
+      "stage_1_goal": true,
+      "stage_2_goal": true
+    }
+  },
+  "plan_success": true,
+  "events": [
+    {
+      "event": "segment_started",
+      "stage": 2,
+      "step": 1223
+    },
+    {
+      "event": "segment_completed",
+      "condition": "B",
+      "stage": 2,
+      "step": 3521
+    },
+    {
+      "event": "oracle_segment_end",
+      "stage": 2,
+      "step": 5210,
+      "native": true,
+      "valid": true
+    },
+    {
+      "event": "segment_started",
+      "stage": 1,
+      "step": 7399
+    },
+    {
+      "event": "switch_activated",
+      "stage": 1,
+      "step": 7445,
+      "qpos": [
+        0.541053056716919
+      ]
+    },
+    {
+      "event": "segment_completed",
+      "condition": "B",
+      "stage": 1,
+      "step": 7445
+    },
+    {
+      "event": "oracle_segment_end",
+      "stage": 1,
+      "step": 10061,
+      "native": true,
+      "valid": true
+    },
+    {
+      "event": "segment_started",
+      "stage": 0,
+      "step": 11621
+    },
+    {
+      "event": "segment_completed",
+      "condition": "B",
+      "stage": 0,
+      "step": 13010
+    },
+    {
+      "event": "oracle_segment_end",
+      "stage": 0,
+      "step": 14772,
+      "native": true,
+      "valid": true
+    }
+  ],
+  "stage_goals": [
+    true,
+    true,
+    true
+  ],
+  "sequence": {
+    "A": {
+      "cursor": 0,
+      "completed": [],
+      "violation": {
+        "step": 1223,
+        "expected": 0,
+        "actual": 2
+      }
+    },
+    "B": {
+      "cursor": 3,
+      "completed": [
+        {
+          "stage": 2,
+          "step": 3521
+        },
+        {
+          "stage": 1,
+          "step": 7445
+        },
+        {
+          "stage": 0,
+          "step": 13010
+        }
+      ],
+      "violation": null
+    }
+  },
+  "snapshot_restore": {
+    "initial_equal": true,
+    "initial_unsolved": true,
+    "final_equal": true,
+    "final_result_equal": true
+  },
+  "snapshot_differences": {
+    "initial": [],
+    "final": []
+  },
+  "passed": true
+}

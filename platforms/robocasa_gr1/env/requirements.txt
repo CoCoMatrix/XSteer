@@ -1,0 +1,8 @@
+# Replay runtime. The fork and robosuite supply their other dependencies.
+mujoco==3.2.6
+numpy==1.26.4
+numba==0.61.2
+mink==0.0.5
+opencv-python==4.11.0.86
+torch==2.5.1+cpu
+gymnasium==0.29.1

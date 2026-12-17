@@ -1,0 +1,182 @@
+{
+  "task": "put_bottles_into_dustbin_spatial",
+  "base_task": "put_bottles_into_dustbin",
+  "seeds": {
+    "0": {
+      "local_path": "put_bottles_into_dustbin_spatial/0.json",
+      "sha256": "3c2168f460d48dde2d72d55429f1af7e850725b642dfcb8c8d5e31ed2ec25537",
+      "made_by": "official copy",
+      "official_layout_index": 0,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/put_bottles_into_dustbin_0.json"
+    },
+    "1": {
+      "local_path": "put_bottles_into_dustbin_spatial/1.json",
+      "sha256": "baf037612b844efdcf660d2f6f6ea064fb288e064a9d2d944c4c75ef0396968b",
+      "made_by": "official copy",
+      "official_layout_index": 1,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/put_bottles_into_dustbin_1.json"
+    },
+    "2": {
+      "local_path": "put_bottles_into_dustbin_spatial/2.json",
+      "sha256": "7110decf67ccb6d77942719bf2f79d567c5d1d080413d2c713d3b41e691c11fe",
+      "made_by": "official copy",
+      "official_layout_index": 2,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/put_bottles_into_dustbin_2.json"
+    },
+    "3": {
+      "local_path": "put_bottles_into_dustbin_spatial/3.json",
+      "sha256": "659a6fc1bffc692e8e61d07544d1c5145a3c17e8d8e75fc4af543b1a9fba41f5",
+      "made_by": "official copy",
+      "official_layout_index": 3,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/put_bottles_into_dustbin_3.json"
+    },
+    "4": {
+      "local_path": "put_bottles_into_dustbin_spatial/4.json",
+      "sha256": "79fdd9de9ace106330d3a338380beb9fde98ee37ad87e7ee76a0b08684f2c695",
+      "made_by": "official copy",
+      "official_layout_index": 4,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/put_bottles_into_dustbin_4.json"
+    },
+    "5": {
+      "local_path": "put_bottles_into_dustbin_spatial/5.json",
+      "sha256": "162b60992166837897e336103c93dec2d49936c305dc0d312a26c903d17dba11",
+      "made_by": "official copy",
+      "official_layout_index": 5,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/put_bottles_into_dustbin_5.json"
+    },
+    "6": {
+      "local_path": "put_bottles_into_dustbin_spatial/6.json",
+      "sha256": "47ee247d392ffec39c191f7db029242867f7b3cf7611c216469c91cd987c93a0",
+      "made_by": "official copy",
+      "official_layout_index": 6,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/put_bottles_into_dustbin_6.json"
+    },
+    "7": {
+      "local_path": "put_bottles_into_dustbin_spatial/7.json",
+      "sha256": "d6aeed72743326c0b2267391362094f8351d504c19dc079a6041bd49530ded76",
+      "made_by": "official copy",
+      "official_layout_index": 7,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/put_bottles_into_dustbin_7.json"
+    },
+    "8": {
+      "local_path": "put_bottles_into_dustbin_spatial/8.json",
+      "sha256": "c74eca9abeab775b24f25b7f664c79dd840b1bcab5af69ca35a51113c9403cef",
+      "made_by": "official copy",
+      "official_layout_index": 8,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/put_bottles_into_dustbin_8.json"
+    },
+    "9": {
+      "local_path": "put_bottles_into_dustbin_spatial/9.json",
+      "sha256": "cf1adb374c14b5c2d078d7304ed5096814ed3d1d287c918830ff4080974f7be1",
+      "made_by": "official copy",
+      "official_layout_index": 9,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/put_bottles_into_dustbin_9.json"
+    },
+    "10": {
+      "local_path": "put_bottles_into_dustbin_spatial/10.json",
+      "sha256": "4291973ed0c15ae7a2cbb6e4a5d3d2e701947f62ed1928b7c1508b7e49c272e2",
+      "made_by": "official copy",
+      "official_layout_index": 10,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/put_bottles_into_dustbin_10.json"
+    },
+    "11": {
+      "local_path": "put_bottles_into_dustbin_spatial/11.json",
+      "sha256": "8cae5496eaa9f9f59e2dd0e178a2f439c6a132ae7f14794d15f85ffc3d50dda0",
+      "made_by": "official copy",
+      "official_layout_index": 11,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/put_bottles_into_dustbin_11.json"
+    },
+    "12": {
+      "local_path": "put_bottles_into_dustbin_spatial/12.json",
+      "sha256": "9c6e815b8888a96834d29d149bb18c88156683bf31014cad84848fd0adaee94d",
+      "made_by": "official copy",
+      "official_layout_index": 12,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/put_bottles_into_dustbin_12.json"
+    },
+    "13": {
+      "local_path": "put_bottles_into_dustbin_spatial/13.json",
+      "sha256": "f60f6f01d95deb3f8ce03a411c411633ba8499c03389555152ca5cf004290d0c",
+      "made_by": "official copy",
+      "official_layout_index": 13,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/put_bottles_into_dustbin_13.json"
+    },
+    "14": {
+      "local_path": "put_bottles_into_dustbin_spatial/14.json",
+      "sha256": "e2e3783ad429827d2b4fc01c54bba622d74e53d1aedb9bd76940a381500ae9ef",
+      "made_by": "official copy",
+      "official_layout_index": 14,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/put_bottles_into_dustbin_14.json"
+    },
+    "15": {
+      "local_path": "put_bottles_into_dustbin_spatial/15.json",
+      "sha256": "36e87be76e2bec3ad343394f6b9b9b44155801c62caf96296fa6fb826375904f",
+      "made_by": "official copy",
+      "official_layout_index": 15,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/put_bottles_into_dustbin_15.json"
+    },
+    "16": {
+      "local_path": "put_bottles_into_dustbin_spatial/16.json",
+      "sha256": "11ddf16f70260761fe388da72b4751739861dfbe19fd6b7f824c2b939a8300d0",
+      "made_by": "official copy",
+      "official_layout_index": 16,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/put_bottles_into_dustbin_16.json"
+    },
+    "17": {
+      "local_path": "put_bottles_into_dustbin_spatial/17.json",
+      "sha256": "588d5bf25aa013bf9f630cefbc7830990f32a73b15f40ecd717ea8862e3215ba",
+      "made_by": "official copy",
+      "official_layout_index": 17,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/put_bottles_into_dustbin_17.json"
+    },
+    "18": {
+      "local_path": "put_bottles_into_dustbin_spatial/18.json",
+      "sha256": "9b481023a3c1493ff3c1b4c94c412df899433e0467361ae2687007b271a2e7e8",
+      "made_by": "official copy",
+      "official_layout_index": 18,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/put_bottles_into_dustbin_18.json"
+    },
+    "19": {
+      "local_path": "put_bottles_into_dustbin_spatial/19.json",
+      "sha256": "59e79b6e90f64b823f0b4ea1905cef272fe749911ca9b9368f04a5df9a9ef274",
+      "made_by": "official copy",
+      "official_layout_index": 19,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/put_bottles_into_dustbin_19.json"
+    },
+    "20": {
+      "local_path": "put_bottles_into_dustbin_spatial/20.json",
+      "sha256": "0236783fd6f2a4dd9990b5b85346fccfd4d0c2cc4c17aac872ee41b223da6442",
+      "made_by": "official copy",
+      "official_layout_index": 20,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/put_bottles_into_dustbin_20.json"
+    },
+    "21": {
+      "local_path": "put_bottles_into_dustbin_spatial/21.json",
+      "sha256": "dd699d65c014e8da6cc60c4385757f0faac8c6e5343e887c3a9f32e99238ca49",
+      "made_by": "official copy",
+      "official_layout_index": 21,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/put_bottles_into_dustbin_21.json"
+    },
+    "22": {
+      "local_path": "put_bottles_into_dustbin_spatial/22.json",
+      "sha256": "4cc88506cf116bc39eef3fc5bbcab1a49a5bf067f34afa36449b09f814ce01d2",
+      "made_by": "official copy",
+      "official_layout_index": 22,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/put_bottles_into_dustbin_22.json"
+    },
+    "23": {
+      "local_path": "put_bottles_into_dustbin_spatial/23.json",
+      "sha256": "ae216b962b7f66f0def9bd4752fb183168f635d484d9edd23d20703accf5e2c2",
+      "made_by": "official copy",
+      "official_layout_index": 23,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/put_bottles_into_dustbin_23.json"
+    },
+    "24": {
+      "local_path": "put_bottles_into_dustbin_spatial/24.json",
+      "sha256": "b7b20a227eeea306374174fe7a6a89d75bd7a85ce4e0318e5e82170b205cea50",
+      "made_by": "official copy",
+      "official_layout_index": 24,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/put_bottles_into_dustbin_24.json"
+    }
+  },
+  "seed_recipe": "seed k = official eval layout set 0 file <mother>_k.json, byte copy (see _seed_layouts.py)"
+}

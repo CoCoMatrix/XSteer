@@ -1,0 +1,30 @@
+{
+  "revision": "1127bda94f172d757386945af3eb3a6754d1a4e6",
+  "scope": "Two pilot layouts, original coin and bank retained; duplicate coin and holder shifted +0.10 m in x; silver material override only. Color roles swap across seeds.",
+  "layouts": [
+    {
+      "seed": 0,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/deposit_coin_0.json",
+      "source_sha256": "53bd0820af9e5a8156e3ad0689f6ebbf40c28189c04991fb31d1d57ab3037f5f",
+      "source_canonical_sha256": "0ee47686a839c7baef295f5f46ec0afaa7b64db1a394a6ded6865d3da4b4f863",
+      "layout_sha256": "e9e7b697bbc39c0c50d68041d58fc2f418a07b1e65974715fb06e61276efde32",
+      "added_coin": "coin1",
+      "added_stand": "silver_coin_stand",
+      "offset_x_m": 0.1,
+      "gold_label": "coin0",
+      "silver_label": "coin1"
+    },
+    {
+      "seed": 1,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/deposit_coin_1.json",
+      "source_sha256": "961bd18257ec84fee9d25172c5c715652500f474c725995b16aa6df687b92160",
+      "source_canonical_sha256": "3d9bd79ec3dfff791657448710d22a3f401243274e92d1f115ff46a6bdd7e353",
+      "layout_sha256": "c5a90a07cb36b4c4b5e14aade5fa42f6239b2a57b3ed7e4073f99c0f737eaa37",
+      "added_coin": "coin1",
+      "added_stand": "silver_coin_stand",
+      "offset_x_m": 0.1,
+      "gold_label": "coin1",
+      "silver_label": "coin0"
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "revision": "1127bda94f172d757386945af3eb3a6754d1a4e6",
+  "repo": "RoboDojo-Benchmark/RoboDojo",
+  "repo_type": "dataset",
+  "base_manifest": "assets-stack-bowls.json",
+  "layout": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_1.json",
+  "objects": [
+    {
+      "label": "charger",
+      "category": "charger",
+      "category_idx": 0,
+      "default_pos": [
+        0.3621435520365219,
+        -0.1786665317485933,
+        0.7785608673787927
+      ],
+      "default_ori": [
+        0.9698523193730972,
+        0.0005070614451928709,
+        -0.0020863526530041166,
+        -0.2436839523397509
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "label": "socket",
+      "category": "socket",
+      "category_idx": 0,
+      "default_pos": [
+        -0.15689004467691892,
+        -0.146775789995456,
+        0.7642
+      ],
+      "default_ori": [
+        0.9916130831124574,
+        0.0,
+        0.0,
+        -0.12924199549762
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "label": "camera_stand",
+      "category": "camera_stand",
+      "category_idx": 0,
+      "default_pos": [
+        0.0,
+        -0.47,
+        0.765
+      ],
+      "default_ori": [
+        0.707,
+        -0.707,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  ],
+  "files": [
+    {
+      "rfilename": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_0.json",
+      "size": 4587,
+      "sha256": "0fb33f8293090054014dc47c943d6388aa529acd2f2d4a5e2499834515012003"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Geometry/camera_stand/00000/metadata.json",
+      "size": 2414,
+      "sha256": "981392df89e5a45a28c0240ef0cb289b778550ec7ad49e98419a813865bb3d30"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Geometry/camera_stand/00000/object.usd",
+      "size": 8103315,
+      "sha256": "6c4b9ec4cd325f6e47d862b87e7dddbe9adc5e9a5aa0f04224c47d0f16a600a8"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/charger/00000/description.json",
+      "size": 7307,
+      "sha256": "fae5bd96e6997b6e89a0da22edd3740291f4318526bc1563a9c77ce739bc9bf0"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/charger/00000/metadata.json",
+      "size": 4377,
+      "sha256": "3a462763b4f0922067d5df8fcdb78b26bb566afb1af7cc831d7e27af16dbd59f"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/charger/00000/object.usdz",
+      "size": 762980,
+      "sha256": "50532876b868d0cc5a0add9c35be0aa8b72f89e02e06e04a6fd021de95b1ecd0"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/socket/00000/metadata.json",
+      "size": 6025,
+      "sha256": "7b9afc3bc8aa2d46844447a33f4cc623a80618970aaa599e074f6b0f145d14ba"
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/socket/00000/object.usdz",
+      "size": 423696,
+      "sha256": "3539a25ac55c7379d35ac547734fc7a6b573e14615e55fae89a11d2176e78e92"
+    },
+    {
+      "rfilename": "Assets/Eval_Layout/RoboDojo/arx_x5/0/plug_in_charger_1.json",
+      "size": 4580,
+      "sha256": "d1a08fed73617bad21504e4ec1a897ccb8684b96b1cdfd9d8c1203a445b5c41d"
+    }
+  ]
+}

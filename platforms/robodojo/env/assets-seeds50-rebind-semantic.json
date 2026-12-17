@@ -1,0 +1,98 @@
+{
+ "revision": "1127bda94f172d757386945af3eb3a6754d1a4e6",
+ "repo": "RoboDojo-Benchmark/RoboDojo",
+ "repo_type": "dataset",
+ "purpose": "Object instances the 25-seed Semantic-A layouts (classify, deposit coin, fill pen holder, hang mugs, organize table; organize also serves Rebind-A) use beyond each task's own assets-*.json; every file checked equal to the HF revision",
+ "files": [
+  {
+   "rfilename": "Assets/Object/RoboDojo/Rigid/garage/00005/description.json",
+   "size": 7380,
+   "sha256": "3813a3077c6da4fe68f4ddbeb0c50d787483599bece6acc6a8698448e3a040c7"
+  },
+  {
+   "rfilename": "Assets/Object/RoboDojo/Rigid/garage/00005/metadata.json",
+   "size": 3494,
+   "sha256": "dcd7f053972a67d1f5cfc523caee21937b5490a09de9d3d809971cb6936f366d"
+  },
+  {
+   "rfilename": "Assets/Object/RoboDojo/Rigid/garage/00005/object.usdz",
+   "size": 52730878,
+   "sha256": "4aaff456602920e5c94a7447f8b649bf4286e1573128596627c57a58390bd24f"
+  },
+  {
+   "rfilename": "Assets/Object/RoboDojo/Rigid/garage/00007/description.json",
+   "size": 7329,
+   "sha256": "2bd030fd122f6a64abf75ae0aeb797d67c6c23981ef1de865cf82a7f9a78fa75"
+  },
+  {
+   "rfilename": "Assets/Object/RoboDojo/Rigid/garage/00007/metadata.json",
+   "size": 3502,
+   "sha256": "ee03c2892e54421fd9ea4a5dab96ea739dffc7f5874fe9d41b533fddb61add7b"
+  },
+  {
+   "rfilename": "Assets/Object/RoboDojo/Rigid/garage/00007/object.usdz",
+   "size": 45292721,
+   "sha256": "f6a0b23d5a513f3c8616c473c1e6a76023c7964d687c39585957141533030955"
+  },
+  {
+   "rfilename": "Assets/Object/RoboDojo/Rigid/garage/00011/description.json",
+   "size": 7455,
+   "sha256": "c3a0f37d08baa1d286a0c9c34d8eff1aebe953c9b5e2792cd0aa50ebbcedfab0"
+  },
+  {
+   "rfilename": "Assets/Object/RoboDojo/Rigid/garage/00011/metadata.json",
+   "size": 3502,
+   "sha256": "4bf0bedd086dd5ac075b60594b0b8b884645d66d043aada048056163ea6d2d23"
+  },
+  {
+   "rfilename": "Assets/Object/RoboDojo/Rigid/garage/00011/object.usdz",
+   "size": 41361123,
+   "sha256": "e199cb611e09b16834e273f0348439078b133d75b59fa2ccd7c637c0530ce87d"
+  },
+  {
+   "rfilename": "Assets/Object/RoboDojo/Rigid/keyboard/00001/description.json",
+   "size": 6032,
+   "sha256": "4e6e62397786f5635823563f76ce7596c1179370999acc87fc0972489e671835"
+  },
+  {
+   "rfilename": "Assets/Object/RoboDojo/Rigid/keyboard/00001/metadata.json",
+   "size": 3414,
+   "sha256": "f2f73cc60502639894d834de46a8b7ac909e3181b437794f8ba6b63b9a47c79d"
+  },
+  {
+   "rfilename": "Assets/Object/RoboDojo/Rigid/keyboard/00001/object.usdz",
+   "size": 1887396,
+   "sha256": "d73060c15531c91315be37d625e5d51de2f6179d84d321648541caeb6a6da0a2"
+  },
+  {
+   "rfilename": "Assets/Object/RoboDojo/Rigid/mouse/00006/description.json",
+   "size": 8279,
+   "sha256": "ad2edb94fdb67df738ea21cd10dba841f8957420175e73bca7fb4d327f1e09af"
+  },
+  {
+   "rfilename": "Assets/Object/RoboDojo/Rigid/mouse/00006/metadata.json",
+   "size": 3537,
+   "sha256": "fe12880e521f95541060cd5d5b27834a042a87b270f880b1d7ffdafe85b2ab89"
+  },
+  {
+   "rfilename": "Assets/Object/RoboDojo/Rigid/mouse/00006/object.usdz",
+   "size": 51541263,
+   "sha256": "2d82e578e64ee75edac2f0461618976abe6d3b63fd75424de2a1cbfe2717edc7"
+  },
+  {
+   "rfilename": "Assets/Object/RoboDojo/Rigid/pen/00000/description.json",
+   "size": 7254,
+   "sha256": "7ebdadb420ceb82063d0199c6490965551b748c7ee65265a980ee532e565fe46"
+  },
+  {
+   "rfilename": "Assets/Object/RoboDojo/Rigid/pen/00000/metadata.json",
+   "size": 5348,
+   "sha256": "096ae5b15c74600a7e84171f6c0fc25e05dd25fe2244ff18ab8cce08347f57e1"
+  },
+  {
+   "rfilename": "Assets/Object/RoboDojo/Rigid/pen/00000/object.usdz",
+   "size": 26609991,
+   "sha256": "6b557305841de9ea67ebccfb237cc0c69d55a6de806f0b12a3224f33f6ab6340"
+  }
+ ]
+}

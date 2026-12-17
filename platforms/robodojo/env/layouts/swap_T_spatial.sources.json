@@ -1,0 +1,182 @@
+{
+  "task": "swap_T_spatial",
+  "base_task": "swap_T",
+  "seeds": {
+    "0": {
+      "local_path": "swap_T_spatial/0.json",
+      "sha256": "e7181ce640596479865b95711f8c4a92bd50c11b646dd4dc9bc496c29c3489fd",
+      "made_by": "official copy",
+      "official_layout_index": 0,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/swap_T_0.json"
+    },
+    "1": {
+      "local_path": "swap_T_spatial/1.json",
+      "sha256": "f973721cce44e09219ddf923e9f43040f1f73b9adf4e5f5e390d1739a35e6206",
+      "made_by": "official copy",
+      "official_layout_index": 1,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/swap_T_1.json"
+    },
+    "3": {
+      "local_path": "swap_T_spatial/3.json",
+      "sha256": "5c2e8344cbc1fcbf9fbd88b257278c01986ac26c2884ea86dd942dfa46f9ee6c",
+      "made_by": "official copy",
+      "official_layout_index": 3,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/swap_T_3.json"
+    },
+    "4": {
+      "local_path": "swap_T_spatial/4.json",
+      "sha256": "7910886994bbd93e0ce6957a71b6e6a166b72e02d16b7cd9b9ce618dcfe674a5",
+      "made_by": "official copy",
+      "official_layout_index": 4,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/swap_T_4.json"
+    },
+    "5": {
+      "local_path": "swap_T_spatial/5.json",
+      "sha256": "5ccab5900b67cc052059f4b3966f611aaaf0cbea222f1cb2a82b064b67d96078",
+      "made_by": "official copy",
+      "official_layout_index": 5,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/swap_T_5.json"
+    },
+    "6": {
+      "local_path": "swap_T_spatial/6.json",
+      "sha256": "b66836af598f74f058efbe9af09dc425bf324458e467533be68f79c755e4d6a5",
+      "made_by": "official copy",
+      "official_layout_index": 6,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/swap_T_6.json"
+    },
+    "7": {
+      "local_path": "swap_T_spatial/7.json",
+      "sha256": "3e4938325384ae381ce353906c25ba43436f0f42c8a8758d1f03f1af18aa64c6",
+      "made_by": "official copy",
+      "official_layout_index": 7,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/swap_T_7.json"
+    },
+    "8": {
+      "local_path": "swap_T_spatial/8.json",
+      "sha256": "8c66563637dc14d93ebed5f2bc3cd9fe507bbbc93d09898155fe18f1f27587ad",
+      "made_by": "official copy",
+      "official_layout_index": 8,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/swap_T_8.json"
+    },
+    "9": {
+      "local_path": "swap_T_spatial/9.json",
+      "sha256": "539d55a0cb9cabcb55699019f588e493a7b38fd00da68062f69fd824a3eee390",
+      "made_by": "official copy",
+      "official_layout_index": 9,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/swap_T_9.json"
+    },
+    "10": {
+      "local_path": "swap_T_spatial/10.json",
+      "sha256": "72b4057db913c3f51108f6b4179102fa3ba9ccd415549c888c5d75ba52b7e0de",
+      "made_by": "official copy",
+      "official_layout_index": 10,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/swap_T_10.json"
+    },
+    "11": {
+      "local_path": "swap_T_spatial/11.json",
+      "sha256": "0a2bfa15554081b38f94fd2cc0b692327405465349ce55055f6a8e8adc421d80",
+      "made_by": "official copy",
+      "official_layout_index": 11,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/swap_T_11.json"
+    },
+    "12": {
+      "local_path": "swap_T_spatial/12.json",
+      "sha256": "f48c1f2ca8806bc9bdbe524b5bb102096b0679720405c07aa469967f719c5cce",
+      "made_by": "official copy",
+      "official_layout_index": 12,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/swap_T_12.json"
+    },
+    "13": {
+      "local_path": "swap_T_spatial/13.json",
+      "sha256": "6b3530d4f769a0667d8f46d508e33b5c85b59c83d1cae3be0d71f5139f2c91c8",
+      "made_by": "official copy",
+      "official_layout_index": 13,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/swap_T_13.json"
+    },
+    "14": {
+      "local_path": "swap_T_spatial/14.json",
+      "sha256": "6bdc97701ef8463493cb0764241c63d0bfbe8ecb9d87fbf8d4c29a809e1cf061",
+      "made_by": "official copy",
+      "official_layout_index": 14,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/swap_T_14.json"
+    },
+    "15": {
+      "local_path": "swap_T_spatial/15.json",
+      "sha256": "14416fbc865f6251bb872a37cb838b10979a796657fcf42589be41e46d8a0160",
+      "made_by": "official copy",
+      "official_layout_index": 15,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/swap_T_15.json"
+    },
+    "16": {
+      "local_path": "swap_T_spatial/16.json",
+      "sha256": "4768fdc4c7fe165a0830e9892a2c19d505f2ade54c01174d6f5f9f617afa6a7d",
+      "made_by": "official copy",
+      "official_layout_index": 16,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/swap_T_16.json"
+    },
+    "17": {
+      "local_path": "swap_T_spatial/17.json",
+      "sha256": "b6263824b8bcf2136a3a7e6b9412edcf0a1f63600dd073d4bc114194a2170249",
+      "made_by": "official copy",
+      "official_layout_index": 17,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/swap_T_17.json"
+    },
+    "18": {
+      "local_path": "swap_T_spatial/18.json",
+      "sha256": "c68aba47ab1a135407ee8fa91808f958e0e020d1dd8178ed31fab711caf58b4b",
+      "made_by": "official copy",
+      "official_layout_index": 18,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/swap_T_18.json"
+    },
+    "19": {
+      "local_path": "swap_T_spatial/19.json",
+      "sha256": "2f48357d638bd8d91e6f6c29dd8724f1eaca5d71b17ca2b534948d84c4d82a56",
+      "made_by": "official copy",
+      "official_layout_index": 19,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/swap_T_19.json"
+    },
+    "20": {
+      "local_path": "swap_T_spatial/20.json",
+      "sha256": "94226c992f231addc25cf0a0533b8b60954ac655c2bf0cc08f6c64254e97ddda",
+      "made_by": "official copy",
+      "official_layout_index": 20,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/swap_T_20.json"
+    },
+    "21": {
+      "local_path": "swap_T_spatial/21.json",
+      "sha256": "6a9ab7e1f145b2a0c5427341f4a0057019fdaa211952fa6335a0ddbcf3ec502f",
+      "made_by": "official copy",
+      "official_layout_index": 21,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/swap_T_21.json"
+    },
+    "22": {
+      "local_path": "swap_T_spatial/22.json",
+      "sha256": "1e85b75a15299318e7ccc627a60833f297dfe7ab4c95aa2f50fc07a7715b9c4f",
+      "made_by": "official copy",
+      "official_layout_index": 22,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/swap_T_22.json"
+    },
+    "23": {
+      "local_path": "swap_T_spatial/23.json",
+      "sha256": "6bede5ba6ec19cc559a70aa1cf00569c72bccb2cae3d12a902d5828d67bf7eb8",
+      "made_by": "official copy",
+      "official_layout_index": 23,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/swap_T_23.json"
+    },
+    "24": {
+      "local_path": "swap_T_spatial/24.json",
+      "sha256": "57360d9bba5e8a3e3de506e7c814eff614cb4d62ea171ac7541e0216d3e4fbc5",
+      "made_by": "official copy",
+      "official_layout_index": 24,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/swap_T_24.json"
+    },
+    "25": {
+      "local_path": "swap_T_spatial/25.json",
+      "sha256": "a240dce2516655008c469d9ea991bbbd56281a8a2b9e6bf668ae65661db24eb9",
+      "made_by": "official copy",
+      "official_layout_index": 25,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/swap_T_25.json"
+    }
+  },
+  "seed_recipe": "seed k = official eval layout set 0 file <mother>_k.json, byte copy (see _seed_layouts.py)"
+}

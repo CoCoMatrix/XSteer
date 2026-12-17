@@ -1,0 +1,36 @@
+{
+  "revision": "1127bda94f172d757386945af3eb3a6754d1a4e6",
+  "scope": "Pilot layouts for pour_liquid_then_drawer_composition: official pour_liquid_into_cup eval set 0 files 0 and 1, plus the drawer from organize_table, copied with its official pose. Pour objects unchanged. Not held-out.",
+  "layouts": [
+    {
+      "pilot_seed": 0,
+      "base": "Eval_Layout/RoboDojo/arx_x5/0/pour_liquid_into_cup_0.json",
+      "base_sha256": "99d7b7cba10a7926e00eb2ad117a2e7ce812afd8876239f692acc6bea54bfc9c",
+      "added": [
+        {
+          "from": "Eval_Layout/RoboDojo/arx_x5/0/organize_table_0.json",
+          "source_sha256": "e55e5cffef73b1967ad26dc0c7c8933ce05e68f329450ae0ac933abf386fa5ba",
+          "copied": [
+            "drawer"
+          ]
+        }
+      ],
+      "layout_sha256": "4c217ebb1df820b249bd13e9333233c65b251173ab34a32dfaad44b89e4f0b2e"
+    },
+    {
+      "pilot_seed": 1,
+      "base": "Eval_Layout/RoboDojo/arx_x5/0/pour_liquid_into_cup_1.json",
+      "base_sha256": "3e23645e53661268fd26382d3ae6810d8b497543ed91481eba71e9ded1feeee0",
+      "added": [
+        {
+          "from": "Eval_Layout/RoboDojo/arx_x5/0/organize_table_0.json",
+          "source_sha256": "e55e5cffef73b1967ad26dc0c7c8933ce05e68f329450ae0ac933abf386fa5ba",
+          "copied": [
+            "drawer"
+          ]
+        }
+      ],
+      "layout_sha256": "98f3362410d5a5a2de309bf8e5efebc45271dfd22fb94506c2353f979a335028"
+    }
+  ]
+}

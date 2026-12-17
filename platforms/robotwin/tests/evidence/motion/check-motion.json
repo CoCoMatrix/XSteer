@@ -1,0 +1,262 @@
+{
+  "platform": "robotwin",
+  "kind": "aggregate_of_separate_check_task_runs",
+  "passed": true,
+  "scope": "Two registered development seeds per Motion scene. Visual transparency changes after check-stable/check-cards do not change physics; final videos exercise the displayed fixtures.",
+  "sources": [
+    {
+      "report": "check-stable.json",
+      "resources": "check-stable-resources.json"
+    },
+    {
+      "report": "check-cards.json",
+      "resources": "check-cards-resources.json"
+    },
+    {
+      "report": "check-hammer-v2.json",
+      "resources": "check-hammer-v2-resources.json"
+    },
+    {
+      "report": "check-seal-final.json",
+      "resources": "check-seal-final-resources.json"
+    },
+    {
+      "report": "check-drawer-v3.json",
+      "resources": "check-drawer-v3-resources.json"
+    },
+    {
+      "report": "check-switch-final.json",
+      "resources": "check-switch-final-resources.json"
+    }
+  ],
+  "entries": [
+    {
+      "entry_id": "RT-MOT-001",
+      "seeds": [
+        100000,
+        100001
+      ],
+      "solved_seeds": [
+        100000,
+        100001
+      ],
+      "unsolved_seeds": [],
+      "review_seed": 100000,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "entry_id": "RT-MOT-001-mirror",
+      "seeds": [
+        100000,
+        100001
+      ],
+      "solved_seeds": [
+        100000,
+        100001
+      ],
+      "unsolved_seeds": [],
+      "review_seed": 100000,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "entry_id": "RT-MOT-004",
+      "seeds": [
+        100000,
+        100001
+      ],
+      "solved_seeds": [
+        100000,
+        100001
+      ],
+      "unsolved_seeds": [],
+      "review_seed": 100000,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "entry_id": "RT-MOT-004-mirror",
+      "seeds": [
+        100000,
+        100001
+      ],
+      "solved_seeds": [
+        100000,
+        100001
+      ],
+      "unsolved_seeds": [],
+      "review_seed": 100000,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "entry_id": "RT-MOT-005",
+      "seeds": [
+        100000,
+        100001
+      ],
+      "solved_seeds": [
+        100000,
+        100001
+      ],
+      "unsolved_seeds": [],
+      "review_seed": 100000,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "entry_id": "RT-MOT-005-mirror",
+      "seeds": [
+        100000,
+        100001
+      ],
+      "solved_seeds": [
+        100000,
+        100001
+      ],
+      "unsolved_seeds": [],
+      "review_seed": 100000,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "entry_id": "RT-MOT-006",
+      "seeds": [
+        100000,
+        100001
+      ],
+      "solved_seeds": [
+        100000,
+        100001
+      ],
+      "unsolved_seeds": [],
+      "review_seed": 100000,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "entry_id": "RT-MOT-006-mirror",
+      "seeds": [
+        100000,
+        100001
+      ],
+      "solved_seeds": [
+        100000,
+        100001
+      ],
+      "unsolved_seeds": [],
+      "review_seed": 100000,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "entry_id": "RT-MOT-007",
+      "seeds": [
+        100000,
+        100001
+      ],
+      "solved_seeds": [
+        100000,
+        100001
+      ],
+      "unsolved_seeds": [],
+      "review_seed": 100000,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "entry_id": "RT-MOT-008",
+      "seeds": [
+        100000,
+        100001
+      ],
+      "solved_seeds": [
+        100000,
+        100001
+      ],
+      "unsolved_seeds": [],
+      "review_seed": 100000,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "entry_id": "RT-MOT-002",
+      "seeds": [
+        100000,
+        100001
+      ],
+      "solved_seeds": [
+        100000,
+        100001
+      ],
+      "unsolved_seeds": [],
+      "review_seed": 100000,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "entry_id": "RT-MOT-002-mirror",
+      "seeds": [
+        100000,
+        100001
+      ],
+      "solved_seeds": [
+        100000,
+        100001
+      ],
+      "unsolved_seeds": [],
+      "review_seed": 100000,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "entry_id": "RT-MOT-009",
+      "seeds": [
+        100000,
+        100001
+      ],
+      "solved_seeds": [
+        100000,
+        100001
+      ],
+      "unsolved_seeds": [],
+      "review_seed": 100000,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "entry_id": "RT-MOT-003",
+      "seeds": [
+        100000,
+        100001
+      ],
+      "solved_seeds": [
+        100000,
+        100001
+      ],
+      "unsolved_seeds": [],
+      "review_seed": 100000,
+      "failures": [],
+      "warnings": []
+    },
+    {
+      "entry_id": "RT-MOT-003-mirror",
+      "seeds": [
+        100000,
+        100001
+      ],
+      "solved_seeds": [
+        100000,
+        100001
+      ],
+      "unsolved_seeds": [],
+      "review_seed": 100000,
+      "failures": [],
+      "warnings": []
+    }
+  ],
+  "total_entries": 15,
+  "total_seeds": 30,
+  "solved_seeds": 30
+}

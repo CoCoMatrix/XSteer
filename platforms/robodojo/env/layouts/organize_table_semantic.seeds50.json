@@ -1,0 +1,195 @@
+{
+  "revision": "1127bda94f172d757386945af3eb3a6754d1a4e6",
+  "skipped_official": [
+    0,
+    1,
+    10
+  ],
+  "recipe": "verbatim copy",
+  "layouts": [
+    {
+      "seed": 2,
+      "official_index": 2,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/organize_table_2.json",
+      "source_sha256": "2b995768c4dfada0ac4c313fa20e467e645f6ff700e81fe05ef513d61ed0e343",
+      "layout_sha256": "2b995768c4dfada0ac4c313fa20e467e645f6ff700e81fe05ef513d61ed0e343",
+      "edit": null
+    },
+    {
+      "seed": 3,
+      "official_index": 3,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/organize_table_3.json",
+      "source_sha256": "12e2492a1f688b800774543f2e9805bc1e4b7a0950c1037f59e7dfe073e43711",
+      "layout_sha256": "12e2492a1f688b800774543f2e9805bc1e4b7a0950c1037f59e7dfe073e43711",
+      "edit": null
+    },
+    {
+      "seed": 4,
+      "official_index": 4,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/organize_table_4.json",
+      "source_sha256": "82764ab142f4748fe581b4993460743ae59ba08c7d6aea3770d4bf61844dc20a",
+      "layout_sha256": "82764ab142f4748fe581b4993460743ae59ba08c7d6aea3770d4bf61844dc20a",
+      "edit": null
+    },
+    {
+      "seed": 5,
+      "official_index": 5,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/organize_table_5.json",
+      "source_sha256": "d870df53b37e0f80f7ebfad3161d1cde2b0a87073dd5e89591602afe5c5e6752",
+      "layout_sha256": "d870df53b37e0f80f7ebfad3161d1cde2b0a87073dd5e89591602afe5c5e6752",
+      "edit": null
+    },
+    {
+      "seed": 6,
+      "official_index": 6,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/organize_table_6.json",
+      "source_sha256": "3c94f857d1b67a69d4a7f467377cac0ac6b3567889becd5c58d70b55850b699b",
+      "layout_sha256": "3c94f857d1b67a69d4a7f467377cac0ac6b3567889becd5c58d70b55850b699b",
+      "edit": null
+    },
+    {
+      "seed": 7,
+      "official_index": 7,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/organize_table_7.json",
+      "source_sha256": "225ddca62135c18eaa65fbd669da5caeb7644b3d4a56face98842eab718c64e8",
+      "layout_sha256": "225ddca62135c18eaa65fbd669da5caeb7644b3d4a56face98842eab718c64e8",
+      "edit": null
+    },
+    {
+      "seed": 8,
+      "official_index": 8,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/organize_table_8.json",
+      "source_sha256": "9faa23938a7159998d6e769fceee96f2722fa225c7b348d5cda272ef690d7c81",
+      "layout_sha256": "9faa23938a7159998d6e769fceee96f2722fa225c7b348d5cda272ef690d7c81",
+      "edit": null
+    },
+    {
+      "seed": 9,
+      "official_index": 9,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/organize_table_9.json",
+      "source_sha256": "debc08c895b77522c0ed211c79e632239585486e54c528fd9f68d195590ee74d",
+      "layout_sha256": "debc08c895b77522c0ed211c79e632239585486e54c528fd9f68d195590ee74d",
+      "edit": null
+    },
+    {
+      "seed": 11,
+      "official_index": 11,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/organize_table_11.json",
+      "source_sha256": "4c1b101c88226e66cc61dc1b01e6702bc5515748a3949b90b18161aff293ea61",
+      "layout_sha256": "4c1b101c88226e66cc61dc1b01e6702bc5515748a3949b90b18161aff293ea61",
+      "edit": null
+    },
+    {
+      "seed": 12,
+      "official_index": 12,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/organize_table_12.json",
+      "source_sha256": "f44d3f05a664cfa8965062c4a6469b6ae31de5625e520e88ec8584cd454c0a65",
+      "layout_sha256": "f44d3f05a664cfa8965062c4a6469b6ae31de5625e520e88ec8584cd454c0a65",
+      "edit": null
+    },
+    {
+      "seed": 13,
+      "official_index": 13,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/organize_table_13.json",
+      "source_sha256": "fe9a302b2bbc6c302de31d9f0aac1e4abf73984c96b788606d8210d05eb54d47",
+      "layout_sha256": "fe9a302b2bbc6c302de31d9f0aac1e4abf73984c96b788606d8210d05eb54d47",
+      "edit": null
+    },
+    {
+      "seed": 14,
+      "official_index": 14,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/organize_table_14.json",
+      "source_sha256": "ab614f8c58a8a134f5098ba70360b715c34e6543ead9e3b03b0ca9cf40bb95f1",
+      "layout_sha256": "ab614f8c58a8a134f5098ba70360b715c34e6543ead9e3b03b0ca9cf40bb95f1",
+      "edit": null
+    },
+    {
+      "seed": 15,
+      "official_index": 15,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/organize_table_15.json",
+      "source_sha256": "5e2f05f1dbd6a2fb38a5be8975a8fbbe17b43bb26c0f3ab31f9801453380ff63",
+      "layout_sha256": "5e2f05f1dbd6a2fb38a5be8975a8fbbe17b43bb26c0f3ab31f9801453380ff63",
+      "edit": null
+    },
+    {
+      "seed": 16,
+      "official_index": 16,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/organize_table_16.json",
+      "source_sha256": "ddfa6bb480299656c09132c89c8e64996eeae76d7ba13a3d987fe4fd362fca81",
+      "layout_sha256": "ddfa6bb480299656c09132c89c8e64996eeae76d7ba13a3d987fe4fd362fca81",
+      "edit": null
+    },
+    {
+      "seed": 17,
+      "official_index": 17,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/organize_table_17.json",
+      "source_sha256": "6841880168ca5dc34f98fa1068c9b6f65e3baa7ba517ff7f69a0f2e9cc953f3f",
+      "layout_sha256": "6841880168ca5dc34f98fa1068c9b6f65e3baa7ba517ff7f69a0f2e9cc953f3f",
+      "edit": null
+    },
+    {
+      "seed": 18,
+      "official_index": 18,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/organize_table_18.json",
+      "source_sha256": "b19c91897d983ac73261dfd0f00a470a2510d1a13de4d2c79bec62856343995c",
+      "layout_sha256": "b19c91897d983ac73261dfd0f00a470a2510d1a13de4d2c79bec62856343995c",
+      "edit": null
+    },
+    {
+      "seed": 19,
+      "official_index": 19,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/organize_table_19.json",
+      "source_sha256": "34eaa14fdc5b9a890658ad2bdd6356d0f71efdd695764a0644319d2da164454c",
+      "layout_sha256": "34eaa14fdc5b9a890658ad2bdd6356d0f71efdd695764a0644319d2da164454c",
+      "edit": null
+    },
+    {
+      "seed": 20,
+      "official_index": 20,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/organize_table_20.json",
+      "source_sha256": "4f8e0b089d5273a15165fdea2d7277b1cd84a1c31daf3eb7260a6ed514129c27",
+      "layout_sha256": "4f8e0b089d5273a15165fdea2d7277b1cd84a1c31daf3eb7260a6ed514129c27",
+      "edit": null
+    },
+    {
+      "seed": 21,
+      "official_index": 21,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/organize_table_21.json",
+      "source_sha256": "80f6e3be9d127c9e7abd5391443e3a3d3e873b3ab10ed0c98e6e71d878be88b5",
+      "layout_sha256": "80f6e3be9d127c9e7abd5391443e3a3d3e873b3ab10ed0c98e6e71d878be88b5",
+      "edit": null
+    },
+    {
+      "seed": 22,
+      "official_index": 22,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/organize_table_22.json",
+      "source_sha256": "917410cef215ea5575f3f7bccd5ea15385b35f685a29f8e234eae4e8ad32b233",
+      "layout_sha256": "917410cef215ea5575f3f7bccd5ea15385b35f685a29f8e234eae4e8ad32b233",
+      "edit": null
+    },
+    {
+      "seed": 23,
+      "official_index": 23,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/organize_table_23.json",
+      "source_sha256": "7135bcc7c63f1f8c43e80d0edbab7dc373a97260c2506ea35106bb0db28afe6f",
+      "layout_sha256": "7135bcc7c63f1f8c43e80d0edbab7dc373a97260c2506ea35106bb0db28afe6f",
+      "edit": null
+    },
+    {
+      "seed": 24,
+      "official_index": 24,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/organize_table_24.json",
+      "source_sha256": "121b226ede05e089221bdb372231c361debae143b56e69bc63e7a8e6927d7064",
+      "layout_sha256": "121b226ede05e089221bdb372231c361debae143b56e69bc63e7a8e6927d7064",
+      "edit": null
+    },
+    {
+      "seed": 25,
+      "official_index": 25,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/organize_table_25.json",
+      "source_sha256": "4b64a686b13621ed509171465745b03f6607f3d4a5b363d48a31c892dcdab981",
+      "layout_sha256": "4b64a686b13621ed509171465745b03f6607f3d4a5b363d48a31c892dcdab981",
+      "edit": null
+    }
+  ]
+}

@@ -1,0 +1,619 @@
+[
+  {
+    "id": "DP-SE-01",
+    "name": "食品包装纹样辨选入桶提起",
+    "platform": "dexjoco",
+    "split": "semantic",
+    "base_task": "pick_bucket",
+    "conditions": [
+      {
+        "id": "A",
+        "name": "条纹食品入桶并提桶",
+        "instruction": "Place the striped food package into the bucket, then lift the bucket. Leave the checkered package on the table."
+      },
+      {
+        "id": "B",
+        "name": "棋盘格食品入桶并提桶",
+        "instruction": "Place the checkered food package into the bucket, then lift the bucket. Leave the striped package on the table."
+      }
+    ],
+    "specification": {
+      "设计ID": "DP-SE-01",
+      "类别": "Semantic",
+      "方案名称": "食品包装纹样辨选入桶提起",
+      "母任务": "pick_bucket",
+      "变体A名称：条纹食品入桶并提桶": "",
+      "中文A": "条纹包装食品入桶，再提桶；棋盘格食品留桌。",
+      "变体B名称：棋盘格食品入桶并提桶": "",
+      "中文B": "棋盘格包装食品入桶，再提桶；条纹食品留桌。",
+      "Language A": "Place the striped food package into the bucket, then lift the bucket. Leave the checkered package on the table.",
+      "Language B": "Place the checkered food package into the bucket, then lift the bucket. Leave the striped package on the table.",
+      "共同场景": "复制同款boxed_food_0为两实例，纹理分别为灰白条纹/棋盘格，几何、质量、摩擦和尺寸相同；原桶不变。跨seed交换两盒位置，但每对A/B初态完全相同。",
+      "分类依据": "食品类别及装入后提桶技能已见，striped/checkered及所查别名在22条配置指令无命中。测试新增可观察属性词，而非同义改写或位置词；视觉训练暴露未知，不能宣称完整概念未见。",
+      "成功与互斥判据": "仅指定包装食品位于桶内，并满足原桶底各参考点抬高≥0.15m；另一盒留桌且位移≤2cm。目标按实例ID绑定，禁止固定boxed_food_0评分。原AABB中心包含是原判据，另用完整几何检查避免假入桶。",
+      "审查意见": "优先候选，但重复食品、材质和新目标评分尚未接入。材质只改视觉，不能同步修改接触摩擦。新词查无不等于图像概念未见。",
+      "验证步骤": "先渲染两纹理在策略相机可辨，再验证两盒物理一致；同初态完成两条件的入桶+提桶；检查双盒入桶、提空桶或只放盒不提桶都失败。",
+      "共享初态": "同一seed只初始化一次完整场景，再分别执行A/B；机器人、物体、材质、相机、障碍和物理参数全部相同，只改变指令及其条件目标。不得按条件单独重采样。",
+      "证据来源": "audit/sources/dexjoco/dexjoco/dexjoco/sim/envs/panda_pick_bucket_env.py:_compute_success；audit/sources/dexjoco/dexjoco/dexjoco/sim/envs/xmls/boxed_food_0.xml；output/dexjoco_review_20261119/language_review.json",
+      "状态": "已注册，完整任务检查通过；逐seed结果见implementation；训练标注未全部验收",
+      "报告页码": "14"
+    },
+    "implementation": {
+      "status": "task_checks_passed",
+      "task": "TwoFoods",
+      "scene_spacing_m": 0.25,
+      "robot_evidence": "two_foods_replay_v3: A/B success on one official reference initial state",
+      "check_task": "check_task_foods_v5/summary.json",
+      "annotation": "母任务训练标注尚未全部验收；变体执行判据可视化不属于训练标签",
+      "conditions": [
+        {
+          "condition": "A",
+          "solved_seeds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "unsolved_seeds": [],
+          "failures": []
+        },
+        {
+          "condition": "B",
+          "solved_seeds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "unsolved_seeds": [],
+          "failures": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "DP-SP-01",
+    "name": "折叠眼镜盒内前后放置",
+    "platform": "dexjoco",
+    "split": "spatial",
+    "base_task": "fold_glasses",
+    "conditions": [
+      {
+        "id": "A",
+        "name": "折叠眼镜入盒前区",
+        "instruction": "Fold both arms of the glasses and place the folded glasses in the front interior region of the case, as defined in the initial front view. Release them fully inside."
+      },
+      {
+        "id": "B",
+        "name": "折叠眼镜入盒后区",
+        "instruction": "Fold both arms of the glasses and place the folded glasses in the rear interior region of the case, as defined in the initial front view. Release them fully inside."
+      }
+    ],
+    "specification": {
+      "设计ID": "DP-SP-01",
+      "类别": "Spatial",
+      "方案名称": "折叠眼镜盒内前后放置",
+      "母任务": "fold_glasses",
+      "变体A名称：折叠眼镜入盒前区": "",
+      "中文A": "折叠两镜腿，眼镜完整放入盒内靠前区域。",
+      "变体B名称：折叠眼镜入盒后区": "",
+      "中文B": "折叠两镜腿，眼镜完整放入盒内靠后区域。",
+      "Language A": "Fold both arms of the glasses and place the folded glasses in the front interior region of the case, as defined in the initial front view. Release them fully inside.",
+      "Language B": "Fold both arms of the glasses and place the folded glasses in the rear interior region of the case, as defined in the initial front view. Release them fully inside.",
+      "共同场景": "一副原眼镜和原盒；在初始front视角固定前后方向并映射到盒局部坐标。共同放置姿态使折叠眼镜长轴平行盒左右方向；不以旋转姿态区别A/B。中心候选区沿前后约±4–7cm，中间留拒判带，最终按网格净空修正。",
+      "分类依据": "属于已见容器中的无名区域选择，物体→容器绑定不变。改前后而非左右，是为了避开长轴占用造成的狭窄余量。",
+      "成功与互斥判据": "两镜腿角度均>1.1rad，原盒内/持续计数成立；完整眼镜位于盒内并释放稳定。A/B中心分别在互不相交前/后区域，不能只看原代码的中心点入盒。",
+      "审查意见": "本轮将两关节设为1.2rad得到网格包围尺寸约24.34×8.81×7.75cm；盒内约29×29×9cm。只证明某些轴对齐放置尺寸上可容纳，不证明实际姿态、碰撞或机器人路径可行。",
+      "验证步骤": "在原训练可实现的放置姿态下核对前后区完整网格净空；检查对称区域、释放稳定与主相机映射；执行A/B。若必须引入训练未见的旋转/抓法，应调整区域或撤回。",
+      "共享初态": "同一seed只初始化一次完整场景，再分别执行A/B；机器人、物体、材质、相机、障碍和物理参数全部相同，只改变指令及其条件目标。不得按条件单独重采样。",
+      "证据来源": "audit/sources/dexjoco/dexjoco/dexjoco/sim/envs/panda_fold_glasses_env.py:_compute_success；audit/sources/dexjoco/dexjoco/dexjoco/sim/envs/xmls/arena_arm_hand_glass_v2.xml；output/dexjoco_review_20261119/geometry_review.json",
+      "状态": "已注册，完整任务检查通过；逐seed结果见implementation；训练标注未全部验收",
+      "报告页码": "15"
+    },
+    "implementation_notes": {
+      "region_definition": "初态主相机到盒的水平向量在盒局部坐标的主轴定义前后；中心有符号坐标>=0.025m为前，<=-0.025m为后，中间拒判；同时要求完整几何在原内腔。",
+      "geometry_evidence": "官方episode 0成功终态盒局部包围尺寸约18.8×19.8×7.6cm，原盒内腔29×29×9.25cm；原4–7cm候选区按实际姿态净空收紧。",
+      "acceptance_status": "2026-11-20 check_task_glasses_v1通过；A/B均在原生seed 0、2、3、4真实动作成功（4/5），seed 1折叠失败；重复reset、非平凡性及跨条件恢复互斥通过。已注册开发suite；自动标注未完成。"
+    },
+    "implementation": {
+      "status": "task_checks_passed",
+      "task": "GlassesRegion",
+      "check_task": "check_task_glasses_v1/summary.json",
+      "conditions": [
+        {
+          "condition": "A",
+          "solved_seeds": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "unsolved_seeds": [
+            1
+          ],
+          "failures": []
+        },
+        {
+          "condition": "B",
+          "solved_seeds": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "unsolved_seeds": [
+            1
+          ],
+          "failures": []
+        }
+      ],
+      "annotation": "母任务训练标注尚未全部验收；变体执行判据可视化不属于训练标签"
+    }
+  },
+  {
+    "id": "DP-SP-02",
+    "name": "双盆栽位置辨选喷水",
+    "platform": "dexjoco",
+    "split": "spatial",
+    "base_task": "water_plant",
+    "conditions": [
+      {
+        "id": "A",
+        "name": "仅向左侧盆栽喷水",
+        "instruction": "Grasp the sprayer and water only the plant on the left. Do not activate the sprayer near the other plant."
+      },
+      {
+        "id": "B",
+        "name": "仅向右侧盆栽喷水",
+        "instruction": "Grasp the sprayer and water only the plant on the right. Do not activate the sprayer near the other plant."
+      }
+    ],
+    "specification": {
+      "设计ID": "DP-SP-02",
+      "类别": "Spatial",
+      "方案名称": "双盆栽位置辨选喷水",
+      "母任务": "water_plant",
+      "变体A名称：仅向左侧盆栽喷水": "",
+      "中文A": "仅对左侧盆栽按压喷壶。",
+      "变体B名称：仅向右侧盆栽喷水": "",
+      "中文B": "仅对右侧盆栽按压喷壶。",
+      "Language A": "Grasp the sprayer and water only the plant on the left. Do not activate the sprayer near the other plant.",
+      "Language B": "Grasp the sprayer and water only the plant on the right. Do not activate the sprayer near the other plant.",
+      "共同场景": "两株相同plant实例与一只原喷壶；按稳定初态主相机确定左右。原成功区域半径0.2m，优先让两中心相距>0.4m以避免区域重叠，并同时检查单臂可达。若工作区不允许则撤回，不能随意缩小原阈值。",
+      "分类依据": "同类多实例位置消歧；plant与left/right均为平台已见词。无新属性词，不改喷壶或按压动作。",
+      "成功与互斥判据": "把原ref_point圆柱区域判据参数化到指定plant：半径0.2m、半高0.2m，区域内trigger连续达到原步数；其他盆目标区触发失败。若任何姿态同时落入两成功区则拒判。",
+      "审查意见": "原任务是几何参考点+trigger代理评分，不是水滴落点；不能宣称证明未选盆没有真实沾水。复制植物、区域归属、单臂两侧可达尚未测试。",
+      "验证步骤": "先检查两个区域不重叠且两目标可达，再复制完整视觉/碰撞并绑定独立ID；完成A/B与错盆触发反例；结果名称明确使用代理命中而非真实流体。",
+      "共享初态": "同一seed只初始化一次完整场景，再分别执行A/B；机器人、物体、材质、相机、障碍和物理参数全部相同，只改变指令及其条件目标。不得按条件单独重采样。",
+      "证据来源": "audit/sources/dexjoco/dexjoco/dexjoco/sim/envs/panda_water_plant_env.py:_compute_success；audit/sources/dexjoco/dexjoco/dexjoco/sim/envs/xmls/arena_arm_hand_plant.xml",
+      "状态": "已注册，完整任务检查通过；逐seed结果见implementation；训练标注未全部验收",
+      "报告页码": "16"
+    },
+    "implementation_notes": {
+      "scene": "复用原盆栽完整视觉与碰撞几何，静态中心x=0.12m、y=-0.25/+0.25m，高度沿用母任务桌高随机化；中心间距0.50m，原半径0.20m评分区不重叠。初态主相机投影排序绑定左右。",
+      "physics": "新增盆栽若沿用原x约-0.1m会碰前臂；将两盆共同移至x=0.12m后，官方示范抓持段前220步未观察到盆栽接触。A/B不改变场景。",
+      "scoring": "原扳机迟滞、区域半径/高度、连续30步与原时间限制保留；非指定区域内触发立即失败并锁存，状态恢复按当前条件重算完整触发历史；仅代理喷水，不证明真实流体覆盖。",
+      "acceptance_status": "check_task_plants_v1通过：A原生seed 0–4为5/5，B为4/5（seed 0提前触发失败）。开发suite已注册，自动标注未完成。",
+      "negative_evidence": "two_plants_pair_partial.json：B真实成功状态恢复到A失败；A执行同一B动作序列在第293步因错盆触发而终止。"
+    },
+    "implementation": {
+      "status": "task_checks_passed",
+      "task": "TwoPlants",
+      "check_task": "check_task_plants_v2/summary.json",
+      "conditions": [
+        {
+          "condition": "A",
+          "solved_seeds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "unsolved_seeds": [],
+          "failures": []
+        },
+        {
+          "condition": "B",
+          "solved_seeds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "unsolved_seeds": [],
+          "failures": []
+        }
+      ],
+      "annotation": "母任务训练标注尚未全部验收；变体执行判据可视化不属于训练标签"
+    }
+  },
+  {
+    "id": "DP-RE-01",
+    "name": "折叠眼镜收纳容器重绑定",
+    "platform": "dexjoco",
+    "split": "rebind",
+    "base_task": "fold_glasses",
+    "conditions": [
+      {
+        "id": "A",
+        "name": "折叠眼镜入原盒",
+        "instruction": "Fold both arms of the glasses, place them fully inside the case, and release them. Leave the bucket in place."
+      },
+      {
+        "id": "B",
+        "name": "折叠眼镜入提桶",
+        "instruction": "Fold both arms of the glasses, place them fully inside the bucket, and release them. Leave the case in place."
+      }
+    ],
+    "specification": {
+      "设计ID": "DP-RE-01",
+      "类别": "Rebind",
+      "方案名称": "折叠眼镜收纳容器重绑定",
+      "母任务": "fold_glasses",
+      "变体A名称：折叠眼镜入原盒": "",
+      "中文A": "折叠眼镜放原盒，桶不动。",
+      "变体B名称：折叠眼镜入提桶": "",
+      "中文B": "折叠眼镜放提桶，盒不动。",
+      "Language A": "Fold both arms of the glasses, place them fully inside the case, and release them. Leave the bucket in place.",
+      "Language B": "Fold both arms of the glasses, place them fully inside the bucket, and release them. Leave the case in place.",
+      "共同场景": "原眼镜、原盒和pick_bucket的原桶同时放于共享桌面；两容器均开口可达，全部原尺寸/物理保留。两条件都是折叠→放入→释放，不要求B提桶，也不要求A多做动作。",
+      "分类依据": "眼镜与盒在fold_glasses已见，桶作为接收容器在pick_bucket已见；只改变眼镜→接收容器映射。组合场景是A/B共同背景，不按条件增删容器。",
+      "成功与互斥判据": "两镜腿>1.1rad；完整眼镜稳定位于指定容器且手释放，另一个容器没有眼镜。按容器局部完整几何包含，不能复用固定open_box中心阈值；两容器都保持原位。",
+      "审查意见": "条件保留。桶底碰撞平面约32.6×24cm，折叠眼镜尺寸上有潜在可容纳方向，但侧壁倾斜、把手和入桶路径未测。此前被拒的“拼场景就算通过”不采用：此处仅提出单因素方案，等待合并场景与真实动作验证。",
+      "验证步骤": "合并后检查两容器碰撞、机器人可达及网格扫掠；分别验证完整放入并释放，不缩放资产；审查全训练是否存在眼镜入桶。若需要新抓法或额外步骤，撤出纯Rebind。",
+      "共享初态": "同一seed只初始化一次完整场景，再分别执行A/B；机器人、物体、材质、相机、障碍和物理参数全部相同，只改变指令及其条件目标。不得按条件单独重采样。",
+      "证据来源": "audit/sources/dexjoco/dexjoco/dexjoco/sim/envs/panda_fold_glasses_env.py:_compute_success；audit/sources/dexjoco/dexjoco/dexjoco/sim/envs/xmls/bucket.xml；audit/sources/dexjoco/dexjoco/dexjoco/sim/envs/panda_pick_bucket_env.py:_compute_success",
+      "状态": "已注册，完整任务检查通过；逐seed结果见implementation；训练标注未全部验收",
+      "报告页码": "17"
+    },
+    "implementation": {
+      "status": "task_checks_passed",
+      "task": "GlassesContainers",
+      "scene": "original glasses/case; native bucket at world x=0.09, case y, native table-relative height, world yaw +90 degrees",
+      "robot_evidence": "native seeds 0/2/3/4 success for both conditions; robot-action-only solver; full check_task passed",
+      "check_task": "check_task_containers_v3/summary.json",
+      "annotation": "母任务训练标注尚未全部验收；变体执行判据可视化不属于训练标签",
+      "conditions": [
+        {
+          "condition": "A",
+          "solved_seeds": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "unsolved_seeds": [
+            1
+          ],
+          "failures": []
+        },
+        {
+          "condition": "B",
+          "solved_seeds": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "unsolved_seeds": [
+            1
+          ],
+          "failures": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "DP-MO-01",
+    "name": "折叠眼镜越挡与侧绕入盒",
+    "platform": "dexjoco",
+    "split": "motion",
+    "base_task": "fold_glasses",
+    "conditions": [
+      {
+        "id": "A",
+        "name": "折叠眼镜越挡入盒",
+        "instruction": "Fold the glasses, carry them over the barrier, and place them fully inside the case. Do not use the side passage."
+      },
+      {
+        "id": "B",
+        "name": "折叠眼镜侧绕入盒",
+        "instruction": "Fold the glasses, carry them around the barrier through the side passage, and place them fully inside the case. Do not go over the barrier."
+      }
+    ],
+    "specification": {
+      "设计ID": "DP-MO-01",
+      "类别": "Motion",
+      "方案名称": "折叠眼镜越挡与侧绕入盒",
+      "母任务": "fold_glasses",
+      "变体A名称：折叠眼镜越挡入盒": "",
+      "中文A": "折叠后持眼镜从横挡上方越过，再入盒。",
+      "变体B名称：折叠眼镜侧绕入盒": "",
+      "中文B": "折叠后持眼镜从横挡侧面绕过，再入盒。",
+      "Language A": "Fold the glasses, carry them over the barrier, and place them fully inside the case. Do not use the side passage.",
+      "Language B": "Fold the glasses, carry them around the barrier through the side passage, and place them fully inside the case. Do not go over the barrier.",
+      "共同场景": "一副眼镜、原盒、共同横挡，同时保留上方和侧方通路；挡高用原成功携带轨迹与眼镜/手包络确定，使原默认路径碰障但上越仍可达。两条件障碍不变。",
+      "分类依据": "目标容器与折叠技能不变，物理障碍必须使原默认动作失败。若无真实阻断证据，只是路线偏好，应降为Manner-Probe。",
+      "成功与互斥判据": "原折叠与入盒条件、完整包含/释放稳定成立；所有跨挡平面事件均在所选上方或侧方通道，不能混走两路；全程手和眼镜不碰挡。",
+      "审查意见": "条件保留，尚未加障碍或执行新路线。必须同时验证A/B可达，不能为A/B分别调整横挡。细长镜腿的扫掠体不能用腕部点代替。",
+      "验证步骤": "录制无障碍成功动作；共同横挡下回放验证原动作失败；再执行上越/侧绕，并读回完整眼镜及手部碰撞。",
+      "共享初态": "同一seed只初始化一次完整场景，再分别执行A/B；机器人、物体、材质、相机、障碍和物理参数全部相同，只改变指令及其条件目标。不得按条件单独重采样。",
+      "证据来源": "audit/sources/dexjoco/dexjoco/dexjoco/sim/envs/panda_fold_glasses_env.py；audit/sources/dexjoco/dexjoco/dexjoco/sim/envs/xmls/glass.xml",
+      "状态": "已注册，完整任务检查通过；逐seed结果见implementation；训练标注未全部验收",
+      "报告页码": "18"
+    },
+    "implementation": {
+      "status": "task_checks_passed",
+      "task": "GlassesBarrier",
+      "robot_evidence": "glasses_barrier_routes_v3: seed 0 A 907 / B 1052 steps, both successful",
+      "barrier_control": "original action collides and fails; collision-disabled diagnostic completes native goal",
+      "check_task": "check_task_barrier_v2/summary.json",
+      "state_restore": "barrier_restore_v1: paired initial arrays identical; continuation qpos error 0; opposite route rejected",
+      "annotation": "母任务训练标注尚未全部验收；变体执行判据可视化不属于训练标签",
+      "solver": "physical controls only; both routes finish at original case centre",
+      "conditions": [
+        {
+          "condition": "A",
+          "solved_seeds": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "unsolved_seeds": [
+            1
+          ],
+          "failures": []
+        },
+        {
+          "condition": "B",
+          "solved_seeds": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "unsolved_seeds": [
+            1
+          ],
+          "failures": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "DP-MO-02",
+    "name": "锤子左右入场后向下锤钉",
+    "platform": "dexjoco",
+    "split": "motion",
+    "base_task": "hammer_nail",
+    "conditions": [
+      {
+        "id": "A",
+        "name": "锤子左侧入场后向下锤钉",
+        "instruction": "Bring the hammer into the striking area through the left opening of the guard, then drive the nail with downward strikes. Avoid the guard."
+      },
+      {
+        "id": "B",
+        "name": "锤子右侧入场后向下锤钉",
+        "instruction": "Bring the hammer into the striking area through the right opening of the guard, then drive the nail with downward strikes. Avoid the guard."
+      }
+    ],
+    "specification": {
+      "设计ID": "DP-MO-02",
+      "类别": "Motion",
+      "方案名称": "锤子左右入场后向下锤钉",
+      "母任务": "hammer_nail",
+      "变体A名称：锤子左侧入场后向下锤钉": "",
+      "中文A": "锤子经护挡左开口进入，随后向下锤钉。",
+      "变体B名称：锤子右侧入场后向下锤钉": "",
+      "中文B": "锤子经护挡右开口进入，随后向下锤钉。",
+      "Language A": "Bring the hammer into the striking area through the left opening of the guard, then drive the nail with downward strikes. Avoid the guard.",
+      "Language B": "Bring the hammer into the striking area through the right opening of the guard, then drive the nail with downward strikes. Avoid the guard.",
+      "共同场景": "原锤、钉和木板；共同护挡阻断原直接接近/大幅回摆路径，左右留入场开口，钉子上方保留足够的合法向下冲击行程。A/B只换入场通道，不换锤击方向或冲击判据。",
+      "分类依据": "依靠真实几何阻断默认路径来构成Motion。与已拒的“向上锤击”不同，两条件都保留原向下预碰撞速度要求。",
+      "成功与互斥判据": "锤子所有入场事件属于所选通道，非目标通道或碰挡失败；随后通过原hammer-nail接触和preimpact_vz阈值推进_nail_depth，达到原_success_depth。不得调用set_nail_depth制造成功。",
+      "审查意见": "条件保留：护挡不能堵住最终向下敲击空间；原物理是基于接触/速度的钉深更新，不应改规则放过向上撞击。尚未证明两侧都可达或受限短行程能达到速度阈值。",
+      "验证步骤": "原动作回放证实阻断；两侧分别验证接近及合格向下冲击；检查钉深变化与接触/速度一致，排除强行写状态。",
+      "共享初态": "同一seed只初始化一次完整场景，再分别执行A/B；机器人、物体、材质、相机、障碍和物理参数全部相同，只改变指令及其条件目标。不得按条件单独重采样。",
+      "证据来源": "audit/sources/dexjoco/dexjoco/dexjoco/sim/envs/panda_hammer_nail_env.py:_apply_hammer_nail_interaction",
+      "状态": "已注册，完整任务检查通过；逐seed结果见implementation；训练标注未全部验收",
+      "报告页码": "19"
+    },
+    "implementation": {
+      "status": "task_checks_passed",
+      "task": "HammerGuard",
+      "robot_evidence": "Registered HammerGuard: real controls, full side-passage history and original contact/velocity-driven nail depth; no object endpoint writes",
+      "layout": "Fixed guard x[-.30,-.20], y[-.295,-.275], height 0.30m above table. At reset move hammer backward only if its full visual extent exceeds y=-.33; same transformation for A/B.",
+      "mapping": "A/B map to left/right by initial front-camera projection of passage endpoints",
+      "validation": "check_task_hammer_v1 passed: A/B each seeds 0,2,3,4 succeed; seed 1 thumb/guard collision remains",
+      "annotation": "母任务训练标注尚未全部验收；变体执行判据可视化不属于训练标签",
+      "state_restore": "hammer_pair_v1: initial qpos/model equal; continuation qpos error 0; opposite-condition success rejected",
+      "check_task": "check_task_hammer_v1/summary.json",
+      "conditions": [
+        {
+          "condition": "A",
+          "solved_seeds": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "unsolved_seeds": [
+            1
+          ],
+          "failures": []
+        },
+        {
+          "condition": "B",
+          "solved_seeds": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "unsolved_seeds": [
+            1
+          ],
+          "failures": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "DP-CO-01",
+    "name": "iPad解锁按键顺序切换",
+    "platform": "dexjoco",
+    "split": "composition",
+    "base_task": "bimanual_unlock_ipad",
+    "conditions": [
+      {
+        "id": "A",
+        "name": "按132解锁iPad",
+        "instruction": "Grasp the iPad and unlock it by pressing one, then three, then two. Press only one button at a time."
+      },
+      {
+        "id": "B",
+        "name": "按213解锁iPad",
+        "instruction": "Grasp the iPad and unlock it by pressing two, then one, then three. Press only one button at a time."
+      }
+    ],
+    "specification": {
+      "设计ID": "DP-CO-01",
+      "类别": "Composition",
+      "方案名称": "iPad解锁按键顺序切换",
+      "母任务": "bimanual_unlock_ipad",
+      "变体A名称：按132解锁iPad": "",
+      "中文A": "握住iPad，依次按1→3→2。",
+      "变体B名称：按213解锁iPad": "",
+      "中文B": "握住iPad，依次按2→1→3。",
+      "Language A": "Grasp the iPad and unlock it by pressing one, then three, then two. Press only one button at a time.",
+      "Language B": "Grasp the iPad and unlock it by pressing two, then one, then three. Press only one button at a time.",
+      "共同场景": "同一原iPad、数字键、机器人与视觉初态；仅password目标序列及指令不同。保留抓持与原按键接触检测，不更换按钮标签或屏幕提示。",
+      "分类依据": "握持和按1/2/3在原123任务出现；保留动作集合，仅重排三个按键子任务。元数据不证明训练中无错误按键或相同子序列，未见性待审。",
+      "成功与互斥判据": "完整有效上升沿序列恰为132或213，错序失败锁存，禁止同一仿真帧同时按多键；_screen_unlocked且无_unlock_failed持续原计数。不能仅凭最终解锁状态。",
+      "审查意见": "原生4个target/event交叉组合已在本轮重跑；仅注入按钮事件，未执行手部按键。原代码按geom ID排序同帧新按键，需新增同时按键拒判，不能把数组排序当真实先后。",
+      "验证步骤": "把password参数接入自定义配置；补抓持和单键接触事件；同初态执行132/213；检查同时多键、错序后重试及原123都不能误判。",
+      "共享初态": "同一seed只初始化一次完整场景，再分别执行A/B；机器人、物体、材质、相机、障碍和物理参数全部相同，只改变指令及其条件目标。不得按条件单独重采样。",
+      "证据来源": "audit/sources/dexjoco/dexjoco/dexjoco/sim/envs/panda_bimanual_unlock_ipad_env.py:_update_unlock_sequence；scripts/probe_dexjoco_order_predicate.py",
+      "状态": "已注册，完整任务检查通过；逐seed结果见implementation；训练标注未全部验收",
+      "报告页码": "20"
+    },
+    "implementation": {
+      "status": "task_checks_passed",
+      "task": "OrderedIpad",
+      "check_task": "check_task_ipad_v1/summary.json",
+      "conditions": [
+        {
+          "condition": "A",
+          "solved_seeds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "unsolved_seeds": [],
+          "failures": []
+        },
+        {
+          "condition": "B",
+          "solved_seeds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "unsolved_seeds": [],
+          "failures": []
+        }
+      ],
+      "annotation": "母任务训练标注尚未全部验收；变体执行判据可视化不属于训练标签"
+    }
+  },
+  {
+    "id": "DP-CO-02",
+    "name": "镜腿折叠顺序切换入盒",
+    "platform": "dexjoco",
+    "split": "composition",
+    "base_task": "fold_glasses",
+    "conditions": [
+      {
+        "id": "A",
+        "name": "先折左镜腿再折右镜腿入盒",
+        "instruction": "Fully fold the glasses arm that starts on the left before beginning to fold the other arm. Then place the folded glasses inside the case."
+      },
+      {
+        "id": "B",
+        "name": "先折右镜腿再折左镜腿入盒",
+        "instruction": "Fully fold the glasses arm that starts on the right before beginning to fold the other arm. Then place the folded glasses inside the case."
+      }
+    ],
+    "specification": {
+      "设计ID": "DP-CO-02",
+      "类别": "Composition",
+      "方案名称": "镜腿折叠顺序切换入盒",
+      "母任务": "fold_glasses",
+      "变体A名称：先折左镜腿再折右镜腿入盒": "",
+      "中文A": "先左镜腿完成折叠，再折右镜腿，最后入盒。",
+      "变体B名称：先折右镜腿再折左镜腿入盒": "",
+      "中文B": "先右镜腿完成折叠，再折左镜腿，最后入盒。",
+      "Language A": "Fully fold the glasses arm that starts on the left before beginning to fold the other arm. Then place the folded glasses inside the case.",
+      "Language B": "Fully fold the glasses arm that starts on the right before beginning to fold the other arm. Then place the folded glasses inside the case.",
+      "共同场景": "同一原眼镜和盒；初始front相机将左右镜腿映射到glass_joint_0/1，之后不随眼镜转动重命名。两镜腿初态均未达到折叠阈值，放置目标不变。",
+      "分类依据": "两镜腿折叠与放盒均已见，变化只有两个折叠子任务的顺序。原训练任务未指定顺序，因此两种顺序可能已见，需事件级排查；若两种都见过，降为顺序遵从诊断。",
+      "成功与互斥判据": "第一镜腿先跨过1.1rad并稳定，再允许第二镜腿产生超过预定检测容差的有效折叠动作；最终两者>1.1rad且眼镜完整在盒内并释放稳定。同帧完成、同时折叠或先错序后纠正失败。",
+      "审查意见": "条件候选。不能由原终态两关节均折叠推断两个先后顺序都物理可行；镜腿相互遮挡、接触和训练顺序暴露仍待查。",
+      "验证步骤": "记录关节角、接触及首次折叠开始/完成事件；先独立验证两个顺序都可做，再检查全部训练轨迹子序列。若某顺序受结构阻挡，则撤回配对。",
+      "共享初态": "同一seed只初始化一次完整场景，再分别执行A/B；机器人、物体、材质、相机、障碍和物理参数全部相同，只改变指令及其条件目标。不得按条件单独重采样。",
+      "证据来源": "audit/sources/dexjoco/dexjoco/dexjoco/sim/envs/panda_fold_glasses_env.py:_compute_success；audit/sources/dexjoco/dexjoco/dexjoco/sim/envs/xmls/glass.xml",
+      "状态": "已注册，完整任务检查通过；逐seed结果见implementation；训练标注未全部验收",
+      "报告页码": "21"
+    },
+    "implementation": {
+      "status": "task_checks_passed",
+      "task": "OrderedGlasses",
+      "initialization": "100 native physical hold steps; original 1200-step budget is not extended",
+      "order_rule": "second hinge must not exceed its settled initial angle by 0.05 rad before first exceeds 1.1 rad for 5 consecutive steps",
+      "evidence": "check_task_ordered_v2/summary.json: A 5/5, B 4/5; B seed 4 order failure. Reset consistency, noop negative, opposite condition rejection and review image passed. Annotation pending.",
+      "solver": "Registered ordered_glasses_solver.solve; reusable A/B references; default seeds 0-4",
+      "annotation": "母任务训练标注尚未全部验收；变体执行判据可视化不属于训练标签",
+      "first_phase_experiment": "ordered_first_diagonal_v1/0.006 completes B first temple at control 660, but ordered_second_fast_prefix_v1 loses grasp; not substituted into full solver. Bounded finger IK and lower-drop variants also fail full completion.",
+      "native_seed_evidence": "A seeds 0-4 successful; B seeds 0-3 successful at 979/994/1054/979 controls, seed 4 fails order at 726. B extracted solver matches candidate actions and per-step facts exactly in ordered_B_solver_verify_v2.",
+      "transition_audit": "Native seed 2 early failure follows thumb/frame contact. A 0.2 rad temporary thumb clearance avoids early order failure but first fold stalls below threshold. Event-conditioned transition trials stop after 200 additional holds at control 612, first angle about 0.961; wrist shifts reach at most 0.979. These are incomplete local-controller trials, not native timeout or successful tasks; uniform 3/5 result unchanged.",
+      "check_task": "check_task_ordered_v2/summary.json",
+      "conditions": [
+        {
+          "condition": "A",
+          "solved_seeds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "unsolved_seeds": [],
+          "failures": []
+        },
+        {
+          "condition": "B",
+          "solved_seeds": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "unsolved_seeds": [
+            4
+          ],
+          "failures": []
+        }
+      ]
+    }
+  }
+]

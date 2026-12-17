@@ -1,0 +1,7 @@
+# Optional conda bootstrap only; complete the pinned installation in README.md.
+# Isaac Sim is Linux/NVIDIA-specific and is deliberately not installed by this file.
+name: xsteer-robodojo
+channels: [conda-forge]
+dependencies:
+  - python=3.11.16
+  - pip

@@ -1,0 +1,25 @@
+.venv/
+__pycache__/
+*.egg-info/
+runs/
+.pytest_cache/
+.ruff_cache/
+
+# Local pi0.5 artifacts and external model checkouts.
+.pi05-*/
+checkpoints/
+prepared/
+assets/
+cache/
+vendor/
+.env
+.env.*
+*.pem
+*.key
+
+# Upstream code of baselines, cloned at pinned commits (see each method README)
+third_party/
+
+# Local run artifacts
+outputs/
+wandb/

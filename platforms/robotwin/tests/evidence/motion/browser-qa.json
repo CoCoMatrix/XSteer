@@ -1,0 +1,184 @@
+{
+  "tasks": 9,
+  "videos": 29,
+  "recordings": [
+    {
+      "width": 320,
+      "height": 240,
+      "duration": 19.8,
+      "src": "http://127.0.0.1:18773/runs/release-fan/oracle.mp4"
+    },
+    {
+      "width": 320,
+      "height": 240,
+      "duration": 17.3,
+      "src": "http://127.0.0.1:18773/runs/release-fan-mirror/oracle.mp4"
+    },
+    {
+      "width": 320,
+      "height": 240,
+      "duration": 20.2,
+      "src": "http://127.0.0.1:18773/runs/release-fan-direct/oracle.mp4"
+    },
+    {
+      "width": 320,
+      "height": 240,
+      "duration": 22.4,
+      "src": "http://127.0.0.1:18773/runs/final-cards/oracle.mp4"
+    },
+    {
+      "width": 320,
+      "height": 240,
+      "duration": 54.4,
+      "src": "http://127.0.0.1:18773/runs/final-cards-mirror/oracle.mp4"
+    },
+    {
+      "width": 320,
+      "height": 240,
+      "duration": 28.6,
+      "src": "http://127.0.0.1:18773/runs/v14-cards-far-direct/oracle.mp4"
+    },
+    {
+      "width": 320,
+      "height": 240,
+      "duration": 29.3,
+      "src": "http://127.0.0.1:18773/runs/release-drawer/oracle.mp4"
+    },
+    {
+      "width": 320,
+      "height": 240,
+      "duration": 29.6,
+      "src": "http://127.0.0.1:18773/runs/release-drawer-mirror/oracle.mp4"
+    },
+    {
+      "width": 320,
+      "height": 240,
+      "duration": 37,
+      "src": "http://127.0.0.1:18773/runs/release-drawer-direct/oracle.mp4"
+    },
+    {
+      "width": 320,
+      "height": 240,
+      "duration": 10.9,
+      "src": "http://127.0.0.1:18773/runs/final-tray/oracle.mp4"
+    },
+    {
+      "width": 320,
+      "height": 240,
+      "duration": 11,
+      "src": "http://127.0.0.1:18773/runs/final-tray-mirror/oracle.mp4"
+    },
+    {
+      "width": 320,
+      "height": 240,
+      "duration": 147.3,
+      "src": "http://127.0.0.1:18773/runs/v3-tray-wrong/oracle.mp4"
+    },
+    {
+      "width": 320,
+      "height": 240,
+      "duration": 12.8,
+      "src": "http://127.0.0.1:18773/runs/release-switch/oracle.mp4"
+    },
+    {
+      "width": 320,
+      "height": 240,
+      "duration": 12.8,
+      "src": "http://127.0.0.1:18773/runs/release-switch-mirror/oracle.mp4"
+    },
+    {
+      "width": 320,
+      "height": 240,
+      "duration": 145.4,
+      "src": "http://127.0.0.1:18773/runs/release-switch-direct/oracle.mp4"
+    },
+    {
+      "width": 320,
+      "height": 240,
+      "duration": 13.2,
+      "src": "http://127.0.0.1:18773/runs/final-seal/oracle.mp4"
+    },
+    {
+      "width": 320,
+      "height": 240,
+      "duration": 13.2,
+      "src": "http://127.0.0.1:18773/runs/final-seal-mirror/oracle.mp4"
+    },
+    {
+      "width": 320,
+      "height": 240,
+      "duration": 14.1,
+      "src": "http://127.0.0.1:18773/runs/v9-seal-direct/oracle.mp4"
+    },
+    {
+      "width": 320,
+      "height": 240,
+      "duration": 14.1,
+      "src": "http://127.0.0.1:18773/runs/v9-seal-open-direct/oracle.mp4"
+    },
+    {
+      "width": 320,
+      "height": 240,
+      "duration": 19.4,
+      "src": "http://127.0.0.1:18773/runs/v11-seal-alternative/oracle.mp4"
+    },
+    {
+      "width": 320,
+      "height": 240,
+      "duration": 15.6,
+      "src": "http://127.0.0.1:18773/runs/final-phone/oracle.mp4"
+    },
+    {
+      "width": 320,
+      "height": 240,
+      "duration": 16.8,
+      "src": "http://127.0.0.1:18773/runs/v5-phone-wrong/oracle.mp4"
+    },
+    {
+      "width": 320,
+      "height": 240,
+      "duration": 18.8,
+      "src": "http://127.0.0.1:18773/runs/final-phone-open-direct/oracle.mp4"
+    },
+    {
+      "width": 320,
+      "height": 240,
+      "duration": 17.8,
+      "src": "http://127.0.0.1:18773/runs/final-shoe/oracle.mp4"
+    },
+    {
+      "width": 320,
+      "height": 240,
+      "duration": 18.2,
+      "src": "http://127.0.0.1:18773/runs/v6-shoe-wrong/oracle.mp4"
+    },
+    {
+      "width": 320,
+      "height": 240,
+      "duration": 20.2,
+      "src": "http://127.0.0.1:18773/runs/final-shoe-open-direct/oracle.mp4"
+    },
+    {
+      "width": 320,
+      "height": 240,
+      "duration": 20.1,
+      "src": "http://127.0.0.1:18773/runs/final-hammer/oracle.mp4"
+    },
+    {
+      "width": 320,
+      "height": 240,
+      "duration": 17.4,
+      "src": "http://127.0.0.1:18773/runs/final-hammer-direct/oracle.mp4"
+    },
+    {
+      "width": 320,
+      "height": 240,
+      "duration": 17.3,
+      "src": "http://127.0.0.1:18773/runs/final-hammer-open-direct/oracle.mp4"
+    }
+  ],
+  "playback": true,
+  "run_switch": true,
+  "mobile_no_overflow": true,
+  "console_errors": []
+}

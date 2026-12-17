@@ -1,0 +1,20 @@
+{
+  "revision": "1127bda94f172d757386945af3eb3a6754d1a4e6",
+  "repo": "RoboDojo-Benchmark/RoboDojo",
+  "repo_type": "dataset",
+  "base_manifest": "assets-stack-bowls.json",
+  "task": "stack_bowls_motion",
+  "scope": "Motion layout declaration; bytes already present in the shared manifest. No new object assets.",
+  "files": [
+    {
+      "rfilename": "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_bowls_0.json",
+      "blobId": "1e5d7bdbc729ba90801f04ea00de8dc7ee504eca",
+      "size": 5052,
+      "lfs": {
+        "sha256": "8ec7c160815f8955b5dd1af1a042673140cc2b6ac4b7536ee7fa9057e8a978f5",
+        "size": 5052,
+        "pointerSize": 129
+      }
+    }
+  ]
+}

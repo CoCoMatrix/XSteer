@@ -1,0 +1,268 @@
+{
+  "entry_id": "RT-MOT-009",
+  "instruction": "Grip the handle at its far end and tap the block inside the guard with the hammer head. Complete the task without regrasping.",
+  "seed": 100000,
+  "mode": "direct",
+  "source_commit": "e6c608d21bc02fa560e0c2c9fb5a5abb92d8316c",
+  "fps": 10,
+  "formal_acceptance": false,
+  "entry": {
+    "entry_id": "RT-MOT-009",
+    "platform": "robotwin",
+    "track": "instruct",
+    "split": "motion",
+    "base_task": "beat_block_hammer",
+    "task": "Motion_beat_block_hammer",
+    "task_kwargs": {
+      "variant": "distal",
+      "step_budget": 1500
+    },
+    "factor": "motion_grasp_point",
+    "factor_tags": [
+      "grasp_point",
+      "distal"
+    ],
+    "seeds": [
+      100000,
+      100001
+    ],
+    "instruction": "Grip the handle at its far end and tap the block inside the guard with the hammer head. Complete the task without regrasping.",
+    "counterfactual_group": null,
+    "success_predicate": null,
+    "reference_plan": [
+      {
+        "subtask": "complete the constrained motion",
+        "target_ids": [],
+        "region": null,
+        "predicate": "motion_success"
+      }
+    ],
+    "demo": null,
+    "recover": null,
+    "novel_audit": null,
+    "heldout_tasks": [
+      "adjust_bottle",
+      "grab_roller",
+      "hanging_mug",
+      "lift_pot",
+      "open_laptop",
+      "open_microwave",
+      "dump_bin_bigbin",
+      "rotate_qrcode",
+      "shake_bottle",
+      "shake_bottle_horizontally"
+    ],
+    "acceptance": "candidate",
+    "notes": "task_id=RT-MOT-009; motion_primitive=grasp_point; constraint_variant=distal; control_variant=direct,open,open-direct; upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; assets=tasks/upstream.lock.json; oracle=platforms.robotwin.tasks.solve; checker=MotionEvidence.result; mirrors are different scenes, not language counterfactuals; physical oracle and necessity verification required before acceptance; excluded from D0"
+  },
+  "source_files": {
+    "adapter.py": "c0fc8dc19f572568d7988e9c8e28e0b6bbb47c5d7062401fb47160ad572842be",
+    "predicates.py": "2de7871c2fc3891c6767740f84a8e959d6c333207271a652ce38100c810f8d07",
+    "tasks/__init__.py": "98c1c68674ca534d4928b88c6d85f30281429d8dfcc02149637ffec57a94b232",
+    "tasks/assets.py": "8fcc0cd8e65524bf4dd38e7620840cda26fb2f349ebb0636bdb38ee86240859f",
+    "tasks/audit_motion_reachability.py": "991ecf4945f1f172c69b6d9b88dabfeeb046805c55b59d05500fbd52f1b80ed2",
+    "tasks/catalog.py": "f27c5f2ba3ebe51cddf2d6168822bb41ac191128852794b6a9ac045929ac10fc",
+    "tasks/checker_config.py": "dedd840d0e392f70af69bb9193ecfb5ccc853620069f17a4c21a1a79f62ddb6c",
+    "tasks/checkers.py": "11430136b1898cfef2e49604b80ec9cc6e84f961f7d3c3eebd4bfd0a5da2fdee",
+    "tasks/control.py": "7965c3dc8884acc4d4ac3f212b7d69338109b549d1ea8e9dc42976f616bba253",
+    "tasks/geometry.py": "547dafba409c8583a686c276e9f455b7f2e322356301fc4402b8991876be598a",
+    "tasks/motion.py": "0aed499260254eb24f37a58c86ab53bac13e5e026f070695c2f2ee46d7cc3eed",
+    "tasks/motion_arm.py": "cdf48ed0e3a296576b5cf7375b89dd4f1623e8e60613caf3f66f50052849341e",
+    "tasks/motion_catalog.py": "716988d005286329f223fe4b8a740b892b62c848d8053c6ed119af5cf81c3a60",
+    "tasks/motion_drawer.py": "303fe4ef1bfdf2830cafe0cf94488f0a6941be8e92295017bfd05943ee2d7468",
+    "tasks/motion_evidence.py": "5549ce1e3ae92ea2cb5882ef582a89634254b4e74b1cb172fa345b86eed8d15d",
+    "tasks/motion_grasp.py": "f464f8c20b85041cd82f70d37088eafec2534a5ab17b10c8792801ac9ee7906c",
+    "tasks/motion_hammer.py": "307baa08f7144a4754fbad048d44c7144d798601c892d4b92735e262db7cf05a",
+    "tasks/motion_tray.py": "d7e6d7bcef8bf1886559ad788ccaff91de2c9744d704f250d15ed2f5766f4c70",
+    "tasks/pair_catalog.py": "46bdaeac1ade08882c56080674c258ed8bce1560571f785e70b1d45ba00f4f94",
+    "tasks/paired.py": "428cb771b4f9d27b0ed9e5e27c4e8c27636169a77192a082d9281d80062292a4",
+    "tasks/planner.py": "21acb5b4cffb8ad68c66294e63ff899bdc2a3da77a7af5e4d983219ed5ba5002",
+    "tasks/rebind.py": "b45e6e2d48d0a61ee115b56490376697dc38dcc5a699cf2add05d4b871fb4f79",
+    "tasks/review_motion.py": "1a745ce6ae044c80bbd72185ef80114bd734de5f2dcbd1f9b036d02864991022",
+    "tasks/semantic.py": "cb767d7dbb3dee65d380de1da7cb4345beb3b00ff80e5c4c4cd20ef5eed154ee",
+    "tasks/spatial.py": "47f9592e7efb404ad846234314e0b74ef20692129ed759388c234d0881bbbe06",
+    "tasks/upstream.lock.json": "8018a2f236a8bf8cb225561378124bf6ac7c868646edae3f1f1da9d208754034",
+    "tasks/verify_motion.py": "60867e6d4a557f5f5eaba3e88196f4f42ea3a773210cbbb3b0b10b33c74a4d85",
+    "upstream.py": "97811b0c2847eca1e90738be4ecf8bd6a8f412109e0fc85ea3c02dd291b0be0a",
+    "variants/instruct/__init__.py": "b6280e2cd4c749a4091a360e2ca089cc1803bc0632e32fc6b87bc0c6af27772e",
+    "variants/instruct/motion.py": "ffcdd238fa88e25512960d70e252fcb03d973c1023eab7ef4e11cdf92d9a1221",
+    "variants/instruct/rebind.py": "edc03761cad0a2b0124e0428e7be6c5a8b772749b0eed1e70504261c5b4a46a1",
+    "variants/instruct/semantic.py": "9f5fbd66ed11b6a6b1430823f24084822b1e51d30eae13c096907157ec916ae2",
+    "variants/instruct/spatial.py": "d204caac73a26ff452b986792fa130efe560ece293fed4155159a2452df65762"
+  },
+  "source_archive": {
+    "file": "sources.zip",
+    "sha256": "fb0e1b3aa2c5ce7cc830ab6d2e319e1030491a44e1408052f9fe877f5a63d30d"
+  },
+  "asset_selection": {},
+  "initial_result": {
+    "success": false,
+    "rubric": {
+      "native_goal": false,
+      "head_lift_then_tap": false,
+      "head_only": true,
+      "still_grasped": false,
+      "correct_grasp_region": true,
+      "single_grasp": false,
+      "obstacle_clear": true
+    }
+  },
+  "initial_physics_sha256": "7e949d0a5c60edb0629c0ba540b0cac6cdd45289abaf156201e937aab3973e03",
+  "physics_hash_encoding": "Python pickle protocol 5 (hash only)",
+  "objects": {
+    "subject": [
+      0.00012127079389756545,
+      -0.059901416301727295,
+      0.783403217792511,
+      -0.0013384921476244926,
+      0.0002059788239421323,
+      0.9945954084396362,
+      0.10381870716810226
+    ],
+    "destination": [
+      -0.14374065399169922,
+      0.03468535840511322,
+      0.7599999904632568,
+      0.9829590916633606,
+      0.0,
+      0.0,
+      0.1838245838880539
+    ],
+    "obstacle_0": [
+      -0.19174064695835114,
+      0.03468535840511322,
+      0.8149999976158142,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "obstacle_1": [
+      -0.0957406535744667,
+      0.03468535840511322,
+      0.8149999976158142,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "obstacle_2": [
+      -0.14374065399169922,
+      -0.020814642310142517,
+      0.800000011920929,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "obstacle_3": [
+      -0.14374065399169922,
+      0.09018535912036896,
+      0.8149999976158142,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "result": {
+    "success": false,
+    "rubric": {
+      "native_goal": true,
+      "head_lift_then_tap": true,
+      "head_only": true,
+      "still_grasped": true,
+      "correct_grasp_region": false,
+      "single_grasp": true,
+      "obstacle_clear": false
+    }
+  },
+  "plan_success": true,
+  "events": [
+    {
+      "step": 1359,
+      "event": "physical_grasp"
+    },
+    {
+      "step": 2684,
+      "event": "head_tap",
+      "local": [
+        -0.0012494742404669523,
+        0.07312660664319992,
+        0.05520925298333168
+      ],
+      "impulse": 0.0007292504888027906
+    }
+  ],
+  "obstacle_hits": [
+    {
+      "step": 2702,
+      "bodies": [
+        "fl_link8",
+        "motion_obstacle_2"
+      ]
+    }
+  ],
+  "final_objects": {
+    "subject": [
+      -0.14415359497070312,
+      0.005413207225501537,
+      0.8718971014022827,
+      0.004328359384089708,
+      -0.013344316743314266,
+      0.9558295011520386,
+      -0.29358673095703125
+    ],
+    "destination": [
+      -0.14374065399169922,
+      0.03468535840511322,
+      0.7599999904632568,
+      0.9829590916633606,
+      0.0,
+      0.0,
+      0.1838245838880539
+    ],
+    "obstacle_0": [
+      -0.19174064695835114,
+      0.03468535840511322,
+      0.8149999976158142,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "obstacle_1": [
+      -0.0957406535744667,
+      0.03468535840511322,
+      0.8149999976158142,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "obstacle_2": [
+      -0.14374065399169922,
+      -0.020814642310142517,
+      0.800000011920929,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "obstacle_3": [
+      -0.14374065399169922,
+      0.09018535912036896,
+      0.8149999976158142,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "snapshot_restore": {
+    "initial_equal": true,
+    "initial_unsolved": true,
+    "final_equal": true,
+    "final_result_equal": true
+  }
+}

@@ -1,0 +1,448 @@
+{
+  "revision": "1127bda94f172d757386945af3eb3a6754d1a4e6",
+  "skipped_official": [
+    1,
+    27,
+    36
+  ],
+  "recipe": "screw_colors",
+  "layouts": [
+    {
+      "seed": 2,
+      "official_index": 2,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/fasten_screws_2.json",
+      "source_sha256": "ada71ec39d343ecd0c645935f202c18a7c24a862d5b320469811228e70259d1f",
+      "layout_sha256": "6d16a4a126bb00d74621b985b9cd43ce54448099ca718dffac4cf6069f60fe6d",
+      "edit": {
+        "nut_bolt_category_idx_before": [
+          3,
+          0,
+          1
+        ],
+        "after": [
+          3,
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "seed": 3,
+      "official_index": 3,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/fasten_screws_3.json",
+      "source_sha256": "5d48211720e3285f6f3759b5bb8091a4fc38c6aa8d693eecb89551e9af843681",
+      "layout_sha256": "1d57878b6fa1f636971f73710be583056bc40553a6c90c5123586d474a557067",
+      "edit": {
+        "nut_bolt_category_idx_before": [
+          4,
+          0,
+          3
+        ],
+        "after": [
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "seed": 4,
+      "official_index": 4,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/fasten_screws_4.json",
+      "source_sha256": "14eb05dd284d81ab14cb17f2cd6a2d0229664ce46c00ac4fd7ecbe1f8ca59573",
+      "layout_sha256": "f910d7c2dda4e28d5036e9f8ad0a5a97334ce87f7e49a87500d3677225849ed6",
+      "edit": {
+        "nut_bolt_category_idx_before": [
+          0,
+          1,
+          3
+        ],
+        "after": [
+          2,
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "seed": 5,
+      "official_index": 5,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/fasten_screws_5.json",
+      "source_sha256": "e1df91f26931e199f05d15f48c7b1fff181bbf21b10d2f8dd46eeac85fe7c683",
+      "layout_sha256": "8a6196bdbf42131eaeaf768b2c6c7a1dbddd6bcfe87b5ce48bf389f91ea74753",
+      "edit": {
+        "nut_bolt_category_idx_before": [
+          2,
+          4,
+          3
+        ],
+        "after": [
+          2,
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "seed": 6,
+      "official_index": 6,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/fasten_screws_6.json",
+      "source_sha256": "6325b7bc93da796731519142d969f4c0cd70796b9c6d1d4c56dbd8d890ec35ba",
+      "layout_sha256": "5086ba4d8bc831143f74fe8bbd4dfd3c17f9908c8aa4b56e03cfd59688456fd2",
+      "edit": {
+        "nut_bolt_category_idx_before": [
+          0,
+          4,
+          3
+        ],
+        "after": [
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "seed": 7,
+      "official_index": 7,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/fasten_screws_7.json",
+      "source_sha256": "46956de27a41599b5c6e13205b8571c6a4f3d5666a2f159efba4f923922eb2f1",
+      "layout_sha256": "e65251a248f6228475ab93980c604d1e1bb73025d46f4ab68564fcd8204e5130",
+      "edit": {
+        "nut_bolt_category_idx_before": [
+          0,
+          3,
+          2
+        ],
+        "after": [
+          1,
+          3,
+          2
+        ]
+      }
+    },
+    {
+      "seed": 8,
+      "official_index": 8,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/fasten_screws_8.json",
+      "source_sha256": "0b5bb3b4369e1a8546155cd87df70c44df23f2fe31c265e350f2487443265834",
+      "layout_sha256": "9fb70021584d156a151d091a6a6a171401f452e3ca19c857825af8a558b90c65",
+      "edit": {
+        "nut_bolt_category_idx_before": [
+          4,
+          3,
+          2
+        ],
+        "after": [
+          1,
+          3,
+          2
+        ]
+      }
+    },
+    {
+      "seed": 9,
+      "official_index": 9,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/fasten_screws_9.json",
+      "source_sha256": "14baae3353839d232ea8d2787c5a352b40efff5cfefb1abc4e29b612d37d24ed",
+      "layout_sha256": "f17850f266acccd0f818b91533bbd82ad880763d9a998f59b9355a203b9265d7",
+      "edit": {
+        "nut_bolt_category_idx_before": [
+          0,
+          4,
+          2
+        ],
+        "after": [
+          1,
+          3,
+          2
+        ]
+      }
+    },
+    {
+      "seed": 10,
+      "official_index": 10,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/fasten_screws_10.json",
+      "source_sha256": "a7950b138e33ae427cb8986d2222a0141e27a0eb39c50d5849104535b5fd1ebb",
+      "layout_sha256": "4bad181542b65030f70aeb20c72729555e561dc67329b13909de3c793db92c78",
+      "edit": {
+        "nut_bolt_category_idx_before": [
+          1,
+          0,
+          4
+        ],
+        "after": [
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "seed": 11,
+      "official_index": 11,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/fasten_screws_11.json",
+      "source_sha256": "26028f81a82ac4e2903655dc0d2a9e243254eca922ee06242119c3ebc4bc5ae5",
+      "layout_sha256": "5b718ad45f199def574c41fb40c532103e10bf1ca3a4ba543b429082facbe17f",
+      "edit": {
+        "nut_bolt_category_idx_before": [
+          2,
+          4,
+          3
+        ],
+        "after": [
+          2,
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "seed": 12,
+      "official_index": 12,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/fasten_screws_12.json",
+      "source_sha256": "b0678526f301224b751b07b3d554d3e8429e6f2f63f2ea4479187ac8ef12c771",
+      "layout_sha256": "e4019f1ae0521ec72df0d44d4ebd6b43a6286105bc17b9966635ffa4cb28efaa",
+      "edit": {
+        "nut_bolt_category_idx_before": [
+          2,
+          0,
+          1
+        ],
+        "after": [
+          2,
+          3,
+          1
+        ]
+      }
+    },
+    {
+      "seed": 13,
+      "official_index": 13,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/fasten_screws_13.json",
+      "source_sha256": "582c3f675296accae2875bb9cfc7240811cfe9ab88aec9954621c12f908d25a7",
+      "layout_sha256": "5beae8fe394c56da09d42d4596b65ae7447c0e5b9d7e2c255ab271bb0c537b46",
+      "edit": {
+        "nut_bolt_category_idx_before": [
+          4,
+          3,
+          2
+        ],
+        "after": [
+          1,
+          3,
+          2
+        ]
+      }
+    },
+    {
+      "seed": 14,
+      "official_index": 14,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/fasten_screws_14.json",
+      "source_sha256": "c88c2502832980da574c8b7d79f17a7c234c8b867c00b1570540975e96ba1cc3",
+      "layout_sha256": "2fd2a948dcc1d4055286ec3ee2606ac31f91ffd70ab6a94484927c35d5fe9a75",
+      "edit": {
+        "nut_bolt_category_idx_before": [
+          1,
+          4,
+          2
+        ],
+        "after": [
+          1,
+          3,
+          2
+        ]
+      }
+    },
+    {
+      "seed": 15,
+      "official_index": 15,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/fasten_screws_15.json",
+      "source_sha256": "44c92841927626f759c30fd31b4a4c49c2aed84cdfa5868edad564715bd38d87",
+      "layout_sha256": "7a859d45d10c2fd27182d907b2592a5e68c60f7b279cd258b99897297e8d5d37",
+      "edit": {
+        "nut_bolt_category_idx_before": [
+          0,
+          1,
+          3
+        ],
+        "after": [
+          2,
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "seed": 16,
+      "official_index": 16,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/fasten_screws_16.json",
+      "source_sha256": "81f3aadcea2f4ad2c3ffad084eced6f13a147b85299c3517b33401c77572766e",
+      "layout_sha256": "84821d30ceb6a34297c3de6344a4026743ef9b3e4e49b7b9c28fe02bc679b275",
+      "edit": {
+        "nut_bolt_category_idx_before": [
+          2,
+          4,
+          0
+        ],
+        "after": [
+          2,
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "seed": 17,
+      "official_index": 17,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/fasten_screws_17.json",
+      "source_sha256": "502b522fd0d64b70f52756f216f07bb7adf6b01a897dc0a9f4417ce7bf365d1d",
+      "layout_sha256": "8c54483733f6c412ce7ff85b23005bb13f3c9df8348c2b22de81dfa5dd2a0e88",
+      "edit": {
+        "nut_bolt_category_idx_before": [
+          2,
+          0,
+          4
+        ],
+        "after": [
+          2,
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "seed": 18,
+      "official_index": 18,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/fasten_screws_18.json",
+      "source_sha256": "19039c23d714663f9586914028d9ec33dd4a3ed7aa9406320f9d497c0d68c1c1",
+      "layout_sha256": "60b5d6c89f73e74c697d73f8b8583b62478f65cf0a20bdf4240ad15390c8b140",
+      "edit": {
+        "nut_bolt_category_idx_before": [
+          3,
+          4,
+          1
+        ],
+        "after": [
+          3,
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "seed": 19,
+      "official_index": 19,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/fasten_screws_19.json",
+      "source_sha256": "275e71dcef96de1fac6b38f7c5ba59a739b3a061a3d07bbad2dea0f6c8a82f22",
+      "layout_sha256": "9e60b6ef1f17baf8c9777209ad52c9ad8c4bb7fd106ae189112e29798ed32b35",
+      "edit": {
+        "nut_bolt_category_idx_before": [
+          0,
+          1,
+          4
+        ],
+        "after": [
+          2,
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "seed": 20,
+      "official_index": 20,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/fasten_screws_20.json",
+      "source_sha256": "ff22d5c07e057aa6ceeda897b7450d3eb796f7170a35bcd017d2ea6b8dfc365d",
+      "layout_sha256": "8a1c5796896b426ce935222f32829f25385f45fbc76012487912bf4e4144e9b3",
+      "edit": {
+        "nut_bolt_category_idx_before": [
+          4,
+          1,
+          0
+        ],
+        "after": [
+          2,
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "seed": 21,
+      "official_index": 21,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/fasten_screws_21.json",
+      "source_sha256": "f7f6f1c4b3011e29627116676b326f751ac8378a24f2378559192e5e45d27bbd",
+      "layout_sha256": "9a4d712fba23eec619b3904dc4786540391d9ded2f851dd1660068cb2938337d",
+      "edit": {
+        "nut_bolt_category_idx_before": [
+          4,
+          2,
+          0
+        ],
+        "after": [
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "seed": 22,
+      "official_index": 22,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/fasten_screws_22.json",
+      "source_sha256": "b468a04949a297dee3ad9234d7e29e23cc6a495e3453c3bc858789137d574b92",
+      "layout_sha256": "9ac0c39065131c6a4240dc366f1eecf6265a3f5349cd5328327f48b5c3bc7359",
+      "edit": {
+        "nut_bolt_category_idx_before": [
+          4,
+          0,
+          1
+        ],
+        "after": [
+          2,
+          3,
+          1
+        ]
+      }
+    },
+    {
+      "seed": 23,
+      "official_index": 23,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/fasten_screws_23.json",
+      "source_sha256": "135a426385d811a1a306c12b26895ba2a2937d5c4e974c2debc072adefdaaa38",
+      "layout_sha256": "c3a9e9f9ae1149e8b6afbe3c2bbf3bd6dc0df0361c9439a54f1bcb87cb36276a",
+      "edit": {
+        "nut_bolt_category_idx_before": [
+          1,
+          4,
+          3
+        ],
+        "after": [
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "seed": 24,
+      "official_index": 24,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/fasten_screws_24.json",
+      "source_sha256": "cd6b4ff64a356eb69fb6743fff8112129bd6f503a46b60a91b52a9543614947b",
+      "layout_sha256": "221a12879a5eca5e032146971679793e2705e9076f500c4b3b7fea0fa05bee14",
+      "edit": {
+        "nut_bolt_category_idx_before": [
+          4,
+          3,
+          0
+        ],
+        "after": [
+          1,
+          3,
+          2
+        ]
+      }
+    }
+  ]
+}

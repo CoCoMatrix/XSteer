@@ -1,0 +1,12 @@
+# g1 subtask windows with steering prefix images (xsteer_learn openwam_s1/data.py).
+# Frames, actions and normalization follow configs/dataloader/robotwin.yaml (eef, 80-d
+# unified, 33 rows at video stride 4, 384x320 L layout); see openwam_s1/common.py.
+type: xsteer_g1
+data_dir: /path/to/prepared            # openwam_s1/prepare.py output
+renderer: null                         # canvas renderer file (render(image, marks)); null = bench g1
+prefix_keys: [canvas]                  # renderer image names and/or goal; [] = no prefix
+prefix_drop_prob: 0.1
+text_source: lrich                     # lrich | lcoord (marks as text coordinates)
+text_fallback_prob: 0.1                # lcoord only: chance of the L_rich text instead
+tasks: null                            # null = every task in the index
+window_stride: 1

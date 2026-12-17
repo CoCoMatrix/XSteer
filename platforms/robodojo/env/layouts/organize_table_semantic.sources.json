@@ -1,0 +1,29 @@
+{
+  "revision": "1127bda94f172d757386945af3eb3a6754d1a4e6",
+  "scope": "Pilot layouts; seed 1 alarm shifted left 0.12 m to clear keyboard-first target. Not held-out.",
+  "layouts": [
+    {
+      "pilot_seed": 0,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/organize_table_0.json",
+      "source_sha256": "e55e5cffef73b1967ad26dc0c7c8933ce05e68f329450ae0ac933abf386fa5ba",
+      "source_canonical_sha256": "7ecef8dce623c07c882c338a7239cd6ccddeb4f1a5cc29217602977e2fbfc76d",
+      "changes": [],
+      "layout_sha256": "e55e5cffef73b1967ad26dc0c7c8933ce05e68f329450ae0ac933abf386fa5ba"
+    },
+    {
+      "pilot_seed": 1,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/organize_table_1.json",
+      "source_sha256": "cc44fde5d0d4461123b2ec469d6bb02f47a621ee2f6b2bc81269213b82b2342d",
+      "source_canonical_sha256": "2f6f5bf1fc0266bde0bc86a8a522e121a21915affb62fab1bd794325b6377d61",
+      "changes": [
+        {
+          "path": "Rigid.alarm.0.default_pos.0",
+          "before": -0.049606508699489904,
+          "after": -0.1696065086994899,
+          "reason": "Clear keyboard-first placement without changing A/B goals"
+        }
+      ],
+      "layout_sha256": "209a3438da57aee42fef76fcbac92ab9d8956efc327958e7b01b1c5b6ade5bee"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "entry_id": "RC-E-Pour",
+  "platform": "robocasa365",
+  "track": "iterate",
+  "split": "retry",
+  "task": "DevPour",
+  "base_task": "PanTransfer",
+  "task_kwargs": {
+    "layout_ids": [
+      10
+    ],
+    "style_ids": [
+      10
+    ],
+    "obj_instance_split": "target"
+  },
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "factor_tags": [
+    "dev:execution-v2",
+    "iterate:E"
+  ],
+  "instruction": "Pour the food from the pan onto the plate, then return the pan to a stove burner and let go.",
+  "iterate": {
+    "max_attempts": 1
+  },
+  "reference_plan": [
+    {
+      "subtask": "Complete the task",
+      "predicate": "native_success"
+    }
+  ]
+}

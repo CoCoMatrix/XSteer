@@ -1,0 +1,49 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "xsteer-learn"
+version = "0.1.0"
+description = "Baselines for the XSteer steerability benchmark: executors, brains, frontier agents, and the evaluation runner"
+readme = "README.md"
+requires-python = ">=3.10"
+# The core stays light: it runs inside every simulator environment. Model stacks (openpi,
+# OpenWAM, vLLM) live in their own environments and are reached through xsteer_learn.remote.
+dependencies = [
+    "xsteer",
+    "numpy>=1.24",
+    "pydantic>=2.5",
+    "pyyaml>=6",
+    "msgpack>=1.0",
+    "websockets>=13",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff==0.17.5", "Pillow>=11.1,<14"]
+# Data readers only. Install JAX/OpenPI in their own version-pinned model environment.
+pi05 = ["Pillow>=11.1,<14", "h5py>=3.11", "pyarrow>=18", "av>=14"]
+
+[tool.uv.sources]
+# The benchmark package at the repository root.
+xsteer = { path = "..", editable = true }
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/xsteer_learn"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+# Zero-WAM ships as a checksummed package (SHA256SUMS); keep its files byte for byte.
+extend-exclude = ["src/xsteer_learn/methods/zero_wam"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.ruff.lint.per-file-ignores]
+# SimpleICL data and training scripts as they were run; style-only rules relaxed.
+"src/xsteer_learn/methods/simpleicl/*.py" = ["E402", "E501", "E731", "E741", "B007", "B023", "B905"]
+"policies/simpleicl/model.py" = ["E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

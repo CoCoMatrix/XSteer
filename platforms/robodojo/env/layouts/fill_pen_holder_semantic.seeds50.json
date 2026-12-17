@@ -1,0 +1,194 @@
+{
+  "revision": "1127bda94f172d757386945af3eb3a6754d1a4e6",
+  "skipped_official": [
+    0,
+    1
+  ],
+  "recipe": "verbatim copy",
+  "layouts": [
+    {
+      "seed": 2,
+      "official_index": 2,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/fill_pen_holder_2.json",
+      "source_sha256": "4a9d7a5060b24a480f9f60add116355c08c81832e7ce5db5f6c2d9d2c43bd65c",
+      "layout_sha256": "4a9d7a5060b24a480f9f60add116355c08c81832e7ce5db5f6c2d9d2c43bd65c",
+      "edit": null
+    },
+    {
+      "seed": 3,
+      "official_index": 3,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/fill_pen_holder_3.json",
+      "source_sha256": "d814171cd392aa277426362ba3f52f5fb324d2e6d0a7ea24bb9480ac6fb53682",
+      "layout_sha256": "d814171cd392aa277426362ba3f52f5fb324d2e6d0a7ea24bb9480ac6fb53682",
+      "edit": null
+    },
+    {
+      "seed": 4,
+      "official_index": 4,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/fill_pen_holder_4.json",
+      "source_sha256": "44e4a27da4251e4fa9ca1b8be9b9575e7a7e70df4f9e4371c8b36d46219da638",
+      "layout_sha256": "44e4a27da4251e4fa9ca1b8be9b9575e7a7e70df4f9e4371c8b36d46219da638",
+      "edit": null
+    },
+    {
+      "seed": 5,
+      "official_index": 5,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/fill_pen_holder_5.json",
+      "source_sha256": "44571f644830ba86f79204f52b6845443384706a13bcce75698952c6138cb59c",
+      "layout_sha256": "44571f644830ba86f79204f52b6845443384706a13bcce75698952c6138cb59c",
+      "edit": null
+    },
+    {
+      "seed": 6,
+      "official_index": 6,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/fill_pen_holder_6.json",
+      "source_sha256": "f39f6e89ce4018122ecb3a123afd3772f01169746017892f02143f2d7f013619",
+      "layout_sha256": "f39f6e89ce4018122ecb3a123afd3772f01169746017892f02143f2d7f013619",
+      "edit": null
+    },
+    {
+      "seed": 7,
+      "official_index": 7,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/fill_pen_holder_7.json",
+      "source_sha256": "ad1d7e609bf80668cc52ad1c43365193df0c68396ec9ea27476bf1d26961d180",
+      "layout_sha256": "ad1d7e609bf80668cc52ad1c43365193df0c68396ec9ea27476bf1d26961d180",
+      "edit": null
+    },
+    {
+      "seed": 8,
+      "official_index": 8,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/fill_pen_holder_8.json",
+      "source_sha256": "4093f43678c842c9f41e3cb1264d349b0fefa16ec588f6bff691b1a73fb8356f",
+      "layout_sha256": "4093f43678c842c9f41e3cb1264d349b0fefa16ec588f6bff691b1a73fb8356f",
+      "edit": null
+    },
+    {
+      "seed": 9,
+      "official_index": 9,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/fill_pen_holder_9.json",
+      "source_sha256": "68c6b54194678245b7c68c46320b2ce921290211651ed5e19bc2bfd02b8f47b0",
+      "layout_sha256": "68c6b54194678245b7c68c46320b2ce921290211651ed5e19bc2bfd02b8f47b0",
+      "edit": null
+    },
+    {
+      "seed": 10,
+      "official_index": 10,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/fill_pen_holder_10.json",
+      "source_sha256": "1a2bdb04f096bf0ccf8c6df4d3092db779ff070da64620448391de638dad3633",
+      "layout_sha256": "1a2bdb04f096bf0ccf8c6df4d3092db779ff070da64620448391de638dad3633",
+      "edit": null
+    },
+    {
+      "seed": 11,
+      "official_index": 11,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/fill_pen_holder_11.json",
+      "source_sha256": "4f112f711484453d26179c11c0945ac8b7aeae10960fd98bb19d61a048472cc0",
+      "layout_sha256": "4f112f711484453d26179c11c0945ac8b7aeae10960fd98bb19d61a048472cc0",
+      "edit": null
+    },
+    {
+      "seed": 12,
+      "official_index": 12,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/fill_pen_holder_12.json",
+      "source_sha256": "3c8bdddb68f08fd88ec63cdc7eff87393c68ddd7a4f52f70407d41289bc6b462",
+      "layout_sha256": "3c8bdddb68f08fd88ec63cdc7eff87393c68ddd7a4f52f70407d41289bc6b462",
+      "edit": null
+    },
+    {
+      "seed": 13,
+      "official_index": 13,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/fill_pen_holder_13.json",
+      "source_sha256": "827d234f0864ec901b7a2eeaa3e40ffde0afb138f2c8218a575b2b3e9fd09a5f",
+      "layout_sha256": "827d234f0864ec901b7a2eeaa3e40ffde0afb138f2c8218a575b2b3e9fd09a5f",
+      "edit": null
+    },
+    {
+      "seed": 14,
+      "official_index": 14,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/fill_pen_holder_14.json",
+      "source_sha256": "33fe700885e012466ec316fb088ec67c778347803271282c79f1e5095c34eadd",
+      "layout_sha256": "33fe700885e012466ec316fb088ec67c778347803271282c79f1e5095c34eadd",
+      "edit": null
+    },
+    {
+      "seed": 15,
+      "official_index": 15,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/fill_pen_holder_15.json",
+      "source_sha256": "65371992e1f24d6a5d485b8ec4eac0dc7b83c65dde87be6d858878eddd66d02f",
+      "layout_sha256": "65371992e1f24d6a5d485b8ec4eac0dc7b83c65dde87be6d858878eddd66d02f",
+      "edit": null
+    },
+    {
+      "seed": 16,
+      "official_index": 16,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/fill_pen_holder_16.json",
+      "source_sha256": "8741cb64bd5714c796f52134928daa11e10962ae946d84d22fe09137f8ebff4f",
+      "layout_sha256": "8741cb64bd5714c796f52134928daa11e10962ae946d84d22fe09137f8ebff4f",
+      "edit": null
+    },
+    {
+      "seed": 17,
+      "official_index": 17,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/fill_pen_holder_17.json",
+      "source_sha256": "4986bf777c7027358e6555297f37fd14e30906c3a98da3c48c53ece0a236b468",
+      "layout_sha256": "4986bf777c7027358e6555297f37fd14e30906c3a98da3c48c53ece0a236b468",
+      "edit": null
+    },
+    {
+      "seed": 18,
+      "official_index": 18,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/fill_pen_holder_18.json",
+      "source_sha256": "64219433eee333a6f486e62c43396441a5db798457342df4fbf8462c49f01276",
+      "layout_sha256": "64219433eee333a6f486e62c43396441a5db798457342df4fbf8462c49f01276",
+      "edit": null
+    },
+    {
+      "seed": 19,
+      "official_index": 19,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/fill_pen_holder_19.json",
+      "source_sha256": "7f6f94357f603e2b78e7a7c74d614c1afe36b8f4d83c0a9279806274c54ffd12",
+      "layout_sha256": "7f6f94357f603e2b78e7a7c74d614c1afe36b8f4d83c0a9279806274c54ffd12",
+      "edit": null
+    },
+    {
+      "seed": 20,
+      "official_index": 20,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/fill_pen_holder_20.json",
+      "source_sha256": "da59a0270bedc6ed86bbaa2f3bee4c833c821da4558b54e7b87e9d0584b2a438",
+      "layout_sha256": "da59a0270bedc6ed86bbaa2f3bee4c833c821da4558b54e7b87e9d0584b2a438",
+      "edit": null
+    },
+    {
+      "seed": 21,
+      "official_index": 21,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/fill_pen_holder_21.json",
+      "source_sha256": "fd45a94631defc473e274819238e29afb121c89804347d4b6ab21ac8670cf2bd",
+      "layout_sha256": "fd45a94631defc473e274819238e29afb121c89804347d4b6ab21ac8670cf2bd",
+      "edit": null
+    },
+    {
+      "seed": 22,
+      "official_index": 22,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/fill_pen_holder_22.json",
+      "source_sha256": "45f932efb55263d058730680bb5271e0095bc4b3929d01a6905acb9be46d7b89",
+      "layout_sha256": "45f932efb55263d058730680bb5271e0095bc4b3929d01a6905acb9be46d7b89",
+      "edit": null
+    },
+    {
+      "seed": 23,
+      "official_index": 23,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/fill_pen_holder_23.json",
+      "source_sha256": "7d9bf2cb4d9cd8f6403d0a6c1a677d5efac7c1be4111511b68794e8eafcce906",
+      "layout_sha256": "7d9bf2cb4d9cd8f6403d0a6c1a677d5efac7c1be4111511b68794e8eafcce906",
+      "edit": null
+    },
+    {
+      "seed": 24,
+      "official_index": 24,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/fill_pen_holder_24.json",
+      "source_sha256": "950489e9981dae2c6638f31c5dd157a912afa1c96da2e7c6b7a660894887ed08",
+      "layout_sha256": "950489e9981dae2c6638f31c5dd157a912afa1c96da2e7c6b7a660894887ed08",
+      "edit": null
+    }
+  ]
+}

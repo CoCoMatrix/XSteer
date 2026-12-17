@@ -1,0 +1,19 @@
+{
+  "command": [
+    "platforms/robotwin/env/run_instruct.sh",
+    "scripts/check_task.py",
+    "--platform",
+    "robotwin",
+    "--entry",
+    "RT-COMP-004-B",
+    "--seeds",
+    "1",
+    "--output",
+    "<workspace>/robotwin-instruct-runs/composition/check-snapshot-final/results"
+  ],
+  "exit_code": 0,
+  "peak_tree_rss_bytes": 3280601088,
+  "elapsed_seconds": 208.34744036092889,
+  "guard_reason": null,
+  "guard": "single-job flock; 16 GiB process-tree RSS watchdog; 32 GiB available reserve; systemd unavailable"
+}

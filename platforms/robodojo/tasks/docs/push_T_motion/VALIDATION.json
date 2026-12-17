@@ -1,0 +1,279 @@
+{
+  "schema_version": 1,
+  "task": "push_T_motion",
+  "base_task": "push_T",
+  "integration_baseline": "fd9385a6bab06938757bb74ef330c8f2686ce572",
+  "organization_date": "2026-11-20",
+  "scope": "Official evaluation layout set 0 / index 0, physical privileged reference solvers; no learned policy or held-out claim",
+  "source_snapshot": "<storage>/xsteer/composition_batch/20261120_01/code_snapshots/code_v14.tar.gz",
+  "runtime_source_sha256": {
+    "platforms/robodojo/tasks/push_T_motion.py": "c8c94a57ab64dba48feea20c74fe4e1da71232b150f336a04c9d7913bdd7cd24",
+    "platforms/robodojo/adapter.py": "981c4562fd0fccba3dc00f8c468c096564c4cfa44136bc631f7a145984c980a2",
+    "platforms/robodojo/snapshot.py": "a11ddcdce41d1c2a25b43c18b3c91b458c860a71814e34acd363cdf0b82966d7",
+    "platforms/robodojo/tasks/_motion_robot.py": "07fe1c2bc4476447e2143df8fb9a994087be90dcb3543a70e5b7dfd79b055b9a",
+    "platforms/robodojo/tasks/_motion_geometry.py": "d93c50363e1447f1173e1beb9074deda2e60b7b40098de6c5d0aede79286726f",
+    "platforms/robodojo/tasks/_motion_scene.py": "0b9171d5890f83f384d99c73245c90391b5909d7b1ea9d02410db7e9d9c369f1",
+    "platforms/robodojo/tasks/_motion_layout.py": "34406d0161b7333a9a43dd22dc10cf1866ed3bdef17bda08d7c8587e0a110c49",
+    "platforms/robodojo/tasks/_motion_control.py": "71f246dfd770269d67e378858032b5006338963a4e54b50017a9b19ecd187c63",
+    "platforms/robodojo/tasks/_seed_layouts.py": "ab3d44bff245ea501339669b5fe08087769c0ed528f21620f821fdb3fc20f328"
+  },
+  "organization_only": false,
+  "physical_rerun_during_organization": true,
+  "asset_manifests": [
+    "assets-stack-bowls.json",
+    "assets-push-T-motion.json"
+  ],
+  "pinned_layout_source": "env/layouts/push_T_motion.sources.json",
+  "submission_package": "<storage>/xsteer/motion_batch/20261120_integration_01/submissions/push_T_motion",
+  "entries": [
+    {
+      "entry": {
+        "entry_id": "robodojo-motion-push-T",
+        "platform": "robodojo",
+        "track": "instruct",
+        "split": "motion",
+        "base_task": "push_T",
+        "task": "push_T_motion",
+        "task_kwargs": {
+          "layout_set": 0,
+          "obstacle_length": 0.04,
+          "obstacle_width": 0.07,
+          "obstacle_height": 0.06
+        },
+        "factor": "fixed_obstacle_dimensions",
+        "factor_tags": [
+          "motion"
+        ],
+        "seeds": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "instruction": "Push the T-shaped block to align it precisely with the gray T-shaped pad, while avoiding the obstacle.",
+        "reference_plan": [
+          {
+            "subtask": "complete the native task under the declared scene change",
+            "target_ids": [
+              "t",
+              "target_t"
+            ],
+            "predicate": "motion_task_complete"
+          }
+        ],
+        "heldout_tasks": [],
+        "acceptance": "candidate",
+        "notes": "Development candidate, official eval layout 0 only. Physical validation is recorded in tasks/docs/push_T_motion/VALIDATION.md; not a policy score."
+      },
+      "variant": "default",
+      "physical_result": {
+        "path": "<storage>/xsteer/motion_batch/20261119_batch_01/outputs/push_T_motion_v47/result.json",
+        "sha256": "083ba3bc13a068cf69171fc1cedcf7a9bfc9fd2e450640db2f33eee4357b4fef",
+        "success": true,
+        "actions": 515,
+        "native_budget": 600,
+        "video": "<storage>/xsteer/motion_batch/20261119_batch_01/outputs/push_T_motion_v47/head.mp4",
+        "video_kind": "robot_rollout"
+      },
+      "shared_check": {
+        "path": "<workspace>/experiments/robodojo-seeds50-990/seed0_evidence/robodojo-motion-push-T/summary.json",
+        "sha256": "9e592571ab7fb65007cd7a2dc26535deb2e3b08167312148677727cb789f28eb",
+        "summary": {
+          "platform": "robodojo",
+          "passed": true,
+          "entries": [
+            {
+              "entry_id": "robodojo-motion-push-T",
+              "seeds": [
+                0
+              ],
+              "solved_seeds": [
+                0
+              ],
+              "unsolved_seeds": [],
+              "review_seed": 0,
+              "failures": [],
+              "warnings": []
+            }
+          ]
+        },
+        "review_image": "<workspace>/experiments/robodojo-seeds50-990/seed0_evidence/robodojo-motion-push-T/review.jpg"
+      },
+      "counterfactual": "not applicable: no mutually exclusive instruction goals",
+      "previous_shared_check": {
+        "path": "<storage>/xsteer/motion_batch/20261119_batch_01/outputs/push_T_check_v51/summary.json",
+        "sha256": "338f949ade8b00faa25f6dbe7eeb106f9bbc9fbdaa599556a50de06cf3f5d3de",
+        "summary": {
+          "platform": "robodojo",
+          "passed": true,
+          "entries": [
+            {
+              "entry_id": "robodojo-motion-push-T",
+              "seeds": [
+                0
+              ],
+              "solved_seeds": [
+                0
+              ],
+              "unsolved_seeds": [],
+              "review_seed": 0,
+              "failures": []
+            }
+          ]
+        },
+        "review_image": "<storage>/xsteer/motion_batch/20261119_batch_01/outputs/push_T_check_v51/review.jpg"
+      },
+      "pre_composition_shared_check": {
+        "path": "<storage>/xsteer/motion_cleanup/20261120_single_file_01/outputs/push_T_motion_check_02/summary.json",
+        "sha256": "338f949ade8b00faa25f6dbe7eeb106f9bbc9fbdaa599556a50de06cf3f5d3de",
+        "summary": {
+          "platform": "robodojo",
+          "passed": true,
+          "entries": [
+            {
+              "entry_id": "robodojo-motion-push-T",
+              "seeds": [
+                0
+              ],
+              "solved_seeds": [
+                0
+              ],
+              "unsolved_seeds": [],
+              "review_seed": 0,
+              "failures": []
+            }
+          ]
+        },
+        "review_image": "<storage>/xsteer/motion_cleanup/20261120_single_file_01/outputs/push_T_motion_check_02/review.jpg"
+      },
+      "pre_seeds50_shared_check": {
+        "path": "<storage>/xsteer/composition_batch/20261120_01/outputs/push_T_motion_snapshot_regression_v1/summary.json",
+        "sha256": "338f949ade8b00faa25f6dbe7eeb106f9bbc9fbdaa599556a50de06cf3f5d3de",
+        "summary": {
+          "platform": "robodojo",
+          "passed": true,
+          "entries": [
+            {
+              "entry_id": "robodojo-motion-push-T",
+              "seeds": [
+                0
+              ],
+              "solved_seeds": [
+                0
+              ],
+              "unsolved_seeds": [],
+              "review_seed": 0,
+              "failures": []
+            }
+          ]
+        },
+        "review_image": "<storage>/xsteer/composition_batch/20261120_01/outputs/push_T_motion_snapshot_regression_v1/review.jpg"
+      },
+      "eval_seeds": {
+        "seeds": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25
+        ],
+        "policy": "user 2026-11-29: a seed is valid when it builds with all assets, passes reset validity, is not trivially successful under the no-op, and its scene matches the entry's intent (prefilter.py); the solver is not required to solve it",
+        "evidence": [
+          {
+            "path": "<workspace>/experiments/robodojo-seeds50-990/seed0_evidence/eval_seeds/final_seeds_25.json",
+            "sha256": "1ea529d3a672fccd3937c72ba0523c0252001df5b78c38447ebb4ca099fb6b27"
+          },
+          {
+            "path": "<workspace>/experiments/robodojo-seeds50-990/seed0_evidence/eval_seeds/pass_table.json",
+            "sha256": "34c22db41363cf261e50f97b4d06f66fba0eb356f3767d8c36c96b4aa1ec2311"
+          }
+        ]
+      }
+    }
+  ],
+  "source_lock_scope_note": "The previous batch-wide lock included deposit_coin_motion.py, which this task and its expert do not import. That unrelated task lock was removed during review revision 02; all retained runtime hashes and original physical evidence are unchanged.",
+  "excluded_unrelated_batch_source_sha256": {
+    "platforms/robodojo/tasks/deposit_coin_motion.py": "3c81bc6385265a42a3ef1924d4f70f143c79605ab79f77ce524b778c0c5d5bed"
+  },
+  "previous_validation": {
+    "archive": "<storage>/xsteer/motion_cleanup/20261120_single_file_01/backup/before.tar.gz",
+    "member": "xsteer_bench/platforms/robodojo/tasks/docs/push_T_motion/VALIDATION.json",
+    "sha256": "f17a33799a561766c9a7dbbe1184b0b80487bbfcc48f8fb1cc455f5712dcb4a6"
+  },
+  "env_naming": {
+    "manifest_pattern": "assets-<base-task>-motion.json",
+    "layout_pattern": "layouts/<task_motion>/<index>.json",
+    "report": "<storage>/xsteer/motion_cleanup/20261120_single_file_01/delivery/env_manifest_renames.json",
+    "asset_bytes_unchanged": true
+  },
+  "single_file_cleanup": {
+    "implementation": "tasks/push_T_motion.py",
+    "native_class_loading": "module __getattr__, requested by native task_registry",
+    "active_scene": "motion only; no disabling or base replay",
+    "physical_video_rerecorded": false,
+    "validation": "New shared checker physically executes the consolidated solver. Prior videos retain their original provenance.",
+    "method_equivalence_report": "<storage>/xsteer/motion_cleanup/20261120_single_file_01/delivery/method_equivalence.json"
+  },
+  "provenance_note": "Current runtime hashes refer to the single-file solver checked by the new shared simulator reports. Physical_result/video are unchanged historical Motion recordings; their own source hashes still describe the original recording. Previous validation is retained in the immutable backup archive.",
+  "previous_composition_integration_validation": {
+    "archive": "<storage>/xsteer/composition_batch/20261120_01/backup/before.tar.gz",
+    "member": "platforms/robodojo/tasks/docs/push_T_motion/VALIDATION.json",
+    "sha256": "9681ceeefe1b83f62169c5185834c59a8abdeeff58acf43b2a02e2f72676491e"
+  },
+  "shared_snapshot_regression": {
+    "reason": "Add explicit articulated object joint/drive snapshots for Composition; preserve existing Motion controls, scenes and scoring.",
+    "source_snapshot": "<storage>/xsteer/composition_batch/20261120_01/code_snapshots/code_v14.tar.gz",
+    "physical_solver_rerun": true,
+    "new_motion_video": false,
+    "scope": "Pilot seed 0 using the unmodified shared check_task runner; original physical videos retain their original source provenance."
+  },
+  "seeds50_revalidation": {
+    "date": "2026-11-29",
+    "reason": "Seed -> pinned-layout map (tasks/_seed_layouts.py); obstacles keep their seed-0 relation to anchor objects; 25 evaluation seeds per entry. Seed-0 scene and layout bytes unchanged.",
+    "physical_solver_rerun": true,
+    "scope": "Pilot seed 0 with the unmodified shared check_task runner and reference solver (999); physical_result videos keep their original provenance.",
+    "workdir": "<workspace>/experiments/robodojo-seeds50-990"
+  },
+  "runtime_source_note": "2026-12-16: platforms/robodojo/adapter.py hash refreshed after an additive change for the end-to-end harness (ik_guard_rad, off by default; finish_requirements, success_without_finish). The joint and ee step paths used here are unchanged; physical evidence was not re-run. Previous hash: 28e5034a297b65f7666e574513b8c6d22e546986576ab7de264f897e882b271c."
+}

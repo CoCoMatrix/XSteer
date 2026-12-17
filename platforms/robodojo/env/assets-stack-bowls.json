@@ -1,0 +1,3306 @@
+{
+  "revision": "1127bda94f172d757386945af3eb3a6754d1a4e6",
+  "scope": "stack_bowls environment smoke only; not all benchmark assets",
+  "files": [
+    {
+      "rfilename": "Assets/Background/brown_photostudio_02_4k.hdr",
+      "blobId": "2675a714abb522a70cc374898fa0a9a59f9f365b",
+      "size": 25433817,
+      "lfs": {
+        "sha256": "368251c254a47dc7aaf532a515c0bd9ad3708ce5a3c5bb520b1628bcb9a37bc0",
+        "size": 25433817,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_bowls_0.json",
+      "blobId": "1e5d7bdbc729ba90801f04ea00de8dc7ee504eca",
+      "size": 5052,
+      "lfs": {
+        "sha256": "8ec7c160815f8955b5dd1af1a042673140cc2b6ac4b7536ee7fa9057e8a978f5",
+        "size": 5052,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Natural/.thumbs/138x108/FlatPatch_3x.thumbnail.usd.auto.png",
+      "blobId": "e7bfd84807125472ab449af20e82ac367d7b8980",
+      "size": 9627,
+      "lfs": {
+        "sha256": "89017f498b764ae4bdba518b65bdd6321678f806b816c581d55f16a3f310fb5e",
+        "size": 9627,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Natural/.thumbs/256x256/Asphalt.mdl.png",
+      "blobId": "779b2126a14f8edaca8da78f3ebddf8cda44ac9b",
+      "size": 180855,
+      "lfs": {
+        "sha256": "47a60ca4a9c7720599a5db59e1d84f94d08aa1f471115ad3a1f06ec7982894e4",
+        "size": 180855,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Natural/.thumbs/256x256/Dirt.mdl.png",
+      "blobId": "4d0693b18ee23685c9bb7a614cf4605e3cafb584",
+      "size": 212069,
+      "lfs": {
+        "sha256": "7269fdb0116d0707f44137211b4043d9bb84ae9b9f4399c8e8ba474ee8e49d91",
+        "size": 212069,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Natural/.thumbs/256x256/FlatPatch_3x.thumbnail.usd.auto.png",
+      "blobId": "7b2876d17eba2b79f85ea85c440c577cab20a51c",
+      "size": 33347,
+      "lfs": {
+        "sha256": "fcbdbbf0cf5a49b01e1766b1874e3d03d5131a7181b9e1ecb6ce843ecf17ff30",
+        "size": 33347,
+        "pointerSize": 130
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Natural/.thumbs/256x256/FlatPatch_3x.thumbnail.usd.png",
+      "blobId": "6f4fcc68c9cf4b1bd85f3238b9fa4a2b6e5d783d",
+      "size": 104753,
+      "lfs": {
+        "sha256": "5864a24799fe98c368b578a311df1296fd7fb249ab7c7d4c6c0991355f2327ac",
+        "size": 104753,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Natural/.thumbs/256x256/Grass_Countryside.mdl.png",
+      "blobId": "2aaf91c9450c2691f7f801b956799efd46f8c954",
+      "size": 169132,
+      "lfs": {
+        "sha256": "f28b8e6ef69278b7231bb2f366f66d97745e561aa5b52079ece1bade7359df75",
+        "size": 169132,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Natural/.thumbs/256x256/Grass_Cut.mdl.png",
+      "blobId": "273178f7a126568019fd5f97a558fa7c8920a870",
+      "size": 170292,
+      "lfs": {
+        "sha256": "3cb0ab05a1aa45b739ecfb562efeb993905cf0529db193c641f01248fac72c21",
+        "size": 170292,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Natural/.thumbs/256x256/Grass_Winter.mdl.png",
+      "blobId": "1c24f2ec464c94279392014b39d0e9133b876f24",
+      "size": 228319,
+      "lfs": {
+        "sha256": "06b19ff90d0a25c8c1400c91a44849d4cc8891d682186a1c67783386f94cdc59",
+        "size": 228319,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Natural/.thumbs/256x256/Leaves.mdl.png",
+      "blobId": "a532b81824b24abd20781549b676198253f34821",
+      "size": 220076,
+      "lfs": {
+        "sha256": "f0105598b57962fa2206336776ff66487ac51a89c6af5ee4e595ee523207d5d1",
+        "size": 220076,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Natural/.thumbs/256x256/Mulch_Brown.mdl.png",
+      "blobId": "6c23d67ed64eb90ce6962350b356e0579d1a0139",
+      "size": 211359,
+      "lfs": {
+        "sha256": "287221ef021d73866212fa845f6f1f5773b40f7681689616bac923793cad4fdc",
+        "size": 211359,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Natural/.thumbs/256x256/Sand.mdl.png",
+      "blobId": "87e6496956f374b579e93cc8eec8ff12a3202aeb",
+      "size": 150336,
+      "lfs": {
+        "sha256": "8ff9db9cd62ddcf46db8f6f3cc961ca2616ca331a8960051b986272ee596028b",
+        "size": 150336,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Natural/.thumbs/256x256/Soil_Rocky.mdl.png",
+      "blobId": "bbc9db1dff7d1b605dd7d9c1f00f6be1de6f7d59",
+      "size": 195737,
+      "lfs": {
+        "sha256": "dfa0743aba7c4ef9a944c66efca32d95a42ec86fa0be2904bb6cc67fc170d51e",
+        "size": 195737,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Natural/.thumbs/256x256/Water.mdl.png",
+      "blobId": "08818971a32b04dcf56ea6e9d1205d21639ed301",
+      "size": 40281,
+      "lfs": {
+        "sha256": "fb290b516b8707430a264556772d9ab30c22f0b0f3f4820e38908ec6cf745133",
+        "size": 40281,
+        "pointerSize": 130
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Natural/.thumbs/256x256/Water_Opaque.mdl.png",
+      "blobId": "68bde0093c58f8bb7a8959f19f1ac889f9396cf9",
+      "size": 107651,
+      "lfs": {
+        "sha256": "17470f9d159029d6c4c25f1a7161c3817286e268b57a125e366ce6ae0537bf9d",
+        "size": 107651,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Natural/Water.mdl",
+      "blobId": "b1f13497c91095e8f1acceb19b782da17c442eed",
+      "size": 615,
+      "lfs": {
+        "sha256": "5a5d9c44846a7ea56b5e836edb89062f499725cd144a0a4ed06f6cb2645943ca",
+        "size": 615,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Natural/Water/.thumbs/138x108/Water_Normal.png.png",
+      "blobId": "7dc0c2d0b04f4f4f770a947aa4c3ff20ec22a385",
+      "size": 14337,
+      "lfs": {
+        "sha256": "ffd80974f9fa53e1fb31e881d495d4bb7b1fe78911fba58a28df387ffbc0a3fc",
+        "size": 14337,
+        "pointerSize": 130
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Natural/Water/.thumbs/256x256/Water_Normal.png.png",
+      "blobId": "e40e0d14d0df0f4f6a55979dc3b49da4cacfa0d2",
+      "size": 68853,
+      "lfs": {
+        "sha256": "e9dd61fb1299a71d2d4365c570e7515c4f8d91d0818ac5e22dc6b24f5c75107e",
+        "size": 68853,
+        "pointerSize": 130
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Natural/Water/Water_Normal.png",
+      "blobId": "8313458a6163b68756e71e7d3213db930e230538",
+      "size": 1647671,
+      "lfs": {
+        "sha256": "af668cd9f0017237cf52ec4e838928f03c66529c7b293a2bf1fa4626fb271892",
+        "size": 1647671,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Natural/Water_Opaque.mdl",
+      "blobId": "b6cd93121b033bbda84be1ece39d5de16bce3602",
+      "size": 1369,
+      "lfs": {
+        "sha256": "1e6cb2a304d61b09527561289745161da7934876bf9e43ca6d2003150a4fa6d9",
+        "size": 1369,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Templates/GlassUtils.mdl",
+      "blobId": "0194bc8aab320e3df2d8c8a428d0f70076f9e547",
+      "size": 2417,
+      "lfs": {
+        "sha256": "18baaa8cd508d85075148b80097c56c4924212928bb196f2d9ee2352d5c618a4",
+        "size": 2417,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Templates/GlassWithVolume.mdl",
+      "blobId": "f68829a5df7b67469ed31c9defbe7b18b538da85",
+      "size": 4906,
+      "lfs": {
+        "sha256": "54f4f99e1bd8c6cde022dd246a954b9efe9b251a169854f49f582501a9bdf089",
+        "size": 4906,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Textiles/.thumbs/138x108/Textiles_Thick.thumbnail.usd.auto.png",
+      "blobId": "cf967d7ef6877596d3d67eea797d6b5027c46d99",
+      "size": 9001,
+      "lfs": {
+        "sha256": "c7e958e397e078a3e4c32d2f7114d32fb40d80eb7dec8df33d5a1e019696539e",
+        "size": 9001,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Textiles/.thumbs/256x256/Cloth_Black.mdl.png",
+      "blobId": "348e88f3087cbd434f6c4b0d5e4635766db9eec2",
+      "size": 68417,
+      "lfs": {
+        "sha256": "9f5ea823c706b1d44775dae326fe4fb0f6f0f02d0d860cfa0f815a64f31e75d9",
+        "size": 68417,
+        "pointerSize": 130
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Textiles/.thumbs/256x256/Cloth_Gray.mdl.png",
+      "blobId": "0c0d17a881c31680a37307f529045744a44b65b3",
+      "size": 83900,
+      "lfs": {
+        "sha256": "8ecb220268eab2653acc3c8f842befa0871d0275f5e0d476e0ab1020e16ad4a0",
+        "size": 83900,
+        "pointerSize": 130
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Textiles/.thumbs/256x256/Coth_Gray.mdl.png",
+      "blobId": "3c6df0dd27b83545e7900832f9aa35feeccb18a3",
+      "size": 102916,
+      "lfs": {
+        "sha256": "209d83a20967483fea14f8b2b407aec626acac6d89b4a0e8011d5c8a06ab0e39",
+        "size": 102916,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Textiles/.thumbs/256x256/Leather_Black.mdl.png",
+      "blobId": "16fb0c24754766f56bb281f00beef27036a5bead",
+      "size": 85705,
+      "lfs": {
+        "sha256": "85e14b1e13207b691f9b3636cb5e522fc0ec4415bade9b474e246083ec6d130f",
+        "size": 85705,
+        "pointerSize": 130
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Textiles/.thumbs/256x256/Leather_Brown.mdl.png",
+      "blobId": "aa7bb12ff8d384cf7130c77cac10c0fc9d31013b",
+      "size": 93399,
+      "lfs": {
+        "sha256": "33ee9013c84b2705925322fdc717d29cc6257d58d1f6b8ca9959373e2debe086",
+        "size": 93399,
+        "pointerSize": 130
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Textiles/.thumbs/256x256/Leather_Pumpkin.mdl.png",
+      "blobId": "046b1aec964c8954480fc243b00c96eece6eef07",
+      "size": 6099,
+      "lfs": {
+        "sha256": "337737faa040309acecb7ff531b7a38f437e8379d290fa9a6ad797e4949db39a",
+        "size": 6099,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Textiles/.thumbs/256x256/Linen_Beige.mdl.png",
+      "blobId": "5c27219e370d59c71b355c47db19ab97edc61414",
+      "size": 82412,
+      "lfs": {
+        "sha256": "bec9f63b2bad9bef7ec42724a89cc19e9f5894dbbd4008d35505b0b21ac70e05",
+        "size": 82412,
+        "pointerSize": 130
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Textiles/.thumbs/256x256/Linen_Black.mdl.png",
+      "blobId": "f80d0e9bbf77c2c386b6a97d55c01d26bfcb5812",
+      "size": 70371,
+      "lfs": {
+        "sha256": "e7b317d7cd37ca99b2ff1d792295a60473f4b9f57ebeb084fe827deb534db73b",
+        "size": 70371,
+        "pointerSize": 130
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Textiles/.thumbs/256x256/Linen_Blue.mdl.png",
+      "blobId": "7a11b23146b73552b18b81326717ab07d80156f9",
+      "size": 96085,
+      "lfs": {
+        "sha256": "6cbf301bae1275ff3f8c2e03dd1566285f6edf8112dbff78e3840fb2d30f6bc3",
+        "size": 96085,
+        "pointerSize": 130
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Textiles/.thumbs/256x256/Linen_Brown.mdl.png",
+      "blobId": "f80d0e9bbf77c2c386b6a97d55c01d26bfcb5812",
+      "size": 70371,
+      "lfs": {
+        "sha256": "e7b317d7cd37ca99b2ff1d792295a60473f4b9f57ebeb084fe827deb534db73b",
+        "size": 70371,
+        "pointerSize": 130
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Textiles/.thumbs/256x256/Linen_White.mdl.png",
+      "blobId": "f2bb06fadb79393ce88384f269412c022e8b651f",
+      "size": 78037,
+      "lfs": {
+        "sha256": "36ba2fa26168f268f44515b949289dd2d88d11c3a07258a31948b4d56260a3c3",
+        "size": 78037,
+        "pointerSize": 130
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Textiles/.thumbs/256x256/Textiles.thumbnail.usd.png",
+      "blobId": "b17197677623c8ce1a9e67070665c40f4a4c4a4d",
+      "size": 55349,
+      "lfs": {
+        "sha256": "4b5f4a935d1c2083203326fc800df93f6e39bf4d2e9c614785b15c51e6a3b341",
+        "size": 55349,
+        "pointerSize": 130
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Textiles/.thumbs/256x256/Textiles_Thick.thumbnail.usd.auto.png",
+      "blobId": "340f9c5e115ef248d83d37e214fc35acf0ae6930",
+      "size": 31291,
+      "lfs": {
+        "sha256": "6b356cb6a5b73b1475056d0013a8b42d8db770613a1f63073dff9974e9182f33",
+        "size": 31291,
+        "pointerSize": 130
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Textiles/.thumbs/256x256/Textiles_Thick.thumbnail.usd.png",
+      "blobId": "8aa8e0d000bbd26b331872e56cde140aa1d6020d",
+      "size": 58475,
+      "lfs": {
+        "sha256": "74e5e7dc43aa5d0ac6eb13de59100f2320c76c8f12645eb77b24fc2d9c952118",
+        "size": 58475,
+        "pointerSize": 130
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Textiles/Leather_Black.mdl",
+      "blobId": "60f1cbbbb89bdbd8a1f0615cfbafd4ceff239634",
+      "size": 1753,
+      "lfs": {
+        "sha256": "02ab2528ff9185036efbb8e5bdcca72e568f10c49eae1392a73ba6ca2ff8af62",
+        "size": 1753,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Textiles/Leather_Black/.thumbs/138x108/Leather_Black_BaseColor.png.png",
+      "blobId": "bba2bc80fbdccb61b44234c3ec85764224196a2a",
+      "size": 8516,
+      "lfs": {
+        "sha256": "53e5dfe393855b65cfa5cf52a1dbb86e57fc35687e90e50cb9dc9c2874a576d1",
+        "size": 8516,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Textiles/Leather_Black/.thumbs/138x108/Leather_Black_N.png.png",
+      "blobId": "2ebde466c1e979f05f729e5676c39f4a4987e0b9",
+      "size": 6726,
+      "lfs": {
+        "sha256": "6ecbb6aef1fae75e91fc0b097dd859fa45c27a4e3ced817ec086fcbac608b01c",
+        "size": 6726,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Textiles/Leather_Black/.thumbs/138x108/Leather_Black_ORM.png.png",
+      "blobId": "9b43cb53ee7aa929d15aa842b95dcff10c547ed2",
+      "size": 6615,
+      "lfs": {
+        "sha256": "4c473290ce0c073b6c3c29c839b5806e7e2ac87b0b2ea4eb1e2c47895709faf0",
+        "size": 6615,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Textiles/Leather_Black/.thumbs/256x256/Leather_Black_BaseColor.png.png",
+      "blobId": "8943383e967ebd00d6476d1fa99b0d7c69fd452b",
+      "size": 54211,
+      "lfs": {
+        "sha256": "51de10ecbef6cb12a3ef4b1041e34a496bf5159933a8573e33cdaaa95e315311",
+        "size": 54211,
+        "pointerSize": 130
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Textiles/Leather_Black/.thumbs/256x256/Leather_Black_N.png.png",
+      "blobId": "422750be8be009eb59966ad184cce74a4cb6404f",
+      "size": 51077,
+      "lfs": {
+        "sha256": "6e8037164154a1dc652433f446c9e8b80a1f8d4606e46b6b757a7ed0a12a1eeb",
+        "size": 51077,
+        "pointerSize": 130
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Textiles/Leather_Black/.thumbs/256x256/Leather_Black_ORM.png.png",
+      "blobId": "dcd9030300bea2cdd280a8a2d590cfdf14a1df57",
+      "size": 46833,
+      "lfs": {
+        "sha256": "73fc7c8fdc112350e3e00c5aabcc264166f7c78a6d4198b1ee66ce0d98ea3a8c",
+        "size": 46833,
+        "pointerSize": 130
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Textiles/Leather_Black/Leather_Black_BaseColor.png",
+      "blobId": "f45a37152a08606a8553790b37aabc327023199e",
+      "size": 24180197,
+      "lfs": {
+        "sha256": "ec625975acf04611dd213178c5332a915daf3e21a61b62e5c8d6883c69f6f795",
+        "size": 24180197,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Textiles/Leather_Black/Leather_Black_N.png",
+      "blobId": "c0ad308ed0f0e52861b0dfd4ec9f16bd69e5b5eb",
+      "size": 22560250,
+      "lfs": {
+        "sha256": "6f3f45d7ec9be281a55b0967b648887c11a9e4f7a69e5934bd55a7ff55a44acf",
+        "size": 22560250,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Textiles/Leather_Black/Leather_Black_ORM.png",
+      "blobId": "827c9eb5de5d6ea0c5dae0166ca650edf16af9aa",
+      "size": 11860089,
+      "lfs": {
+        "sha256": "e494958731c917a6ba5c901392aa3bcc4b535aab3e710c4fcdd2902c79dc1227",
+        "size": 11860089,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Textiles/Leather_Brown.mdl",
+      "blobId": "7aadb63bc66dcffecbc33f4524bf48653cf8cd12",
+      "size": 1753,
+      "lfs": {
+        "sha256": "19277908383d3c0f6077789ca498f070027ebfc9fb0cb9d462e7e8b91da13ff8",
+        "size": 1753,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Textiles/Leather_Brown/.thumbs/138x108/Leather_Brown_BaseColor.png.png",
+      "blobId": "e096ef83981c76f814d8ebb30d8180a4c7307fc3",
+      "size": 9529,
+      "lfs": {
+        "sha256": "1e59a3b4b7c1c6827832889023b33948fc8edb68efb7ada5072ea04bd7823686",
+        "size": 9529,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Textiles/Leather_Brown/.thumbs/138x108/Leather_Brown_N.png.png",
+      "blobId": "96bdaac9fb2e2d930451b83e1c35d21bd1dad2a5",
+      "size": 7931,
+      "lfs": {
+        "sha256": "2dcec2f5e5499031558888b46d2b5b3f21fdc3cea52ae95bac6b7051e6c4c1d6",
+        "size": 7931,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Textiles/Leather_Brown/.thumbs/138x108/Leather_Brown_ORM.png.png",
+      "blobId": "4a317bea0a2747442ef524fb23670610b8fdaabc",
+      "size": 5775,
+      "lfs": {
+        "sha256": "f94888358cef1eaa129170f08f9eafdf0e46e6d2db701b69df9bc6a775f76848",
+        "size": 5775,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Textiles/Leather_Brown/.thumbs/256x256/Leather_Brown_BaseColor.png.png",
+      "blobId": "dc8f0b06928c38aba33f6aebdfb8dcf55fc9a76d",
+      "size": 58251,
+      "lfs": {
+        "sha256": "179d310ca88b78cf0242f312937d3939d0cb7dad0d3caa3da3b4e881049ae6bc",
+        "size": 58251,
+        "pointerSize": 130
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Textiles/Leather_Brown/.thumbs/256x256/Leather_Brown_N.png.png",
+      "blobId": "d4002931a5a8b742c0cd028b7cb6e824cfeae18d",
+      "size": 68035,
+      "lfs": {
+        "sha256": "fc186469a31fc88c64099c5fc021d6d7432b96aa970266e0fb55343cbb572be2",
+        "size": 68035,
+        "pointerSize": 130
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Textiles/Leather_Brown/.thumbs/256x256/Leather_Brown_ORM.png.png",
+      "blobId": "287183da646b19cc345103497933feb13df38d6c",
+      "size": 40423,
+      "lfs": {
+        "sha256": "14b1411faad45eec693608d19d9bb2d802e38cdeb41d34b5db27ba22d35948bf",
+        "size": 40423,
+        "pointerSize": 130
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Textiles/Leather_Brown/Leather_Brown_BaseColor.png",
+      "blobId": "35444fca7381f6414b1813d2b7af68ec897c1b67",
+      "size": 6210642,
+      "lfs": {
+        "sha256": "03612a9987b68f7c2912d85b33470b24bd3a1f2412ae86c1de213f286294e345",
+        "size": 6210642,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Textiles/Leather_Brown/Leather_Brown_N.png",
+      "blobId": "a8e564be0f859d0c7f46fdf7fbb64612c8711b63",
+      "size": 23691175,
+      "lfs": {
+        "sha256": "2fb39c1e82b2965699faca4f47d2022573f90c8d03ef6f4a737a119a10ede870",
+        "size": 23691175,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Textiles/Leather_Brown/Leather_Brown_ORM.png",
+      "blobId": "70a8ae9a51e915e6cf303e715dd5294e872d7f96",
+      "size": 4838867,
+      "lfs": {
+        "sha256": "3d6e543d993bb1f4211aac6c3ee6c7bdaf333f361126caa62323e1044b6fa06b",
+        "size": 4838867,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Textiles/Leather_Pumpkin.mdl",
+      "blobId": "e0be780cdde67abb00ebb0926d0dacec60ad4779",
+      "size": 1605,
+      "lfs": {
+        "sha256": "779c139adb3d9361441ddaf3007d43f917a0969e969e25a913f5ce9d06ddb5c6",
+        "size": 1605,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Textiles/Leather_Pumpkin/.thumbs/138x108/Leather_Pumpkin_BaseColor.png.png",
+      "blobId": "6c26b5b0bdcf7fd1fa863b68ef409292da93fc7a",
+      "size": 7841,
+      "lfs": {
+        "sha256": "eaf087e3f23e776fdbe20fccfa816bdf6018155c6d0ae84f44938f4e0922b472",
+        "size": 7841,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Textiles/Leather_Pumpkin/.thumbs/256x256/Leather_Pumpkin_BaseColor.png.png",
+      "blobId": "4fac257e13c89f4b39cbb060fe74a40b3e183e14",
+      "size": 50512,
+      "lfs": {
+        "sha256": "56c693b02ce4b0f5685f7e956f9ecff4ef9c1ea8105ee969e852ee62f595cd77",
+        "size": 50512,
+        "pointerSize": 130
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Textiles/Leather_Pumpkin/Leather_Brown_N.png",
+      "blobId": "a8e564be0f859d0c7f46fdf7fbb64612c8711b63",
+      "size": 23691175,
+      "lfs": {
+        "sha256": "2fb39c1e82b2965699faca4f47d2022573f90c8d03ef6f4a737a119a10ede870",
+        "size": 23691175,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Textiles/Leather_Pumpkin/Leather_Brown_ORM.png",
+      "blobId": "70a8ae9a51e915e6cf303e715dd5294e872d7f96",
+      "size": 4838867,
+      "lfs": {
+        "sha256": "3d6e543d993bb1f4211aac6c3ee6c7bdaf333f361126caa62323e1044b6fa06b",
+        "size": 4838867,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Textiles/Leather_Pumpkin/Leather_Pumpkin_BaseColor.png",
+      "blobId": "045765b947084ad0b1e8a39d4dfcf5cc03841977",
+      "size": 2431331,
+      "lfs": {
+        "sha256": "db5d8d6f502c293a2e53df0caf0281cdbd5870572c2c4df0e5ccf15455dc598b",
+        "size": 2431331,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Textiles/Linen_Blue.mdl",
+      "blobId": "6ce21a38cc94341219de00fa778fe7268ce1514d",
+      "size": 1714,
+      "lfs": {
+        "sha256": "d99be241427d52acf4e7b4d59c795a48931fe2b284c08e7cf0d127fa5b515435",
+        "size": 1714,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Textiles/Linen_Blue/.thumbs/138x108/Linen_Blue_BaseColor.png.png",
+      "blobId": "308112984db0435be99cf4e064db171018cc216f",
+      "size": 13123,
+      "lfs": {
+        "sha256": "5d69006d753d34e186287fd4fbe977bbb76be2485f4618283985f4621d268f3a",
+        "size": 13123,
+        "pointerSize": 130
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Textiles/Linen_Blue/.thumbs/138x108/Linen_Blue_DN.png.png",
+      "blobId": "7e8309881a1a36acf356da6f3b06662ebece32e1",
+      "size": 2466,
+      "lfs": {
+        "sha256": "679fdca1276ac596910c42fab724ac3fdd02d5a82977ed822a9abc7977720b85",
+        "size": 2466,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Textiles/Linen_Blue/.thumbs/138x108/Linen_Blue_N.png.png",
+      "blobId": "3f1d0c9026e122586f0e258dba5967d51c91ef8c",
+      "size": 14401,
+      "lfs": {
+        "sha256": "0c1ffa77fd043ad797de64764160ec1ec8e259e9149b84a8603862c48d108f2c",
+        "size": 14401,
+        "pointerSize": 130
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Textiles/Linen_Blue/.thumbs/138x108/Linen_Blue_ORM.png.png",
+      "blobId": "4d68d287acf39b87bc4011f03853820b3d249a0e",
+      "size": 3887,
+      "lfs": {
+        "sha256": "b1ad2c8a774d1ab0cd6fbdccc9e602a176b431261f8ba55e28059c9429b276be",
+        "size": 3887,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Textiles/Linen_Blue/.thumbs/256x256/Linen_Blue_BaseColor.png.png",
+      "blobId": "1217772a97989e21d306856d73b917fc85e81989",
+      "size": 66461,
+      "lfs": {
+        "sha256": "ecddee52d79a1d57f5c2dde5892daa1fe921f6cd95abbf5772a9f5000bc66520",
+        "size": 66461,
+        "pointerSize": 130
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Textiles/Linen_Blue/.thumbs/256x256/Linen_Blue_DN.png.png",
+      "blobId": "473708349a0416d52e6b16448101ed3aea767e4b",
+      "size": 31441,
+      "lfs": {
+        "sha256": "00dd8486b7545d889a9ab496f1c12bd43a2fd4c4dc8734d839c5a56249b10a06",
+        "size": 31441,
+        "pointerSize": 130
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Textiles/Linen_Blue/.thumbs/256x256/Linen_Blue_N.png.png",
+      "blobId": "1fd5197fb561ce84d927637d79d34bf1d572542c",
+      "size": 97594,
+      "lfs": {
+        "sha256": "d4555faf446113db7743e4bcde34dfb04de0fc0098bbc055dfb5d3b199a5c3da",
+        "size": 97594,
+        "pointerSize": 130
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Textiles/Linen_Blue/.thumbs/256x256/Linen_Blue_ORM.png.png",
+      "blobId": "29786a96edc5d630c9a7beb7e4f46b38565992c9",
+      "size": 18455,
+      "lfs": {
+        "sha256": "6199d917b689acec3e2d9e88cc5525eb225474443b5856816788f9c180107363",
+        "size": 18455,
+        "pointerSize": 130
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Textiles/Linen_Blue/Linen_Blue_BaseColor.png",
+      "blobId": "84f0c285a0da55315493b8a82dd24af936dd096e",
+      "size": 1259856,
+      "lfs": {
+        "sha256": "879b88c315491d4d5639dfc2078c79648d9db084c592c7603d1ee689de932901",
+        "size": 1259856,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Textiles/Linen_Blue/Linen_Blue_DN.png",
+      "blobId": "9d8b38dd5fe17628cea6fbd21a648fc29222932b",
+      "size": 426540,
+      "lfs": {
+        "sha256": "01539c4dc33c314a174e508ed54ad4c6e0cec679c94083e77430d23fa18a89db",
+        "size": 426540,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Textiles/Linen_Blue/Linen_Blue_N.png",
+      "blobId": "0dfe9530f4704d4e3272f139123bd3e0cce62a74",
+      "size": 1602817,
+      "lfs": {
+        "sha256": "fa714886c449b08620be0b21d56b49cbc1a65dbe50a0c6011ffd6178e3813e52",
+        "size": 1602817,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Base/Textiles/Linen_Blue/Linen_Blue_ORM.png",
+      "blobId": "bbf0310b47cd7b3dc04deb01aad1d728436a0267",
+      "size": 4872184,
+      "lfs": {
+        "sha256": "44086ab0178b69e15a1bef7e53aef40fe64f8aa20c21f7b2508862850df898da",
+        "size": 4872184,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Templates/OmniGlass.mdl",
+      "blobId": "9b00e9da6ca6a05b826a9dcbf5ff8d919310565e",
+      "size": 8730,
+      "lfs": {
+        "sha256": "b15123285cab747b824f196ba7bf44110a175c32bad36e236543a24ab13680b8",
+        "size": 8730,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Material/Templates/OmniUber_Automotive.mdl",
+      "blobId": "0f9c6447b8bb4543c795e71851baa7fe51e6dffb",
+      "size": 104533,
+      "lfs": {
+        "sha256": "68ca78b1737f0b296869b4f34a2087e6694804b0f6ec6236940e84d614c673c8",
+        "size": 104533,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "Assets/Material/material_0122/Mahogany_Planks.mdl",
+      "blobId": "22544b6ca1776950ef6e15cb245fe549a35505f5",
+      "size": 1940,
+      "lfs": {
+        "sha256": "c3c19fec59419b77a73deb0dfca6f8303fa6629af1ad93b8f4d792da8131b4cb",
+        "size": 1940,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Material/material_0122/Mahogany_Planks_BaseColor.png",
+      "blobId": "f4c49eb4237090a6e3a487a4b0a1671b8e65371b",
+      "size": 5750346,
+      "lfs": {
+        "sha256": "d3e69dacd264d481738b2a995ad793531515a153ec8a168e5c4b6d5a4dfb38ec",
+        "size": 5750346,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "Assets/Material/material_0122/Mahogany_Planks_N.png",
+      "blobId": "a722188af0b88e907fee8c73e013bd3b10fdb457",
+      "size": 5656449,
+      "lfs": {
+        "sha256": "04b0e9d1611c4e1722085e15299197c69d9f813f0b77e96b476fc04b38407edb",
+        "size": 5656449,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "Assets/Material/material_0122/Mahogany_Planks_ORM.png",
+      "blobId": "27de5e7cc8ec3ad9ff88298262b1b761aa83e3ac",
+      "size": 6246551,
+      "lfs": {
+        "sha256": "5fe20889ad4737833ca2a4425aedf28c1bf34a0d1730827bf4f0403482404797",
+        "size": 6246551,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "Assets/Material/material_0564/Wood_Tiles_Fineline.mdl",
+      "blobId": "fd6de147a278f6f5a07084787a48d056783b67b4",
+      "size": 123967,
+      "lfs": {
+        "sha256": "60ca84bd62482b1f444f5fefab4ae74a2fa4e6b3304a08142accc50575d6be31",
+        "size": 123967,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "Assets/Material/material_0564/brickbond_R_edgewear_G_gaps_B_gaps_rough.jpg",
+      "blobId": "ad3bdab1fb785e59aefdd3de8d2953c0723103f0",
+      "size": 5190594,
+      "lfs": {
+        "sha256": "72708e20c100534f06761e90010e339b21807c03ab5339fdc0f6c70298aa34b2",
+        "size": 5190594,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "Assets/Material/material_0564/brickbond_R_id_G_offs_B_rotation.png",
+      "blobId": "b9c77ea1bd762da262faa40a889232f0a59c40ca",
+      "size": 61671,
+      "lfs": {
+        "sha256": "9fd00d71ac34a2bc3ae995a93f3b3b4bef47c4a9b672ed5eec66c1a8af8b8894",
+        "size": 61671,
+        "pointerSize": 130
+      }
+    },
+    {
+      "rfilename": "Assets/Material/material_0564/brickbond_norm.png",
+      "blobId": "b3b8fbdfb97ce7d9a520725e29f292116abcec83",
+      "size": 5097857,
+      "lfs": {
+        "sha256": "36f065ec0cc3be3632cd9855942e0022e651ea2704c5eb4b3c93914679eaac46",
+        "size": 5097857,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "Assets/Material/material_0564/chantilly_R_edgewear_G_gaps_B_gaps_rough.jpg",
+      "blobId": "6c9e10385cc3fcfe5232fef409e7d8ec79706026",
+      "size": 5192773,
+      "lfs": {
+        "sha256": "2e0cabf2d39d63984f8dc6b45304b1d6dce0fa7b462ba5cda17a564c63c13ba2",
+        "size": 5192773,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "Assets/Material/material_0564/chantilly_R_id_G_offs_B_rotation.png",
+      "blobId": "b10d7021e2e61d1677a33323a1afd01630d95735",
+      "size": 165856,
+      "lfs": {
+        "sha256": "3eac1bf2d9fefaba86c8160cdc1413206682c7eee1b92ae78e790ac7fcf49dd8",
+        "size": 165856,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "Assets/Material/material_0564/chantilly_norm.png",
+      "blobId": "4d47924ff6d6d5646d66d403b0eb22e384f9fdf9",
+      "size": 5219533,
+      "lfs": {
+        "sha256": "a49b4ddd3eb9d1aca27491dc5a46ee821f26adebc8c50a5d7c04d8cf8d4d7bb4",
+        "size": 5219533,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "Assets/Material/material_0564/chevron_R_edgewear_G_gaps_B_gaps_rough.jpg",
+      "blobId": "abfbf377deb53b57b2dc852c55741787d83beb97",
+      "size": 5561847,
+      "lfs": {
+        "sha256": "3a7cded4f69a5bf02630fbd6e68d177d6ca31f73dcafe5125efdf3ed77d8f235",
+        "size": 5561847,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "Assets/Material/material_0564/chevron_R_id_G_offs_B_rotation.png",
+      "blobId": "773f17e791b8ec3ef817652f35d2d10e057043b3",
+      "size": 253093,
+      "lfs": {
+        "sha256": "a8672aa9e976b6f1f4414269e05b09eef306c75d8ac8e711f8daa2b617213c3f",
+        "size": 253093,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "Assets/Material/material_0564/chevron_norm.png",
+      "blobId": "385c806fdb22cf9d6593ee94e08264c0ddde5cc9",
+      "size": 7660298,
+      "lfs": {
+        "sha256": "efcf37cdd9bd301b9e3513f3df53cbc9f0e74ca6ec7db8d2be6047ae893b6257",
+        "size": 7660298,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "Assets/Material/material_0564/cubes_R_edgewear_G_gaps_B_gaps_rough.jpg",
+      "blobId": "ff0b3c61a7b7a7cb2f930c42b5a175bfc6b5e3d3",
+      "size": 5282713,
+      "lfs": {
+        "sha256": "7903a3bf94df642d678feec55c7798a16fd18bb8e3f50dff1873b4ebc7068400",
+        "size": 5282713,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "Assets/Material/material_0564/cubes_R_id_G_offs_B_rotation.png",
+      "blobId": "e9b891846cced81c763a667e9f0b53f0a50dae2c",
+      "size": 188376,
+      "lfs": {
+        "sha256": "9bdd0f5580f45c8112000f0ce338d0bf95cf9a91cf3851adddcff2ee7c42a53b",
+        "size": 188376,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "Assets/Material/material_0564/cubes_norm.png",
+      "blobId": "70bb7bc477f08e2e561d70a5f72146e2657a11c3",
+      "size": 5932734,
+      "lfs": {
+        "sha256": "bc8219f0ac1573a4871777d26a773bccd4084e850f88e30a4b03fd1cec0f07be",
+        "size": 5932734,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "Assets/Material/material_0564/diagonal_R_edgewear_G_gaps_B_gaps_rough.jpg",
+      "blobId": "d8d7d76fa63452c6ab7b1e19064fa018a3cf3147",
+      "size": 5507965,
+      "lfs": {
+        "sha256": "ec63497a0ed3753608d8904a91abbad0bff232d1fa51ab5d2f7598a2e53f1481",
+        "size": 5507965,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "Assets/Material/material_0564/diagonal_R_id_G_offs_B_rotation.png",
+      "blobId": "83aebabfc747811ac2f5ff7ffefb115bfbeedc8c",
+      "size": 278035,
+      "lfs": {
+        "sha256": "95db350abe05f308e61f9e8ee81e8bfd926ae4a44105248b03dd2120fd2a551f",
+        "size": 278035,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "Assets/Material/material_0564/diagonal_norm.png",
+      "blobId": "6640e26b29201fa290745b428753d432bb16f62c",
+      "size": 7421414,
+      "lfs": {
+        "sha256": "0708f89b7dc534c9681783946bb01386a49d4d16afb417e16ac27b16f06e9c92",
+        "size": 7421414,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "Assets/Material/material_0564/fineline_diff.jpg",
+      "blobId": "85a3f40a54e61241477b9fc189b95324bb98e108",
+      "size": 2216725,
+      "lfs": {
+        "sha256": "36f485d03362d1f853e73c617005e44e800608cb3616a71c8c7fd92e565ba605",
+        "size": 2216725,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "Assets/Material/material_0564/fineline_norm.jpg",
+      "blobId": "346760da63b06237f4a98113d345e1e4c98995c7",
+      "size": 2748933,
+      "lfs": {
+        "sha256": "991f65d02adcb3c0b1fa285531dd478bfda2480bbc07009e7f1f44fb06c49bdb",
+        "size": 2748933,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "Assets/Material/material_0564/fineline_rough_detail.jpg",
+      "blobId": "eefd0e57bd8306968af0828a793c5d5b134e8407",
+      "size": 2583516,
+      "lfs": {
+        "sha256": "882f61d1a41796829c3b8f919ec316331d7444b79f21341140ef567ecda71b2e",
+        "size": 2583516,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "Assets/Material/material_0564/fineline_rough_grain.jpg",
+      "blobId": "5a5e19e752cc1667dc300e4c3e7faae924d32d94",
+      "size": 1592267,
+      "lfs": {
+        "sha256": "534d2005cb09b2eb8c9ab730ead8483ac838aa204c3cf250650184ab70a0c038",
+        "size": 1592267,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "Assets/Material/material_0564/herringbone_R_edgewear_G_gaps_B_gaps_rough.jpg",
+      "blobId": "62938629e22adf7a02b8a96ac79c91b0c16505b7",
+      "size": 5509842,
+      "lfs": {
+        "sha256": "f6d1d4db4b5d09f95f27e90fb17dbe60b8f4a9ab266d98bcd4ee9b0506480962",
+        "size": 5509842,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "Assets/Material/material_0564/herringbone_R_id_G_offs_B_rotation.png",
+      "blobId": "9da42b1d90046303db83b56490ece5d77ec19fad",
+      "size": 304083,
+      "lfs": {
+        "sha256": "d9c4f7944ddcb9e6c919e4f2f044ab1efe9660042a568f142365e08a424194fd",
+        "size": 304083,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "Assets/Material/material_0564/herringbone_norm.png",
+      "blobId": "fe1e06b00f4907fa3ca58f72302e1313ca119a0e",
+      "size": 7592872,
+      "lfs": {
+        "sha256": "e7b5c153686bfdfe25af7ed9820b2ae2bbd9b73986d51e85f326d7bde2d67b58",
+        "size": 7592872,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "Assets/Material/material_0564/mosaic_R_edgewear_G_gaps_B_gaps_rough.jpg",
+      "blobId": "4b6635bc11e70d3106387b23632b2aac688d9308",
+      "size": 5345943,
+      "lfs": {
+        "sha256": "b6b9fb4c15e1ad3fe24783be2897c00447f3374433fd923e7a42bf4920fcf8ba",
+        "size": 5345943,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "Assets/Material/material_0564/mosaic_R_id_G_offs_B_rotation.png",
+      "blobId": "04285efb57eeddeed4dfd1fe290603ac21391143",
+      "size": 74735,
+      "lfs": {
+        "sha256": "1c4f6877c6be7b39bb705ee1a53c65691e23de2f66d5be524bac2b0890d7859a",
+        "size": 74735,
+        "pointerSize": 130
+      }
+    },
+    {
+      "rfilename": "Assets/Material/material_0564/mosaic_norm.png",
+      "blobId": "199139c62fc98e5b0f2f312999dd6b99bd559a7e",
+      "size": 5988778,
+      "lfs": {
+        "sha256": "fdf922e6866e7e39fd4aa23e7f82374c1fcd5f1b65c17ffde7aa18eba457d8ec",
+        "size": 5988778,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "Assets/Material/material_0564/stackbond_R_edgewear_G_gaps_B_gaps_rough.jpg",
+      "blobId": "67654b48ce206cea96b3b23e7ca1d1cca4be897a",
+      "size": 5339370,
+      "lfs": {
+        "sha256": "361f1c0bcd09e62fdce1fade132a4129e660efe17f3c610ecbff83a6c72a2b09",
+        "size": 5339370,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "Assets/Material/material_0564/stackbond_R_id_G_offs_B_rotation.png",
+      "blobId": "4ff3286575d0f7120afe4d07ec970ff5c8926a36",
+      "size": 622237,
+      "lfs": {
+        "sha256": "fb0d4cdde31299ff9b1c3a7ef65eb7b29a2c7c1e881f33f70131c37493a9b4f1",
+        "size": 622237,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "Assets/Material/material_0564/stackbond_norm.png",
+      "blobId": "5a1afb0ab7194b8c49fcffe9e749ae5f078de9f7",
+      "size": 5205492,
+      "lfs": {
+        "sha256": "083c1c77a805a98d962d9c3d9066b8121c9513cb8bca941d2f1a20a7d012459e",
+        "size": 5205492,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "Assets/Material/material_0564/tiles_wood_R_rough_G_dents_B_spots.jpg",
+      "blobId": "d9abc424636350e1ba6a86dfc77219b09e7c22a2",
+      "size": 5318464,
+      "lfs": {
+        "sha256": "73f07f9f0053a64f77123e0c2c6b7c04fb13c6c3845fbdb73a899c13e1416ad0",
+        "size": 5318464,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "Assets/Material/material_0564/tiles_wood_orangepeel_norm.jpg",
+      "blobId": "965e21ba6fb80d237eef71127af86e8557b0d380",
+      "size": 583443,
+      "lfs": {
+        "sha256": "14b18dba2a5e4978a8d14cb1efd17e3a7a8c7ad5e5b3438ddc7d025c6453fbfe",
+        "size": 583443,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "Assets/Material/material_0564/versailles_R_edgewear_G_gaps_B_gaps_rough.jpg",
+      "blobId": "7024f5c4212213abf1633c4ceaadf5ea3b657ff7",
+      "size": 5489803,
+      "lfs": {
+        "sha256": "7bf177cbb47fb36b44923ad36bad818f405604b6e1113119314f4e8291800cf1",
+        "size": 5489803,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "Assets/Material/material_0564/versailles_R_id_G_offs_B_rotation.png",
+      "blobId": "db046898ed8faa01f4cd8d7862e18a29acd1aa75",
+      "size": 164987,
+      "lfs": {
+        "sha256": "bb6e5627e4bd516c16a2e14ee94b05e2e527697a7d7139dd87bdc79ac3f175e8",
+        "size": 164987,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "Assets/Material/material_0564/versailles_norm.png",
+      "blobId": "9edb45008853deab30294c2047db733b30ac9f44",
+      "size": 6678546,
+      "lfs": {
+        "sha256": "bd57efebab075c03b8f290d7c47651eee8650d04c650d0ca3fdd33b1e662d006",
+        "size": 6678546,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "Assets/Material/material_0564/woodstrip_R_edgewear_G_gaps_B_gaps_rough.jpg",
+      "blobId": "68ac4d4a21a6a069173137e1fa9887167c8887b8",
+      "size": 5342612,
+      "lfs": {
+        "sha256": "5fbe05e89f160fb283e17f621a33844ecc6b3abd555b43e94a1ff8f3b9d8a336",
+        "size": 5342612,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "Assets/Material/material_0564/woodstrip_R_id_G_offs_B_rotation.png",
+      "blobId": "d9dd9b1f3cd4464d0b6aac87418df0cebc48a3e4",
+      "size": 525457,
+      "lfs": {
+        "sha256": "f57463c41a8cb21a1b69253d37c0d33b808d367f789765b2290d8fbff3e18c73",
+        "size": 525457,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "Assets/Material/material_0564/woodstrip_norm.png",
+      "blobId": "9f50dbae9dc24eb37e799490aa1961f69c78093f",
+      "size": 5122769,
+      "lfs": {
+        "sha256": "ff6c49a20fca5088736b8fa0cc2612a2f8225466824189af7f96df818481511a",
+        "size": 5122769,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Geometry/camera_stand/00000/metadata.json",
+      "blobId": "37cec2d18eaf4505543a8f7a05a6f5b629de7945",
+      "size": 2414,
+      "lfs": {
+        "sha256": "981392df89e5a45a28c0240ef0cb289b778550ec7ad49e98419a813865bb3d30",
+        "size": 2414,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Geometry/camera_stand/00000/object.usd",
+      "blobId": "6cf99eeea57b912fdae745a52d3895d2b24f03ca",
+      "size": 8103315,
+      "lfs": {
+        "sha256": "6c4b9ec4cd325f6e47d862b87e7dddbe9adc5e9a5aa0f04224c47d0f16a600a8",
+        "size": 8103315,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/bowl/00001/description.json",
+      "blobId": "0ffe41b5f536c29f73e29aceb324f8cf8331eac9",
+      "size": 6719,
+      "lfs": {
+        "sha256": "b3d097d16e87ab1ab90459c203d53b6b3fd959cc76f79412954239c4d4e74ca1",
+        "size": 6719,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/bowl/00001/metadata.json",
+      "blobId": "46c6f1391a374b745d53e0bdea7b4c3d3477bbfd",
+      "size": 3488,
+      "lfs": {
+        "sha256": "2c77406500e880e856f6600254dbf0233d234698646eef5ca0e2bd0de444f52b",
+        "size": 3488,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/bowl/00001/object.usdz",
+      "blobId": "7ba84a29d39739a2d1935ed517e4412984172b96",
+      "size": 41955422,
+      "lfs": {
+        "sha256": "86bfd510726f18e6db20d421ee6cdbeabd8c7aaa84c1c579d55d7c3dc671a727",
+        "size": 41955422,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/bowl/00002/description.json",
+      "blobId": "32582dab4fc07eebce29c5ee5f3671a5658aa2b0",
+      "size": 7189,
+      "lfs": {
+        "sha256": "0eb45cd48a14b962bd8cf11cdcc6d946494a977fb01c35fb4418c6068db4f093",
+        "size": 7189,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/bowl/00002/metadata.json",
+      "blobId": "40ceebd14763f9da310e8d7920ea51698c339ebe",
+      "size": 3473,
+      "lfs": {
+        "sha256": "ab9defaace74b8699827995a0f8779de2f3c6ad9517597eaf2b5604af4f4e01a",
+        "size": 3473,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/bowl/00002/object.usdz",
+      "blobId": "3cf75d5e1e71fa8c85dde6e2c26de4b0c93be51e",
+      "size": 41955422,
+      "lfs": {
+        "sha256": "7d470f07fe87b02b323c4b0e87a59913f3766b06b48058051332370ae0bcdd73",
+        "size": 41955422,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/bowl/00003/description.json",
+      "blobId": "207a815d56058910f993c9b088a7ae3aa73299c9",
+      "size": 6471,
+      "lfs": {
+        "sha256": "321cc939142366cc99586c04f7fb8025090499dd92dba3a25b2a77005cdbdad3",
+        "size": 6471,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/bowl/00003/metadata.json",
+      "blobId": "51e29c54e9dff9a8a31e90bc6137b3e44a70dec0",
+      "size": 3479,
+      "lfs": {
+        "sha256": "60523a5f610be39311c3903894a11fa9408fc4221745699bd632d1f24e2b5fb8",
+        "size": 3479,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/bowl/00003/object.usdz",
+      "blobId": "be6b4c094cdce750b8827049856db5337f6817d1",
+      "size": 6335297,
+      "lfs": {
+        "sha256": "f99d6ce01a551e1d04664232aa7647701912f9b4da881e84c22d2f1c637595b7",
+        "size": 6335297,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/bowl/00005/description.json",
+      "blobId": "8205ec4655f8dd42d09c82d7d73f6733ff98260a",
+      "size": 8020,
+      "lfs": {
+        "sha256": "289ab5f4b4741bc90329a68fb52447afea5ea976833ad1819c2c8c627f910ded",
+        "size": 8020,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/bowl/00005/metadata.json",
+      "blobId": "4a8da8c7ee677171b2a7128e580179b378c595c8",
+      "size": 3493,
+      "lfs": {
+        "sha256": "4388b895fac62bbe16a63b83ca06df8fd37316238034db496f8361ec5c7c8642",
+        "size": 3493,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/bowl/00005/object.usdz",
+      "blobId": "f3f9cc913c7ea6bb5aafd8e6833412838770d6ae",
+      "size": 30300260,
+      "lfs": {
+        "sha256": "83698d648317ccbb96b68a4948361d392684ec0a293b4aa3a0ba7cdcfbb0d560",
+        "size": 30300260,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/bowl/00007/description.json",
+      "blobId": "5e32a3a77e46c1ae874d0a09c9e1bea26c211593",
+      "size": 6604,
+      "lfs": {
+        "sha256": "bd7450e6b80ed39a1a67934e9610dda34cb5e1ba277f2ffe735f445840070965",
+        "size": 6604,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/bowl/00007/metadata.json",
+      "blobId": "6f5dc40d500da19d590d095a54da4804ecd1cf0e",
+      "size": 3483,
+      "lfs": {
+        "sha256": "488962705e39a4cb216bd5103678f14b28c1a10a1ff71e4b0d7691ed0e4a4480",
+        "size": 3483,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/bowl/00007/object.usdz",
+      "blobId": "1e82d5beb4e5c9c1fcdb8a39596a4c725ebf361b",
+      "size": 5526859,
+      "lfs": {
+        "sha256": "bbc09f450a687e5dbc46ec6e8fe4a3217b0f593facea011ea2b576d47b835ff3",
+        "size": 5526859,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/bowl/00008/description.json",
+      "blobId": "8f6cedb597ca03be4f51f9519cac80b204f3ea5a",
+      "size": 6990,
+      "lfs": {
+        "sha256": "ff814eb4b7cf32ac0feedc6611db6ba59668b82fd5abfdeb13b194c21ab6e7a8",
+        "size": 6990,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/bowl/00008/metadata.json",
+      "blobId": "c9704227fce85a3158b28afe51132b211b9253e6",
+      "size": 3480,
+      "lfs": {
+        "sha256": "1053f1a3936816629dde4598a3feeee42c1e133f8c98e1ac76bbdee58585ad03",
+        "size": 3480,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/bowl/00008/object.usdz",
+      "blobId": "724558f9caa8ea8fabb689a904f2b6181aac4e79",
+      "size": 5176155,
+      "lfs": {
+        "sha256": "9d831f2b3bd05b30198cfbb7b7c351e2eeddef469bf175e769907aee42659b9e",
+        "size": 5176155,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/bowl/00009/description.json",
+      "blobId": "6a9c0110bfc517f94487d21540107a0d467dcd5a",
+      "size": 6466,
+      "lfs": {
+        "sha256": "b3b2f78ed1cc4363b5d532234f28300198db26a79b3d7b216f07cbd962ac1135",
+        "size": 6466,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/bowl/00009/metadata.json",
+      "blobId": "758b8e1b7dcb8a5a59d10712345faa4d49364b44",
+      "size": 3451,
+      "lfs": {
+        "sha256": "785aa052e8aae48bba0636c92bb6503a0ac0153cae956bf177539ceafef043fb",
+        "size": 3451,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/bowl/00009/object.usdz",
+      "blobId": "1b215a7228720cda53039246d9be8558e8a8b9f1",
+      "size": 5136768,
+      "lfs": {
+        "sha256": "b31ce3031f173faf9810e43fa5c7e3e2daae61823914a46a88cc51d33290c21f",
+        "size": 5136768,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/bowl/00010/description.json",
+      "blobId": "2b7164823a84b097172fd02490ebbbaeefa6f1a1",
+      "size": 7302,
+      "lfs": {
+        "sha256": "10b99d69caca8ceb2d164277edeaf03513c713a9f454e52f2908600b2d668442",
+        "size": 7302,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/bowl/00010/metadata.json",
+      "blobId": "eabee90159c37aa601cadb1d505f3c906ad9c052",
+      "size": 3483,
+      "lfs": {
+        "sha256": "e6c6fd201b871a8c57661c027b5ad5d50f71a9b62543515b9bb26ee1513493a5",
+        "size": 3483,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/bowl/00010/object.usdz",
+      "blobId": "ed939a2ba9f40a1f395d2f80443a18b9bea4c764",
+      "size": 21789731,
+      "lfs": {
+        "sha256": "cc8ad8ca44c288f8887f0b344ddee3fc01d90aa5bd4da9e433caba6cb3909ba5",
+        "size": 21789731,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/bowl/00011/description.json",
+      "blobId": "d1e7ac61b1ec3ba128995f16e7b112a3690d64e7",
+      "size": 6452,
+      "lfs": {
+        "sha256": "0996f7699d49026da2f87764fb99675bc424f420f6298029cdeecfaed4e99afe",
+        "size": 6452,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/bowl/00011/metadata.json",
+      "blobId": "bf8390c25a4318be84f1737a6ec87e479c9781f9",
+      "size": 3470,
+      "lfs": {
+        "sha256": "32dc76ba75256e0b87d39aaf40dea3b6bc4cf9c7a5ba79cc190bb79a97406699",
+        "size": 3470,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/bowl/00011/object.usdz",
+      "blobId": "c458cb2f62c802e862b8e759f79412ba4f52ce60",
+      "size": 5663351,
+      "lfs": {
+        "sha256": "f0201cd983d79f57a0c9920ea04872f56595936030d07188f76fea1fda6a887c",
+        "size": 5663351,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/bowl/00012/description.json",
+      "blobId": "1470313497cae033c00153ba175ae40ddbb86e9c",
+      "size": 7423,
+      "lfs": {
+        "sha256": "ef97a4b26a361d53d7cbfc7788cbb662be53ff4c5d62a48e33959b50fb4ea71a",
+        "size": 7423,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/bowl/00012/metadata.json",
+      "blobId": "c88c3582fb3cd0269fef332269cc7a6ab24e9329",
+      "size": 3491,
+      "lfs": {
+        "sha256": "235f0b69be6119818a632e0c4b991f7d226baf3e43a52119aad867551fc09ae5",
+        "size": 3491,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/bowl/00012/object.usdz",
+      "blobId": "742d39b3512bcb11a5ab1939ed9631be2bdd0be9",
+      "size": 23236810,
+      "lfs": {
+        "sha256": "69edf6c86f287b5d7c1d7710afb4cc9cec15d36128067f3f173873bd15858a71",
+        "size": 23236810,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/bowl/00013/description.json",
+      "blobId": "9c19cac59eccf5f722964f9a1c46606b589c22b7",
+      "size": 7464,
+      "lfs": {
+        "sha256": "84f10cb722b45cd90d000f7a3c5086ab6815b42ef44ecc8e97e1ff4e1a92e4db",
+        "size": 7464,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/bowl/00013/metadata.json",
+      "blobId": "a32ccf64996d187b87e83ab3e49038039edc6814",
+      "size": 3485,
+      "lfs": {
+        "sha256": "a0da390a2fd18b0e3e7247dafce83319eba1861faf618c7edf77cba22194563d",
+        "size": 3485,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/bowl/00013/object.usdz",
+      "blobId": "3eda6c1b089b775d3bc4bf8077e77ceff793d151",
+      "size": 16738064,
+      "lfs": {
+        "sha256": "d9f7bf2bed86cbbfdf8370897df2bb1296c43ae05ab3d8e3b6c115d30caf8cce",
+        "size": 16738064,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/bowl/00014/description.json",
+      "blobId": "56f32321d2c1512a933991004b6b00e54b5eab2e",
+      "size": 7281,
+      "lfs": {
+        "sha256": "b669e005c6870df9d5eddb7c9eef5e84d01d8192a6d217328f7276088209f7f4",
+        "size": 7281,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/bowl/00014/metadata.json",
+      "blobId": "8d8fb5a9a9f7de5402a026109ca8348f6a09bdf9",
+      "size": 3466,
+      "lfs": {
+        "sha256": "59a3ea17af819de37dd4a85ae0aa9678d5ea6142971af595764568de9196176c",
+        "size": 3466,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/bowl/00014/object.usdz",
+      "blobId": "8e0ada540be8a77b047a49f2aaa731a2bc17d7cd",
+      "size": 21789731,
+      "lfs": {
+        "sha256": "5f6fe31c497843e4c30f16927093c4f00995ffe52c8c1fb6944c748d4af09ee1",
+        "size": 21789731,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/bowl/00015/description.json",
+      "blobId": "e78d240abcc2045b1d7c0e41a8d3fb732e2fb392",
+      "size": 7420,
+      "lfs": {
+        "sha256": "1068ef743acf0d6cfb462d3633583b000ed0678585ab37231c1559284add1ecb",
+        "size": 7420,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/bowl/00015/metadata.json",
+      "blobId": "c4420eae31e627de7cbd9066b1b88ce315e8dcf6",
+      "size": 3493,
+      "lfs": {
+        "sha256": "e9cf91c48c307f6907849108e009c1dfb362b9606c2b32bfa4542b72c7b5505a",
+        "size": 3493,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/bowl/00015/object.usdz",
+      "blobId": "55d270837abc879da2bf534f7bb7dc25a33b764c",
+      "size": 27345638,
+      "lfs": {
+        "sha256": "718348780a3127e6314f908c33c49fec2d5e031842dbaf01376563a40f36f8c2",
+        "size": 27345638,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "Assets/Robots/x5/ARX.usd",
+      "blobId": "45f0bb7006fa141bf73f6f31d5893a6958cf0f1e",
+      "size": 28300821,
+      "lfs": {
+        "sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63",
+        "size": 28300821,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "Assets/Robots/x5/X5A.urdf",
+      "blobId": "24f163e5deafaafe89398592ac4f9405186956bb",
+      "size": 9218,
+      "lfs": {
+        "sha256": "7aaa308a1a5b6a213d914db86ba09ddd6252f25cb498ac9a148bfa6c7166a423",
+        "size": 9218,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Robots/x5/configuration/ARX_base.usd",
+      "blobId": "55889f96fa9d68de52093473fb2e26d88fe77295",
+      "size": 28281338,
+      "lfs": {
+        "sha256": "01a382332e3a60ee2fc61013d2ad13dd0df287d43142e2b854a6b3853e0c892b",
+        "size": 28281338,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "Assets/Robots/x5/configuration/ARX_physics.usd",
+      "blobId": "af736deec42cc42ec7b25af3a656075727dcc24c",
+      "size": 5459,
+      "lfs": {
+        "sha256": "96369690dd2a0bdc583f21e7a985e2a0c0d9a50e0f4c6d41d8dc4d9c918df53b",
+        "size": 5459,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Robots/x5/configuration/ARX_robot.usd",
+      "blobId": "f10a40deb4436251b82bc73ef8db1caa1a4f4de4",
+      "size": 1843,
+      "lfs": {
+        "sha256": "89b2d4349c05691d71d13007f7747e61b64ab5bf7707cca55fcb0e575f45a063",
+        "size": 1843,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Robots/x5/configuration/ARX_sensor.usd",
+      "blobId": "06ef0ccd5763eb4eca8a4eae8c6da6591dc8a4da",
+      "size": 643,
+      "lfs": {
+        "sha256": "7dfddb8b25ea5ff43e327b63b22c496141bc727c89b616a06e022abcca847677",
+        "size": 643,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Robots/x5/configuration/X5A_temp_base.usd",
+      "blobId": "c4ba39cf5aa794dec45edf04d4b509805871b213",
+      "size": 28282173,
+      "lfs": {
+        "sha256": "18ac17e17edc1e6e1661f3b20cf59edd3ba4292150dfcb02c4f5c1def2a199ec",
+        "size": 28282173,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "Assets/Robots/x5/configuration/X5A_temp_physics.usd",
+      "blobId": "82b97f7413e89547860a052290f1f5233ea38951",
+      "size": 5752,
+      "lfs": {
+        "sha256": "71959c376a0cb79c9cfef3e7c6449c9aa204590095965bdc37a094c1dad9f1e5",
+        "size": 5752,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Robots/x5/configuration/X5A_temp_robot.usd",
+      "blobId": "f10a40deb4436251b82bc73ef8db1caa1a4f4de4",
+      "size": 1843,
+      "lfs": {
+        "sha256": "89b2d4349c05691d71d13007f7747e61b64ab5bf7707cca55fcb0e575f45a063",
+        "size": 1843,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Robots/x5/configuration/X5A_temp_sensor.usd",
+      "blobId": "06ef0ccd5763eb4eca8a4eae8c6da6591dc8a4da",
+      "size": 643,
+      "lfs": {
+        "sha256": "7dfddb8b25ea5ff43e327b63b22c496141bc727c89b616a06e022abcca847677",
+        "size": 643,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Robots/x5/curobo_tmp.yml",
+      "blobId": "a389e3c2e7a8cca3ca8e69cb79e55436013112d7",
+      "size": 12526,
+      "lfs": {
+        "sha256": "5eea08bf7ef276bf9dfd078ef9f69221e9a67c8cf6cd19fce5ef66d42e96b3f2",
+        "size": 12526,
+        "pointerSize": 130
+      }
+    },
+    {
+      "rfilename": "Assets/Robots/x5/meshes/base_link.STL",
+      "blobId": "6532aa58efa197ba50c4d252e8299f4c3a0da9af",
+      "size": 1611284,
+      "lfs": {
+        "sha256": "898dbe3af3a98857358ac5a3d74e085ec9c69946737e767dad139776761cbd92",
+        "size": 1611284,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "Assets/Robots/x5/meshes/camera.glb",
+      "blobId": "c4bea71e3276fff3dbd825b88b68ff250922f8c6",
+      "size": 15899328,
+      "lfs": {
+        "sha256": "9833e436988bcd83f3113ab1071428427c80d6a1392d9e0b7cf35d2b6e949d7c",
+        "size": 15899328,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "Assets/Robots/x5/meshes/camera_base.glb",
+      "blobId": "2113e94c722ca2b42c5678f460bdd0e8a3c219d1",
+      "size": 62332,
+      "lfs": {
+        "sha256": "d771a24ab886166536ffe4a0719af1163e44fac4067e07110cf72a7a01d260b0",
+        "size": 62332,
+        "pointerSize": 130
+      }
+    },
+    {
+      "rfilename": "Assets/Robots/x5/meshes/link1.STL",
+      "blobId": "5e5cf5feff7cd7d8695cee6b5d1ed55de9d59e30",
+      "size": 162184,
+      "lfs": {
+        "sha256": "04a52b86a5b28c847377a9167e7effab0478fa591052e83b0b32cf8709bb3885",
+        "size": 162184,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "Assets/Robots/x5/meshes/link2.STL",
+      "blobId": "5a3dc4c31ae213d358d13acc94a3631bf0228247",
+      "size": 4353884,
+      "lfs": {
+        "sha256": "2865da6a962c814abaf9251497bcf5f5e3b67610e3b657ddcaa9de8b3d45e83e",
+        "size": 4353884,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "Assets/Robots/x5/meshes/link3.STL",
+      "blobId": "cd3831724a6c4cbe0a3d6c86ffb48a558844bed2",
+      "size": 1052684,
+      "lfs": {
+        "sha256": "3ac2411b0cbffcf4808cae4c215cfeab607f240cd124eeba209ac7986ac047c0",
+        "size": 1052684,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "Assets/Robots/x5/meshes/link4.STL",
+      "blobId": "7a02de5c1e6acfe96ce6c8687e1c93d4ea14d8fe",
+      "size": 142784,
+      "lfs": {
+        "sha256": "3447ddef920c22e4607b887e1cc588037dfb51c37825c4cac86a5391425469c4",
+        "size": 142784,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "Assets/Robots/x5/meshes/link5.STL",
+      "blobId": "ce3d65cfb78e8065de96e456b0a06e6a71c2e038",
+      "size": 679584,
+      "lfs": {
+        "sha256": "934b3e70ce2987f8de999de29d8ef72c8370dced8e9fdf6f9ddd3e7e24c1e464",
+        "size": 679584,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "Assets/Robots/x5/meshes/link6.STL",
+      "blobId": "e78a94aa6973f9f01de45176c4f0e17b0d185ed4",
+      "size": 643784,
+      "lfs": {
+        "sha256": "32dca4ededcf3215163207b9aea1046114ae59921555d1e068ee46fa6e53915e",
+        "size": 643784,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "Assets/Robots/x5/meshes/link7.STL",
+      "blobId": "71c00d30d73d785a2bb31b88038aec6e30a1b579",
+      "size": 65284,
+      "lfs": {
+        "sha256": "ec3d40b39cccde0075ca3d16603f14f180fce41a46b446473d384def7a1b0be0",
+        "size": 65284,
+        "pointerSize": 130
+      }
+    },
+    {
+      "rfilename": "Assets/Robots/x5/meshes/link8.STL",
+      "blobId": "7acde1c443ed69cd3e54c5c96d0cd91fffd0e262",
+      "size": 65284,
+      "lfs": {
+        "sha256": "29f7a8379cad81797e82e4ba099455cc275ac6ac5bb9e264ce46719fd7d2bb60",
+        "size": 65284,
+        "pointerSize": 130
+      }
+    },
+    {
+      "rfilename": "Assets/Robots/x5/robot_config.yml",
+      "blobId": "4d23bf5e1da782832bbb815e009db6fde84fdf91",
+      "size": 794,
+      "lfs": {
+        "sha256": "9de4f63b84c0f730623c09af7a2d530d84973981397280b6e4b626b50ba6f1c9",
+        "size": 794,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/.thumbs/256x256/SimpleRoom.usd.png",
+      "blobId": "e97941f1f17cadb94f16baa04d55a576eee5c68a",
+      "size": 54337,
+      "lfs": {
+        "sha256": "26aa63c797b2b85bec13865521c60f7f34f15f8bffa34799ae0678aa44b85668",
+        "size": 54337,
+        "pointerSize": 130
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/SimpleRoom.json",
+      "blobId": "6712b1fddf6d683834c3643f2a5963ae365d73c7",
+      "size": 416,
+      "lfs": {
+        "sha256": "ea5adc9b0a1602b1a4c301c01c386a1adf7e49dc18e1239080ebe4a04bda73d2",
+        "size": 416,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/SimpleRoom.png",
+      "blobId": "8f35e78afaffccd133549106277365c5b134f553",
+      "size": 871,
+      "lfs": {
+        "sha256": "e33c865a2910f9553952368c6a315538779efd5aae47b85206ffb0020d0d1b58",
+        "size": 871,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/SimpleRoom_room001.json",
+      "blobId": "c2850725fd879de95e779757b666b2a86c158d24",
+      "size": 28181,
+      "lfs": {
+        "sha256": "a6226f57d18aeb57a70c5e76d951fdb242231ff8d3747c7dd18c77bfe264c09f",
+        "size": 28181,
+        "pointerSize": 130
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice000.png",
+      "blobId": "c13fc58f3849ac863b17ce926b52ec143c00e2c4",
+      "size": 901,
+      "lfs": {
+        "sha256": "88fd176941a815caa5b7c43a714d571952c839ab906495e43bca9142ffa56f7f",
+        "size": 901,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice001.png",
+      "blobId": "c13fc58f3849ac863b17ce926b52ec143c00e2c4",
+      "size": 901,
+      "lfs": {
+        "sha256": "88fd176941a815caa5b7c43a714d571952c839ab906495e43bca9142ffa56f7f",
+        "size": 901,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice002.png",
+      "blobId": "c13fc58f3849ac863b17ce926b52ec143c00e2c4",
+      "size": 901,
+      "lfs": {
+        "sha256": "88fd176941a815caa5b7c43a714d571952c839ab906495e43bca9142ffa56f7f",
+        "size": 901,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice003.png",
+      "blobId": "c13fc58f3849ac863b17ce926b52ec143c00e2c4",
+      "size": 901,
+      "lfs": {
+        "sha256": "88fd176941a815caa5b7c43a714d571952c839ab906495e43bca9142ffa56f7f",
+        "size": 901,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice004.png",
+      "blobId": "efd91481bfb2f59f851b2f82504e5c755bc920ac",
+      "size": 879,
+      "lfs": {
+        "sha256": "463907aca0e35cfe142d49e893289710e7fb47d87b539b8bf8a0ad871d10a2cd",
+        "size": 879,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice005.png",
+      "blobId": "efd91481bfb2f59f851b2f82504e5c755bc920ac",
+      "size": 879,
+      "lfs": {
+        "sha256": "463907aca0e35cfe142d49e893289710e7fb47d87b539b8bf8a0ad871d10a2cd",
+        "size": 879,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice006.png",
+      "blobId": "efd91481bfb2f59f851b2f82504e5c755bc920ac",
+      "size": 879,
+      "lfs": {
+        "sha256": "463907aca0e35cfe142d49e893289710e7fb47d87b539b8bf8a0ad871d10a2cd",
+        "size": 879,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice007.png",
+      "blobId": "efd91481bfb2f59f851b2f82504e5c755bc920ac",
+      "size": 879,
+      "lfs": {
+        "sha256": "463907aca0e35cfe142d49e893289710e7fb47d87b539b8bf8a0ad871d10a2cd",
+        "size": 879,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice008.png",
+      "blobId": "efd91481bfb2f59f851b2f82504e5c755bc920ac",
+      "size": 879,
+      "lfs": {
+        "sha256": "463907aca0e35cfe142d49e893289710e7fb47d87b539b8bf8a0ad871d10a2cd",
+        "size": 879,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice009.png",
+      "blobId": "efd91481bfb2f59f851b2f82504e5c755bc920ac",
+      "size": 879,
+      "lfs": {
+        "sha256": "463907aca0e35cfe142d49e893289710e7fb47d87b539b8bf8a0ad871d10a2cd",
+        "size": 879,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice010.png",
+      "blobId": "efd91481bfb2f59f851b2f82504e5c755bc920ac",
+      "size": 879,
+      "lfs": {
+        "sha256": "463907aca0e35cfe142d49e893289710e7fb47d87b539b8bf8a0ad871d10a2cd",
+        "size": 879,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice011.png",
+      "blobId": "efd91481bfb2f59f851b2f82504e5c755bc920ac",
+      "size": 879,
+      "lfs": {
+        "sha256": "463907aca0e35cfe142d49e893289710e7fb47d87b539b8bf8a0ad871d10a2cd",
+        "size": 879,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice012.png",
+      "blobId": "efd91481bfb2f59f851b2f82504e5c755bc920ac",
+      "size": 879,
+      "lfs": {
+        "sha256": "463907aca0e35cfe142d49e893289710e7fb47d87b539b8bf8a0ad871d10a2cd",
+        "size": 879,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice013.png",
+      "blobId": "efd91481bfb2f59f851b2f82504e5c755bc920ac",
+      "size": 879,
+      "lfs": {
+        "sha256": "463907aca0e35cfe142d49e893289710e7fb47d87b539b8bf8a0ad871d10a2cd",
+        "size": 879,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice014.png",
+      "blobId": "9a15dc8b6178597249f2a1e13e54633187a9f3b0",
+      "size": 877,
+      "lfs": {
+        "sha256": "89b76b36c06b662fdda3033ecc4cb229b89c48f31c2c434995601f30401d7e5b",
+        "size": 877,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice015.png",
+      "blobId": "9a15dc8b6178597249f2a1e13e54633187a9f3b0",
+      "size": 877,
+      "lfs": {
+        "sha256": "89b76b36c06b662fdda3033ecc4cb229b89c48f31c2c434995601f30401d7e5b",
+        "size": 877,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice016.png",
+      "blobId": "9a15dc8b6178597249f2a1e13e54633187a9f3b0",
+      "size": 877,
+      "lfs": {
+        "sha256": "89b76b36c06b662fdda3033ecc4cb229b89c48f31c2c434995601f30401d7e5b",
+        "size": 877,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice017.png",
+      "blobId": "9a15dc8b6178597249f2a1e13e54633187a9f3b0",
+      "size": 877,
+      "lfs": {
+        "sha256": "89b76b36c06b662fdda3033ecc4cb229b89c48f31c2c434995601f30401d7e5b",
+        "size": 877,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice018.png",
+      "blobId": "9a15dc8b6178597249f2a1e13e54633187a9f3b0",
+      "size": 877,
+      "lfs": {
+        "sha256": "89b76b36c06b662fdda3033ecc4cb229b89c48f31c2c434995601f30401d7e5b",
+        "size": 877,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice019.png",
+      "blobId": "9a15dc8b6178597249f2a1e13e54633187a9f3b0",
+      "size": 877,
+      "lfs": {
+        "sha256": "89b76b36c06b662fdda3033ecc4cb229b89c48f31c2c434995601f30401d7e5b",
+        "size": 877,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice020.png",
+      "blobId": "9a15dc8b6178597249f2a1e13e54633187a9f3b0",
+      "size": 877,
+      "lfs": {
+        "sha256": "89b76b36c06b662fdda3033ecc4cb229b89c48f31c2c434995601f30401d7e5b",
+        "size": 877,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice021.png",
+      "blobId": "9a15dc8b6178597249f2a1e13e54633187a9f3b0",
+      "size": 877,
+      "lfs": {
+        "sha256": "89b76b36c06b662fdda3033ecc4cb229b89c48f31c2c434995601f30401d7e5b",
+        "size": 877,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice022.png",
+      "blobId": "9a15dc8b6178597249f2a1e13e54633187a9f3b0",
+      "size": 877,
+      "lfs": {
+        "sha256": "89b76b36c06b662fdda3033ecc4cb229b89c48f31c2c434995601f30401d7e5b",
+        "size": 877,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice023.png",
+      "blobId": "f26bd2102af4eaac5b396f2a335ac9ab28995d09",
+      "size": 878,
+      "lfs": {
+        "sha256": "94a02b1f801a04be5c2c321d74c12d94f54c6d96c6971fdcb23203ef5f892eea",
+        "size": 878,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice024.png",
+      "blobId": "f26bd2102af4eaac5b396f2a335ac9ab28995d09",
+      "size": 878,
+      "lfs": {
+        "sha256": "94a02b1f801a04be5c2c321d74c12d94f54c6d96c6971fdcb23203ef5f892eea",
+        "size": 878,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice025.png",
+      "blobId": "f26bd2102af4eaac5b396f2a335ac9ab28995d09",
+      "size": 878,
+      "lfs": {
+        "sha256": "94a02b1f801a04be5c2c321d74c12d94f54c6d96c6971fdcb23203ef5f892eea",
+        "size": 878,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice026.png",
+      "blobId": "f26bd2102af4eaac5b396f2a335ac9ab28995d09",
+      "size": 878,
+      "lfs": {
+        "sha256": "94a02b1f801a04be5c2c321d74c12d94f54c6d96c6971fdcb23203ef5f892eea",
+        "size": 878,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice027.png",
+      "blobId": "f26bd2102af4eaac5b396f2a335ac9ab28995d09",
+      "size": 878,
+      "lfs": {
+        "sha256": "94a02b1f801a04be5c2c321d74c12d94f54c6d96c6971fdcb23203ef5f892eea",
+        "size": 878,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice028.png",
+      "blobId": "f26bd2102af4eaac5b396f2a335ac9ab28995d09",
+      "size": 878,
+      "lfs": {
+        "sha256": "94a02b1f801a04be5c2c321d74c12d94f54c6d96c6971fdcb23203ef5f892eea",
+        "size": 878,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice029.png",
+      "blobId": "bd7e3daad1b3a4da84acd8360b593d4587bf6ea7",
+      "size": 882,
+      "lfs": {
+        "sha256": "d4723cea179d0b1e37107c97aa58684bce13a575e65957eb75ca5d4b09a0fd43",
+        "size": 882,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice030.png",
+      "blobId": "bd7e3daad1b3a4da84acd8360b593d4587bf6ea7",
+      "size": 882,
+      "lfs": {
+        "sha256": "d4723cea179d0b1e37107c97aa58684bce13a575e65957eb75ca5d4b09a0fd43",
+        "size": 882,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice031.png",
+      "blobId": "bd7e3daad1b3a4da84acd8360b593d4587bf6ea7",
+      "size": 882,
+      "lfs": {
+        "sha256": "d4723cea179d0b1e37107c97aa58684bce13a575e65957eb75ca5d4b09a0fd43",
+        "size": 882,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice032.png",
+      "blobId": "1757eb7c04bdd70dcfab264530b18ce0242d2145",
+      "size": 880,
+      "lfs": {
+        "sha256": "70a66b17f2b8f7cbab7f9fdad53382b9eed17c2e2c7d83e2edd79602ed5a29a4",
+        "size": 880,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice033.png",
+      "blobId": "1757eb7c04bdd70dcfab264530b18ce0242d2145",
+      "size": 880,
+      "lfs": {
+        "sha256": "70a66b17f2b8f7cbab7f9fdad53382b9eed17c2e2c7d83e2edd79602ed5a29a4",
+        "size": 880,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice034.png",
+      "blobId": "1757eb7c04bdd70dcfab264530b18ce0242d2145",
+      "size": 880,
+      "lfs": {
+        "sha256": "70a66b17f2b8f7cbab7f9fdad53382b9eed17c2e2c7d83e2edd79602ed5a29a4",
+        "size": 880,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice035.png",
+      "blobId": "1757eb7c04bdd70dcfab264530b18ce0242d2145",
+      "size": 880,
+      "lfs": {
+        "sha256": "70a66b17f2b8f7cbab7f9fdad53382b9eed17c2e2c7d83e2edd79602ed5a29a4",
+        "size": 880,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice036.png",
+      "blobId": "1757eb7c04bdd70dcfab264530b18ce0242d2145",
+      "size": 880,
+      "lfs": {
+        "sha256": "70a66b17f2b8f7cbab7f9fdad53382b9eed17c2e2c7d83e2edd79602ed5a29a4",
+        "size": 880,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice037.png",
+      "blobId": "1757eb7c04bdd70dcfab264530b18ce0242d2145",
+      "size": 880,
+      "lfs": {
+        "sha256": "70a66b17f2b8f7cbab7f9fdad53382b9eed17c2e2c7d83e2edd79602ed5a29a4",
+        "size": 880,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice038.png",
+      "blobId": "7e9ed2d34466a7ca1b58464a56d792f9bc4ed78c",
+      "size": 880,
+      "lfs": {
+        "sha256": "69c0c10bdf3766d1e1b43d17b1218c28420047e0494f21d8bf01c483b53223f1",
+        "size": 880,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice039.png",
+      "blobId": "7e9ed2d34466a7ca1b58464a56d792f9bc4ed78c",
+      "size": 880,
+      "lfs": {
+        "sha256": "69c0c10bdf3766d1e1b43d17b1218c28420047e0494f21d8bf01c483b53223f1",
+        "size": 880,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice040.png",
+      "blobId": "7e9ed2d34466a7ca1b58464a56d792f9bc4ed78c",
+      "size": 880,
+      "lfs": {
+        "sha256": "69c0c10bdf3766d1e1b43d17b1218c28420047e0494f21d8bf01c483b53223f1",
+        "size": 880,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice041.png",
+      "blobId": "7e9ed2d34466a7ca1b58464a56d792f9bc4ed78c",
+      "size": 880,
+      "lfs": {
+        "sha256": "69c0c10bdf3766d1e1b43d17b1218c28420047e0494f21d8bf01c483b53223f1",
+        "size": 880,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice042.png",
+      "blobId": "7e9ed2d34466a7ca1b58464a56d792f9bc4ed78c",
+      "size": 880,
+      "lfs": {
+        "sha256": "69c0c10bdf3766d1e1b43d17b1218c28420047e0494f21d8bf01c483b53223f1",
+        "size": 880,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice043.png",
+      "blobId": "7e9ed2d34466a7ca1b58464a56d792f9bc4ed78c",
+      "size": 880,
+      "lfs": {
+        "sha256": "69c0c10bdf3766d1e1b43d17b1218c28420047e0494f21d8bf01c483b53223f1",
+        "size": 880,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice044.png",
+      "blobId": "7e9ed2d34466a7ca1b58464a56d792f9bc4ed78c",
+      "size": 880,
+      "lfs": {
+        "sha256": "69c0c10bdf3766d1e1b43d17b1218c28420047e0494f21d8bf01c483b53223f1",
+        "size": 880,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice045.png",
+      "blobId": "7e9ed2d34466a7ca1b58464a56d792f9bc4ed78c",
+      "size": 880,
+      "lfs": {
+        "sha256": "69c0c10bdf3766d1e1b43d17b1218c28420047e0494f21d8bf01c483b53223f1",
+        "size": 880,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice046.png",
+      "blobId": "7e9ed2d34466a7ca1b58464a56d792f9bc4ed78c",
+      "size": 880,
+      "lfs": {
+        "sha256": "69c0c10bdf3766d1e1b43d17b1218c28420047e0494f21d8bf01c483b53223f1",
+        "size": 880,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice047.png",
+      "blobId": "7e9ed2d34466a7ca1b58464a56d792f9bc4ed78c",
+      "size": 880,
+      "lfs": {
+        "sha256": "69c0c10bdf3766d1e1b43d17b1218c28420047e0494f21d8bf01c483b53223f1",
+        "size": 880,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice048.png",
+      "blobId": "676aaeb5f094c61e79850757d4aa43e4fd5e89b5",
+      "size": 902,
+      "lfs": {
+        "sha256": "27bfe7c7e69352e3d7b76f090d99336c9a085171050df06428abf0c77b5d00dd",
+        "size": 902,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice049.png",
+      "blobId": "676aaeb5f094c61e79850757d4aa43e4fd5e89b5",
+      "size": 902,
+      "lfs": {
+        "sha256": "27bfe7c7e69352e3d7b76f090d99336c9a085171050df06428abf0c77b5d00dd",
+        "size": 902,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice050.png",
+      "blobId": "676aaeb5f094c61e79850757d4aa43e4fd5e89b5",
+      "size": 902,
+      "lfs": {
+        "sha256": "27bfe7c7e69352e3d7b76f090d99336c9a085171050df06428abf0c77b5d00dd",
+        "size": 902,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice051.png",
+      "blobId": "7e043ac6a2ccf034e0460a8984225995fc17bfac",
+      "size": 902,
+      "lfs": {
+        "sha256": "53cabbf69d4eb817315198ef19be6b3171f1ed2ec73f9203e02152e01e436e4c",
+        "size": 902,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice052.png",
+      "blobId": "7e043ac6a2ccf034e0460a8984225995fc17bfac",
+      "size": 902,
+      "lfs": {
+        "sha256": "53cabbf69d4eb817315198ef19be6b3171f1ed2ec73f9203e02152e01e436e4c",
+        "size": 902,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice053.png",
+      "blobId": "08c2822befba473005dee598f56ef94c3e01db40",
+      "size": 903,
+      "lfs": {
+        "sha256": "ee32043a3662e1b91209b247c21b38cb9b7fd4b906a758e19f34e7579a9475ca",
+        "size": 903,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice054.png",
+      "blobId": "08c2822befba473005dee598f56ef94c3e01db40",
+      "size": 903,
+      "lfs": {
+        "sha256": "ee32043a3662e1b91209b247c21b38cb9b7fd4b906a758e19f34e7579a9475ca",
+        "size": 903,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice055.png",
+      "blobId": "9fc366c06dd1a834e4f68f1ea58755684c518cd1",
+      "size": 907,
+      "lfs": {
+        "sha256": "67efc49c6554776e7b2e0c6c4dbbe46697dfb5a403c0b6af5ccc3b89ba4d4e3f",
+        "size": 907,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice056.png",
+      "blobId": "9fc366c06dd1a834e4f68f1ea58755684c518cd1",
+      "size": 907,
+      "lfs": {
+        "sha256": "67efc49c6554776e7b2e0c6c4dbbe46697dfb5a403c0b6af5ccc3b89ba4d4e3f",
+        "size": 907,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice057.png",
+      "blobId": "9fc366c06dd1a834e4f68f1ea58755684c518cd1",
+      "size": 907,
+      "lfs": {
+        "sha256": "67efc49c6554776e7b2e0c6c4dbbe46697dfb5a403c0b6af5ccc3b89ba4d4e3f",
+        "size": 907,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/room_boundaries/room001/SimpleRoom_slice058.png",
+      "blobId": "f4f606e386e91c7c0727352ee15aadd3124492ae",
+      "size": 905,
+      "lfs": {
+        "sha256": "4c2ac213ba37ca8a68357b52b4e8e1e24c0f6ebe6ae8c5b9d819e3d6a600a6b7",
+        "size": 905,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice000.png",
+      "blobId": "bc0ac25a1d0ae9c27e960fb67e1ec79f5e1d7561",
+      "size": 885,
+      "lfs": {
+        "sha256": "6eca35c75aab7f66c9c90db8ebfe5b35d412ba17003763eadd85426410209683",
+        "size": 885,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice001.png",
+      "blobId": "bc0ac25a1d0ae9c27e960fb67e1ec79f5e1d7561",
+      "size": 885,
+      "lfs": {
+        "sha256": "6eca35c75aab7f66c9c90db8ebfe5b35d412ba17003763eadd85426410209683",
+        "size": 885,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice002.png",
+      "blobId": "bc0ac25a1d0ae9c27e960fb67e1ec79f5e1d7561",
+      "size": 885,
+      "lfs": {
+        "sha256": "6eca35c75aab7f66c9c90db8ebfe5b35d412ba17003763eadd85426410209683",
+        "size": 885,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice003.png",
+      "blobId": "7f4b26fb9d1ea9b07526b96a19c98756cbb574d7",
+      "size": 885,
+      "lfs": {
+        "sha256": "fb8321cc6d9add94513f92c40c73097b8ff20ac86250ff049c3745dd1970f57c",
+        "size": 885,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice004.png",
+      "blobId": "c506e44ae17136331ead7dbfaa34631961d12d27",
+      "size": 860,
+      "lfs": {
+        "sha256": "1e747c42e4ce57ad9f745b77d230d34ae2ecfb6c0b74e77043729b08afbf485b",
+        "size": 860,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice005.png",
+      "blobId": "c506e44ae17136331ead7dbfaa34631961d12d27",
+      "size": 860,
+      "lfs": {
+        "sha256": "1e747c42e4ce57ad9f745b77d230d34ae2ecfb6c0b74e77043729b08afbf485b",
+        "size": 860,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice006.png",
+      "blobId": "f92d552b4d450d6908b1d00fa9a0118a02b64dfc",
+      "size": 856,
+      "lfs": {
+        "sha256": "b2569b5d8fbcac96e887d1a9804298c022edf102cd536a77ab51dcb6eb7d2a40",
+        "size": 856,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice007.png",
+      "blobId": "f92d552b4d450d6908b1d00fa9a0118a02b64dfc",
+      "size": 856,
+      "lfs": {
+        "sha256": "b2569b5d8fbcac96e887d1a9804298c022edf102cd536a77ab51dcb6eb7d2a40",
+        "size": 856,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice008.png",
+      "blobId": "f92d552b4d450d6908b1d00fa9a0118a02b64dfc",
+      "size": 856,
+      "lfs": {
+        "sha256": "b2569b5d8fbcac96e887d1a9804298c022edf102cd536a77ab51dcb6eb7d2a40",
+        "size": 856,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice009.png",
+      "blobId": "f92d552b4d450d6908b1d00fa9a0118a02b64dfc",
+      "size": 856,
+      "lfs": {
+        "sha256": "b2569b5d8fbcac96e887d1a9804298c022edf102cd536a77ab51dcb6eb7d2a40",
+        "size": 856,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice010.png",
+      "blobId": "f92d552b4d450d6908b1d00fa9a0118a02b64dfc",
+      "size": 856,
+      "lfs": {
+        "sha256": "b2569b5d8fbcac96e887d1a9804298c022edf102cd536a77ab51dcb6eb7d2a40",
+        "size": 856,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice011.png",
+      "blobId": "f92d552b4d450d6908b1d00fa9a0118a02b64dfc",
+      "size": 856,
+      "lfs": {
+        "sha256": "b2569b5d8fbcac96e887d1a9804298c022edf102cd536a77ab51dcb6eb7d2a40",
+        "size": 856,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice012.png",
+      "blobId": "d06ebc1611097df15cbfc535b079c3c23108fedc",
+      "size": 855,
+      "lfs": {
+        "sha256": "985c786f2e4c1adbcaca0eb00ed3ac003a573b5b50e0bea3df6dad29b3f22fa9",
+        "size": 855,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice013.png",
+      "blobId": "d06ebc1611097df15cbfc535b079c3c23108fedc",
+      "size": 855,
+      "lfs": {
+        "sha256": "985c786f2e4c1adbcaca0eb00ed3ac003a573b5b50e0bea3df6dad29b3f22fa9",
+        "size": 855,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice014.png",
+      "blobId": "07f1edcb148bf52f44ba00d7dc5b11f06386f2ee",
+      "size": 862,
+      "lfs": {
+        "sha256": "d61969d1e1a025f3c48f504e2e2e507f2e6cb45a496c60a90e9ce212d8134f04",
+        "size": 862,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice015.png",
+      "blobId": "07f1edcb148bf52f44ba00d7dc5b11f06386f2ee",
+      "size": 862,
+      "lfs": {
+        "sha256": "d61969d1e1a025f3c48f504e2e2e507f2e6cb45a496c60a90e9ce212d8134f04",
+        "size": 862,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice016.png",
+      "blobId": "07f1edcb148bf52f44ba00d7dc5b11f06386f2ee",
+      "size": 862,
+      "lfs": {
+        "sha256": "d61969d1e1a025f3c48f504e2e2e507f2e6cb45a496c60a90e9ce212d8134f04",
+        "size": 862,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice017.png",
+      "blobId": "07f1edcb148bf52f44ba00d7dc5b11f06386f2ee",
+      "size": 862,
+      "lfs": {
+        "sha256": "d61969d1e1a025f3c48f504e2e2e507f2e6cb45a496c60a90e9ce212d8134f04",
+        "size": 862,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice018.png",
+      "blobId": "07f1edcb148bf52f44ba00d7dc5b11f06386f2ee",
+      "size": 862,
+      "lfs": {
+        "sha256": "d61969d1e1a025f3c48f504e2e2e507f2e6cb45a496c60a90e9ce212d8134f04",
+        "size": 862,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice019.png",
+      "blobId": "07f1edcb148bf52f44ba00d7dc5b11f06386f2ee",
+      "size": 862,
+      "lfs": {
+        "sha256": "d61969d1e1a025f3c48f504e2e2e507f2e6cb45a496c60a90e9ce212d8134f04",
+        "size": 862,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice020.png",
+      "blobId": "07f1edcb148bf52f44ba00d7dc5b11f06386f2ee",
+      "size": 862,
+      "lfs": {
+        "sha256": "d61969d1e1a025f3c48f504e2e2e507f2e6cb45a496c60a90e9ce212d8134f04",
+        "size": 862,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice021.png",
+      "blobId": "07f1edcb148bf52f44ba00d7dc5b11f06386f2ee",
+      "size": 862,
+      "lfs": {
+        "sha256": "d61969d1e1a025f3c48f504e2e2e507f2e6cb45a496c60a90e9ce212d8134f04",
+        "size": 862,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice022.png",
+      "blobId": "07f1edcb148bf52f44ba00d7dc5b11f06386f2ee",
+      "size": 862,
+      "lfs": {
+        "sha256": "d61969d1e1a025f3c48f504e2e2e507f2e6cb45a496c60a90e9ce212d8134f04",
+        "size": 862,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice023.png",
+      "blobId": "853cb2b675f0a343109b513c9c424c3667662665",
+      "size": 865,
+      "lfs": {
+        "sha256": "947c91f85994d2f0f2349e0abe56168006e20cacb6e6c8a0a6bd1a7ca42e17a7",
+        "size": 865,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice024.png",
+      "blobId": "853cb2b675f0a343109b513c9c424c3667662665",
+      "size": 865,
+      "lfs": {
+        "sha256": "947c91f85994d2f0f2349e0abe56168006e20cacb6e6c8a0a6bd1a7ca42e17a7",
+        "size": 865,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice025.png",
+      "blobId": "853cb2b675f0a343109b513c9c424c3667662665",
+      "size": 865,
+      "lfs": {
+        "sha256": "947c91f85994d2f0f2349e0abe56168006e20cacb6e6c8a0a6bd1a7ca42e17a7",
+        "size": 865,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice026.png",
+      "blobId": "853cb2b675f0a343109b513c9c424c3667662665",
+      "size": 865,
+      "lfs": {
+        "sha256": "947c91f85994d2f0f2349e0abe56168006e20cacb6e6c8a0a6bd1a7ca42e17a7",
+        "size": 865,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice027.png",
+      "blobId": "853cb2b675f0a343109b513c9c424c3667662665",
+      "size": 865,
+      "lfs": {
+        "sha256": "947c91f85994d2f0f2349e0abe56168006e20cacb6e6c8a0a6bd1a7ca42e17a7",
+        "size": 865,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice028.png",
+      "blobId": "853cb2b675f0a343109b513c9c424c3667662665",
+      "size": 865,
+      "lfs": {
+        "sha256": "947c91f85994d2f0f2349e0abe56168006e20cacb6e6c8a0a6bd1a7ca42e17a7",
+        "size": 865,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice029.png",
+      "blobId": "79f9213586b475069b3e7e286b09d56d250faea9",
+      "size": 869,
+      "lfs": {
+        "sha256": "94fbc396548542a0bf45f57a11f045ea45b415712069e0b31345a70f227b0856",
+        "size": 869,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice030.png",
+      "blobId": "79f9213586b475069b3e7e286b09d56d250faea9",
+      "size": 869,
+      "lfs": {
+        "sha256": "94fbc396548542a0bf45f57a11f045ea45b415712069e0b31345a70f227b0856",
+        "size": 869,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice031.png",
+      "blobId": "79f9213586b475069b3e7e286b09d56d250faea9",
+      "size": 869,
+      "lfs": {
+        "sha256": "94fbc396548542a0bf45f57a11f045ea45b415712069e0b31345a70f227b0856",
+        "size": 869,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice032.png",
+      "blobId": "97dbe8a7be8c67941c8ed87e807b7156fd517a43",
+      "size": 869,
+      "lfs": {
+        "sha256": "da2650c156624d79878519469eb25cfa00629fe6274855d2497ec91665039c60",
+        "size": 869,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice033.png",
+      "blobId": "97dbe8a7be8c67941c8ed87e807b7156fd517a43",
+      "size": 869,
+      "lfs": {
+        "sha256": "da2650c156624d79878519469eb25cfa00629fe6274855d2497ec91665039c60",
+        "size": 869,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice034.png",
+      "blobId": "97dbe8a7be8c67941c8ed87e807b7156fd517a43",
+      "size": 869,
+      "lfs": {
+        "sha256": "da2650c156624d79878519469eb25cfa00629fe6274855d2497ec91665039c60",
+        "size": 869,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice035.png",
+      "blobId": "97dbe8a7be8c67941c8ed87e807b7156fd517a43",
+      "size": 869,
+      "lfs": {
+        "sha256": "da2650c156624d79878519469eb25cfa00629fe6274855d2497ec91665039c60",
+        "size": 869,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice036.png",
+      "blobId": "97dbe8a7be8c67941c8ed87e807b7156fd517a43",
+      "size": 869,
+      "lfs": {
+        "sha256": "da2650c156624d79878519469eb25cfa00629fe6274855d2497ec91665039c60",
+        "size": 869,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice037.png",
+      "blobId": "97dbe8a7be8c67941c8ed87e807b7156fd517a43",
+      "size": 869,
+      "lfs": {
+        "sha256": "da2650c156624d79878519469eb25cfa00629fe6274855d2497ec91665039c60",
+        "size": 869,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice038.png",
+      "blobId": "8f35e78afaffccd133549106277365c5b134f553",
+      "size": 871,
+      "lfs": {
+        "sha256": "e33c865a2910f9553952368c6a315538779efd5aae47b85206ffb0020d0d1b58",
+        "size": 871,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice039.png",
+      "blobId": "8f35e78afaffccd133549106277365c5b134f553",
+      "size": 871,
+      "lfs": {
+        "sha256": "e33c865a2910f9553952368c6a315538779efd5aae47b85206ffb0020d0d1b58",
+        "size": 871,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice040.png",
+      "blobId": "8f35e78afaffccd133549106277365c5b134f553",
+      "size": 871,
+      "lfs": {
+        "sha256": "e33c865a2910f9553952368c6a315538779efd5aae47b85206ffb0020d0d1b58",
+        "size": 871,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice041.png",
+      "blobId": "8f35e78afaffccd133549106277365c5b134f553",
+      "size": 871,
+      "lfs": {
+        "sha256": "e33c865a2910f9553952368c6a315538779efd5aae47b85206ffb0020d0d1b58",
+        "size": 871,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice042.png",
+      "blobId": "8f35e78afaffccd133549106277365c5b134f553",
+      "size": 871,
+      "lfs": {
+        "sha256": "e33c865a2910f9553952368c6a315538779efd5aae47b85206ffb0020d0d1b58",
+        "size": 871,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice043.png",
+      "blobId": "8f35e78afaffccd133549106277365c5b134f553",
+      "size": 871,
+      "lfs": {
+        "sha256": "e33c865a2910f9553952368c6a315538779efd5aae47b85206ffb0020d0d1b58",
+        "size": 871,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice044.png",
+      "blobId": "8f35e78afaffccd133549106277365c5b134f553",
+      "size": 871,
+      "lfs": {
+        "sha256": "e33c865a2910f9553952368c6a315538779efd5aae47b85206ffb0020d0d1b58",
+        "size": 871,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice045.png",
+      "blobId": "8f35e78afaffccd133549106277365c5b134f553",
+      "size": 871,
+      "lfs": {
+        "sha256": "e33c865a2910f9553952368c6a315538779efd5aae47b85206ffb0020d0d1b58",
+        "size": 871,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice046.png",
+      "blobId": "8f35e78afaffccd133549106277365c5b134f553",
+      "size": 871,
+      "lfs": {
+        "sha256": "e33c865a2910f9553952368c6a315538779efd5aae47b85206ffb0020d0d1b58",
+        "size": 871,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice047.png",
+      "blobId": "8f35e78afaffccd133549106277365c5b134f553",
+      "size": 871,
+      "lfs": {
+        "sha256": "e33c865a2910f9553952368c6a315538779efd5aae47b85206ffb0020d0d1b58",
+        "size": 871,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice048.png",
+      "blobId": "6496f3ffc17856a0746ca5c51247bd464948394e",
+      "size": 895,
+      "lfs": {
+        "sha256": "d20e10ba6fa7e608db3a236ac385a990d79cd64f3bbc3daf5def64b70c8e6e2a",
+        "size": 895,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice049.png",
+      "blobId": "6496f3ffc17856a0746ca5c51247bd464948394e",
+      "size": 895,
+      "lfs": {
+        "sha256": "d20e10ba6fa7e608db3a236ac385a990d79cd64f3bbc3daf5def64b70c8e6e2a",
+        "size": 895,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice050.png",
+      "blobId": "6496f3ffc17856a0746ca5c51247bd464948394e",
+      "size": 895,
+      "lfs": {
+        "sha256": "d20e10ba6fa7e608db3a236ac385a990d79cd64f3bbc3daf5def64b70c8e6e2a",
+        "size": 895,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice051.png",
+      "blobId": "542959b2158711307acc0e7fb50fe882fcc97766",
+      "size": 892,
+      "lfs": {
+        "sha256": "e0693626ccad288973567af279978e379b9f910d0254cb8c841c10a2442c7eca",
+        "size": 892,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice052.png",
+      "blobId": "542959b2158711307acc0e7fb50fe882fcc97766",
+      "size": 892,
+      "lfs": {
+        "sha256": "e0693626ccad288973567af279978e379b9f910d0254cb8c841c10a2442c7eca",
+        "size": 892,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice053.png",
+      "blobId": "9fd70f180c0eaf741b31fcb8233c4d6732415332",
+      "size": 891,
+      "lfs": {
+        "sha256": "b0adca0340da745695f9d18ff927fdb5f016a49dc15f89a001edf0a8ee91e696",
+        "size": 891,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice054.png",
+      "blobId": "9fd70f180c0eaf741b31fcb8233c4d6732415332",
+      "size": 891,
+      "lfs": {
+        "sha256": "b0adca0340da745695f9d18ff927fdb5f016a49dc15f89a001edf0a8ee91e696",
+        "size": 891,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice055.png",
+      "blobId": "ad3837771c82b3e2e6af8dc6e16a3f7cbbf461bb",
+      "size": 892,
+      "lfs": {
+        "sha256": "a4260b45cccbff6d80e9178b8f4ffeda6ff5865586cad5a310a98b73e1352cbf",
+        "size": 892,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice056.png",
+      "blobId": "ad3837771c82b3e2e6af8dc6e16a3f7cbbf461bb",
+      "size": 892,
+      "lfs": {
+        "sha256": "a4260b45cccbff6d80e9178b8f4ffeda6ff5865586cad5a310a98b73e1352cbf",
+        "size": 892,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice057.png",
+      "blobId": "ad3837771c82b3e2e6af8dc6e16a3f7cbbf461bb",
+      "size": 892,
+      "lfs": {
+        "sha256": "a4260b45cccbff6d80e9178b8f4ffeda6ff5865586cad5a310a98b73e1352cbf",
+        "size": 892,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/Annotation/scene_slices/SimpleRoom_slice058.png",
+      "blobId": "cd4ffc6ae6acffaa314f248f2caf38bbae3d34da",
+      "size": 885,
+      "lfs": {
+        "sha256": "8308fb4d1fedf684c85a4b7aa3d7262f5de814bf465945ccf164e322ab2e24c4",
+        "size": 885,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/SubUSDs/textures/DefaultMaterial_Base_Color.png",
+      "blobId": "175b09c5652d0b235820d1f6f1814bb5b9d56024",
+      "size": 309606,
+      "lfs": {
+        "sha256": "49a93f3124cc628d579ac7ad39708ef1692c642668fd9ae784264dd728069bfd",
+        "size": 309606,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/SubUSDs/textures/DefaultMaterial_Mixed_AO.png",
+      "blobId": "12aa919d665ff08a2cbc50d0898ae5d6f965c1dc",
+      "size": 1110839,
+      "lfs": {
+        "sha256": "1a53593fa84590c8339714c247a7b5b71bd578ce72fc0168b1e335efb0a17cd5",
+        "size": 1110839,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/SubUSDs/textures/DefaultMaterial_Normal_DirectX.png",
+      "blobId": "f09118d6cf7b5442303dc6ed773c27b976fd4978",
+      "size": 2052839,
+      "lfs": {
+        "sha256": "12aec50406cf9ba8f5c32cb27d35dd1af367433a7cd91de5d191fe0ddec57009",
+        "size": 2052839,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/SubUSDs/textures/DefaultMaterial_Roughness.png",
+      "blobId": "97423a129cbac2f87213a9bff78c4f9366621074",
+      "size": 87313,
+      "lfs": {
+        "sha256": "0ab8364b5adfab4bd74ac4df359eb271595b3f0593eaf7e50ffd539b6155ad7c",
+        "size": 87313,
+        "pointerSize": 130
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/SubUSDs/textures/Parquet_AO.png",
+      "blobId": "0cddc9ed0f48ebcbcdf4a978047aa7000418f49d",
+      "size": 100361,
+      "lfs": {
+        "sha256": "8917fc3f37e3e5985823f01339d5009eb2094ba3156f6f1326cd3ada0e9836c3",
+        "size": 100361,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/SubUSDs/textures/Parquet_Color.png",
+      "blobId": "2f0e656f140eceb056f66d689f5ed70d70878214",
+      "size": 17770200,
+      "lfs": {
+        "sha256": "c67a4b0c0d77134cbe667af01b81861b5c157a738d7659fb3d348dabc204fe2f",
+        "size": 17770200,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/SubUSDs/textures/Parquet_Normal.png",
+      "blobId": "ce295dda12cd9b7b5bec4c74092aded0f331b03f",
+      "size": 9157075,
+      "lfs": {
+        "sha256": "ef2d766ab27ff02e3b519a9438746d94264dc130bdc23f6ddddd89fed57e8c81",
+        "size": 9157075,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/SubUSDs/textures/Parquet_Rough.png",
+      "blobId": "59e8d1deee036c9e93127e8a800fa7d27a2d99fa",
+      "size": 7945746,
+      "lfs": {
+        "sha256": "dd7abcbf1627299aaddc730f4399683a51dbae4dca8180e683d71e4533d67b96",
+        "size": 7945746,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/SubUSDs/textures/WallWood_Color.png",
+      "blobId": "b4be550436ea636ae4408f443ed19b16dfb9253d",
+      "size": 22115990,
+      "lfs": {
+        "sha256": "5890ba4255bf7ce41465c5ec8131d02aa04853480ceafa99dbee2106bdc15906",
+        "size": 22115990,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/SubUSDs/textures/WallWood_Normal.png",
+      "blobId": "67f5c1961b9d9228da57422c28f8da8c561528fc",
+      "size": 11588550,
+      "lfs": {
+        "sha256": "9082f2f18db24a5e9d92282aab6b01c930d9d1d1d97825540e7cb7465f561b94",
+        "size": 11588550,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/SubUSDs/textures/WallWood_Rough.png",
+      "blobId": "2ca3ac76f59da1b871fad128f9aa45e49a1d4169",
+      "size": 7578363,
+      "lfs": {
+        "sha256": "52246dd49107cec33307654ae1021b88cd65af53069b9e235f703aa34f90be7b",
+        "size": 7578363,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/SubUSDs/textures/WhitePlastic_Color.png",
+      "blobId": "cfb729c918dd482f6e9b982460d045f02c733537",
+      "size": 4639472,
+      "lfs": {
+        "sha256": "f1705e778fe56e1b22f86d7e4fb8e12def7e5e0a1c053be46db5100fec093861",
+        "size": 4639472,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/SubUSDs/textures/WhitePlastic_Normal.png",
+      "blobId": "de7af6d585058e742c094632bc78afa378da2a3b",
+      "size": 304449,
+      "lfs": {
+        "sha256": "67eac4ffbea3538fcf40a44c63abfa432517c78895c5537396dea7b87cca7f7c",
+        "size": 304449,
+        "pointerSize": 131
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/SubUSDs/textures/WhitePlastic_Rough.png",
+      "blobId": "02a686257852bc5c59550c21ece05bb8f7d06296",
+      "size": 8055045,
+      "lfs": {
+        "sha256": "9f94f83edcfb93a03f79df531db6f5237fceb20eacee46c0cb8c07c1ed66c86e",
+        "size": 8055045,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/SubUSDs/textures/abandoned_parking_4k.hdr",
+      "blobId": "31149296a7f9bda36c1fa9a3c8ee8a8cfd0cf081",
+      "size": 25661358,
+      "lfs": {
+        "sha256": "3797789e0e71990f3129c5ebdd052883c458b5834845a239d8c822f5a577a389",
+        "size": 25661358,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "Assets/Room/Simple_Room_nolight/simple_room_nolight.usd",
+      "blobId": "34089b17cd3c9abf181e4395c5bb1a65fe9b9db4",
+      "size": 2206556,
+      "lfs": {
+        "sha256": "699c27f4a28af012a8e6fb7e5daaab9f87e0a6fcb6fa874912e73a70fe48e88d",
+        "size": 2206556,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "Assets/Sensor/Camera/.thumbs/256x256/kinect.usd.png",
+      "blobId": "39cbcf46bcd4e0680e41e316d015b7e54cfd2eb5",
+      "size": 14710,
+      "lfs": {
+        "sha256": "b84af20b4bc69fe97f899f3c5b051ed0fbd054afddfaa52da09727e3801185e3",
+        "size": 14710,
+        "pointerSize": 130
+      }
+    },
+    {
+      "rfilename": "Assets/Sensor/Camera/d435/configuration/d435_base.usd",
+      "blobId": "897e6dcc052122f484d92df353272171c64592a6",
+      "size": 16722445,
+      "lfs": {
+        "sha256": "ae411320e9dfee5a9105802ba82fcdb4ab62d4c36912fc55ae33f488a0c97107",
+        "size": 16722445,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "Assets/Sensor/Camera/d435/configuration/d435_physics.usd",
+      "blobId": "f0fd48eff254b4f477957e7d49b2201fab44037c",
+      "size": 1262,
+      "lfs": {
+        "sha256": "35e2166c1eff8bb1cdf6114ca45176d31f0f486fc682c301253177da5002c813",
+        "size": 1262,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Sensor/Camera/d435/configuration/d435_robot.usd",
+      "blobId": "b87dc70137f0a409e493c7f1c49a93016f41aa3f",
+      "size": 1092,
+      "lfs": {
+        "sha256": "a9f55686fcf197a1819f592fc025b79abc9d388fd3ce1889acf4ab5bb1160c51",
+        "size": 1092,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Sensor/Camera/d435/configuration/d435_sensor.usd",
+      "blobId": "d016be57d4c944bbc896213b2885d7349d9faf62",
+      "size": 657,
+      "lfs": {
+        "sha256": "1855185cfd6c99ec7c07d11c1830a1192f6c6fca440222a2cf74b0f2c0c9a927",
+        "size": 657,
+        "pointerSize": 128
+      }
+    },
+    {
+      "rfilename": "Assets/Sensor/Camera/d435/d435.usd",
+      "blobId": "7bff5e675b00cef42885fb22b2b7ae575085454e",
+      "size": 3983,
+      "lfs": {
+        "sha256": "e362c184d7dc445510b2513d1b8d379131af1a23708866cffdd1632175c5b65b",
+        "size": 3983,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Sensor/Camera/kinect.usd",
+      "blobId": "69cb5afe729101345e4d0813ba83c5faea62a890",
+      "size": 6296680,
+      "lfs": {
+        "sha256": "eef0dbe023189bd36454d9bc28eaeb9a72a0e03438ae5af67453cc580498df64",
+        "size": 6296680,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "Assets/Sensor/Camera/realsense.usd",
+      "blobId": "cb4723b8b25eee281b69dd1ec8b3f97e3e694ce2",
+      "size": 4452170,
+      "lfs": {
+        "sha256": "faa959e07afe6acfb53e2330cc5aca5643ab6e950503ce782c1304552d393594",
+        "size": 4452170,
+        "pointerSize": 132
+      }
+    }
+  ]
+}

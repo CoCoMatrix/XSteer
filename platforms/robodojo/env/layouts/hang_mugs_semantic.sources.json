@@ -1,0 +1,59 @@
+{
+  "revision": "1127bda94f172d757386945af3eb3a6754d1a4e6",
+  "layouts": [
+    {
+      "seed": 0,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/hang_mugs_0.json",
+      "source_sha256": "d257f31ef0597bcc47470ce8df823a120283257669426175f0ee8099a83cb601",
+      "layout_sha256": "3e90fa88f059abc7d08d0270c7cc8788c3755669bab1c71b9bc2410592056842",
+      "changes": {
+        "label": "mug0",
+        "old_asset": 8,
+        "new_asset": 14,
+        "physics": {
+          "mass": 0.22,
+          "friction": 0.38
+        }
+      },
+      "position_orientation_scale_unchanged": true,
+      "source_canonical_sha256": "172405551cfdc6c08ac03a96a0cc2b0b2d13a9317838d956a12e4f2c89d7c629",
+      "original_mug0_physics": {
+        "mass": 0.25,
+        "friction": 0.45,
+        "size": [
+          0.12127228249760465,
+          0.09349132099134881,
+          0.06900000000000003
+        ],
+        "type": "rigid"
+      }
+    },
+    {
+      "seed": 1,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/hang_mugs_1.json",
+      "source_sha256": "0666ea4dd79a9b1d1239764152eae078c09906ba7e892049d48d598291601829",
+      "layout_sha256": "d4a1822fabbb16537360da7963425bb76b0a231c6d877ff25930a48baa56c200",
+      "changes": {
+        "label": "mug0",
+        "old_asset": 7,
+        "new_asset": 14,
+        "physics": {
+          "mass": 0.22,
+          "friction": 0.38
+        }
+      },
+      "position_orientation_scale_unchanged": true,
+      "source_canonical_sha256": "c84dc79a1a305d897e2dc1e458baae68b24e33a5389ff667f8c77e5b340096a3",
+      "original_mug0_physics": {
+        "mass": 0.25,
+        "friction": 0.45,
+        "size": [
+          0.11571735226926558,
+          0.07267921459714066,
+          0.069
+        ],
+        "type": "rigid"
+      }
+    }
+  ]
+}

@@ -1,0 +1,402 @@
+{
+  "Rigid": {
+    "matryoshka_dolls": [
+      {
+        "category": "matryoshka_dolls",
+        "category_idx": 13,
+        "group": "texture2",
+        "xlim": [
+          -0.45,
+          0.45
+        ],
+        "ylim": [
+          -0.25,
+          -0.05
+        ],
+        "zlim": null,
+        "qpos": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "rotate_deg": 0,
+        "rotate_rand": 45,
+        "relative_plane": "Table",
+        "place_tag": null,
+        "margin": 0.02,
+        "check_mode": "bbox",
+        "need_check_stable": true,
+        "label": "doll0",
+        "default_pos": [
+          0.3026451809841181,
+          -0.07647778688854787,
+          0.8002000193379903
+        ],
+        "default_ori": [
+          0.9999997500000938,
+          -9.999997500000939e-05,
+          0.0,
+          -0.0006999998250000656
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "physics": {
+          "mass": 0.05,
+          "friction": 0.32,
+          "size": [
+            0.05143991919285719,
+            0.06672828227206642,
+            0.07
+          ],
+          "type": "rigid"
+        },
+        "visual": {}
+      },
+      {
+        "category": "matryoshka_dolls",
+        "category_idx": 11,
+        "group": "texture2",
+        "xlim": [
+          -0.45,
+          0.45
+        ],
+        "ylim": [
+          -0.25,
+          -0.05
+        ],
+        "zlim": null,
+        "qpos": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "rotate_deg": 0,
+        "rotate_rand": 45,
+        "relative_plane": "Table",
+        "place_tag": null,
+        "margin": 0.02,
+        "check_mode": "bbox",
+        "need_check_stable": true,
+        "label": "doll1",
+        "default_pos": [
+          -0.3157826541692199,
+          -0.24442220011781823,
+          0.8202
+        ],
+        "default_ori": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "physics": {
+          "mass": 0.05,
+          "friction": 0.32,
+          "size": [
+            0.08083415701543126,
+            0.10485873314530303,
+            0.10999999999999999
+          ],
+          "type": "rigid"
+        },
+        "visual": {}
+      },
+      {
+        "category": "matryoshka_dolls",
+        "category_idx": 14,
+        "group": "texture2",
+        "xlim": [
+          -0.45,
+          0.45
+        ],
+        "ylim": [
+          -0.25,
+          -0.05
+        ],
+        "zlim": null,
+        "qpos": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "rotate_deg": 0,
+        "rotate_rand": 45,
+        "relative_plane": "Table",
+        "place_tag": null,
+        "margin": 0.02,
+        "check_mode": "bbox",
+        "need_check_stable": true,
+        "label": "doll2",
+        "default_pos": [
+          0.10843490594752957,
+          -0.22840876281950961,
+          0.7901004134459422
+        ],
+        "default_ori": [
+          0.9999999300000075,
+          0.00019999998600000153,
+          0.0002999999790000022,
+          9.999999300000076e-05
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "physics": {
+          "mass": 0.05,
+          "friction": 0.32,
+          "size": [
+            0.111,
+            0.1439,
+            0.151
+          ],
+          "type": "rigid"
+        },
+        "visual": {}
+      },
+      {
+        "category": "matryoshka_dolls",
+        "category_idx": 12,
+        "group": "texture2",
+        "xlim": [
+          -0.45,
+          0.45
+        ],
+        "ylim": [
+          -0.25,
+          -0.05
+        ],
+        "zlim": null,
+        "qpos": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "rotate_deg": 0,
+        "rotate_rand": 45,
+        "relative_plane": "Table",
+        "place_tag": null,
+        "margin": 0.02,
+        "check_mode": "bbox",
+        "need_check_stable": true,
+        "label": "doll3",
+        "default_pos": [
+          0.4207753916641838,
+          -0.11334969711140842,
+          0.8102
+        ],
+        "default_ori": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "physics": {
+          "mass": 0.05,
+          "friction": 0.32,
+          "size": [
+            0.06613703772476405,
+            0.08579350611166169,
+            0.09
+          ],
+          "type": "rigid"
+        },
+        "visual": {}
+      },
+      {
+        "category": "matryoshka_dolls",
+        "category_idx": 10,
+        "group": "texture2",
+        "xlim": [
+          -0.45,
+          0.45
+        ],
+        "ylim": [
+          -0.25,
+          -0.05
+        ],
+        "zlim": null,
+        "qpos": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "rotate_deg": 0,
+        "rotate_rand": 45,
+        "relative_plane": "Table",
+        "place_tag": null,
+        "margin": 0.02,
+        "check_mode": "bbox",
+        "need_check_stable": true,
+        "label": "doll4",
+        "default_pos": [
+          -0.40364582213328304,
+          -0.0822620417384367,
+          0.8303
+        ],
+        "default_ori": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "physics": {
+          "mass": 0.05,
+          "friction": 0.32,
+          "size": [
+            0.09553128032880687,
+            0.12392395755695729,
+            0.13
+          ],
+          "type": "rigid"
+        },
+        "visual": {}
+      }
+    ]
+  },
+  "Geometry": {
+    "camera_stand": [
+      {
+        "category": "camera_stand",
+        "category_idx": 0,
+        "group": null,
+        "xlim": [
+          0.0,
+          0.0
+        ],
+        "ylim": [
+          -0.47,
+          -0.47
+        ],
+        "zlim": [
+          0.715,
+          0.715
+        ],
+        "qpos": [
+          0.707,
+          -0.707,
+          0.0,
+          0.0
+        ],
+        "rotate_deg": 0,
+        "rotate_rand": false,
+        "relative_plane": "Ground",
+        "place_tag": null,
+        "margin": 0.01,
+        "check_mode": "bbox",
+        "need_check_stable": true,
+        "label": "camera_stand",
+        "default_pos": [
+          0.0,
+          -0.47,
+          0.765
+        ],
+        "default_ori": [
+          0.707,
+          -0.707,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "physics": {
+          "type": "geometry"
+        },
+        "visual": {}
+      }
+    ]
+  },
+  "Room": {
+    "default": "Simple_Room_nolight",
+    "default_pos": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "default_rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  "Table": {
+    "default": "material_0122",
+    "scale": [
+      1.4,
+      1.1,
+      0.05
+    ],
+    "default_pos": [
+      0.0,
+      -0.05,
+      0.74
+    ],
+    "default_ori": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "Ground": {
+    "geometry": "cube",
+    "thickness": 0.1,
+    "axis": "Z",
+    "default_pos": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "materials": {
+      "type": "mdl",
+      "default": "material_0564",
+      "random": false
+    },
+    "physics_material": {
+      "static_friction": 1.0,
+      "dynamic_friction": 1.0,
+      "restitution": 0.0,
+      "friction_combine_mode": "multiply",
+      "restitution_combine_mode": "multiply",
+      "compliant_contact_stiffness": 0.0,
+      "compliant_contact_damping": 0.0
+    }
+  },
+  "Background": {
+    "intensity": 1000,
+    "category_name": "brown_photostudio_02_4k.hdr"
+  }
+}

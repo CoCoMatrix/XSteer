@@ -1,0 +1,15 @@
+# Environment for the dexjoco platform. The core package is installed in editable mode.
+name: xsteer-dexjoco
+channels: [conda-forge]
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - -e ../../..
+      - -r requirements.lock.txt
+      # Native source is locked to v1.1 in install.sh.
+
+variables:
+  OPENBLAS_CORETYPE: HASWELL
+  OPENBLAS_NUM_THREADS: "1"
+  NPY_DISABLE_CPU_FEATURES: "AVX512F,AVX512CD,AVX512_SKX,AVX512_CLX,AVX512_CNL,AVX512_ICL"

@@ -1,0 +1,95 @@
+# planexec S2 (planner). Serve from the repository root,
+# with OPENAI_API_KEY (and OPENAI_BASE_URL) in the environment:
+#   python scripts/serve_policy.py --policy learn/policies/planexec_s2 --port 8010 [--set k=v ...]
+# Which planner backend to run (see PLANNERS in model.py): openai | scripted
+planner: openai
+# Platform being evaluated (model.PLATFORMS): robotwin | libero | robodojo. Picks the camera S2
+# plans on (head / front) and how the prompts name it, unless the camera keys below are set.
+platform: robotwin
+
+# ---------------------------------------------------------------- openai backend
+# Never put the key here. It is read from the environment variable named below.
+api_key_env: OPENAI_API_KEY
+# Endpoint: base_url if set, else the variable named by base_url_env, else api.openai.com.
+base_url: null
+base_url_env: OPENAI_BASE_URL
+# false: connect directly and ignore *_PROXY variables (the endpoint needs no proxy).
+use_env_proxy: false
+model: gpt-6.2-astra
+
+# What S2 infers for each new subtask, besides the subtask text (always produced):
+#   box (object to manipulate), contact (where the gripper grasps it), point (where the
+#   object ends up), trace (gripper paths), goal_image (generated end state of the subtask).
+# contact reaches S1 as a red star on the canvas (g1 v7) or as `grasp/touch the <object> at
+# [x, y]` in lcoord text.
+elements: []
+# fixed: send every inferred element; auto: the VLM picks, per subtask, which to send.
+selection: fixed
+# How box / point / trace / contact reach S1:
+#   lcoord - written into the subtask text with 0-255 coordinates: bench's
+#            xsteer.primitives.lcoord.lcoord_sentence, the same as at training time
+#   canvas - SteerCommand.canvas; the evaluation loop draws it on the frame the standard
+#            (g1) way, as in the training overlay.jpg. S1 also gets the subtask text.
+#   none   - inferred and recorded only
+coord_output: lcoord
+
+# Images sent to the VLM; coordinates always refer to coord_camera (sent first).
+# null: the platform's camera (robotwin / robodojo head, libero front); cameras null = [coord_camera].
+coord_camera: null
+cameras: null
+# How the VLM writes coordinates: pixel | norm1000 | unit (converted to unit floats here).
+coord_space: pixel
+
+# Goal image (elements: [..., goal_image]): an image model edits the current head frame.
+#   openai  - the planner endpoint above (client.images.edit)
+#   minimax - a separate MiniMax-style /v1/images/edits service, e.g. our H3-Image server;
+#             planning still uses the openai endpoint above
+goal_backend: openai
+goal_model: null            # null: gpt-image-2 (openai) | MiniMax-H3-Image (minimax)
+goal_size: null             # null: 1536x1024 (openai) | 1344x768 (minimax, its only output size)
+# The goal image is a separate image at the frame's size (not drawn with the other elements).
+# pad: pad the frame (edge colour) to goal_size's aspect, crop the same region out of the result
+# stretch: send the frame as is, resize the result back (distorts when the aspects differ)
+goal_fit: null              # null: pad (minimax, fixed 1344x768 output) | stretch (openai)
+goal_prompt: null           # null: goal_image.py PROMPT; must contain {subtask}
+# minimax only. Address / token / CA file come from the environment (names below), never this file.
+goal_base_url: null
+goal_base_url_env: H3SERVE_BASE_URL
+goal_api_key_env: H3SERVE_TOKEN
+goal_cafile: null
+goal_cafile_env: H3SERVE_CAFILE    # self-signed cert of the service
+goal_prompt_optimizer: false       # keep false (user, 11-30). Server-side Qwen rewrite tuned for arm-to-hand edits, +8-22 s
+goal_seed: null                    # null: random (the reply's seed is recorded)
+goal_timeout_s: 200
+goal_max_retries: 3                # 429 / 503 / 504 are retried with backoff
+goal_dir: null              # required with goal_image; S1 gets the file path
+goal_on_error: skip         # skip: send the command without it; raise: stop the episode
+
+temperature: 0.0
+max_tokens: 1024
+timeout_s: 60
+max_retries: 3              # transport retries (SDK)
+parse_retries: 1            # re-asks when the reply is not usable JSON
+json_mode: false            # response_format=json_object (not every endpoint supports it)
+system_prompt: null         # null: prompting.py SYSTEM_PROMPT (field list is appended)
+on_error: repeat            # repeat: resend the last command (task text if none); raise
+max_calls_per_episode: null # chat calls; once reached the last command is repeated
+retry_min_steps: 0         # a "failed" status re-plans the same subtask only after this many steps
+
+# Cost: USD per 1M tokens and per generated image; null leaves usd unreported.
+price_input_per_mtok: null
+price_output_per_mtok: null
+price_per_image: null
+
+# Records. log_path: one JSON line per plan() (replies, elements, command, usage).
+# record_dir: <episode>/<step>/ per plan() with the images sent, result.json (request,
+# raw replies, parsed reply, elements, command, usage) and, for a new subtask, the g1
+# drawing of each element alone (canvas_box/point/trace.jpg), what S1 gets in canvas mode
+# (canvas_sent.jpg); contact is only in result.json. <episode>/episode.json the setup.
+log_path: null
+record_dir: null
+
+# ---------------------------------------------------------------- scripted backend
+# Fixed commands for wiring tests: text, canvas or alternate.
+scripted_mode: alternate
+canvas_camera: null          # null: the platform's camera

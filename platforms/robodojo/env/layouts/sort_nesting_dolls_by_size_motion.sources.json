@@ -1,0 +1,211 @@
+{
+  "revision": "1127bda94f172d757386945af3eb3a6754d1a4e6",
+  "robodojo_commit": "fbfbbcb3801397fa00dcffaef3ca64d97c3fe76f",
+  "scope": "Official eval set 0/index 0; inspected development pilot, not held-out",
+  "task": "sort_nesting_dolls_by_size_motion",
+  "base_task": "sort_nesting_dolls_by_size",
+  "asset_manifests": [
+    "assets-stack-bowls.json",
+    "assets-sort-nesting-dolls-by-size-motion.json"
+  ],
+  "runtime_layout_source": "Official mother-task SeedManager; SHA-256 checked by existing task implementation. This copy preserves upstream bytes for review and installation; it is not raised a second time.",
+  "layouts": [
+    {
+      "pilot_seed": 0,
+      "layout_set": 0,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/sort_nesting_dolls_by_size_0.json",
+      "sha256": "a01c86062db05ce741bf9153c5c31ab57b85ee3b3dce9ad7c1be660eec00dfc1",
+      "layout_sha256": "a01c86062db05ce741bf9153c5c31ab57b85ee3b3dce9ad7c1be660eec00dfc1",
+      "local_path": "sort_nesting_dolls_by_size_motion/0.json",
+      "runtime_changes": {
+        "added_geometry": "static pedestal for each raised object",
+        "z_offset_m": 0.015,
+        "labels": [
+          "doll0",
+          "doll1",
+          "doll2",
+          "doll3",
+          "doll4"
+        ]
+      }
+    }
+  ],
+  "seeds": {
+    "0": {
+      "local_path": "sort_nesting_dolls_by_size_motion/0.json",
+      "sha256": "a01c86062db05ce741bf9153c5c31ab57b85ee3b3dce9ad7c1be660eec00dfc1",
+      "made_by": "official copy",
+      "official_layout_index": 0,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/sort_nesting_dolls_by_size_0.json"
+    },
+    "2": {
+      "local_path": "sort_nesting_dolls_by_size_motion/2.json",
+      "sha256": "094ed65100d57f014d0a14d53284f48784005c107c1e834972304a24cf5d9118",
+      "made_by": "official copy",
+      "official_layout_index": 2,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/sort_nesting_dolls_by_size_2.json"
+    },
+    "3": {
+      "local_path": "sort_nesting_dolls_by_size_motion/3.json",
+      "sha256": "ae4ea32787c236205d2c17608504575778891ace75c71977f722c9d91322b4d9",
+      "made_by": "official copy",
+      "official_layout_index": 3,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/sort_nesting_dolls_by_size_3.json"
+    },
+    "4": {
+      "local_path": "sort_nesting_dolls_by_size_motion/4.json",
+      "sha256": "13bae7ecc1934e8ba3c5c5173def6927cab472c95fa12d7f09e871d6b5291aad",
+      "made_by": "official copy",
+      "official_layout_index": 4,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/sort_nesting_dolls_by_size_4.json"
+    },
+    "5": {
+      "local_path": "sort_nesting_dolls_by_size_motion/5.json",
+      "sha256": "3a0c61312ffba29a7f4b9e0c29b5ca1092798be21a0e7e4654b70059dfa4a916",
+      "made_by": "official copy",
+      "official_layout_index": 5,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/sort_nesting_dolls_by_size_5.json"
+    },
+    "6": {
+      "local_path": "sort_nesting_dolls_by_size_motion/6.json",
+      "sha256": "c08c2e4f628e1f7a3576b39cd97be071d238246224125c15f1404b053d98ff31",
+      "made_by": "official copy",
+      "official_layout_index": 6,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/sort_nesting_dolls_by_size_6.json"
+    },
+    "7": {
+      "local_path": "sort_nesting_dolls_by_size_motion/7.json",
+      "sha256": "56d54263f038257454e200044ec6649cd1079599318d9d8149d4ac5a3e292716",
+      "made_by": "official copy",
+      "official_layout_index": 7,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/sort_nesting_dolls_by_size_7.json"
+    },
+    "8": {
+      "local_path": "sort_nesting_dolls_by_size_motion/8.json",
+      "sha256": "53ff0b17529a094fe7e17eeef52a429ca4552e3f4550b1cf85d4d51fbedbe577",
+      "made_by": "official copy",
+      "official_layout_index": 8,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/sort_nesting_dolls_by_size_8.json"
+    },
+    "9": {
+      "local_path": "sort_nesting_dolls_by_size_motion/9.json",
+      "sha256": "40e09f38208b519ad42be267d8b7c36c1c8772be607f63dd5b5812cb8888d065",
+      "made_by": "official copy",
+      "official_layout_index": 9,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/sort_nesting_dolls_by_size_9.json"
+    },
+    "10": {
+      "local_path": "sort_nesting_dolls_by_size_motion/10.json",
+      "sha256": "6ac6eadddf31c4db4bca73bf072ebfe406b2f5cc1b7e7a7ee268d6eff116504c",
+      "made_by": "official copy",
+      "official_layout_index": 10,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/sort_nesting_dolls_by_size_10.json"
+    },
+    "11": {
+      "local_path": "sort_nesting_dolls_by_size_motion/11.json",
+      "sha256": "f0b1939ed4231ae5242ece4d6fcd84c8190d54286f0b0f7e002d1eec5b7bca66",
+      "made_by": "official copy",
+      "official_layout_index": 11,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/sort_nesting_dolls_by_size_11.json"
+    },
+    "12": {
+      "local_path": "sort_nesting_dolls_by_size_motion/12.json",
+      "sha256": "d9f6f6136745d38fbca453089a2731bb3a27bb9d244242a6711a24c0b49fb6a3",
+      "made_by": "official copy",
+      "official_layout_index": 12,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/sort_nesting_dolls_by_size_12.json"
+    },
+    "13": {
+      "local_path": "sort_nesting_dolls_by_size_motion/13.json",
+      "sha256": "43dd623e347817b406fda8783a7c35badcf7ad11036df25a701280eceb5c9890",
+      "made_by": "official copy",
+      "official_layout_index": 13,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/sort_nesting_dolls_by_size_13.json"
+    },
+    "14": {
+      "local_path": "sort_nesting_dolls_by_size_motion/14.json",
+      "sha256": "12d99c29bc9e604032e08ff87cff1af14228ad25d20063509e5e3288cc35c95e",
+      "made_by": "official copy",
+      "official_layout_index": 14,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/sort_nesting_dolls_by_size_14.json"
+    },
+    "15": {
+      "local_path": "sort_nesting_dolls_by_size_motion/15.json",
+      "sha256": "8e90c0babf86b67b42fe4356e72398052c49fb3e7726fb58c8322e78a64d7e8e",
+      "made_by": "official copy",
+      "official_layout_index": 15,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/sort_nesting_dolls_by_size_15.json"
+    },
+    "16": {
+      "local_path": "sort_nesting_dolls_by_size_motion/16.json",
+      "sha256": "85788a409e80927db970c9c58d2add25e2b8a2d162d42304dc6abdde9c86a718",
+      "made_by": "official copy",
+      "official_layout_index": 16,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/sort_nesting_dolls_by_size_16.json"
+    },
+    "18": {
+      "local_path": "sort_nesting_dolls_by_size_motion/18.json",
+      "sha256": "98dc63bf972aec6bd13488033e12788632d4feb1e28f245c76c72cbf7a482e6c",
+      "made_by": "official copy",
+      "official_layout_index": 18,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/sort_nesting_dolls_by_size_18.json"
+    },
+    "19": {
+      "local_path": "sort_nesting_dolls_by_size_motion/19.json",
+      "sha256": "af5a695cb343f77eb28ca4281906d14eeebe4f1e7341a72915e26f8b096c96c0",
+      "made_by": "official copy",
+      "official_layout_index": 19,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/sort_nesting_dolls_by_size_19.json"
+    },
+    "20": {
+      "local_path": "sort_nesting_dolls_by_size_motion/20.json",
+      "sha256": "ba6b7d74a0b67803bf2f18bfb7b0a61992e66d945fdad5953eb3e664987b313a",
+      "made_by": "official copy",
+      "official_layout_index": 20,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/sort_nesting_dolls_by_size_20.json"
+    },
+    "21": {
+      "local_path": "sort_nesting_dolls_by_size_motion/21.json",
+      "sha256": "f4d9284749281e1858f2a90cd125ac0f0a79b82909c6c46e864fc8d69af32046",
+      "made_by": "official copy",
+      "official_layout_index": 21,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/sort_nesting_dolls_by_size_21.json"
+    },
+    "22": {
+      "local_path": "sort_nesting_dolls_by_size_motion/22.json",
+      "sha256": "bc7119e17a97e1e17745ce9a6cfde4e01cc3dbdf86f47b41fd0d8b0019c37b15",
+      "made_by": "official copy",
+      "official_layout_index": 22,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/sort_nesting_dolls_by_size_22.json"
+    },
+    "23": {
+      "local_path": "sort_nesting_dolls_by_size_motion/23.json",
+      "sha256": "4f8e87f47b942427e8e5def0a4db3cbdb3d21bd771dd6a03ca081adf8d1055c1",
+      "made_by": "official copy",
+      "official_layout_index": 23,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/sort_nesting_dolls_by_size_23.json"
+    },
+    "25": {
+      "local_path": "sort_nesting_dolls_by_size_motion/25.json",
+      "sha256": "42c18e07761ce8590c5f4d8d9fcf13388eb6ffa3e1f9512df63910e0f98ffb75",
+      "made_by": "official copy",
+      "official_layout_index": 25,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/sort_nesting_dolls_by_size_25.json"
+    },
+    "26": {
+      "local_path": "sort_nesting_dolls_by_size_motion/26.json",
+      "sha256": "941bf6e9dfa5c0d140fbd9b1c5c7496e3da301f7bee9e03f81be73729978ba0d",
+      "made_by": "official copy",
+      "official_layout_index": 26,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/sort_nesting_dolls_by_size_26.json"
+    },
+    "27": {
+      "local_path": "sort_nesting_dolls_by_size_motion/27.json",
+      "sha256": "6fe0f3dcc83f8a33f5b0f7373d070e5bda3a673ce6decb2e1cc5cf245c6b0953",
+      "made_by": "official copy",
+      "official_layout_index": 27,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/sort_nesting_dolls_by_size_27.json"
+    }
+  },
+  "seed_recipe": "seed 0 = approved official file 0; seed k>=1 (k != 0) = official file k, byte copy. Runtime scene changes (pedestals / obstacle) are applied by the task as for seed 0; obstacles keep their seed-0 relation to the anchor objects (obstacle_anchors)."
+}

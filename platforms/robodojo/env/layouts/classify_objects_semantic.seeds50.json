@@ -1,0 +1,854 @@
+{
+  "revision": "1127bda94f172d757386945af3eb3a6754d1a4e6",
+  "skipped_official": [
+    3,
+    4
+  ],
+  "recipe": "verbatim copy; filter classify_ok (Rigid categories exactly pen, action_camera, toy_car)",
+  "layouts": [
+    {
+      "seed": 20,
+      "official_index": 20,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/classify_objects_20.json",
+      "source_sha256": "df595f16bf6424a937cc860541d0459eb977238a448534a4a695700d05f79924",
+      "layout_sha256": "df595f16bf6424a937cc860541d0459eb977238a448534a4a695700d05f79924",
+      "edit": null
+    },
+    {
+      "seed": 34,
+      "official_index": 34,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/classify_objects_34.json",
+      "source_sha256": "ce747652a879172b756e6eac3d19074a3dc1412ecdf3aa91c26de8d4cca8ab6b",
+      "layout_sha256": "ce747652a879172b756e6eac3d19074a3dc1412ecdf3aa91c26de8d4cca8ab6b",
+      "edit": null
+    },
+    {
+      "seed": 42,
+      "official_index": 42,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/classify_objects_42.json",
+      "source_sha256": "a96f3afbe4b54dbce54e2db7c0aa9b5bc29bb36fa9d39380b74b40eed1fdbe59",
+      "layout_sha256": "a96f3afbe4b54dbce54e2db7c0aa9b5bc29bb36fa9d39380b74b40eed1fdbe59",
+      "edit": null
+    },
+    {
+      "seed": 44,
+      "official_index": 44,
+      "source": "Assets/Eval_Layout/RoboDojo/arx_x5/0/classify_objects_44.json",
+      "source_sha256": "82a047d18f441c812d9e066effeed8df1227f419646b52dabda84949e727a5e6",
+      "layout_sha256": "82a047d18f441c812d9e066effeed8df1227f419646b52dabda84949e727a5e6",
+      "edit": null
+    },
+    {
+      "seed": 200,
+      "recipe": "jitter",
+      "source": "classify_objects_semantic/0.json",
+      "source_sha256": "d11ac5e14ab8fd9c8eee0c1cc827d7827b86b3cec4b97e496ef384470f171ff5",
+      "layout_sha256": "dd90dd31cb809018b2b607127af19dabb1c35695274bb61006c876de75b6f9f1",
+      "offsets": [
+        {
+          "label": "cat1_0",
+          "dx": -0.03693,
+          "dy": 0.03585
+        },
+        {
+          "label": "cat2_2",
+          "dx": 0.01933,
+          "dy": 0.03306
+        },
+        {
+          "label": "cat1_1",
+          "dx": -0.05339,
+          "dy": 0.01801
+        },
+        {
+          "label": "cat0_2",
+          "dx": 0.03429,
+          "dy": 0.03002
+        },
+        {
+          "label": "cat0_1",
+          "dx": -0.01247,
+          "dy": -0.03499
+        },
+        {
+          "label": "cat0_0",
+          "dx": -0.03474,
+          "dy": -0.01766
+        },
+        {
+          "label": "cat2_1",
+          "dx": -0.02637,
+          "dy": 0.01891
+        },
+        {
+          "label": "cat2_0",
+          "dx": -0.03995,
+          "dy": -0.01001
+        }
+      ]
+    },
+    {
+      "seed": 201,
+      "recipe": "jitter",
+      "source": "classify_objects_semantic/0.json",
+      "source_sha256": "d11ac5e14ab8fd9c8eee0c1cc827d7827b86b3cec4b97e496ef384470f171ff5",
+      "layout_sha256": "a38f05bbc4198f61c2acf8c43f00f09b740a2290f867c8331774683f29580b17",
+      "offsets": [
+        {
+          "label": "cat1_0",
+          "dx": -0.03919,
+          "dy": -0.01068
+        },
+        {
+          "label": "cat2_2",
+          "dx": 0.04101,
+          "dy": -0.02441
+        },
+        {
+          "label": "cat1_1",
+          "dx": 0.01365,
+          "dy": -0.03867
+        },
+        {
+          "label": "cat0_2",
+          "dx": 0.03971,
+          "dy": -0.01605
+        },
+        {
+          "label": "cat0_1",
+          "dx": -0.02987,
+          "dy": 0.02853
+        },
+        {
+          "label": "cat0_0",
+          "dx": 0.02247,
+          "dy": -0.0257
+        },
+        {
+          "label": "cat2_1",
+          "dx": 0.03364,
+          "dy": 0.039
+        },
+        {
+          "label": "cat2_0",
+          "dx": 0.02602,
+          "dy": 0.02511
+        }
+      ]
+    },
+    {
+      "seed": 202,
+      "recipe": "jitter",
+      "source": "classify_objects_semantic/0.json",
+      "source_sha256": "d11ac5e14ab8fd9c8eee0c1cc827d7827b86b3cec4b97e496ef384470f171ff5",
+      "layout_sha256": "154e88dfef084d471178c605bf2a92c37d310e03f389562e7c15205bb8158533",
+      "offsets": [
+        {
+          "label": "cat1_0",
+          "dx": 0.00367,
+          "dy": 0.0365
+        },
+        {
+          "label": "cat2_2",
+          "dx": 0.05518,
+          "dy": 0.00864
+        },
+        {
+          "label": "cat1_1",
+          "dx": 0.02685,
+          "dy": 0.03353
+        },
+        {
+          "label": "cat0_2",
+          "dx": 0.03856,
+          "dy": 0.04152
+        },
+        {
+          "label": "cat0_1",
+          "dx": -0.04101,
+          "dy": 0.00575
+        },
+        {
+          "label": "cat0_0",
+          "dx": -0.04764,
+          "dy": 0.01419
+        },
+        {
+          "label": "cat2_1",
+          "dx": -0.02897,
+          "dy": -0.01124
+        },
+        {
+          "label": "cat2_0",
+          "dx": 0.0381,
+          "dy": -0.03343
+        }
+      ]
+    },
+    {
+      "seed": 203,
+      "recipe": "jitter",
+      "source": "classify_objects_semantic/1.json",
+      "source_sha256": "49c99299e632b60fde270fb69ce6421739d6e517971654ae5566ef213a754aa3",
+      "layout_sha256": "126bb22921206a44b721e20aae78e9a606a0f1523d54f8d16b264767b2ae8440",
+      "offsets": [
+        {
+          "label": "cat0_0",
+          "dx": -0.01714,
+          "dy": 0.03403
+        },
+        {
+          "label": "cat0_2",
+          "dx": 0.00597,
+          "dy": 0.04007
+        },
+        {
+          "label": "cat1_0",
+          "dx": -0.04544,
+          "dy": 0.03213
+        },
+        {
+          "label": "cat0_1",
+          "dx": -0.01474,
+          "dy": -0.03571
+        },
+        {
+          "label": "cat2_2",
+          "dx": -0.04077,
+          "dy": 0.01723
+        },
+        {
+          "label": "cat2_1",
+          "dx": -0.03789,
+          "dy": -0.02751
+        },
+        {
+          "label": "cat1_1",
+          "dx": 0.05646,
+          "dy": -0.01738
+        },
+        {
+          "label": "cat2_0",
+          "dx": -0.00555,
+          "dy": -0.03263
+        }
+      ]
+    },
+    {
+      "seed": 204,
+      "recipe": "jitter",
+      "source": "classify_objects_semantic/1.json",
+      "source_sha256": "49c99299e632b60fde270fb69ce6421739d6e517971654ae5566ef213a754aa3",
+      "layout_sha256": "81632b8b8ce031b05d45bfbcbaa4a7b1895c7823b5057f2b0ad9f1dc38de56ef",
+      "offsets": [
+        {
+          "label": "cat0_0",
+          "dx": -0.01606,
+          "dy": 0.04314
+        },
+        {
+          "label": "cat0_2",
+          "dx": -0.02664,
+          "dy": 0.05348
+        },
+        {
+          "label": "cat1_0",
+          "dx": 0.01594,
+          "dy": -0.04533
+        },
+        {
+          "label": "cat0_1",
+          "dx": -0.04025,
+          "dy": 0.01205
+        },
+        {
+          "label": "cat2_2",
+          "dx": -0.03171,
+          "dy": 0.00158
+        },
+        {
+          "label": "cat2_1",
+          "dx": 0.03409,
+          "dy": 0.02058
+        },
+        {
+          "label": "cat1_1",
+          "dx": 0.00489,
+          "dy": -0.04619
+        },
+        {
+          "label": "cat2_0",
+          "dx": -0.03414,
+          "dy": 0.02427
+        }
+      ]
+    },
+    {
+      "seed": 206,
+      "recipe": "jitter",
+      "source": "classify_objects_semantic/20.json",
+      "source_sha256": "df595f16bf6424a937cc860541d0459eb977238a448534a4a695700d05f79924",
+      "layout_sha256": "d85c1614d277e0bdcadac6ec8408d6df83dea60927281b01ce2fe658ab0d8fad",
+      "offsets": [
+        {
+          "label": "cat1_1",
+          "dx": -0.03751,
+          "dy": 0.00605
+        },
+        {
+          "label": "cat1_0",
+          "dx": -0.04849,
+          "dy": -0.00926
+        },
+        {
+          "label": "cat0_2",
+          "dx": 0.03391,
+          "dy": -0.01877
+        },
+        {
+          "label": "cat2_1",
+          "dx": 0.02332,
+          "dy": 0.02331
+        },
+        {
+          "label": "cat0_0",
+          "dx": -0.01935,
+          "dy": 0.0267
+        },
+        {
+          "label": "cat0_1",
+          "dx": 0.00369,
+          "dy": 0.03185
+        },
+        {
+          "label": "cat2_0",
+          "dx": 0.01739,
+          "dy": 0.04203
+        }
+      ]
+    },
+    {
+      "seed": 208,
+      "recipe": "jitter",
+      "source": "classify_objects_semantic/20.json",
+      "source_sha256": "df595f16bf6424a937cc860541d0459eb977238a448534a4a695700d05f79924",
+      "layout_sha256": "27e983ac680cbfa9276e6c35be6e090731708f410f8591cbf8e2d6cd16eedfbf",
+      "offsets": [
+        {
+          "label": "cat1_1",
+          "dx": -0.0345,
+          "dy": 0.01506
+        },
+        {
+          "label": "cat1_0",
+          "dx": -0.01005,
+          "dy": -0.04894
+        },
+        {
+          "label": "cat0_2",
+          "dx": -0.01339,
+          "dy": 0.04856
+        },
+        {
+          "label": "cat2_1",
+          "dx": -0.01182,
+          "dy": 0.03364
+        },
+        {
+          "label": "cat0_0",
+          "dx": -0.04743,
+          "dy": 0.0159
+        },
+        {
+          "label": "cat0_1",
+          "dx": 0.03461,
+          "dy": 0.02206
+        },
+        {
+          "label": "cat2_0",
+          "dx": -0.02147,
+          "dy": -0.03734
+        }
+      ]
+    },
+    {
+      "seed": 209,
+      "recipe": "jitter",
+      "source": "classify_objects_semantic/jitter_sources/24.json",
+      "source_sha256": "d8c5a39d821b9898d0484b3df8c0544cd5ec69dc0daf78792dd84c2e60db4089",
+      "layout_sha256": "19e775acd28ca48474cbabf26c3ac13b01cfeb217472d4ce0fc17caa9ab08cc6",
+      "offsets": [
+        {
+          "label": "cat2_0",
+          "dx": -0.00866,
+          "dy": -0.03286
+        },
+        {
+          "label": "cat1_1",
+          "dx": -0.04316,
+          "dy": 0.02514
+        },
+        {
+          "label": "cat1_0",
+          "dx": -0.05604,
+          "dy": -0.00194
+        },
+        {
+          "label": "cat0_1",
+          "dx": -0.02621,
+          "dy": -0.01589
+        },
+        {
+          "label": "cat2_1",
+          "dx": -0.02425,
+          "dy": 0.02474
+        },
+        {
+          "label": "cat0_0",
+          "dx": -0.04738,
+          "dy": -0.01612
+        }
+      ]
+    },
+    {
+      "seed": 210,
+      "recipe": "jitter",
+      "source": "classify_objects_semantic/jitter_sources/24.json",
+      "source_sha256": "d8c5a39d821b9898d0484b3df8c0544cd5ec69dc0daf78792dd84c2e60db4089",
+      "layout_sha256": "b27ae996082365271923a10c5235ac926d29439f4a1a590f6cf8a21c119d7e22",
+      "offsets": [
+        {
+          "label": "cat2_0",
+          "dx": -0.0325,
+          "dy": -0.0157
+        },
+        {
+          "label": "cat1_1",
+          "dx": -0.01513,
+          "dy": -0.05558
+        },
+        {
+          "label": "cat1_0",
+          "dx": 0.01586,
+          "dy": -0.04288
+        },
+        {
+          "label": "cat0_1",
+          "dx": 0.04265,
+          "dy": 0.01926
+        },
+        {
+          "label": "cat2_1",
+          "dx": 0.03415,
+          "dy": 0.04213
+        },
+        {
+          "label": "cat0_0",
+          "dx": 0.01807,
+          "dy": 0.0361
+        }
+      ]
+    },
+    {
+      "seed": 211,
+      "recipe": "jitter",
+      "source": "classify_objects_semantic/jitter_sources/24.json",
+      "source_sha256": "d8c5a39d821b9898d0484b3df8c0544cd5ec69dc0daf78792dd84c2e60db4089",
+      "layout_sha256": "eb563f4b755ffdb14505408c1d360cf27ef2bcfca9b9291ff9dc960e7f1c1667",
+      "offsets": [
+        {
+          "label": "cat2_0",
+          "dx": 0.03626,
+          "dy": 0.00702
+        },
+        {
+          "label": "cat1_1",
+          "dx": -0.04144,
+          "dy": -0.03281
+        },
+        {
+          "label": "cat1_0",
+          "dx": -0.01923,
+          "dy": -0.02514
+        },
+        {
+          "label": "cat0_1",
+          "dx": -0.04116,
+          "dy": 0.01468
+        },
+        {
+          "label": "cat2_1",
+          "dx": -0.01566,
+          "dy": -0.03359
+        },
+        {
+          "label": "cat0_0",
+          "dx": -0.03663,
+          "dy": -0.0411
+        }
+      ]
+    },
+    {
+      "seed": 213,
+      "recipe": "jitter",
+      "source": "classify_objects_semantic/jitter_sources/33.json",
+      "source_sha256": "dd15bde90876db6b9db111b03852f859dc4f5463d5495fc61a509e05155d5428",
+      "layout_sha256": "280f2db15ff5494c9fe7b29199a6fc27cb5c094d71bce9d0ef4a5f4a6a867468",
+      "offsets": [
+        {
+          "label": "cat0_1",
+          "dx": 0.05266,
+          "dy": -0.00015
+        },
+        {
+          "label": "cat0_0",
+          "dx": 0.0292,
+          "dy": -0.00895
+        },
+        {
+          "label": "cat1_0",
+          "dx": 0.0194,
+          "dy": 0.03856
+        },
+        {
+          "label": "cat2_1",
+          "dx": 0.0394,
+          "dy": 0.01138
+        },
+        {
+          "label": "cat1_1",
+          "dx": 0.03815,
+          "dy": -0.01897
+        },
+        {
+          "label": "cat2_0",
+          "dx": -0.03071,
+          "dy": 0.02937
+        }
+      ]
+    },
+    {
+      "seed": 214,
+      "recipe": "jitter",
+      "source": "classify_objects_semantic/jitter_sources/33.json",
+      "source_sha256": "dd15bde90876db6b9db111b03852f859dc4f5463d5495fc61a509e05155d5428",
+      "layout_sha256": "60f4345b83e20173450e96d4d402c2453bcaa1f2e79410af285605b25d1e1a46",
+      "offsets": [
+        {
+          "label": "cat0_1",
+          "dx": -0.02904,
+          "dy": 0.0158
+        },
+        {
+          "label": "cat0_0",
+          "dx": -0.02264,
+          "dy": -0.02691
+        },
+        {
+          "label": "cat1_0",
+          "dx": -0.02566,
+          "dy": 0.03253
+        },
+        {
+          "label": "cat2_1",
+          "dx": 0.00614,
+          "dy": 0.03248
+        },
+        {
+          "label": "cat1_1",
+          "dx": -0.01418,
+          "dy": -0.04577
+        },
+        {
+          "label": "cat2_0",
+          "dx": -0.02859,
+          "dy": 0.02496
+        }
+      ]
+    },
+    {
+      "seed": 216,
+      "recipe": "jitter",
+      "source": "classify_objects_semantic/34.json",
+      "source_sha256": "ce747652a879172b756e6eac3d19074a3dc1412ecdf3aa91c26de8d4cca8ab6b",
+      "layout_sha256": "29407d244336a141e044642e49e75f9393e96b50a90836a4e6d86a03894711f2",
+      "offsets": [
+        {
+          "label": "cat1_1",
+          "dx": 0.02757,
+          "dy": 0.02814
+        },
+        {
+          "label": "cat0_1",
+          "dx": 0.03579,
+          "dy": -0.0253
+        },
+        {
+          "label": "cat0_0",
+          "dx": -0.05552,
+          "dy": -0.01244
+        },
+        {
+          "label": "cat2_1",
+          "dx": -0.0443,
+          "dy": 0.00702
+        },
+        {
+          "label": "cat1_0",
+          "dx": 0.0341,
+          "dy": -0.00745
+        },
+        {
+          "label": "cat2_0",
+          "dx": -0.0041,
+          "dy": 0.04342
+        }
+      ]
+    },
+    {
+      "seed": 217,
+      "recipe": "jitter",
+      "source": "classify_objects_semantic/34.json",
+      "source_sha256": "ce747652a879172b756e6eac3d19074a3dc1412ecdf3aa91c26de8d4cca8ab6b",
+      "layout_sha256": "10068339b27dbd7b2d502a2b1ca1cb6a05c6be345e9a0ae0ca66cdebc4f5a724",
+      "offsets": [
+        {
+          "label": "cat1_1",
+          "dx": 0.0232,
+          "dy": -0.02339
+        },
+        {
+          "label": "cat0_1",
+          "dx": 0.02165,
+          "dy": -0.05164
+        },
+        {
+          "label": "cat0_0",
+          "dx": -0.02228,
+          "dy": 0.03181
+        },
+        {
+          "label": "cat2_1",
+          "dx": 0.04322,
+          "dy": 0.02769
+        },
+        {
+          "label": "cat1_0",
+          "dx": 0.04232,
+          "dy": 0.0149
+        },
+        {
+          "label": "cat2_0",
+          "dx": -0.03646,
+          "dy": 0.00887
+        }
+      ]
+    },
+    {
+      "seed": 218,
+      "recipe": "jitter",
+      "source": "classify_objects_semantic/42.json",
+      "source_sha256": "a96f3afbe4b54dbce54e2db7c0aa9b5bc29bb36fa9d39380b74b40eed1fdbe59",
+      "layout_sha256": "f2115f4f1e128dd21d60b273e0dd63b41981211ab3c2ab09e89474e9c4c5bbd1",
+      "offsets": [
+        {
+          "label": "cat1_0",
+          "dx": 0.04286,
+          "dy": -0.00609
+        },
+        {
+          "label": "cat0_1",
+          "dx": -0.0133,
+          "dy": -0.05126
+        },
+        {
+          "label": "cat2_0",
+          "dx": -0.04636,
+          "dy": 0.01959
+        },
+        {
+          "label": "cat0_0",
+          "dx": -0.04203,
+          "dy": 0.01126
+        },
+        {
+          "label": "cat2_1",
+          "dx": -0.00773,
+          "dy": 0.03215
+        },
+        {
+          "label": "cat1_1",
+          "dx": -0.02302,
+          "dy": -0.03987
+        }
+      ]
+    },
+    {
+      "seed": 220,
+      "recipe": "jitter",
+      "source": "classify_objects_semantic/42.json",
+      "source_sha256": "a96f3afbe4b54dbce54e2db7c0aa9b5bc29bb36fa9d39380b74b40eed1fdbe59",
+      "layout_sha256": "39a6ef2738ab8e41bc23dd76e66bbb6f11e4b3738f90267b55e7fbef244d7209",
+      "offsets": [
+        {
+          "label": "cat1_0",
+          "dx": 0.01643,
+          "dy": -0.02805
+        },
+        {
+          "label": "cat0_1",
+          "dx": -0.0056,
+          "dy": -0.04032
+        },
+        {
+          "label": "cat2_0",
+          "dx": -0.00269,
+          "dy": -0.03672
+        },
+        {
+          "label": "cat0_0",
+          "dx": -0.02804,
+          "dy": -0.01292
+        },
+        {
+          "label": "cat2_1",
+          "dx": -0.04326,
+          "dy": -0.03628
+        },
+        {
+          "label": "cat1_1",
+          "dx": -0.01125,
+          "dy": 0.04453
+        }
+      ]
+    },
+    {
+      "seed": 221,
+      "recipe": "jitter",
+      "source": "classify_objects_semantic/44.json",
+      "source_sha256": "82a047d18f441c812d9e066effeed8df1227f419646b52dabda84949e727a5e6",
+      "layout_sha256": "33a12a1325a13ac7de151374d64ea2a46ff0ca59d747e59cf14e59cce480c1cf",
+      "offsets": [
+        {
+          "label": "cat2_0",
+          "dx": 0.007,
+          "dy": 0.05907
+        },
+        {
+          "label": "cat2_1",
+          "dx": -0.03579,
+          "dy": -0.02927
+        },
+        {
+          "label": "cat0_0",
+          "dx": -0.00403,
+          "dy": -0.03072
+        },
+        {
+          "label": "cat0_1",
+          "dx": -0.01484,
+          "dy": 0.05301
+        },
+        {
+          "label": "cat1_1",
+          "dx": 0.02073,
+          "dy": -0.03245
+        },
+        {
+          "label": "cat1_0",
+          "dx": 0.02906,
+          "dy": 0.03867
+        }
+      ]
+    },
+    {
+      "seed": 222,
+      "recipe": "jitter",
+      "source": "classify_objects_semantic/44.json",
+      "source_sha256": "82a047d18f441c812d9e066effeed8df1227f419646b52dabda84949e727a5e6",
+      "layout_sha256": "2cccefd4d0e00ffcd92b2a40a8ab0663abfbc09a11fe77314479f0aec5323541",
+      "offsets": [
+        {
+          "label": "cat2_0",
+          "dx": -0.03529,
+          "dy": 0.01218
+        },
+        {
+          "label": "cat2_1",
+          "dx": 0.02997,
+          "dy": -0.0439
+        },
+        {
+          "label": "cat0_0",
+          "dx": 0.02775,
+          "dy": -0.03439
+        },
+        {
+          "label": "cat0_1",
+          "dx": -0.05313,
+          "dy": 0.02508
+        },
+        {
+          "label": "cat1_1",
+          "dx": 0.00904,
+          "dy": 0.04038
+        },
+        {
+          "label": "cat1_0",
+          "dx": 0.02965,
+          "dy": 0.05006
+        }
+      ]
+    },
+    {
+      "seed": 224,
+      "recipe": "jitter",
+      "source": "classify_objects_semantic/0.json",
+      "source_sha256": "d11ac5e14ab8fd9c8eee0c1cc827d7827b86b3cec4b97e496ef384470f171ff5",
+      "layout_sha256": "d7f2f8da40490e48413a4fe742f25daaa34ff452afe4a9856317b23493ed4cc5",
+      "offsets": [
+        {
+          "label": "cat1_0",
+          "dx": 0.02335,
+          "dy": 0.02311
+        },
+        {
+          "label": "cat2_2",
+          "dx": 0.01037,
+          "dy": 0.05404
+        },
+        {
+          "label": "cat1_1",
+          "dx": -0.04155,
+          "dy": -0.0153
+        },
+        {
+          "label": "cat0_2",
+          "dx": -0.0212,
+          "dy": 0.03387
+        },
+        {
+          "label": "cat0_1",
+          "dx": -0.03415,
+          "dy": -0.03653
+        },
+        {
+          "label": "cat0_0",
+          "dx": -0.02916,
+          "dy": -0.02473
+        },
+        {
+          "label": "cat2_1",
+          "dx": 0.03444,
+          "dy": -0.00585
+        },
+        {
+          "label": "cat2_0",
+          "dx": 0.00572,
+          "dy": -0.03215
+        }
+      ]
+    }
+  ],
+  "jitter_sources": "jitter_sources/<n>.json: verbatim official classify_objects_<n>.json kept only as the source of jitters; not an eval seed (seed n itself failed reset validity)"
+}

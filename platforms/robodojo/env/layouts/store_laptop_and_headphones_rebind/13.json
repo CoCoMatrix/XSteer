@@ -1,0 +1,417 @@
+{
+  "Rigid": {
+    "headset": [
+      {
+        "category": "headset",
+        "category_idx": 4,
+        "group": null,
+        "xlim": [
+          -0.4,
+          0.4
+        ],
+        "ylim": [
+          -0.25,
+          0.0
+        ],
+        "zlim": null,
+        "qpos": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "rotate_deg": 30,
+        "rotate_rand": true,
+        "relative_plane": "Table",
+        "place_tag": null,
+        "margin": 0.01,
+        "check_mode": "bbox",
+        "need_check_stable": true,
+        "label": "headset",
+        "default_pos": [
+          0.030216459099102984,
+          -0.23410989498689483,
+          0.7933745037512158
+        ],
+        "default_ori": [
+          -0.6498006340118381,
+          0.7525469882049943,
+          0.08205826218936192,
+          -0.06854639441916291
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "physics": {
+          "mass": 0.25,
+          "friction": 0.45,
+          "size": [
+            0.1689761439181249,
+            0.07302029097904017,
+            0.198
+          ],
+          "type": "rigid"
+        },
+        "visual": {}
+      }
+    ]
+  },
+  "Geometry": {
+    "laptop_stand": [
+      {
+        "category": "laptop_stand",
+        "category_idx": 1,
+        "group": null,
+        "xlim": [
+          0.04,
+          0.09
+        ],
+        "ylim": [
+          0.02,
+          0.02
+        ],
+        "zlim": null,
+        "qpos": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "rotate_deg": [
+          -10,
+          0
+        ],
+        "rotate_rand": true,
+        "relative_plane": "Table",
+        "place_tag": null,
+        "margin": 0.01,
+        "check_mode": "bbox",
+        "need_check_stable": true,
+        "label": "laptop_stand",
+        "default_pos": [
+          0.049409496251026766,
+          0.019771052441842314,
+          0.804500356355608
+        ],
+        "default_ori": [
+          0.9971628921417998,
+          -0.0008599263818625041,
+          0.0005661496725938692,
+          -0.07526690199926878
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "physics": {
+          "mass": 0.85,
+          "friction": 1.0,
+          "size": [
+            0.3172,
+            0.1269,
+            0.056
+          ],
+          "type": "geometry"
+        },
+        "visual": {}
+      }
+    ],
+    "vertical_laptop_storage_rack": [
+      {
+        "category": "vertical_laptop_storage_rack",
+        "category_idx": 0,
+        "group": null,
+        "xlim": [
+          0.3,
+          0.35
+        ],
+        "ylim": [
+          -0.15,
+          -0.05
+        ],
+        "zlim": [
+          0.025,
+          0.025
+        ],
+        "qpos": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "rotate_deg": [
+          75,
+          105
+        ],
+        "rotate_rand": true,
+        "relative_plane": "Table",
+        "place_tag": null,
+        "margin": 0.01,
+        "check_mode": "bbox",
+        "need_check_stable": true,
+        "label": "vertical_laptop_storage_rack",
+        "default_pos": [
+          0.34305731893450137,
+          -0.07940631035236986,
+          0.79
+        ],
+        "default_ori": [
+          0.6947974954748722,
+          0.0,
+          0.0,
+          0.7192054228673787
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "physics": {
+          "mass": 0.85,
+          "friction": 0.45,
+          "type": "geometry"
+        },
+        "visual": {}
+      }
+    ],
+    "headset_stand": [
+      {
+        "category": "headset_stand",
+        "category_idx": 0,
+        "group": null,
+        "xlim": [
+          -0.35,
+          -0.25
+        ],
+        "ylim": [
+          -0.02,
+          0.05
+        ],
+        "zlim": null,
+        "qpos": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "rotate_deg": [
+          0,
+          30
+        ],
+        "rotate_rand": true,
+        "relative_plane": "Table",
+        "place_tag": null,
+        "margin": 0.01,
+        "check_mode": "bbox",
+        "need_check_stable": true,
+        "label": "stand",
+        "default_pos": [
+          -0.34705813532270574,
+          -0.0008952146445423978,
+          0.9025000000000001
+        ],
+        "default_ori": [
+          0.9989683016372712,
+          0.0,
+          0.0,
+          0.045412909221341835
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "physics": {
+          "mass": 0.85,
+          "friction": 0.45,
+          "size": [
+            0.178355014162335,
+            0.10429502245117392,
+            0.275
+          ],
+          "type": "geometry"
+        },
+        "visual": {}
+      }
+    ],
+    "camera_stand": [
+      {
+        "category": "camera_stand",
+        "category_idx": 0,
+        "group": null,
+        "xlim": [
+          0.0,
+          0.0
+        ],
+        "ylim": [
+          -0.47,
+          -0.47
+        ],
+        "zlim": [
+          0.715,
+          0.715
+        ],
+        "qpos": [
+          0.707,
+          -0.707,
+          0.0,
+          0.0
+        ],
+        "rotate_deg": 0,
+        "rotate_rand": false,
+        "relative_plane": "Ground",
+        "place_tag": null,
+        "margin": 0.01,
+        "check_mode": "bbox",
+        "need_check_stable": true,
+        "label": "camera_stand",
+        "default_pos": [
+          0.0,
+          -0.47,
+          0.765
+        ],
+        "default_ori": [
+          0.707,
+          -0.707,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "physics": {
+          "type": "geometry"
+        },
+        "visual": {}
+      }
+    ]
+  },
+  "Articulation": {
+    "laptop": [
+      {
+        "category": "laptop",
+        "category_idx": 0,
+        "group": null,
+        "xlim": [
+          -0.05,
+          0.05
+        ],
+        "ylim": [
+          -0.08,
+          -0.08
+        ],
+        "zlim": [
+          0.02,
+          0.02
+        ],
+        "qpos": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "rotate_deg": 0,
+        "rotate_rand": false,
+        "relative_plane": "laptop_stand/laptop_stand/0",
+        "place_tag": null,
+        "margin": 0.01,
+        "check_mode": "none",
+        "need_check_stable": true,
+        "label": "laptop",
+        "default_pos": [
+          0.035068029756093355,
+          -0.05887715464741202,
+          0.8546466730039706
+        ],
+        "default_ori": [
+          0.9971628923162055,
+          -0.0008599263890639867,
+          0.0005661496747595418,
+          -0.07526689968857889
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "physics": {
+          "mass": 0.1,
+          "friction": 0.45,
+          "type": "articulation"
+        },
+        "visual": {}
+      }
+    ]
+  },
+  "Room": {
+    "default": "Simple_Room_nolight",
+    "default_pos": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "default_rot": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "scale": [
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  "Table": {
+    "default": "material_0122",
+    "scale": [
+      1.4,
+      1.1,
+      0.05
+    ],
+    "default_pos": [
+      0.0,
+      -0.05,
+      0.74
+    ],
+    "default_ori": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "Ground": {
+    "geometry": "cube",
+    "thickness": 0.1,
+    "axis": "Z",
+    "default_pos": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "materials": {
+      "type": "mdl",
+      "default": "material_0564",
+      "random": false
+    },
+    "physics_material": {
+      "static_friction": 1.0,
+      "dynamic_friction": 1.0,
+      "restitution": 0.0,
+      "friction_combine_mode": "multiply",
+      "restitution_combine_mode": "multiply",
+      "compliant_contact_stiffness": 0.0,
+      "compliant_contact_damping": 0.0
+    }
+  },
+  "Background": {
+    "intensity": 1000,
+    "category_name": "brown_photostudio_02_4k.hdr"
+  }
+}

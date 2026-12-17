@@ -1,0 +1,105 @@
+{
+  "revision": "1127bda94f172d757386945af3eb3a6754d1a4e6",
+  "files": [
+    {
+      "rfilename": "Assets/Eval_Layout/RoboDojo/arx_x5/0/deposit_coin_0.json",
+      "blobId": "f4cb658fc64a19560c86dd2f3358a928d479165e",
+      "size": 5648,
+      "lfs": {
+        "sha256": "53bd0820af9e5a8156e3ad0689f6ebbf40c28189c04991fb31d1d57ab3037f5f",
+        "size": 5648,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Eval_Layout/RoboDojo/arx_x5/0/deposit_coin_1.json",
+      "blobId": "3737287832fe54e2edeccbd1e3cdae898804b75a",
+      "size": 5652,
+      "lfs": {
+        "sha256": "961bd18257ec84fee9d25172c5c715652500f474c725995b16aa6df687b92160",
+        "size": 5652,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Geometry/piggy_bank/00000/metadata.json",
+      "blobId": "50c7ea808506c346f0013f1ddbb9acc37b360913",
+      "size": 5955,
+      "lfs": {
+        "sha256": "ef09fef134af0e01e3f1bea2b388ce7393e60eb5adb69a80496d61f23a1701e5",
+        "size": 5955,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Geometry/piggy_bank/00000/object.usdz",
+      "blobId": "7d7ed92b9faa0666ec7a3c5b47e0ecc07e4685ec",
+      "size": 2310048,
+      "lfs": {
+        "sha256": "4961469bd9b9e6e9478e521ac094af13ce5827ebaedf311cad16ceec556b2b23",
+        "size": 2310048,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Geometry/vertical_coin_stand/00000/description.json",
+      "blobId": "1d89ff7bccadd7a8155bae2e4ca8a6de43c8b112",
+      "size": 7779,
+      "lfs": {
+        "sha256": "4eda447a2fca356864b743f0637c33689241734f5f4ca395ed7249ea24203b2c",
+        "size": 7779,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Geometry/vertical_coin_stand/00000/metadata.json",
+      "blobId": "6a6faf854f26e1ab04c21f5504753331f46b6cd4",
+      "size": 4082,
+      "lfs": {
+        "sha256": "31d918bc1405a5e4fd420b58dfe8a9087929825032ca7775728b24d4ad5bbdb0",
+        "size": 4082,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Geometry/vertical_coin_stand/00000/object.usdz",
+      "blobId": "87a9020bec7c51d21f5525cdedf3ba3899288997",
+      "size": 30341763,
+      "lfs": {
+        "sha256": "2a05b14c0654972c2ab5df5b8374a418ff10d7fd6529329558b0f80e43b49666",
+        "size": 30341763,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/coin/00000/description.json",
+      "blobId": "4de5e8e2e4ab2c2834046747a6874a29300b05a9",
+      "size": 6681,
+      "lfs": {
+        "sha256": "f750edf5f73e672dd07e3889d62f9e244f9226385eac8dfc8951ccbe7b3a1622",
+        "size": 6681,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/coin/00000/metadata.json",
+      "blobId": "506eeccf0e39d01e67391f6954d54f1575018544",
+      "size": 4325,
+      "lfs": {
+        "sha256": "d88a65b435aae1019b376a6fafde7bf6e0bc97151032bcce985ee6b3bc887c9f",
+        "size": 4325,
+        "pointerSize": 129
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/coin/00000/object.usdz",
+      "blobId": "98f23f8ddf58812e214ce47dd5e3d539e2c235f7",
+      "size": 200175,
+      "lfs": {
+        "sha256": "4934dc1e932d5bc8db4bb0c7877cbc04c523fdaed4da4442446299caecebc866",
+        "size": 200175,
+        "pointerSize": 131
+      }
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "revision": "1127bda94f172d757386945af3eb3a6754d1a4e6",
+  "scope": "Pilot layouts for pour_liquid_then_fasten_screw_composition: official pour_liquid_into_cup eval set 0 files 0 and 1, plus the one same-color nut/bolt pair from fasten_screws, copied with its official pose. Pour objects unchanged. Not held-out.",
+  "layouts": [
+    {
+      "pilot_seed": 0,
+      "base": "Eval_Layout/RoboDojo/arx_x5/0/pour_liquid_into_cup_0.json",
+      "base_sha256": "99d7b7cba10a7926e00eb2ad117a2e7ce812afd8876239f692acc6bea54bfc9c",
+      "added": [
+        {
+          "from": "Eval_Layout/RoboDojo/arx_x5/0/fasten_screws_1.json",
+          "source_sha256": "fb65645ae483f85a8738a73b4ab370cb3bd71508a968292c217967c882e3778b",
+          "copied": [
+            "nut0 -> nut",
+            "bolt0 -> bolt"
+          ],
+          "color_index": 2
+        }
+      ],
+      "layout_sha256": "df0202ee8df453dc1ca2f26740d2d7785ab5c9f4176b83f5d4afad01aeb16021"
+    },
+    {
+      "pilot_seed": 1,
+      "base": "Eval_Layout/RoboDojo/arx_x5/0/pour_liquid_into_cup_1.json",
+      "base_sha256": "3e23645e53661268fd26382d3ae6810d8b497543ed91481eba71e9ded1feeee0",
+      "added": [
+        {
+          "from": "Eval_Layout/RoboDojo/arx_x5/0/fasten_screws_0.json",
+          "source_sha256": "13ee331afd5590012692ef274ec8eb7923087799a2311f35f8302865e2dd1dee",
+          "copied": [
+            "nut0 -> nut",
+            "bolt0 -> bolt"
+          ],
+          "color_index": 2
+        }
+      ],
+      "layout_sha256": "04ab0bb783c926a991cf1124f3bb88c607484d2cf4dd4a941181d0f86a65e5bb"
+    }
+  ]
+}

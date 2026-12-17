@@ -1,0 +1,8 @@
+# Full native environments, pinned source revisions and assets: env/install.sh
+name: xsteer-libero-core
+channels: [conda-forge]
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+      - -e ../../..[dev,canvas]

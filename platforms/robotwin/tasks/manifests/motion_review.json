@@ -1,0 +1,49 @@
+{
+  "RT-MOT-001": [
+    "release-fan",
+    "release-fan-mirror",
+    "release-fan-direct"
+  ],
+  "RT-MOT-002": [
+    "final-cards",
+    "final-cards-mirror",
+    "v14-cards-far-direct"
+  ],
+  "RT-MOT-003": [
+    "release-drawer",
+    "release-drawer-mirror",
+    "release-drawer-direct"
+  ],
+  "RT-MOT-004": [
+    "final-tray",
+    "final-tray-mirror",
+    "v3-tray-wrong"
+  ],
+  "RT-MOT-005": [
+    "release-switch",
+    "release-switch-mirror",
+    "release-switch-direct"
+  ],
+  "RT-MOT-006": [
+    "final-seal",
+    "final-seal-mirror",
+    "v9-seal-direct",
+    "v9-seal-open-direct",
+    "v11-seal-alternative"
+  ],
+  "RT-MOT-007": [
+    "final-phone",
+    "v5-phone-wrong",
+    "final-phone-open-direct"
+  ],
+  "RT-MOT-008": [
+    "final-shoe",
+    "v6-shoe-wrong",
+    "final-shoe-open-direct"
+  ],
+  "RT-MOT-009": [
+    "final-hammer",
+    "final-hammer-direct",
+    "final-hammer-open-direct"
+  ]
+}

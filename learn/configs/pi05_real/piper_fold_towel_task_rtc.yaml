@@ -1,0 +1,12 @@
+# Dual Piper, fold the towel, baseline: task text only (no canvas, no subtask), trained with
+# real-time chunking (a random inference delay of 0-10 steps; see rtc_model.py).
+platform: piper
+condition: task
+rtc_max_delay: 10
+steps: 20000
+batch: 64
+devices: 8
+save_every: 5000
+seed: 42
+read_workers: 16
+prefetch: 2

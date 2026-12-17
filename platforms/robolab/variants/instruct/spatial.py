@@ -1,0 +1,7 @@
+"""Instruct/Spatial entries of the RoboLab scenes (see scenes.py)."""
+
+from ._common import build_split
+
+
+def build():
+    return build_split("spatial")

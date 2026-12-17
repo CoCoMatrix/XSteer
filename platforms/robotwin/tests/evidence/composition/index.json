@@ -1,0 +1,191 @@
+{
+  "entries": [
+    {
+      "entry_id": "RT-COMP-001",
+      "seed": 100000,
+      "instruction": "First, place the mouse on its pad; then press the stapler; finally place the phone on its stand. Complete each operation before starting the next.",
+      "passed": true,
+      "initial_physics_sha256": "91bd97091ebba255bd373c8b163e9c4e501f2d20bb160d9e4491c33deec30b8f",
+      "directory": "<workspace>/robotwin-instruct-runs/composition/review-package/RT-COMP-001",
+      "video_frames": 593,
+      "fps": 10.0,
+      "video_sha256": "25eca1c18fab94f7bff4b633d26a541103d911ca4df1bd39233f89d6ba17f70b",
+      "source_commit": "1d177065c12380b2dcb1e734496e4d4078cdfc32",
+      "runtime_source_matches": true,
+      "all_archived_source_files_match_current": true,
+      "relative_directory": "RT-COMP-001"
+    },
+    {
+      "entry_id": "RT-COMP-001-B",
+      "seed": 100000,
+      "instruction": "First, place the phone on its stand; then press the stapler; finally place the mouse on its pad. Complete each operation before starting the next.",
+      "passed": true,
+      "initial_physics_sha256": "91bd97091ebba255bd373c8b163e9c4e501f2d20bb160d9e4491c33deec30b8f",
+      "directory": "<workspace>/robotwin-instruct-runs/composition/review-package/RT-COMP-001-B",
+      "video_frames": 593,
+      "fps": 10.0,
+      "video_sha256": "59d8968695811dcfc08175211dc79fac14557a4d412d72e20c7fb700a5369f6b",
+      "source_commit": "1d177065c12380b2dcb1e734496e4d4078cdfc32",
+      "runtime_source_matches": true,
+      "all_archived_source_files_match_current": true,
+      "relative_directory": "RT-COMP-001-B"
+    },
+    {
+      "entry_id": "RT-COMP-002",
+      "seed": 100000,
+      "instruction": "First, place the empty cup on its coaster; then press the switch to its target position; finally place the bowl on the plate. Complete each operation before starting the next.",
+      "passed": true,
+      "initial_physics_sha256": "d6738a76afb2dffb55582cea72b177cbfa22cc722c5ffcae20c1bce51112d24c",
+      "directory": "<workspace>/robotwin-instruct-runs/composition/review-package/RT-COMP-002",
+      "video_frames": 612,
+      "fps": 10.0,
+      "video_sha256": "0d447efdba8e4faa8eff121087777dad0b678d778b0142469d777a0e6c232fed",
+      "source_commit": "1d177065c12380b2dcb1e734496e4d4078cdfc32",
+      "runtime_source_matches": true,
+      "all_archived_source_files_match_current": true,
+      "relative_directory": "RT-COMP-002"
+    },
+    {
+      "entry_id": "RT-COMP-002-B",
+      "seed": 100000,
+      "instruction": "First, place the bowl on the plate; then press the switch to its target position; finally place the empty cup on its coaster. Complete each operation before starting the next.",
+      "passed": true,
+      "initial_physics_sha256": "d6738a76afb2dffb55582cea72b177cbfa22cc722c5ffcae20c1bce51112d24c",
+      "directory": "<workspace>/robotwin-instruct-runs/composition/review-package/RT-COMP-002-B",
+      "video_frames": 612,
+      "fps": 10.0,
+      "video_sha256": "cc99466d3063d60926e134f481e039f8f6be511244d2200860d80e8daef66e35",
+      "source_commit": "1d177065c12380b2dcb1e734496e4d4078cdfc32",
+      "runtime_source_matches": true,
+      "all_archived_source_files_match_current": true,
+      "relative_directory": "RT-COMP-002-B"
+    },
+    {
+      "entry_id": "RT-COMP-003",
+      "seed": 100000,
+      "instruction": "First, pass the block from the left gripper to the right gripper and place it on the blue platform; then press the bell; finally place the mouse on its pad. Complete each operation before starting the next.",
+      "passed": true,
+      "initial_physics_sha256": "fc619e13b67f2c9aa5e603478cce558c0f31930b41a495d3095dd6f59d5778ff",
+      "directory": "<workspace>/robotwin-instruct-runs/composition/review-package/RT-COMP-003",
+      "video_frames": 788,
+      "fps": 10.0,
+      "video_sha256": "a9dc14c56a610bb8dcdc04bd0ea0b85e9d38ff9894ca61502f28fde1f6192ad6",
+      "source_commit": "1d177065c12380b2dcb1e734496e4d4078cdfc32",
+      "runtime_source_matches": true,
+      "all_archived_source_files_match_current": true,
+      "relative_directory": "RT-COMP-003"
+    },
+    {
+      "entry_id": "RT-COMP-003-B",
+      "seed": 100000,
+      "instruction": "First, place the mouse on its pad; then press the bell; finally pass the block from the left gripper to the right gripper and place it on the blue platform. Complete each operation before starting the next.",
+      "passed": true,
+      "initial_physics_sha256": "fc619e13b67f2c9aa5e603478cce558c0f31930b41a495d3095dd6f59d5778ff",
+      "directory": "<workspace>/robotwin-instruct-runs/composition/review-package/RT-COMP-003-B",
+      "video_frames": 788,
+      "fps": 10.0,
+      "video_sha256": "1b7ce67383a468e2ce31de78d2b36f23e19d6ac6370fe22532ab0643eebff208",
+      "source_commit": "1d177065c12380b2dcb1e734496e4d4078cdfc32",
+      "runtime_source_matches": true,
+      "all_archived_source_files_match_current": true,
+      "relative_directory": "RT-COMP-003-B"
+    },
+    {
+      "entry_id": "RT-COMP-004",
+      "seed": 100000,
+      "instruction": "First, open the drawer and put the Rubik's cube inside; then press the switch to its target position; finally place the bowl on the plate. Complete each operation before starting the next.",
+      "passed": true,
+      "initial_physics_sha256": "ceb754983c2f5a9fb58d74e30f6ba82144d4a0acbffe25b7a1746f6ccc86c7ab",
+      "directory": "<workspace>/robotwin-instruct-runs/composition/review-package/RT-COMP-004",
+      "video_frames": 869,
+      "fps": 10.0,
+      "video_sha256": "f143fe5734de7bcaceb5dc5bce022072d3360f09e39508df8b4dc20dbce0e93f",
+      "source_commit": "1d177065c12380b2dcb1e734496e4d4078cdfc32",
+      "runtime_source_matches": true,
+      "all_archived_source_files_match_current": true,
+      "relative_directory": "RT-COMP-004"
+    },
+    {
+      "entry_id": "RT-COMP-004-B",
+      "seed": 100000,
+      "instruction": "First, place the bowl on the plate; then press the switch to its target position; finally open the drawer and put the Rubik's cube inside. Complete each operation before starting the next.",
+      "passed": true,
+      "initial_physics_sha256": "ceb754983c2f5a9fb58d74e30f6ba82144d4a0acbffe25b7a1746f6ccc86c7ab",
+      "directory": "<workspace>/robotwin-instruct-runs/composition/review-package/RT-COMP-004-B",
+      "video_frames": 828,
+      "fps": 10.0,
+      "video_sha256": "f2f0183c7b3de86cf0fe44428b2ff3186dd5ea399d450ab1580448bda0e415eb",
+      "source_commit": "1d177065c12380b2dcb1e734496e4d4078cdfc32",
+      "runtime_source_matches": true,
+      "all_archived_source_files_match_current": true,
+      "relative_directory": "RT-COMP-004-B"
+    }
+  ],
+  "pairs": [
+    {
+      "task_id": "RT-COMP-001",
+      "same_initial_physics": true,
+      "both_orders_solved": true,
+      "cross_order_rejected": true
+    },
+    {
+      "task_id": "RT-COMP-002",
+      "same_initial_physics": true,
+      "both_orders_solved": true,
+      "cross_order_rejected": true
+    },
+    {
+      "task_id": "RT-COMP-003",
+      "same_initial_physics": true,
+      "both_orders_solved": true,
+      "cross_order_rejected": true
+    },
+    {
+      "task_id": "RT-COMP-004",
+      "same_initial_physics": true,
+      "both_orders_solved": true,
+      "cross_order_rejected": true
+    }
+  ],
+  "single_stage_controls": [
+    {
+      "entry_id": "RT-COMP-004",
+      "stage": 0,
+      "passed": true,
+      "same_initial_physics": true,
+      "directory": "<workspace>/robotwin-instruct-runs/composition/review-package/drawer-single-0",
+      "relative_directory": "drawer-single-0",
+      "video_frames": 424,
+      "fps": 10.0,
+      "video_sha256": "77807bcacbfcf1c73311f3030480033802aee1e72a4c80d8754f40ae85514595",
+      "all_archived_source_files_match_current": true
+    },
+    {
+      "entry_id": "RT-COMP-004",
+      "stage": 2,
+      "passed": true,
+      "same_initial_physics": true,
+      "directory": "<workspace>/robotwin-instruct-runs/composition/review-package/drawer-single-2",
+      "relative_directory": "drawer-single-2",
+      "video_frames": 237,
+      "fps": 10.0,
+      "video_sha256": "d6f23255ded73cbef955db0b76f47adc35180f5e25b7acf6bc132a41caf4840d",
+      "all_archived_source_files_match_current": true
+    }
+  ],
+  "standard_check": {
+    "entries": 8,
+    "solved_seeds": 16,
+    "passed": true,
+    "source_archive_sha256": "f8e5fa5e9b2d178b269a07e1904628310a6c3ffd174c0574517b546726fc2ad8",
+    "follow_up": "Native Composition checker fields were added to adapter snapshots afterward; all eight final videos test the updated snapshots. A current-revision check_task follow-up for RT-COMP-004-B is recorded separately.",
+    "follow_up_report": "check-snapshot-final.json",
+    "follow_up_passed": true,
+    "source_archive": "<workspace>/robotwin-instruct-runs/composition/check-final-v1/sources.zip",
+    "changed_archived_files_after_standard_run": [
+      "platforms/robotwin/adapter.py"
+    ]
+  },
+  "formal_acceptance": false,
+  "full_d0_verified": false
+}

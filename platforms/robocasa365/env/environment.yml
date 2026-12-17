@@ -1,0 +1,15 @@
+# Full setup (including macros and kitchen assets):
+# bash platforms/robocasa365/env/install.sh <install-dir>
+name: xsteer-robocasa365
+channels: [conda-forge]
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+      - -e ../../..[dev,canvas]
+      - robocasa @ git+https://github.com/robocasa/robocasa.git@425684d332f135f5b30a40b321f52d15a0fe9250
+      - robosuite @ git+https://github.com/ARISE-Initiative/robosuite.git@5ce6643f3092639d08f7b0f90ed1c6a84f50552c
+      - mujoco==3.3.1
+      - numpy==2.2.5
+      - pyarrow==25.0.1
+      - Pillow==12.3.0

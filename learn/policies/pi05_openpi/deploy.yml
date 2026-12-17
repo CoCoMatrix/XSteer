@@ -1,0 +1,4 @@
+# Requires the unified PolicyModel API OpenPI, xsteer and xsteer_learn (learn/) in the model environment.
+# Set checkpoint to the final numbered Orbax directory with training_contract.json in its parent.
+checkpoint: null
+replan_steps: 5

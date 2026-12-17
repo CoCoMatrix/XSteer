@@ -1,0 +1,14 @@
+# SimpleICL fine-tuned on an XSteer platform (learn/src/xsteer_learn/methods/simpleicl).
+# Runs in the SimpleICL environment with xsteer and xsteer_learn installed. Override with --set key=value.
+platform: libero          # libero | robocasa365 | robotwin
+simpleicl_src: <path/to/simple-icl/sim/src>
+wan_model_dir: <path/to/Wan2.2-TI2V-5B>
+run_dir: <path/to/run>         # the training output_dir: config.yaml and dataset_stats.json
+checkpoint: <path/to/run/checkpoints/weights/step_XXXXXX.pt>
+# Optional instruction -> demo video table (build_demos.py) for entries without a demo of their own.
+demos: null
+device: cuda
+# Upstream eval: 10 flow steps, horizon 32. Execute 8 of 32 per inference (LIBERO tasks are short).
+replan_steps: 8
+num_inference_steps: 10
+seed: 0

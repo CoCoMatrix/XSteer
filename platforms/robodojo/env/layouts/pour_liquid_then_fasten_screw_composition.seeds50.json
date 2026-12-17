@@ -1,0 +1,397 @@
+{
+  "revision": "1127bda94f172d757386945af3eb3a6754d1a4e6",
+  "scope": "Extra layouts for the 50-seed entry: official pour_liquid_into_cup eval set 0 file <seed> plus the one same-color nut/bolt pair from fasten_screws, built as the pilot files.",
+  "layouts": [
+    {
+      "pilot_seed": 2,
+      "base": "Eval_Layout/RoboDojo/arx_x5/0/pour_liquid_into_cup_2.json",
+      "base_sha256": "c38d9351c0d27858a45232fe5dc497d3a649fa2aa957f65aae5f66c47158c3a3",
+      "added": [
+        {
+          "from": "Eval_Layout/RoboDojo/arx_x5/0/fasten_screws_0.json",
+          "source_sha256": "13ee331afd5590012692ef274ec8eb7923087799a2311f35f8302865e2dd1dee",
+          "copied": [
+            "nut0 -> nut",
+            "bolt0 -> bolt"
+          ],
+          "color_index": 2
+        }
+      ],
+      "layout_sha256": "784141e094cf9a5504d83f5c42a8d5dec7ef520f7cf4a9b1be8037506301cbaa"
+    },
+    {
+      "pilot_seed": 3,
+      "base": "Eval_Layout/RoboDojo/arx_x5/0/pour_liquid_into_cup_3.json",
+      "base_sha256": "424595e53077cb2ca4e3d332cf5e3b32f0be39761b742472f3a2a7059ff83887",
+      "added": [
+        {
+          "from": "Eval_Layout/RoboDojo/arx_x5/0/fasten_screws_0.json",
+          "source_sha256": "13ee331afd5590012692ef274ec8eb7923087799a2311f35f8302865e2dd1dee",
+          "copied": [
+            "nut0 -> nut",
+            "bolt0 -> bolt"
+          ],
+          "color_index": 2
+        }
+      ],
+      "layout_sha256": "3d688d9b075357a05d326dde417c36fa7d036657bb06041349658f562ecd2a8a"
+    },
+    {
+      "pilot_seed": 4,
+      "base": "Eval_Layout/RoboDojo/arx_x5/0/pour_liquid_into_cup_4.json",
+      "base_sha256": "c6bb2fa2042a311fbeb6f451be93bbc93e6d2a869421f3d77d10339a6213e529",
+      "added": [
+        {
+          "from": "Eval_Layout/RoboDojo/arx_x5/0/fasten_screws_1.json",
+          "source_sha256": "fb65645ae483f85a8738a73b4ab370cb3bd71508a968292c217967c882e3778b",
+          "copied": [
+            "nut0 -> nut",
+            "bolt0 -> bolt"
+          ],
+          "color_index": 2
+        }
+      ],
+      "layout_sha256": "e90edb4363864f33fd970dbf4618501c7ee353db468ac0e586a6c61649392148"
+    },
+    {
+      "pilot_seed": 5,
+      "base": "Eval_Layout/RoboDojo/arx_x5/0/pour_liquid_into_cup_5.json",
+      "base_sha256": "ff5bfa82d7d29361f8edb54710b6351fb21a86427719e83e43f4033264985e1f",
+      "added": [
+        {
+          "from": "Eval_Layout/RoboDojo/arx_x5/0/fasten_screws_0.json",
+          "source_sha256": "13ee331afd5590012692ef274ec8eb7923087799a2311f35f8302865e2dd1dee",
+          "copied": [
+            "nut0 -> nut",
+            "bolt0 -> bolt"
+          ],
+          "color_index": 2
+        }
+      ],
+      "layout_sha256": "ee97abf6057d6b5d7950f7187045415d390f2958d99278b5e06a0ee0f9baad64"
+    },
+    {
+      "pilot_seed": 6,
+      "base": "Eval_Layout/RoboDojo/arx_x5/0/pour_liquid_into_cup_6.json",
+      "base_sha256": "e469a2913bfc74e8c4b0f940417b76f86a04c612a7474cecdf068f059fac1bba",
+      "added": [
+        {
+          "from": "Eval_Layout/RoboDojo/arx_x5/0/fasten_screws_3.json",
+          "source_sha256": "5d48211720e3285f6f3759b5bb8091a4fc38c6aa8d693eecb89551e9af843681",
+          "copied": [
+            "nut1 -> nut",
+            "bolt1 -> bolt"
+          ],
+          "color_index": 0
+        }
+      ],
+      "layout_sha256": "aaa102208d0ae3a8a1b023100e1247ddcf716d601165855ea2d4d6602ac698f6"
+    },
+    {
+      "pilot_seed": 7,
+      "base": "Eval_Layout/RoboDojo/arx_x5/0/pour_liquid_into_cup_7.json",
+      "base_sha256": "2684f0c7d2a2ed1c47893fd1a74501d2b3e41e0b153c9831468fb5c78ec24a14",
+      "added": [
+        {
+          "from": "Eval_Layout/RoboDojo/arx_x5/0/fasten_screws_3.json",
+          "source_sha256": "5d48211720e3285f6f3759b5bb8091a4fc38c6aa8d693eecb89551e9af843681",
+          "copied": [
+            "nut1 -> nut",
+            "bolt1 -> bolt"
+          ],
+          "color_index": 0
+        }
+      ],
+      "layout_sha256": "226ac427785fae87fba7d4d1d6aafcabb8475280efa1d72cf26e2de509c62ff2"
+    },
+    {
+      "pilot_seed": 8,
+      "base": "Eval_Layout/RoboDojo/arx_x5/0/pour_liquid_into_cup_8.json",
+      "base_sha256": "55e1c92072b99381f5416dbbb78deffaec9880813285d16933984998d55bb4fb",
+      "added": [
+        {
+          "from": "Eval_Layout/RoboDojo/arx_x5/0/fasten_screws_0.json",
+          "source_sha256": "13ee331afd5590012692ef274ec8eb7923087799a2311f35f8302865e2dd1dee",
+          "copied": [
+            "nut0 -> nut",
+            "bolt0 -> bolt"
+          ],
+          "color_index": 2
+        }
+      ],
+      "layout_sha256": "e78826dc668005130a8b96d562340172956223aa8ebfe5b88ed5d75a31669e4c"
+    },
+    {
+      "pilot_seed": 9,
+      "base": "Eval_Layout/RoboDojo/arx_x5/0/pour_liquid_into_cup_9.json",
+      "base_sha256": "a65133fc56d4289e6acaaa3ec1a1142b342dc433b7b0989c3205883a4358feac",
+      "added": [
+        {
+          "from": "Eval_Layout/RoboDojo/arx_x5/0/fasten_screws_3.json",
+          "source_sha256": "5d48211720e3285f6f3759b5bb8091a4fc38c6aa8d693eecb89551e9af843681",
+          "copied": [
+            "nut1 -> nut",
+            "bolt1 -> bolt"
+          ],
+          "color_index": 0
+        }
+      ],
+      "layout_sha256": "170385f842fff0fa6240450e68db5dec38f757ab566951ec6d8d0f0eefd7b821"
+    },
+    {
+      "pilot_seed": 10,
+      "base": "Eval_Layout/RoboDojo/arx_x5/0/pour_liquid_into_cup_10.json",
+      "base_sha256": "51012607222a01ce5d40980027cd43c62baf9486b8583f823857c30654dba9ba",
+      "added": [
+        {
+          "from": "Eval_Layout/RoboDojo/arx_x5/0/fasten_screws_3.json",
+          "source_sha256": "5d48211720e3285f6f3759b5bb8091a4fc38c6aa8d693eecb89551e9af843681",
+          "copied": [
+            "nut1 -> nut",
+            "bolt1 -> bolt"
+          ],
+          "color_index": 0
+        }
+      ],
+      "layout_sha256": "8ba622b1cabd04fc90902b1118f8a4ca7f415a69ac8258dbc925932bcd371600"
+    },
+    {
+      "pilot_seed": 11,
+      "base": "Eval_Layout/RoboDojo/arx_x5/0/pour_liquid_into_cup_11.json",
+      "base_sha256": "4187c17345bece4323bc1e45d0a775b6cb415b6d8745e1b05102673b6fc73657",
+      "added": [
+        {
+          "from": "Eval_Layout/RoboDojo/arx_x5/0/fasten_screws_1.json",
+          "source_sha256": "fb65645ae483f85a8738a73b4ab370cb3bd71508a968292c217967c882e3778b",
+          "copied": [
+            "nut0 -> nut",
+            "bolt0 -> bolt"
+          ],
+          "color_index": 2
+        }
+      ],
+      "layout_sha256": "dde2ab0f5c093afcd0dddf21eed523e8b811778afd4adac872ea2ebb85262d88"
+    },
+    {
+      "pilot_seed": 12,
+      "base": "Eval_Layout/RoboDojo/arx_x5/0/pour_liquid_into_cup_12.json",
+      "base_sha256": "06b6283a80d5ae951cf7f7d88b285a93fec76d57e5609b130195c3e22df815dc",
+      "added": [
+        {
+          "from": "Eval_Layout/RoboDojo/arx_x5/0/fasten_screws_0.json",
+          "source_sha256": "13ee331afd5590012692ef274ec8eb7923087799a2311f35f8302865e2dd1dee",
+          "copied": [
+            "nut0 -> nut",
+            "bolt0 -> bolt"
+          ],
+          "color_index": 2
+        }
+      ],
+      "layout_sha256": "ef45ba7c6cd9cd7abfe857bc5edd58b90b00dd5e1ae62b915e03a530546a213a"
+    },
+    {
+      "pilot_seed": 13,
+      "base": "Eval_Layout/RoboDojo/arx_x5/0/pour_liquid_into_cup_13.json",
+      "base_sha256": "b0026572f0e90bb2b3bb5d0d6de7f26b04654e5e56c739e11e588ace8d8c3cd9",
+      "added": [
+        {
+          "from": "Eval_Layout/RoboDojo/arx_x5/0/fasten_screws_0.json",
+          "source_sha256": "13ee331afd5590012692ef274ec8eb7923087799a2311f35f8302865e2dd1dee",
+          "copied": [
+            "nut0 -> nut",
+            "bolt0 -> bolt"
+          ],
+          "color_index": 2
+        }
+      ],
+      "layout_sha256": "0da0768f378a371238710ae0a0b9db49361abd86d152295f389b998df0462925"
+    },
+    {
+      "pilot_seed": 14,
+      "base": "Eval_Layout/RoboDojo/arx_x5/0/pour_liquid_into_cup_14.json",
+      "base_sha256": "ce9cc90974ee516a89be03949b185d5a1e16631c3fde236ebc1d63babed001aa",
+      "added": [
+        {
+          "from": "Eval_Layout/RoboDojo/arx_x5/0/fasten_screws_0.json",
+          "source_sha256": "13ee331afd5590012692ef274ec8eb7923087799a2311f35f8302865e2dd1dee",
+          "copied": [
+            "nut0 -> nut",
+            "bolt0 -> bolt"
+          ],
+          "color_index": 2
+        }
+      ],
+      "layout_sha256": "fda2374ed2feccacad33906dc4cc57072751fd65cee17765e0c89e15c71f2cc4"
+    },
+    {
+      "pilot_seed": 15,
+      "base": "Eval_Layout/RoboDojo/arx_x5/0/pour_liquid_into_cup_15.json",
+      "base_sha256": "b4dc06600c1c62b51f0c8549d94b4fce49c8a2a9155bac4289bdfbd663bafd73",
+      "added": [
+        {
+          "from": "Eval_Layout/RoboDojo/arx_x5/0/fasten_screws_0.json",
+          "source_sha256": "13ee331afd5590012692ef274ec8eb7923087799a2311f35f8302865e2dd1dee",
+          "copied": [
+            "nut0 -> nut",
+            "bolt0 -> bolt"
+          ],
+          "color_index": 2
+        }
+      ],
+      "layout_sha256": "8c58168900d406383b8b97505760f30e4e92cc8243c8170a4486ba138e6ecc32"
+    },
+    {
+      "pilot_seed": 16,
+      "base": "Eval_Layout/RoboDojo/arx_x5/0/pour_liquid_into_cup_16.json",
+      "base_sha256": "4530e858094f380a07b7593c53dea64b2e29360f71d77b9687d1d0b072d0032b",
+      "added": [
+        {
+          "from": "Eval_Layout/RoboDojo/arx_x5/0/fasten_screws_3.json",
+          "source_sha256": "5d48211720e3285f6f3759b5bb8091a4fc38c6aa8d693eecb89551e9af843681",
+          "copied": [
+            "nut1 -> nut",
+            "bolt1 -> bolt"
+          ],
+          "color_index": 0
+        }
+      ],
+      "layout_sha256": "0e76c9965ed6dfeb132269fec6cadb45c20794cac938d4149f7ff71539e015e4"
+    },
+    {
+      "pilot_seed": 17,
+      "base": "Eval_Layout/RoboDojo/arx_x5/0/pour_liquid_into_cup_17.json",
+      "base_sha256": "e9890c80eaee63e5ccf166ff110635d0741d79959c2b45337e6a70289ff77258",
+      "added": [
+        {
+          "from": "Eval_Layout/RoboDojo/arx_x5/0/fasten_screws_0.json",
+          "source_sha256": "13ee331afd5590012692ef274ec8eb7923087799a2311f35f8302865e2dd1dee",
+          "copied": [
+            "nut0 -> nut",
+            "bolt0 -> bolt"
+          ],
+          "color_index": 2
+        }
+      ],
+      "layout_sha256": "2a4af4e44c021d78fd6b4e50c0ed94d4f46fbeda22cab1e39fc1e356f02d8483"
+    },
+    {
+      "pilot_seed": 18,
+      "base": "Eval_Layout/RoboDojo/arx_x5/0/pour_liquid_into_cup_18.json",
+      "base_sha256": "27e1838870cceb9cdb6a76205e5101591ad01ac96cb1b057228221f25a2b9173",
+      "added": [
+        {
+          "from": "Eval_Layout/RoboDojo/arx_x5/0/fasten_screws_1.json",
+          "source_sha256": "fb65645ae483f85a8738a73b4ab370cb3bd71508a968292c217967c882e3778b",
+          "copied": [
+            "nut0 -> nut",
+            "bolt0 -> bolt"
+          ],
+          "color_index": 2
+        }
+      ],
+      "layout_sha256": "f287498db94b372f7651366470744b5eb9005b1af4956883ebb286fef0147529"
+    },
+    {
+      "pilot_seed": 19,
+      "base": "Eval_Layout/RoboDojo/arx_x5/0/pour_liquid_into_cup_19.json",
+      "base_sha256": "e35d42adced5d8e97fd4836d245ce601e5c4cd7e9f0e3cba5b8fcc0fd7089237",
+      "added": [
+        {
+          "from": "Eval_Layout/RoboDojo/arx_x5/0/fasten_screws_3.json",
+          "source_sha256": "5d48211720e3285f6f3759b5bb8091a4fc38c6aa8d693eecb89551e9af843681",
+          "copied": [
+            "nut1 -> nut",
+            "bolt1 -> bolt"
+          ],
+          "color_index": 0
+        }
+      ],
+      "layout_sha256": "3253b0fe878ae4d538061577e9360011df165ddc013c31b4e1bc6b95d5730829"
+    },
+    {
+      "pilot_seed": 20,
+      "base": "Eval_Layout/RoboDojo/arx_x5/0/pour_liquid_into_cup_20.json",
+      "base_sha256": "851d2768fb6f305e369c654e6d6aa285fe2c9a3490694ebca2d16868740a80ba",
+      "added": [
+        {
+          "from": "Eval_Layout/RoboDojo/arx_x5/0/fasten_screws_0.json",
+          "source_sha256": "13ee331afd5590012692ef274ec8eb7923087799a2311f35f8302865e2dd1dee",
+          "copied": [
+            "nut0 -> nut",
+            "bolt0 -> bolt"
+          ],
+          "color_index": 2
+        }
+      ],
+      "layout_sha256": "940c05f746d4222b371b393fce65fb9c74d27ca900a344af94320b5ddb76f94a"
+    },
+    {
+      "pilot_seed": 21,
+      "base": "Eval_Layout/RoboDojo/arx_x5/0/pour_liquid_into_cup_21.json",
+      "base_sha256": "2edebf6129fed76c3213dd183af43c88dedf33efd3b94e82326a44e16d411bfc",
+      "added": [
+        {
+          "from": "Eval_Layout/RoboDojo/arx_x5/0/fasten_screws_1.json",
+          "source_sha256": "fb65645ae483f85a8738a73b4ab370cb3bd71508a968292c217967c882e3778b",
+          "copied": [
+            "nut0 -> nut",
+            "bolt0 -> bolt"
+          ],
+          "color_index": 2
+        }
+      ],
+      "layout_sha256": "4afa82046a2ca11e899bf251ac0122deabe462e30baefd150f2962f057cc9e50"
+    },
+    {
+      "pilot_seed": 22,
+      "base": "Eval_Layout/RoboDojo/arx_x5/0/pour_liquid_into_cup_22.json",
+      "base_sha256": "2dbc052fb8d43a5002042049542d390e377c8834270e61d94e04f78c7528b6e2",
+      "added": [
+        {
+          "from": "Eval_Layout/RoboDojo/arx_x5/0/fasten_screws_0.json",
+          "source_sha256": "13ee331afd5590012692ef274ec8eb7923087799a2311f35f8302865e2dd1dee",
+          "copied": [
+            "nut0 -> nut",
+            "bolt0 -> bolt"
+          ],
+          "color_index": 2
+        }
+      ],
+      "layout_sha256": "afb6b1c77f21b28258b19b972261e1b671c567d1e804b15803ad0ccc1754ed36"
+    },
+    {
+      "pilot_seed": 23,
+      "base": "Eval_Layout/RoboDojo/arx_x5/0/pour_liquid_into_cup_23.json",
+      "base_sha256": "b91b982544929623a1e45cc3d0d2771116a99e2a6311962ed7c1b20ff51795dc",
+      "added": [
+        {
+          "from": "Eval_Layout/RoboDojo/arx_x5/0/fasten_screws_7.json",
+          "source_sha256": "46956de27a41599b5c6e13205b8571c6a4f3d5666a2f159efba4f923922eb2f1",
+          "copied": [
+            "nut1 -> nut",
+            "bolt1 -> bolt"
+          ],
+          "color_index": 3
+        }
+      ],
+      "layout_sha256": "b77db31b00c921e2dea79ded39b70dfc2467f79ccde891ee8caa5326df9c81e3"
+    },
+    {
+      "pilot_seed": 24,
+      "base": "Eval_Layout/RoboDojo/arx_x5/0/pour_liquid_into_cup_24.json",
+      "base_sha256": "372870972844ba31bdb8f390e107145e378177a6efd7bfbdee2a167bdd493e0c",
+      "added": [
+        {
+          "from": "Eval_Layout/RoboDojo/arx_x5/0/fasten_screws_1.json",
+          "source_sha256": "fb65645ae483f85a8738a73b4ab370cb3bd71508a968292c217967c882e3778b",
+          "copied": [
+            "nut0 -> nut",
+            "bolt0 -> bolt"
+          ],
+          "color_index": 2
+        }
+      ],
+      "layout_sha256": "b8ee0743e46bb582983fe4de6ecf7fba46c116a5e2ced7a7b93cb7a9d4124c96"
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "task": "stack_bowls_spatial",
+  "base_task": "stack_bowls",
+  "seeds": {
+    "0": {
+      "local_path": "stack_bowls_spatial/0.json",
+      "sha256": "8ec7c160815f8955b5dd1af1a042673140cc2b6ac4b7536ee7fa9057e8a978f5",
+      "made_by": "official copy",
+      "official_layout_index": 0,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_bowls_0.json"
+    },
+    "1": {
+      "local_path": "stack_bowls_spatial/1.json",
+      "sha256": "a128f6bb0abeac53fac7d203398d5518a8e043d708e6e93c9d8067b1b7e90828",
+      "made_by": "official copy",
+      "official_layout_index": 1,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_bowls_1.json"
+    },
+    "2": {
+      "local_path": "stack_bowls_spatial/2.json",
+      "sha256": "99a2f67022ba504bbed5420d6e61b79ed95b80aa69076576e0fd5574d119001d",
+      "made_by": "official copy",
+      "official_layout_index": 2,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_bowls_2.json"
+    },
+    "3": {
+      "local_path": "stack_bowls_spatial/3.json",
+      "sha256": "f55388c0f852a8d4f0c5ca34a0e3d9f2872b6fd4ae125d742ba62f626533248f",
+      "made_by": "official copy",
+      "official_layout_index": 3,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_bowls_3.json"
+    },
+    "4": {
+      "local_path": "stack_bowls_spatial/4.json",
+      "sha256": "6b92f99b9c35d6ec0e0176df3ee0d574f98dae58a8dc7a8769c9011bba16720d",
+      "made_by": "official copy",
+      "official_layout_index": 4,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_bowls_4.json"
+    },
+    "5": {
+      "local_path": "stack_bowls_spatial/5.json",
+      "sha256": "212e2745b47d0839e0d469a75d24b996a21bffaf6cb45f74a65d1d7dc3ff2823",
+      "made_by": "official copy",
+      "official_layout_index": 5,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_bowls_5.json"
+    },
+    "6": {
+      "local_path": "stack_bowls_spatial/6.json",
+      "sha256": "cb2dea72a9a70f8bf2428481d287d11d26c5529d9afa879f79499ec80f159d66",
+      "made_by": "official copy",
+      "official_layout_index": 6,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_bowls_6.json"
+    },
+    "7": {
+      "local_path": "stack_bowls_spatial/7.json",
+      "sha256": "62b0df224077e22279dfd3da5d2549dac03c3fd4a7f20d840541d314f47efec9",
+      "made_by": "official copy",
+      "official_layout_index": 7,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_bowls_7.json"
+    },
+    "8": {
+      "local_path": "stack_bowls_spatial/8.json",
+      "sha256": "d0be23c650e7db6e5dc83ad513b1dc99c7dd31b8350a33189e89e33dc0909d3d",
+      "made_by": "official copy",
+      "official_layout_index": 8,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_bowls_8.json"
+    },
+    "9": {
+      "local_path": "stack_bowls_spatial/9.json",
+      "sha256": "b262fcaafdcb9c515a62a7b75b94985d81d3b06590702d180add3f615e9eb2c1",
+      "made_by": "official copy",
+      "official_layout_index": 9,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_bowls_9.json"
+    },
+    "10": {
+      "local_path": "stack_bowls_spatial/10.json",
+      "sha256": "a8aa936a79c1797d2e21123cd68f4df42ae7b3109924204133d31ea0cdc980c1",
+      "made_by": "official copy",
+      "official_layout_index": 10,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_bowls_10.json"
+    },
+    "11": {
+      "local_path": "stack_bowls_spatial/11.json",
+      "sha256": "bdf5664e36a29355d17df28bfeebdb121952da836b546b063c0e1ed21310dbc9",
+      "made_by": "official copy",
+      "official_layout_index": 11,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_bowls_11.json"
+    },
+    "12": {
+      "local_path": "stack_bowls_spatial/12.json",
+      "sha256": "86bec296b6c02bf7f1ddbfccfb10d5bb19a1c527ae531f23658db516d8eff06e",
+      "made_by": "official copy",
+      "official_layout_index": 12,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_bowls_12.json"
+    },
+    "13": {
+      "local_path": "stack_bowls_spatial/13.json",
+      "sha256": "aa129f5f41e7b963b63040f67153bed85a835c2cad91d568b85d1353e785d551",
+      "made_by": "official copy",
+      "official_layout_index": 13,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_bowls_13.json"
+    },
+    "14": {
+      "local_path": "stack_bowls_spatial/14.json",
+      "sha256": "58be020604c8ed4ded1ebc6f231fbe59ead475f62b131182564ff124f6d9f586",
+      "made_by": "official copy",
+      "official_layout_index": 14,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_bowls_14.json"
+    },
+    "15": {
+      "local_path": "stack_bowls_spatial/15.json",
+      "sha256": "2741234e4785c3148e977270c59574c8bcc3d208c1d88fbaee90bd184ed7b621",
+      "made_by": "official copy",
+      "official_layout_index": 15,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_bowls_15.json"
+    },
+    "16": {
+      "local_path": "stack_bowls_spatial/16.json",
+      "sha256": "c7c2a2f8f7194cdf397d376090800ff19876245d8bcf763a7a97ab6d8bebd83c",
+      "made_by": "official copy",
+      "official_layout_index": 16,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_bowls_16.json"
+    },
+    "17": {
+      "local_path": "stack_bowls_spatial/17.json",
+      "sha256": "14fde29d2b48e53a5e520c85805c0f8311a71a88399284a4026bd4bd81d63385",
+      "made_by": "official copy",
+      "official_layout_index": 17,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_bowls_17.json"
+    },
+    "18": {
+      "local_path": "stack_bowls_spatial/18.json",
+      "sha256": "7a4629bcc5d32d367db2d585c20b6eb63c8dd0e6b614a0e6df54c12640b00f26",
+      "made_by": "official copy",
+      "official_layout_index": 18,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_bowls_18.json"
+    },
+    "19": {
+      "local_path": "stack_bowls_spatial/19.json",
+      "sha256": "29387b3f022efe277553030b7ed2c8496da3d7485559338a588ad2bf7c395764",
+      "made_by": "official copy",
+      "official_layout_index": 19,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_bowls_19.json"
+    },
+    "20": {
+      "local_path": "stack_bowls_spatial/20.json",
+      "sha256": "b46af01f7cc027cf7e30122da9d1fb527c3f86c7d4a20b6945158f109bd98054",
+      "made_by": "official copy",
+      "official_layout_index": 20,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_bowls_20.json"
+    },
+    "21": {
+      "local_path": "stack_bowls_spatial/21.json",
+      "sha256": "19f00f56baad64449af6aa1058057422cf67aa764936d29168facb88acda74e9",
+      "made_by": "official copy",
+      "official_layout_index": 21,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_bowls_21.json"
+    },
+    "22": {
+      "local_path": "stack_bowls_spatial/22.json",
+      "sha256": "92a56963d37dec71dc31da9f50459b42781b00b3fb1651e23ee2e66d8a574349",
+      "made_by": "official copy",
+      "official_layout_index": 22,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_bowls_22.json"
+    },
+    "24": {
+      "local_path": "stack_bowls_spatial/24.json",
+      "sha256": "0db8865f27125674825b4ff41472e827c849caa58d87d501e0b2f9e6d763eee4",
+      "made_by": "official copy",
+      "official_layout_index": 24,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_bowls_24.json"
+    },
+    "25": {
+      "local_path": "stack_bowls_spatial/25.json",
+      "sha256": "b9bc3ef29a126a2072aa65cc9296c38c8e6af0b281c60eab4eb14dcc80c677a0",
+      "made_by": "official copy",
+      "official_layout_index": 25,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/stack_bowls_25.json"
+    }
+  },
+  "seed_recipe": "seed k = official eval layout set 0 file <mother>_k.json, byte copy (see _seed_layouts.py)"
+}

@@ -1,0 +1,27 @@
+# LingBot-VA executor environment (Python 3.11, CUDA 12.8). Versions are the ones this
+# baseline was trained and tested with; torch/diffusers/transformers match upstream
+# lingbot-va 7c6ffa9 requirements.txt. Install torch from the cu128 wheel index.
+torch==2.9.0
+torchvision==0.24.0
+diffusers==0.36.0
+transformers==4.55.2
+accelerate==1.16.0
+safetensors==0.8.0
+sentencepiece==0.2.3
+ftfy==6.3.1
+regex
+einops==0.8.2
+easydict==1.14
+numpy
+scipy
+h5py
+pillow
+opencv-python-headless
+tqdm
+msgpack
+websockets
+wandb
+# torch.compile (flex attention) imports setuptools at runtime
+setuptools
+huggingface_hub
+pytest

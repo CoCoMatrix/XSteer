@@ -1,0 +1,20 @@
+{
+  "command": [
+    "<workspace>/xsteer_bench-instruct/platforms/robotwin/env/run_instruct.sh",
+    "scripts/check_task.py",
+    "--platform",
+    "robotwin",
+    "--entry",
+    "RT-MOT-003",
+    "RT-MOT-003-mirror",
+    "--seeds",
+    "2",
+    "--output",
+    "<workspace>/robotwin-instruct-runs/consolidation-20261123/check-drawer-v3/report"
+  ],
+  "exit_code": 0,
+  "peak_tree_rss_bytes": 4647755776,
+  "elapsed_seconds": 99.17675008799415,
+  "guard_reason": null,
+  "guard": "single-job flock; 16 GiB process-tree RSS watchdog; 32 GiB available reserve; systemd unavailable"
+}

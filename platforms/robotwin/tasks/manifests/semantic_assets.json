@@ -1,0 +1,156 @@
+{
+  "asset_version": "procedural-semantic-v1",
+  "generator": "platforms.robotwin.tasks.assets:prepare",
+  "assets": {
+    "RT-SEM-001": {
+      "category": "flashlight",
+      "version": "procedural-semantic-v1",
+      "sha256": "070cc8346e3a6ddd8f9a4afef8efe8eeb5c2586dfab1fc182b86ed81f7253805",
+      "bounds_m": [
+        [
+          -0.03,
+          -0.03,
+          0.0
+        ],
+        [
+          0.03,
+          0.03,
+          0.202
+        ]
+      ],
+      "mass_kg": 0.01,
+      "collision": "per-component convex hull",
+      "provenance": "original procedural meshes; tasks/assets.py",
+      "local_up": [
+        0,
+        0,
+        1
+      ]
+    },
+    "RT-SEM-002": {
+      "category": "lobster",
+      "version": "procedural-semantic-v1",
+      "sha256": "a10200848893af28c7a52afea4b848795103d31093f275ce60aac43ab9157fee",
+      "bounds_m": [
+        [
+          -0.037822215845676715,
+          -0.0375,
+          0.0
+        ],
+        [
+          0.037822215845676715,
+          0.03510863298434501,
+          0.036
+        ]
+      ],
+      "mass_kg": 0.01,
+      "collision": "per-component convex hull",
+      "provenance": "original procedural meshes; tasks/assets.py",
+      "local_up": [
+        0,
+        0,
+        1
+      ]
+    },
+    "RT-SEM-003": {
+      "category": "crab",
+      "version": "procedural-semantic-v1",
+      "sha256": "0a2aa23718c49ccb6b4b86ff17a68dd51f03eb97aac7055baef39972b847ce89",
+      "bounds_m": [
+        [
+          -0.035458327355321916,
+          -0.027362769665578573,
+          0.0
+        ],
+        [
+          0.035458327355321916,
+          0.04571428059027592,
+          0.036
+        ]
+      ],
+      "mass_kg": 0.001,
+      "collision": "per-component convex hull",
+      "provenance": "original procedural meshes; tasks/assets.py",
+      "local_up": [
+        0,
+        0,
+        1
+      ]
+    },
+    "RT-SEM-004": {
+      "category": "padlock",
+      "version": "procedural-semantic-v1",
+      "sha256": "60b244195c10c74b5a0200e636711eb1b9c20b0f9ea16e83f2e56657f54ffad2",
+      "bounds_m": [
+        [
+          -0.022,
+          -0.033,
+          0.0
+        ],
+        [
+          0.022,
+          0.04496577944549524,
+          0.023
+        ]
+      ],
+      "mass_kg": 0.01,
+      "collision": "per-component convex hull",
+      "provenance": "original procedural meshes; tasks/assets.py",
+      "local_up": [
+        0,
+        0,
+        1
+      ]
+    },
+    "RT-SEM-005": {
+      "category": "pepper_mill",
+      "version": "procedural-semantic-v1",
+      "sha256": "b9ea64905649f0aa7b57aad4b6ad08dd09fe3d292d64c4756f2a316cf3e1525d",
+      "bounds_m": [
+        [
+          -0.027,
+          -0.027,
+          0.0
+        ],
+        [
+          0.027,
+          0.027,
+          0.1245
+        ]
+      ],
+      "mass_kg": 0.01,
+      "collision": "per-component convex hull",
+      "provenance": "original procedural meshes; tasks/assets.py",
+      "local_up": [
+        0,
+        0,
+        1
+      ]
+    },
+    "RT-SEM-006": {
+      "category": "seashell",
+      "version": "procedural-semantic-v1",
+      "sha256": "09646602f12ae173724dfb1e215677c47b4f37af2e2d86da9b551317b7e13bc1",
+      "bounds_m": [
+        [
+          -0.029,
+          -0.038,
+          0.0
+        ],
+        [
+          0.029,
+          0.032,
+          0.024
+        ]
+      ],
+      "mass_kg": 0.01,
+      "collision": "per-component convex hull",
+      "provenance": "original procedural meshes; tasks/assets.py",
+      "local_up": [
+        0,
+        0,
+        1
+      ]
+    }
+  }
+}

@@ -1,0 +1,11 @@
+# Dual Piper, fold the towel: task text + the annotated canvas of the current stage's first frame.
+# One model per annotated task; its data is the --prepared-root made by prepare_real.py.
+platform: piper
+condition: task_canvas
+steps: 20000
+batch: 64
+devices: 8
+save_every: 5000
+seed: 42
+read_workers: 16
+prefetch: 2

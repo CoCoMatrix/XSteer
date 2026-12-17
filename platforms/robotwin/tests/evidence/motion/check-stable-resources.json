@@ -1,0 +1,28 @@
+{
+  "command": [
+    "<workspace>/xsteer_bench-instruct/platforms/robotwin/env/run_instruct.sh",
+    "scripts/check_task.py",
+    "--platform",
+    "robotwin",
+    "--entry",
+    "RT-MOT-001",
+    "RT-MOT-001-mirror",
+    "RT-MOT-004",
+    "RT-MOT-004-mirror",
+    "RT-MOT-005",
+    "RT-MOT-005-mirror",
+    "RT-MOT-006",
+    "RT-MOT-006-mirror",
+    "RT-MOT-007",
+    "RT-MOT-008",
+    "--seeds",
+    "2",
+    "--output",
+    "<workspace>/robotwin-instruct-runs/consolidation-20261123/check-stable/report"
+  ],
+  "exit_code": 0,
+  "peak_tree_rss_bytes": 13096046592,
+  "elapsed_seconds": 275.5160475970479,
+  "guard_reason": null,
+  "guard": "single-job flock; 16 GiB process-tree RSS watchdog; 32 GiB available reserve; systemd unavailable"
+}

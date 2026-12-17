@@ -1,0 +1,16 @@
+{
+  "revision": "1127bda94f172d757386945af3eb3a6754d1a4e6",
+  "scope": "Unmodified upstream pilot layouts; already used for task design, not held-out",
+  "layouts": [
+    {
+      "pilot_seed": 0,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/fill_pen_holder_0.json",
+      "sha256": "346dfc9c75c87c9509ae3bc5d7333092df5025535baf1e2f5116b57e78cd35bc"
+    },
+    {
+      "pilot_seed": 1,
+      "upstream_path": "Assets/Eval_Layout/RoboDojo/arx_x5/0/fill_pen_holder_1.json",
+      "sha256": "0161032a94076208c7aaf6ca044d4bfc0ac13553eda4d131dbd2f6ab3ff0815a"
+    }
+  ]
+}

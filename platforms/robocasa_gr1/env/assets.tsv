@@ -1,0 +1,12 @@
+# Archive sources, pinned revisions, SHA-256, and extraction paths.
+# The RoboCasa v0.2 mirror preserves the Box archives used by download_tabletop_assets.py.
+Tej3/robocasa-v02-kitchen-assets 6710dc77871f283c94a06cf097be157c41bfe3e3 archives/textures.zip d36bf23cec4ce33c83eb59dfd34faeb13d8f45f9844866a654569659fc9be23d .
+Tej3/robocasa-v02-kitchen-assets 6710dc77871f283c94a06cf097be157c41bfe3e3 archives/fixtures.zip 27905b494e7bf12826a8d67c167c73d95eade467841f5d2ddbdd87efc15b4c5a .
+Tej3/robocasa-v02-kitchen-assets 6710dc77871f283c94a06cf097be157c41bfe3e3 archives/objaverse.zip 519f989588c7e67f818ee823e1abeb7e08a34d9ec4977395a712dc8ce80c284c objects
+Tej3/robocasa-v02-kitchen-assets 6710dc77871f283c94a06cf097be157c41bfe3e3 archives/generative_textures.zip a90d8ce74511120b19c859b326e3263e86be0a32eab10d6877e8a002d1b98c3d .
+nvidia/PhysicalAI-DigitalCousin-Assets 1b018839a6da865dffecd3185fe054211bc71270 sketchfab.zip 12af71e68a5c748f8531ce20c9db0ae9ed71ab1d46265388e05155a5b5352b5d objects
+nvidia/PhysicalAI-DigitalCousin-Assets 1b018839a6da865dffecd3185fe054211bc71270 lightwheel.zip 8e42a0c835a205d7a0e7c33b5c33ab160b220fa9343b50c16526b7c712a2b6e2 objects
+# Missing from the Digital Cousin archive. Supplied by the upstream maintainer in issue #17.
+https://github.com/user-attachments/files/24202689/book_3.zip - book_3.zip 1805ba32cbbe94847b348dda261be12a833dbd2b26f214e6f76931d55a6efcac objects/sketchfab/book
+# Generated objects used by the Semantic Instruct environments.
+robocasa/robocasa-assets 1b92c3d02ca4354984fec961357db0bff7b32166 aigen_objs.zip 1f88792322ccce79f775e88482626c324c6e07d002adf23320a124b72764dd19 objects

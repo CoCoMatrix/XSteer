@@ -1,0 +1,34 @@
+{
+  "runtime_revision": "1d177065c12380b2dcb1e734496e4d4078cdfc32",
+  "standard_entries": 8,
+  "standard_seed_results": 16,
+  "standard_passed": true,
+  "standard_source_archive_sha256": "f8e5fa5e9b2d178b269a07e1904628310a6c3ffd174c0574517b546726fc2ad8",
+  "standard_follow_up_entry": "RT-COMP-004-B",
+  "standard_follow_up_seed": 100000,
+  "standard_follow_up_passed": true,
+  "final_guided_videos": 8,
+  "matched_single_stage_controls": 2,
+  "all_ten_snapshot_checks_passed": true,
+  "same_initial_state_pairs": 4,
+  "cross_order_rejections": 8,
+  "video_decode_checks": {
+    "videos": 10,
+    "frames_per_video": "first, middle, last"
+  },
+  "all_archived_source_files_match_current": true,
+  "unit_tests": {
+    "command": "python -m pytest -q",
+    "passed": 695,
+    "skipped": 43,
+    "warnings": 1
+  },
+  "ruff_check_passed": true,
+  "ruff_format_passed": true,
+  "review_archive": "<workspace>/robotwin-instruct-runs/composition/robotwin-composition-review.zip",
+  "review_archive_sha256": "d4a1d5d9fcf5c9ae7b51bb51f4d99342fbd5cbf0923d145787318116535175fb",
+  "review_archive_bytes": 21159831,
+  "full_d0_verified": false,
+  "formal_acceptance": false,
+  "policy_baseline_run": false
+}

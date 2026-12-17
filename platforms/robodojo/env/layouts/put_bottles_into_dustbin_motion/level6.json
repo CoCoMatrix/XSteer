@@ -1,0 +1,398 @@
+{
+    "Rigid": {
+        "bottle": [
+            {
+                "category": "bottle",
+                "category_idx": 5,
+                "group": null,
+                "xlim": [
+                    -0.35,
+                    0.05
+                ],
+                "ylim": [
+                    -0.25,
+                    0.02
+                ],
+                "zlim": null,
+                "qpos": [
+                    1,
+                    0,
+                    0,
+                    0
+                ],
+                "rotate_deg": [
+                    -90,
+                    30
+                ],
+                "rotate_rand": true,
+                "relative_plane": "Table",
+                "place_tag": null,
+                "margin": 0.02,
+                "check_mode": "bbox",
+                "need_check_stable": true,
+                "label": "bottle0",
+                "default_pos": [
+                    -0.19949161898053966,
+                    -0.05800869362897257,
+                    0.852
+                ],
+                "default_ori": [
+                    0.9631335187805966,
+                    0.0,
+                    0.0,
+                    -0.2690238372362311
+                ],
+                "scale": [
+                    1.0,
+                    1.0,
+                    1.0
+                ],
+                "physics": {
+                    "mass": 0.2,
+                    "static_friction": 10000.0,
+                    "dynamic_friction": 10000.0,
+                    "type": "rigid"
+                },
+                "visual": {}
+            },
+            {
+                "category": "bottle",
+                "category_idx": 59,
+                "group": null,
+                "xlim": [
+                    0.05,
+                    0.45
+                ],
+                "ylim": [
+                    -0.25,
+                    0.02
+                ],
+                "zlim": null,
+                "qpos": [
+                    1,
+                    0,
+                    0,
+                    0
+                ],
+                "rotate_deg": [
+                    -30,
+                    90
+                ],
+                "rotate_rand": true,
+                "relative_plane": "Table",
+                "place_tag": null,
+                "margin": 0.02,
+                "check_mode": "bbox",
+                "need_check_stable": true,
+                "label": "bottle1",
+                "default_pos": [
+                    0.3494298306148062,
+                    -0.07294242071671841,
+                    0.7925000000000001
+                ],
+                "default_ori": [
+                    0.4303275996205922,
+                    -0.5610865860139407,
+                    0.43032759962059214,
+                    0.5610865860139408
+                ],
+                "scale": [
+                    1.0,
+                    1.0,
+                    1.0
+                ],
+                "physics": {
+                    "mass": 0.15,
+                    "static_friction": 10000.0,
+                    "dynamic_friction": 10000.0,
+                    "type": "rigid"
+                },
+                "visual": {}
+            },
+            {
+                "category": "bottle",
+                "category_idx": 2,
+                "group": null,
+                "xlim": [
+                    0.05,
+                    0.45
+                ],
+                "ylim": [
+                    -0.25,
+                    0.02
+                ],
+                "zlim": null,
+                "qpos": [
+                    1,
+                    0,
+                    0,
+                    0
+                ],
+                "rotate_deg": [
+                    -30,
+                    90
+                ],
+                "rotate_rand": true,
+                "relative_plane": "Table",
+                "place_tag": null,
+                "margin": 0.02,
+                "check_mode": "bbox",
+                "need_check_stable": true,
+                "label": "bottle2",
+                "default_pos": [
+                    0.14558355646723123,
+                    -0.05147344852536682,
+                    0.8875
+                ],
+                "default_ori": [
+                    0.718109200101568,
+                    0.0,
+                    0.0,
+                    0.6959304395767483
+                ],
+                "scale": [
+                    1.0,
+                    1.0,
+                    1.0
+                ],
+                "physics": {
+                    "mass": 0.2,
+                    "static_friction": 10000.0,
+                    "dynamic_friction": 10000.0,
+                    "type": "rigid"
+                },
+                "visual": {}
+            },
+            {
+                "category": "bottle",
+                "category_idx": 22,
+                "group": null,
+                "xlim": [
+                    0.05,
+                    0.45
+                ],
+                "ylim": [
+                    -0.25,
+                    0.02
+                ],
+                "zlim": null,
+                "qpos": [
+                    1,
+                    0,
+                    0,
+                    0
+                ],
+                "rotate_deg": [
+                    -30,
+                    90
+                ],
+                "rotate_rand": true,
+                "relative_plane": "Table",
+                "place_tag": null,
+                "margin": 0.02,
+                "check_mode": "bbox",
+                "need_check_stable": true,
+                "label": "bottle3",
+                "default_pos": [
+                    0.24475932794306626,
+                    -0.22341934369657793,
+                    0.7999
+                ],
+                "default_ori": [
+                    0.3402872423411382,
+                    -0.6198423934355114,
+                    0.34028724234113816,
+                    0.6198423934355115
+                ],
+                "scale": [
+                    1.0,
+                    1.0,
+                    1.0
+                ],
+                "physics": {
+                    "mass": 22,
+                    "static_friction": 10000.0,
+                    "dynamic_friction": 10000.0,
+                    "type": "rigid"
+                },
+                "visual": {}
+            }
+        ]
+    },
+    "Geometry": {
+        "dustbin": [
+            {
+                "category": "dustbin",
+                "category_idx": 0,
+                "group": null,
+                "xlim": [
+                    -0.63,
+                    -0.63
+                ],
+                "ylim": [
+                    -0.1,
+                    -0.1
+                ],
+                "zlim": [
+                    0.35,
+                    0.35
+                ],
+                "qpos": [
+                    1,
+                    0,
+                    0,
+                    0
+                ],
+                "rotate_deg": 0,
+                "rotate_rand": false,
+                "relative_plane": "Ground",
+                "place_tag": null,
+                "margin": 0.01,
+                "check_mode": "bbox",
+                "need_check_stable": true,
+                "label": "dustbin",
+                "default_pos": [
+                    -0.63,
+                    -0.1,
+                    0.39999999999999997
+                ],
+                "default_ori": [
+                    1.0,
+                    0.0,
+                    0.0,
+                    0.0
+                ],
+                "scale": [
+                    1.0,
+                    1.0,
+                    1.0
+                ],
+                "physics": {
+                    "mass": 1.8,
+                    "friction": 0.38,
+                    "type": "geometry"
+                },
+                "visual": {}
+            }
+        ],
+        "camera_stand": [
+            {
+                "category": "camera_stand",
+                "category_idx": 0,
+                "group": null,
+                "xlim": [
+                    0.0,
+                    0.0
+                ],
+                "ylim": [
+                    -0.47,
+                    -0.47
+                ],
+                "zlim": [
+                    0.715,
+                    0.715
+                ],
+                "qpos": [
+                    0.707,
+                    -0.707,
+                    0.0,
+                    0.0
+                ],
+                "rotate_deg": 0,
+                "rotate_rand": false,
+                "relative_plane": "Ground",
+                "place_tag": null,
+                "margin": 0.01,
+                "check_mode": "bbox",
+                "need_check_stable": true,
+                "label": "camera_stand",
+                "default_pos": [
+                    0.0,
+                    -0.47,
+                    0.765
+                ],
+                "default_ori": [
+                    0.707,
+                    -0.707,
+                    0.0,
+                    0.0
+                ],
+                "scale": [
+                    1.0,
+                    1.0,
+                    1.0
+                ],
+                "physics": {
+                    "type": "geometry"
+                },
+                "visual": {}
+            }
+        ]
+    },
+    "Room": {
+        "default": "Simple_Room_nolight",
+        "default_pos": [
+            0.0,
+            0.0,
+            0.0
+        ],
+        "default_rot": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+        ],
+        "scale": [
+            0.5,
+            0.5,
+            0.5
+        ]
+    },
+    "Table": {
+        "default": "material_0122",
+        "scale": [
+            1,
+            1.1,
+            0.05
+        ],
+        "default_pos": [
+            0.09,
+            -0.05,
+            0.74
+        ],
+        "default_ori": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+        ]
+    },
+    "Ground": {
+        "geometry": "cube",
+        "thickness": 0.1,
+        "axis": "Z",
+        "default_pos": [
+            0.0,
+            0.0,
+            0.0
+        ],
+        "materials": {
+            "type": "mdl",
+            "default": "material_0564",
+            "random": false
+        },
+        "physics_material": {
+            "static_friction": 1.0,
+            "dynamic_friction": 1.0,
+            "restitution": 0.0,
+            "friction_combine_mode": "multiply",
+            "restitution_combine_mode": "multiply",
+            "compliant_contact_stiffness": 0.0,
+            "compliant_contact_damping": 0.0
+        }
+    },
+    "Background": {
+        "intensity": 1000,
+        "category_name": "brown_photostudio_02_4k.hdr"
+    }
+}

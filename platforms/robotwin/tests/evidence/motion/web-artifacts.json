@@ -1,0 +1,1207 @@
+{
+  "url": "https://analyst-asks-gradually-sought.trycloudflare.com/",
+  "temporary": true,
+  "password_required": false,
+  "archive": {
+    "file": "robotwin-motion-review-v3.zip",
+    "bytes": 59710683,
+    "sha256": "355a9eeddec5ec2d38c04985418ab03c95557ddb40f03a3e19f4b6ba7d6aa2f7"
+  },
+  "files": [
+    {
+      "path": "runs/release-fan/result.json",
+      "bytes": 7500,
+      "sha256": "3e86412e9484231674120a8762643f6df9faddbcaef96330ecb9f4c3f252bdbb"
+    },
+    {
+      "path": "runs/release-fan/initial.png",
+      "bytes": 48558,
+      "sha256": "e32b7052510ebf867685aaa998ef10944b15dfbccc869baadd08f230100d6e02"
+    },
+    {
+      "path": "runs/release-fan/final.png",
+      "bytes": 60066,
+      "sha256": "dd10b89848a3ee6ee8625de69524296dd9bbf454d0e033c4e64e596610e80d0b"
+    },
+    {
+      "path": "runs/release-fan/oracle.mp4",
+      "bytes": 598370,
+      "sha256": "bb5136e2da9252633f997001d2b6426c19471db6c47c5ae6021c81a4173e20c1"
+    },
+    {
+      "path": "runs/release-fan/frames.json",
+      "bytes": 41022,
+      "sha256": "d683db6e944b81e391046fe0f99b34aec63b65fa17a2fb5afaab5be6f98991ec"
+    },
+    {
+      "path": "runs/release-fan/trace.npz",
+      "bytes": 23875,
+      "sha256": "02bc03cc48c6738bc0067e825ea1d46ad99f49f013a90cc544d79147fd1a694d"
+    },
+    {
+      "path": "runs/release-fan/sources.zip",
+      "bytes": 103579,
+      "sha256": "e13a21a7623569fa822ab3083f20fcdfc1d71adf2d04e2d336f010733a519d68"
+    },
+    {
+      "path": "runs/release-fan/playback.mp4",
+      "bytes": 598370,
+      "sha256": "274e1454aecd7ef37f7e07c5f8f4839b64863a48dc573797f3f429d75c70e720",
+      "derived_from": "runs/release-fan/oracle.mp4",
+      "transform": "ffmpeg -c copy -movflags +faststart (no re-encoding)"
+    },
+    {
+      "path": "runs/release-fan-mirror/result.json",
+      "bytes": 7514,
+      "sha256": "261403e768a0a8d66912b04e4f9b60001b6089944769811863a0a549f692ce5d"
+    },
+    {
+      "path": "runs/release-fan-mirror/initial.png",
+      "bytes": 50023,
+      "sha256": "08766c4573a8c3e8302c9e2afe67fdb3e7bd7fa73e84ad70bd0f280151de3db5"
+    },
+    {
+      "path": "runs/release-fan-mirror/final.png",
+      "bytes": 58840,
+      "sha256": "39ab3c5f07836e7ace14b276a878f73db7dc13056ab97d3486566051aebe64c6"
+    },
+    {
+      "path": "runs/release-fan-mirror/oracle.mp4",
+      "bytes": 492682,
+      "sha256": "ff838f64e807ae8bf488a0a2b71dee3ec7bde9061cd7d42f178eca1da11aed84"
+    },
+    {
+      "path": "runs/release-fan-mirror/frames.json",
+      "bytes": 35818,
+      "sha256": "b7c549477f5f773ea06fc7a9fcdca5e9f8e864ddf2e3c450a5d6ec09158e7da1"
+    },
+    {
+      "path": "runs/release-fan-mirror/trace.npz",
+      "bytes": 21651,
+      "sha256": "523e79faf8e0fe83864c195b606333045487b131fd6ee349fb2f8ee9bf6da51f"
+    },
+    {
+      "path": "runs/release-fan-mirror/sources.zip",
+      "bytes": 103579,
+      "sha256": "0bf1ec0bf4cbcc831d9c3576b436579df20addc68274a2388a787aecb03f8956"
+    },
+    {
+      "path": "runs/release-fan-mirror/playback.mp4",
+      "bytes": 492682,
+      "sha256": "da55e5bed4f8e4c6abd23931d2840f44d87e34f33918a0df892b1981ffd8f960",
+      "derived_from": "runs/release-fan-mirror/oracle.mp4",
+      "transform": "ffmpeg -c copy -movflags +faststart (no re-encoding)"
+    },
+    {
+      "path": "runs/release-fan-direct/result.json",
+      "bytes": 7419,
+      "sha256": "6af003b36ed977d5592d353b741aea3cb8c5c415073221fb19c5323244510933"
+    },
+    {
+      "path": "runs/release-fan-direct/initial.png",
+      "bytes": 48558,
+      "sha256": "e32b7052510ebf867685aaa998ef10944b15dfbccc869baadd08f230100d6e02"
+    },
+    {
+      "path": "runs/release-fan-direct/final.png",
+      "bytes": 67122,
+      "sha256": "caedddf99402d11b693efbcbe08ba6f06ff4ed1cdb39a6f44277b898474320e3"
+    },
+    {
+      "path": "runs/release-fan-direct/oracle.mp4",
+      "bytes": 668798,
+      "sha256": "6323a5b9b8a8ebc6eac3baf67494f57570dc23940c5ef3e33cd61b45113e54ad"
+    },
+    {
+      "path": "runs/release-fan-direct/frames.json",
+      "bytes": 42087,
+      "sha256": "0dcb61aa890150a14efa28a2fb3315393f9212908b0ce66427d7397c3e23651f"
+    },
+    {
+      "path": "runs/release-fan-direct/trace.npz",
+      "bytes": 22333,
+      "sha256": "a50f124f5ecb8cc5f6ae0e2c1077e09335d96722f126e5613a8fc9ea83b8d92b"
+    },
+    {
+      "path": "runs/release-fan-direct/sources.zip",
+      "bytes": 103579,
+      "sha256": "07302aa3ff37a181a6e0650f98437f7e2b171b29472bddc3f2d902afb5465c95"
+    },
+    {
+      "path": "runs/release-fan-direct/playback.mp4",
+      "bytes": 668798,
+      "sha256": "c341aa30bd04829c688c73e4b30fbf08988056cb09e3f6f3ba65786a06322085",
+      "derived_from": "runs/release-fan-direct/oracle.mp4",
+      "transform": "ffmpeg -c copy -movflags +faststart (no re-encoding)"
+    },
+    {
+      "path": "runs/final-cards/result.json",
+      "bytes": 7504,
+      "sha256": "d250d9e806e87c6622ce9a67f118d15575a641aa7a02b324065cfaaca58b165d"
+    },
+    {
+      "path": "runs/final-cards/initial.png",
+      "bytes": 53783,
+      "sha256": "06e36ec0f2575f86fa73dc08aefeef5ad8c50b5b766bb177a609ff73bdefa4ce"
+    },
+    {
+      "path": "runs/final-cards/final.png",
+      "bytes": 52455,
+      "sha256": "46101bc8636e0a21e1c58973925dd7fa2bb3fe947a625efe75408ffd558e4bb5"
+    },
+    {
+      "path": "runs/final-cards/oracle.mp4",
+      "bytes": 647848,
+      "sha256": "112c2cfde70fb5d55cb283bb68469de2fd5c8aeda908957ef65893a3e62460a6"
+    },
+    {
+      "path": "runs/final-cards/frames.json",
+      "bytes": 46604,
+      "sha256": "8d2ca9f15017918fc1e5eb6e6d9d46b6d5ec7a5ab5191847f77d95d8c842dc93"
+    },
+    {
+      "path": "runs/final-cards/trace.npz",
+      "bytes": 26204,
+      "sha256": "6048c29438f9761c901e69c473d3b7999d063b491bc3d23e0d5932b1512a52c1"
+    },
+    {
+      "path": "runs/final-cards/sources.zip",
+      "bytes": 103237,
+      "sha256": "4342caa5b19d213564888647f625a2020042da4220abf277449b0086409f22ff"
+    },
+    {
+      "path": "runs/final-cards/playback.mp4",
+      "bytes": 647848,
+      "sha256": "fcdf93252c8ddd0152f1088341a5b9003eeb97a2a030c8891a91d86bc027e61d",
+      "derived_from": "runs/final-cards/oracle.mp4",
+      "transform": "ffmpeg -c copy -movflags +faststart (no re-encoding)"
+    },
+    {
+      "path": "runs/final-cards-mirror/result.json",
+      "bytes": 7525,
+      "sha256": "4c84ddb791e7c1c41b20923bafea328930ea9e89eb0f6eb1396c0e8ef251c5da"
+    },
+    {
+      "path": "runs/final-cards-mirror/initial.png",
+      "bytes": 48744,
+      "sha256": "666b117cf81c4799bcc72501c730041b0c71cfcc7903876a6659c42502212484"
+    },
+    {
+      "path": "runs/final-cards-mirror/final.png",
+      "bytes": 77911,
+      "sha256": "dbb5045b6fa020e92eec7a3893a4673f1e114e9d813a868d864ea8d8e075ef84"
+    },
+    {
+      "path": "runs/final-cards-mirror/oracle.mp4",
+      "bytes": 2136402,
+      "sha256": "5567ea8c837a8681341a2658e6a5ed9e367c724aa96caa30cd8c32106d26baaa"
+    },
+    {
+      "path": "runs/final-cards-mirror/frames.json",
+      "bytes": 113125,
+      "sha256": "13a6cbdc258b0a1e9d1fbfb341a6a4fde10d56fd3006de37b5ddd512d9f2e8a8"
+    },
+    {
+      "path": "runs/final-cards-mirror/trace.npz",
+      "bytes": 57082,
+      "sha256": "d9e22a15c5a52701288eb58a7323524bc313eeca6700fc693a181f5e6d7db57f"
+    },
+    {
+      "path": "runs/final-cards-mirror/sources.zip",
+      "bytes": 103237,
+      "sha256": "721ef76f6252de0a9a61fe0d7bbdddac0fe38dd8038b36bbc0c2428b6880ec5b"
+    },
+    {
+      "path": "runs/final-cards-mirror/playback.mp4",
+      "bytes": 2136402,
+      "sha256": "5b02470d038b4c1ddf73ae07726ec4fdba8640dc58a669ff2d6c9400ffdea45d",
+      "derived_from": "runs/final-cards-mirror/oracle.mp4",
+      "transform": "ffmpeg -c copy -movflags +faststart (no re-encoding)"
+    },
+    {
+      "path": "runs/v14-cards-far-direct/result.json",
+      "bytes": 7635,
+      "sha256": "0ddd839959a24bf7a2b91a962b19a4a71c5b76fee49d3c17798bb9334534350a"
+    },
+    {
+      "path": "runs/v14-cards-far-direct/initial.png",
+      "bytes": 43314,
+      "sha256": "f62f127fe806df9f61c096ba563fc57b000cd1277719522776de3be9564acc48"
+    },
+    {
+      "path": "runs/v14-cards-far-direct/final.png",
+      "bytes": 72477,
+      "sha256": "658047e52456190a25c4f03f65ca4f755c5774b47aaaaf83c2c905595aeb9dd0"
+    },
+    {
+      "path": "runs/v14-cards-far-direct/oracle.mp4",
+      "bytes": 1003815,
+      "sha256": "f71a2567c44543982423ee0ccf228776ec3633c41748c96ce99205ee713445b7"
+    },
+    {
+      "path": "runs/v14-cards-far-direct/frames.json",
+      "bytes": 59863,
+      "sha256": "14f12b775fb3a0b7fd171973aa72946a07f3662594741d692d7b12e703024f80"
+    },
+    {
+      "path": "runs/v14-cards-far-direct/trace.npz",
+      "bytes": 34863,
+      "sha256": "f5b85c935714b8579f871e57108740b510b90a1a5959fa44dc6d2d19e8ef8990"
+    },
+    {
+      "path": "runs/v14-cards-far-direct/sources.zip",
+      "bytes": 102320,
+      "sha256": "badf53499bdcb0e9f5bcbd5b5062f75711feec2fbc3025941fe610fd52c66192"
+    },
+    {
+      "path": "runs/v14-cards-far-direct/playback.mp4",
+      "bytes": 1003815,
+      "sha256": "be0a36bca2dce2fea42ccb9dd1f914405026d028ef6d3e75f21882dd624b3bc4",
+      "derived_from": "runs/v14-cards-far-direct/oracle.mp4",
+      "transform": "ffmpeg -c copy -movflags +faststart (no re-encoding)"
+    },
+    {
+      "path": "runs/release-drawer/result.json",
+      "bytes": 9588,
+      "sha256": "601dabdc7d046dce69fb0258d15f133f6f26c503d9b154711ee1a94b0c7dde46"
+    },
+    {
+      "path": "runs/release-drawer/initial.png",
+      "bytes": 65914,
+      "sha256": "c5523c026f0a76712a03dc32b9b6f28ad27d9af9a0f94d5f2c7254ecbb3a3ab4"
+    },
+    {
+      "path": "runs/release-drawer/final.png",
+      "bytes": 79116,
+      "sha256": "76baaa30d674da4b24e70b1bfc6390df715288a38f93d4dbe87cd1a6156cc2ac"
+    },
+    {
+      "path": "runs/release-drawer/oracle.mp4",
+      "bytes": 964064,
+      "sha256": "04432b129289ff87dba9eacdf22ce544c7bb5ab7f96614f9ced5094450967c92"
+    },
+    {
+      "path": "runs/release-drawer/frames.json",
+      "bytes": 61242,
+      "sha256": "dfeb0cde00b14ae9821cfcad033ec817971db6d45348aefa78abd8ef77b08e73"
+    },
+    {
+      "path": "runs/release-drawer/trace.npz",
+      "bytes": 35993,
+      "sha256": "df9e43044d33a83c0ff92bfc700fd7c335c87b09e4409e0ae487ce1bf9aa85bc"
+    },
+    {
+      "path": "runs/release-drawer/sources.zip",
+      "bytes": 103579,
+      "sha256": "ff050ec42292d961add27ea816a08413025d4d62630fc63e1e4544aee5d44948"
+    },
+    {
+      "path": "runs/release-drawer/playback.mp4",
+      "bytes": 964064,
+      "sha256": "f45f99fa6ab7f2803073c1230467f346d2e54b6594b856f2ce55d8d8959a3d77",
+      "derived_from": "runs/release-drawer/oracle.mp4",
+      "transform": "ffmpeg -c copy -movflags +faststart (no re-encoding)"
+    },
+    {
+      "path": "runs/release-drawer-mirror/result.json",
+      "bytes": 9600,
+      "sha256": "d0fa2be3b85485336d53add10c9b7146b1bad0d1d45a9ffe164a2c3fa87f5607"
+    },
+    {
+      "path": "runs/release-drawer-mirror/initial.png",
+      "bytes": 64943,
+      "sha256": "675bebd89d876281f8af46196b90c209b8a7acbd7481a2e2fc64c66143a85467"
+    },
+    {
+      "path": "runs/release-drawer-mirror/final.png",
+      "bytes": 80015,
+      "sha256": "07627339f13065a495b745ff401976954ac32a72bf88241081e6f55ec05a913f"
+    },
+    {
+      "path": "runs/release-drawer-mirror/oracle.mp4",
+      "bytes": 899688,
+      "sha256": "fdcbb0c98351ed0c43a9853eb745105f358ea83d450c407ac70eb1e863a8fd56"
+    },
+    {
+      "path": "runs/release-drawer-mirror/frames.json",
+      "bytes": 61892,
+      "sha256": "68760bbb6e2227b934c6727f0540726472a08fdc50a5a47e435defbe4d880acf"
+    },
+    {
+      "path": "runs/release-drawer-mirror/trace.npz",
+      "bytes": 36957,
+      "sha256": "505e4926383f8605a56aac4613e22fc57bf5e3f8792be8f6fab390b6bd41eb4a"
+    },
+    {
+      "path": "runs/release-drawer-mirror/sources.zip",
+      "bytes": 103579,
+      "sha256": "6264079d92fd5729ccd5088dc27e96424c49237df573d5581dd3194b16c28c80"
+    },
+    {
+      "path": "runs/release-drawer-mirror/playback.mp4",
+      "bytes": 899688,
+      "sha256": "7af408e287831fa6978f2e92a22b6720af870b3ed0bb8efa413528ed18dab0fb",
+      "derived_from": "runs/release-drawer-mirror/oracle.mp4",
+      "transform": "ffmpeg -c copy -movflags +faststart (no re-encoding)"
+    },
+    {
+      "path": "runs/release-drawer-direct/result.json",
+      "bytes": 9710,
+      "sha256": "c80dfc91b2e1999052dac21ad38f790f72faeca9911349e9f5dd654137fb97a5"
+    },
+    {
+      "path": "runs/release-drawer-direct/initial.png",
+      "bytes": 65914,
+      "sha256": "c5523c026f0a76712a03dc32b9b6f28ad27d9af9a0f94d5f2c7254ecbb3a3ab4"
+    },
+    {
+      "path": "runs/release-drawer-direct/final.png",
+      "bytes": 78309,
+      "sha256": "f5ed7a6084ea2ac1f8caa3915921e66ff61639401ebfa222cc7e438273a75bd6"
+    },
+    {
+      "path": "runs/release-drawer-direct/oracle.mp4",
+      "bytes": 1181658,
+      "sha256": "4bd8b1b5971f35739112d4ead1d9d2ff0353f93308e68c6a3595e0e8f5b023a3"
+    },
+    {
+      "path": "runs/release-drawer-direct/frames.json",
+      "bytes": 77393,
+      "sha256": "9d5bbe2a093b25688a257175d72e55bbd5b48484c59aad5f58afde0c55754171"
+    },
+    {
+      "path": "runs/release-drawer-direct/trace.npz",
+      "bytes": 44905,
+      "sha256": "b1a20e7ddae8ab6dd3475a653221e218445bfd5463fba557bf55b84464c998fa"
+    },
+    {
+      "path": "runs/release-drawer-direct/sources.zip",
+      "bytes": 103579,
+      "sha256": "ec2747e81f96c0c58dc96a870b3130875e2ea60c2461585ce68104e08571283d"
+    },
+    {
+      "path": "runs/release-drawer-direct/playback.mp4",
+      "bytes": 1181658,
+      "sha256": "3b187a8951bc581f93793436da7728e0428a87e1c5437fcac1625ad9792ba3b1",
+      "derived_from": "runs/release-drawer-direct/oracle.mp4",
+      "transform": "ffmpeg -c copy -movflags +faststart (no re-encoding)"
+    },
+    {
+      "path": "runs/final-tray/result.json",
+      "bytes": 7503,
+      "sha256": "3ec7703d5c2891078d65620cf492b28dd1caa585ba430683d87e7be07de5b0e4"
+    },
+    {
+      "path": "runs/final-tray/initial.png",
+      "bytes": 44736,
+      "sha256": "a14dbd26c5869595a02d930665b2090f6eeb8af3c249b46b225599f42c6afd18"
+    },
+    {
+      "path": "runs/final-tray/final.png",
+      "bytes": 64901,
+      "sha256": "0f1efb0a6880860ed47ade8a0d5750a49db889dcadc67386f00d497016c1044f"
+    },
+    {
+      "path": "runs/final-tray/oracle.mp4",
+      "bytes": 278994,
+      "sha256": "4dac0575c9d17584d422589df76ec1b3e4a2f3179e094b0a83eb905ba556de67"
+    },
+    {
+      "path": "runs/final-tray/frames.json",
+      "bytes": 13270,
+      "sha256": "d55637067fd953295ee9a376a55f97dfd7e3ff2d33bb84944d2e706345a2068c"
+    },
+    {
+      "path": "runs/final-tray/trace.npz",
+      "bytes": 13183,
+      "sha256": "19616f6849286dc25b75a86fca5c8460017d21a09599574d1bfacbb791e866ea"
+    },
+    {
+      "path": "runs/final-tray/sources.zip",
+      "bytes": 103579,
+      "sha256": "2c740c3f07b1a954dbd977d70422648a69bd8abbc829bd9f9325d68b2db3d4f0"
+    },
+    {
+      "path": "runs/final-tray/playback.mp4",
+      "bytes": 278994,
+      "sha256": "f684394afe7dec6e6fe8059054c9fb442a5b2cc6a24442ccd6904124ce01ec43",
+      "derived_from": "runs/final-tray/oracle.mp4",
+      "transform": "ffmpeg -c copy -movflags +faststart (no re-encoding)"
+    },
+    {
+      "path": "runs/final-tray-mirror/result.json",
+      "bytes": 7530,
+      "sha256": "64b641d2c26b95c408d23f172f556f13a54e2268dbcfb623f8d9759c3baac5b7"
+    },
+    {
+      "path": "runs/final-tray-mirror/initial.png",
+      "bytes": 51463,
+      "sha256": "895a02de56bf428af772bf4f555f66bacece8e7e2d96ba8d4b392968f953b7a5"
+    },
+    {
+      "path": "runs/final-tray-mirror/final.png",
+      "bytes": 65365,
+      "sha256": "aa64ea92d2cbbb2d18ced616a213fa38caab01f7ffac61a540e8c033036ffc80"
+    },
+    {
+      "path": "runs/final-tray-mirror/oracle.mp4",
+      "bytes": 261802,
+      "sha256": "8b370b2f8a7297c9954549f1f898960da704d9d8a2691b42e020f0ad90cc41a8"
+    },
+    {
+      "path": "runs/final-tray-mirror/frames.json",
+      "bytes": 13402,
+      "sha256": "0c8edee9986a5c0f32ae11ff4671018eec7aba769a959d950f59005c3045ee12"
+    },
+    {
+      "path": "runs/final-tray-mirror/trace.npz",
+      "bytes": 13673,
+      "sha256": "b54c4b215996d7e3bfd79af0fea751b08530111110d1e4b43351f1a40c103335"
+    },
+    {
+      "path": "runs/final-tray-mirror/sources.zip",
+      "bytes": 103579,
+      "sha256": "dc2744aa75fe16ad5e6f92d7790f73484f0b8336c629ec3082d3ba3c85564aaa"
+    },
+    {
+      "path": "runs/final-tray-mirror/playback.mp4",
+      "bytes": 261802,
+      "sha256": "ba385dec7e03fd10f7fc3b9e3a8bd1ec93f010a54e99932747980e92bf3ec9ca",
+      "derived_from": "runs/final-tray-mirror/oracle.mp4",
+      "transform": "ffmpeg -c copy -movflags +faststart (no re-encoding)"
+    },
+    {
+      "path": "runs/v3-tray-wrong/result.json",
+      "bytes": 2910,
+      "sha256": "2e739e061a7f2821b4d9ddfb704cc96a714cb548715746a4430228c61247fa76"
+    },
+    {
+      "path": "runs/v3-tray-wrong/initial.png",
+      "bytes": 44736,
+      "sha256": "a14dbd26c5869595a02d930665b2090f6eeb8af3c249b46b225599f42c6afd18"
+    },
+    {
+      "path": "runs/v3-tray-wrong/final.png",
+      "bytes": 72841,
+      "sha256": "f9d6dec3ab9b89e5a9e4f0ceda75cd569f5a598fb69c61386cf96201158db6bc"
+    },
+    {
+      "path": "runs/v3-tray-wrong/oracle.mp4",
+      "bytes": 5362713,
+      "sha256": "5238e0803f8911b3103db0953f9f41cccf035a2d53fb65660d762f420d8059ae"
+    },
+    {
+      "path": "runs/v3-tray-wrong/frames.json",
+      "bytes": 182791,
+      "sha256": "48758c7ec850b1fc5305cad8b18398115c630aff28866e6dd3ec7bba484d128b"
+    },
+    {
+      "path": "runs/v3-tray-wrong/trace.npz",
+      "bytes": 66185,
+      "sha256": "d5a83ca77a3825cb1b72aba8a282a161f032c1d57ec075cd8add7c2a40c23bd0"
+    },
+    {
+      "path": "runs/v3-tray-wrong/playback.mp4",
+      "bytes": 5362713,
+      "sha256": "f4f5d69fb4dc15c4f1b92d8c932dc36404564e73526c07e8da00e7a5a64ad471",
+      "derived_from": "runs/v3-tray-wrong/oracle.mp4",
+      "transform": "ffmpeg -c copy -movflags +faststart (no re-encoding)"
+    },
+    {
+      "path": "runs/release-switch/result.json",
+      "bytes": 7938,
+      "sha256": "91473c8cef225a975210a50894780b1850b9fbc275c2dd64b219a552f12091cd"
+    },
+    {
+      "path": "runs/release-switch/initial.png",
+      "bytes": 57281,
+      "sha256": "9222ad639a6dcc6e5f842f06db4bfef5041563bc94590d773c5e85af5090dba3"
+    },
+    {
+      "path": "runs/release-switch/final.png",
+      "bytes": 67239,
+      "sha256": "994f4ab889e96b7d0cd256f4487ef87ca0be2e4fad0feaeedc231762fed6636b"
+    },
+    {
+      "path": "runs/release-switch/oracle.mp4",
+      "bytes": 313399,
+      "sha256": "34dc4f60e6400c70f32ffaf7e3e24415c03805ef1cef2f8237966b8b89610f53"
+    },
+    {
+      "path": "runs/release-switch/frames.json",
+      "bytes": 19190,
+      "sha256": "50cb138753711b68d12b4b37b6ba4a69d5afee46d2180df66885a468ed1784c8"
+    },
+    {
+      "path": "runs/release-switch/trace.npz",
+      "bytes": 14591,
+      "sha256": "81ae780806ffab4d4177ef8f2eaa3d3ed56836f72c5ce5934a03401cc5c7cb53"
+    },
+    {
+      "path": "runs/release-switch/sources.zip",
+      "bytes": 103744,
+      "sha256": "4e22060d39594e6789bf49d629da7a8e6bb18a2e033ba7f1d04902db4c33ea9a"
+    },
+    {
+      "path": "runs/release-switch/playback.mp4",
+      "bytes": 313399,
+      "sha256": "9eb1067b3f9a75e8e5679c7f4b90097a653e048f69874532d548c50ef5263952",
+      "derived_from": "runs/release-switch/oracle.mp4",
+      "transform": "ffmpeg -c copy -movflags +faststart (no re-encoding)"
+    },
+    {
+      "path": "runs/release-switch-mirror/result.json",
+      "bytes": 7945,
+      "sha256": "b3fc373e09db5c507caae324ae0a153d30c6f689bf12a031de8f6fc8d47a2db0"
+    },
+    {
+      "path": "runs/release-switch-mirror/initial.png",
+      "bytes": 54740,
+      "sha256": "9917a345e504bd3ab6f4177b40cf21df31232a22dc97245879898fb6234495f9"
+    },
+    {
+      "path": "runs/release-switch-mirror/final.png",
+      "bytes": 60698,
+      "sha256": "761aa56794017982337e557539a91988a748c1a6708a17cf03928a97a7049814"
+    },
+    {
+      "path": "runs/release-switch-mirror/oracle.mp4",
+      "bytes": 249541,
+      "sha256": "bcabe5a12b56d52053d68ed735d7d4d328709f3fade2f56532c552d3f132cc33"
+    },
+    {
+      "path": "runs/release-switch-mirror/frames.json",
+      "bytes": 19190,
+      "sha256": "c4ff6b412738d3d562a73db82795c1118e34febcb8da63d7404751d4244e2d23"
+    },
+    {
+      "path": "runs/release-switch-mirror/trace.npz",
+      "bytes": 14387,
+      "sha256": "8473adad33721f218d287053824b6c9cfe4b08de3b4686804f6668d5ed12e776"
+    },
+    {
+      "path": "runs/release-switch-mirror/sources.zip",
+      "bytes": 103744,
+      "sha256": "5faa43730886ae4d7aa1ac2ea1ca726c9e78248001ab7fa7bcf85746e7c650a8"
+    },
+    {
+      "path": "runs/release-switch-mirror/playback.mp4",
+      "bytes": 249541,
+      "sha256": "b6f812a7b3fce8a4093dea491f21224191fdc20f07a819d131bac5fe0969cf5c",
+      "derived_from": "runs/release-switch-mirror/oracle.mp4",
+      "transform": "ffmpeg -c copy -movflags +faststart (no re-encoding)"
+    },
+    {
+      "path": "runs/release-switch-direct/result.json",
+      "bytes": 9042,
+      "sha256": "8ff05d7ced85ffd5e61ef07d9c9e0a2340f09524374cf115b4696ad78c09dd61"
+    },
+    {
+      "path": "runs/release-switch-direct/initial.png",
+      "bytes": 57281,
+      "sha256": "9222ad639a6dcc6e5f842f06db4bfef5041563bc94590d773c5e85af5090dba3"
+    },
+    {
+      "path": "runs/release-switch-direct/final.png",
+      "bytes": 63103,
+      "sha256": "e8cf289ddeffefadb900261419dc693d3ba5e7e377cc2f721d33ac8f9787e281"
+    },
+    {
+      "path": "runs/release-switch-direct/oracle.mp4",
+      "bytes": 3308986,
+      "sha256": "d9a2e87c6f1c351639f97c7351550d0dd900ea016e7d5313ec5de1f2afcc2a69"
+    },
+    {
+      "path": "runs/release-switch-direct/frames.json",
+      "bytes": 223432,
+      "sha256": "7192e31c0f13b04ccbcff81f9bf955105a2d2912617e49ca6b582f0ec661ffd2"
+    },
+    {
+      "path": "runs/release-switch-direct/trace.npz",
+      "bytes": 121612,
+      "sha256": "12efdc34ba78bd71502a38ca66b56ae6fd0d3ca65151beae5b29a12932f532dc"
+    },
+    {
+      "path": "runs/release-switch-direct/sources.zip",
+      "bytes": 103744,
+      "sha256": "eab38b2a69b4f2a3d7425526fd60c908f964192ac4dc58dd1867ed211ac809ec"
+    },
+    {
+      "path": "runs/release-switch-direct/playback.mp4",
+      "bytes": 3308986,
+      "sha256": "608177908e81d60ceb70c94b837db3be8752ec88bee756ce1524620426223815",
+      "derived_from": "runs/release-switch-direct/oracle.mp4",
+      "transform": "ffmpeg -c copy -movflags +faststart (no re-encoding)"
+    },
+    {
+      "path": "runs/final-seal/result.json",
+      "bytes": 7254,
+      "sha256": "464f3379fc521dc65a6706f10d5ea30fd2068bf2f76582e65d98c780d05dba70"
+    },
+    {
+      "path": "runs/final-seal/initial.png",
+      "bytes": 53674,
+      "sha256": "ce52bb8d7b28214008507ffcc89bf396e27fb24ccdeb253e8c152d848773568c"
+    },
+    {
+      "path": "runs/final-seal/final.png",
+      "bytes": 77439,
+      "sha256": "cec8326686f585684c92dffcd86bd4ca6a44cd0c483732e8eb98bb1d56da362e"
+    },
+    {
+      "path": "runs/final-seal/oracle.mp4",
+      "bytes": 434956,
+      "sha256": "116c5f750f10dd68210dd14b02973980f664b2dc3b5e4a02010f0f18431e958a"
+    },
+    {
+      "path": "runs/final-seal/frames.json",
+      "bytes": 24429,
+      "sha256": "ab6c74f850cb6a48872046b72d89d66f21cc46ac8ce488db60bc3abc65669614"
+    },
+    {
+      "path": "runs/final-seal/trace.npz",
+      "bytes": 16794,
+      "sha256": "28835a49bcfd0ae5f6e59aa7172d3a8d68bcce598a192992ee4e5bccaa7a6738"
+    },
+    {
+      "path": "runs/final-seal/sources.zip",
+      "bytes": 103579,
+      "sha256": "9b0342ad97542be6a274f94e67c0f1339c82e1b5d9d03e3a35615a1061b981c3"
+    },
+    {
+      "path": "runs/final-seal/playback.mp4",
+      "bytes": 434956,
+      "sha256": "b5d536334ccf5f28a02e84b040bd3e0da60937ab5477c16048c5f7c0b4c9e085",
+      "derived_from": "runs/final-seal/oracle.mp4",
+      "transform": "ffmpeg -c copy -movflags +faststart (no re-encoding)"
+    },
+    {
+      "path": "runs/final-seal-mirror/result.json",
+      "bytes": 7260,
+      "sha256": "2b29118c7c3eb877d7b308f76e19bc1cf0060d2fd8e56abfd65dac62f76726a4"
+    },
+    {
+      "path": "runs/final-seal-mirror/initial.png",
+      "bytes": 52098,
+      "sha256": "4594c6eafe010fc661d35189cd8c11db02c822288a40493aa50681cf97f990ac"
+    },
+    {
+      "path": "runs/final-seal-mirror/final.png",
+      "bytes": 75365,
+      "sha256": "24ff022638178a968d546646703c78f7d289065d961cb1838c529bedc18385ee"
+    },
+    {
+      "path": "runs/final-seal-mirror/oracle.mp4",
+      "bytes": 499111,
+      "sha256": "671bda1ff2f83f414ea6d79cd51c8d0afa4122cd2dc78599011a438c532e725f"
+    },
+    {
+      "path": "runs/final-seal-mirror/frames.json",
+      "bytes": 24436,
+      "sha256": "66bba6445aa5e6b35651c607ff05977e45fc17292edbbaaf988292d94a995bb9"
+    },
+    {
+      "path": "runs/final-seal-mirror/trace.npz",
+      "bytes": 16717,
+      "sha256": "6b568578c7569393264369a8613f3fb3f04a8269d8535c4402794c73e59dc08a"
+    },
+    {
+      "path": "runs/final-seal-mirror/sources.zip",
+      "bytes": 103579,
+      "sha256": "b72d7435d93a03e31bf2742044ea4b992402c06a33f09fd39d4434ccf7a5ebfd"
+    },
+    {
+      "path": "runs/final-seal-mirror/playback.mp4",
+      "bytes": 499111,
+      "sha256": "626de4f5675cddf19cd938fc55d1126f6064ca4d492a9e5a143f586502984ea0",
+      "derived_from": "runs/final-seal-mirror/oracle.mp4",
+      "transform": "ffmpeg -c copy -movflags +faststart (no re-encoding)"
+    },
+    {
+      "path": "runs/v9-seal-direct/result.json",
+      "bytes": 7052,
+      "sha256": "39b5bcac5a23a93e6e8061add4feefe3d4b5f7e44155e08b3801009d6382420d"
+    },
+    {
+      "path": "runs/v9-seal-direct/initial.png",
+      "bytes": 53674,
+      "sha256": "ce52bb8d7b28214008507ffcc89bf396e27fb24ccdeb253e8c152d848773568c"
+    },
+    {
+      "path": "runs/v9-seal-direct/final.png",
+      "bytes": 69299,
+      "sha256": "b499f046b1b65cca44e04ec966a9ae893c1d05413804f225cd5259b25cbcb63a"
+    },
+    {
+      "path": "runs/v9-seal-direct/oracle.mp4",
+      "bytes": 454073,
+      "sha256": "c098e83620bde640d075f7cf6aebfe97aa055c79db9a8ddfce777a7c381c5b95"
+    },
+    {
+      "path": "runs/v9-seal-direct/frames.json",
+      "bytes": 23933,
+      "sha256": "7205bd0193ca02d48c423e00bf8e67fc5b9bcf4dae1ab0dd67916ef4c4b41980"
+    },
+    {
+      "path": "runs/v9-seal-direct/trace.npz",
+      "bytes": 16448,
+      "sha256": "117e4d9d4e718e0bd399594a0da5afa4ee20209c4be614683a759eddff812972"
+    },
+    {
+      "path": "runs/v9-seal-direct/playback.mp4",
+      "bytes": 454073,
+      "sha256": "ab33de51eb4f62e8061d236bfbf4cea674c3726218330e75df5e93519412d564",
+      "derived_from": "runs/v9-seal-direct/oracle.mp4",
+      "transform": "ffmpeg -c copy -movflags +faststart (no re-encoding)"
+    },
+    {
+      "path": "runs/v9-seal-open-direct/result.json",
+      "bytes": 6681,
+      "sha256": "061f663e6a44050715e57bb0bc658ae40ce7e31a09d43d882362dfa6c09a43e8"
+    },
+    {
+      "path": "runs/v9-seal-open-direct/initial.png",
+      "bytes": 39673,
+      "sha256": "40bcbbf6a8cbd4cd3e90d49a1ba419289c5ed605cc4b6ac8f69664128db4c455"
+    },
+    {
+      "path": "runs/v9-seal-open-direct/final.png",
+      "bytes": 62993,
+      "sha256": "5d69347f6f5dcbdf8fbab2a8a0366c15c1a12a08408a05ff2b2af6d13c68706e"
+    },
+    {
+      "path": "runs/v9-seal-open-direct/oracle.mp4",
+      "bytes": 466647,
+      "sha256": "2b4bb6b498daa849878c615a760b3dd2245d54fe1bfbd8ff21b875bb539baaf9"
+    },
+    {
+      "path": "runs/v9-seal-open-direct/frames.json",
+      "bytes": 23803,
+      "sha256": "eac0683bc8020179bfa0d06831497c217346a20888b37cf78aeb8068f86592eb"
+    },
+    {
+      "path": "runs/v9-seal-open-direct/trace.npz",
+      "bytes": 16897,
+      "sha256": "baa09ad7a96913f66993f3de9cc53ca8c169ced2dd7099ab09f526d4dc5d6a70"
+    },
+    {
+      "path": "runs/v9-seal-open-direct/playback.mp4",
+      "bytes": 466647,
+      "sha256": "c586dcf8071f83b2e1d522b923253bc57ff75aa45c44094e77954f55314d4fce",
+      "derived_from": "runs/v9-seal-open-direct/oracle.mp4",
+      "transform": "ffmpeg -c copy -movflags +faststart (no re-encoding)"
+    },
+    {
+      "path": "runs/v11-seal-alternative/result.json",
+      "bytes": 7214,
+      "sha256": "2587ca6d9896b33b6a1f42bcf0012c279b068a688ad301428d9f0094626cf603"
+    },
+    {
+      "path": "runs/v11-seal-alternative/initial.png",
+      "bytes": 53674,
+      "sha256": "ce52bb8d7b28214008507ffcc89bf396e27fb24ccdeb253e8c152d848773568c"
+    },
+    {
+      "path": "runs/v11-seal-alternative/final.png",
+      "bytes": 68823,
+      "sha256": "40c3776eed049ab902c781c5675783b4eed6eb6168a85220c5201d9d4afde0c3"
+    },
+    {
+      "path": "runs/v11-seal-alternative/oracle.mp4",
+      "bytes": 569014,
+      "sha256": "d4fafe97c44955cfbc77c8b8ae28ec8829c8a5dbbb8a51e2da663fb809e1b5b1"
+    },
+    {
+      "path": "runs/v11-seal-alternative/frames.json",
+      "bytes": 36214,
+      "sha256": "9009d16db9837bc47fc2b843b514e73b9458011bbc5a53a2d8c2cd5ba4ab003d"
+    },
+    {
+      "path": "runs/v11-seal-alternative/trace.npz",
+      "bytes": 21297,
+      "sha256": "b9bfd5a0a888df889af79f034207312035fd617cdf32b6bc18e102e007da3ad9"
+    },
+    {
+      "path": "runs/v11-seal-alternative/playback.mp4",
+      "bytes": 569014,
+      "sha256": "afd0d905ed10af31390a46c0cc860beb7c49f0158b7746076f5865069c12109d",
+      "derived_from": "runs/v11-seal-alternative/oracle.mp4",
+      "transform": "ffmpeg -c copy -movflags +faststart (no re-encoding)"
+    },
+    {
+      "path": "runs/final-phone/result.json",
+      "bytes": 7941,
+      "sha256": "1f89858b40bbb14e5b920cf38eceb2073f5930c7ad31c189d69b78d32c507387"
+    },
+    {
+      "path": "runs/final-phone/initial.png",
+      "bytes": 53443,
+      "sha256": "33ca1e398a90adc33d28efe560f75b8b3e0b17a8c8c9cdbfd93c2b76713b9277"
+    },
+    {
+      "path": "runs/final-phone/final.png",
+      "bytes": 54224,
+      "sha256": "c98d550315fe6724438b904c805d3f5afd1de32218d874e90744baf96ab05a07"
+    },
+    {
+      "path": "runs/final-phone/oracle.mp4",
+      "bytes": 443779,
+      "sha256": "852914a48bb25be981c03413908c986ec29bbdb8bec89120434e69087a703b30"
+    },
+    {
+      "path": "runs/final-phone/frames.json",
+      "bytes": 41927,
+      "sha256": "f720ec0de491c302e9143c3508ffc1b407e15eb54cfec99dacf2541a8d672c86"
+    },
+    {
+      "path": "runs/final-phone/trace.npz",
+      "bytes": 19596,
+      "sha256": "fae16f8a7b2a533bd197409868daa4f3b6be0d214dd67ce2ac42aab945a2ef4b"
+    },
+    {
+      "path": "runs/final-phone/sources.zip",
+      "bytes": 103579,
+      "sha256": "0c9868be923862586592856c8a686a7f29ce3f44a75d69ac9e8de03eed037a8a"
+    },
+    {
+      "path": "runs/final-phone/playback.mp4",
+      "bytes": 443779,
+      "sha256": "2d7acd4270b725e597f104ad5aeaca0401620eb94ef84ac18acbf56705c173e4",
+      "derived_from": "runs/final-phone/oracle.mp4",
+      "transform": "ffmpeg -c copy -movflags +faststart (no re-encoding)"
+    },
+    {
+      "path": "runs/v5-phone-wrong/result.json",
+      "bytes": 3448,
+      "sha256": "7c26bf4e4536a38e4ed06eeda66f32e95e950e9669add96178e39eafb7d08715"
+    },
+    {
+      "path": "runs/v5-phone-wrong/initial.png",
+      "bytes": 53443,
+      "sha256": "33ca1e398a90adc33d28efe560f75b8b3e0b17a8c8c9cdbfd93c2b76713b9277"
+    },
+    {
+      "path": "runs/v5-phone-wrong/final.png",
+      "bytes": 58139,
+      "sha256": "abeaaefa28be0d80e4dc6ddd107e74888a5fe1063b6568d541f36b1320d23d59"
+    },
+    {
+      "path": "runs/v5-phone-wrong/oracle.mp4",
+      "bytes": 462003,
+      "sha256": "7a86853c8a20e93da052e41d4a6c489c96fdbe7d6e9ed77c03f11e53a2ca9380"
+    },
+    {
+      "path": "runs/v5-phone-wrong/frames.json",
+      "bytes": 45261,
+      "sha256": "850d89c55615c998df7a7e207685a5894cad02e3be1ddd2ae2722981e76c44e3"
+    },
+    {
+      "path": "runs/v5-phone-wrong/trace.npz",
+      "bytes": 3558,
+      "sha256": "86e6f5fc5dc587bc2caf1f4a9bd20a99994ac8b9a696609c2ddf796be5c4a3e7"
+    },
+    {
+      "path": "runs/v5-phone-wrong/playback.mp4",
+      "bytes": 462003,
+      "sha256": "a817d16623c778cba3b48f44dd6f5f70ba16a2be28573e468a55e89189e09334",
+      "derived_from": "runs/v5-phone-wrong/oracle.mp4",
+      "transform": "ffmpeg -c copy -movflags +faststart (no re-encoding)"
+    },
+    {
+      "path": "runs/final-phone-open-direct/result.json",
+      "bytes": 7380,
+      "sha256": "f2773d1ca3049c61860ac8b1e8526f07ed515b5b72e31925b69fdf1790741f53"
+    },
+    {
+      "path": "runs/final-phone-open-direct/initial.png",
+      "bytes": 50076,
+      "sha256": "97a79895270ab7b5141561ca49c2593ff1d10834c6f0deeb47461a2f604c9b6d"
+    },
+    {
+      "path": "runs/final-phone-open-direct/final.png",
+      "bytes": 57694,
+      "sha256": "39d574931e862df445bc6b2376df403361b5b90f53e248d1c652f888bca753a2"
+    },
+    {
+      "path": "runs/final-phone-open-direct/oracle.mp4",
+      "bytes": 474876,
+      "sha256": "2c98988b6877ea84168e7ab608e1cb0586959b52157f69c88a85c6287c52ead8"
+    },
+    {
+      "path": "runs/final-phone-open-direct/frames.json",
+      "bytes": 50588,
+      "sha256": "619961c2f3d353d2cd83b164fb43ec63949d4da818c665f0002bc8a547763dc9"
+    },
+    {
+      "path": "runs/final-phone-open-direct/trace.npz",
+      "bytes": 19790,
+      "sha256": "54028839572e94ccd5802261fb73871d404c32cbf7c8a38fe90e2976aba0ea77"
+    },
+    {
+      "path": "runs/final-phone-open-direct/sources.zip",
+      "bytes": 103579,
+      "sha256": "338e79d5f1e3844f296cc3c8a2f42ff9105f9543692936d90de52a05076f1861"
+    },
+    {
+      "path": "runs/final-phone-open-direct/playback.mp4",
+      "bytes": 474876,
+      "sha256": "df0f5399b8af2c8ca0e037c234c05f8bccf16522ad763783d1f3410b31f63e25",
+      "derived_from": "runs/final-phone-open-direct/oracle.mp4",
+      "transform": "ffmpeg -c copy -movflags +faststart (no re-encoding)"
+    },
+    {
+      "path": "runs/final-shoe/result.json",
+      "bytes": 8119,
+      "sha256": "2202234a19ddcfaf3d98c30a26dc54edf084dfb747d3f8c0879a3369d47d2de7"
+    },
+    {
+      "path": "runs/final-shoe/initial.png",
+      "bytes": 51723,
+      "sha256": "4f3c4738fb5605d52ae996bbadbf800283fb889362a5e60592865eae805560de"
+    },
+    {
+      "path": "runs/final-shoe/final.png",
+      "bytes": 63999,
+      "sha256": "b88db7c67b3c7c687049fc42f9337e9954e9d424fd17bc837a2503daea1a10b8"
+    },
+    {
+      "path": "runs/final-shoe/oracle.mp4",
+      "bytes": 409393,
+      "sha256": "ba5ac2050e23361bfd6cb2bf5ff971148587584553bd82dde7cb38505739f31a"
+    },
+    {
+      "path": "runs/final-shoe/frames.json",
+      "bytes": 47802,
+      "sha256": "f448d57e439e5bbb917c865c53fceae07177cf2b9588f42f3d42b9fc68bc8205"
+    },
+    {
+      "path": "runs/final-shoe/trace.npz",
+      "bytes": 22030,
+      "sha256": "7f801860cc018cf85db97b10c60927aed046f6c79a1ae290c4084cee897a8c78"
+    },
+    {
+      "path": "runs/final-shoe/sources.zip",
+      "bytes": 103579,
+      "sha256": "85cbf31aac536a74aba978446644ff1c6eb63b0a3ca54e84e9713a76fba3b824"
+    },
+    {
+      "path": "runs/final-shoe/playback.mp4",
+      "bytes": 409393,
+      "sha256": "e7304cb7c8a5e903e8cc137b2fe165cf8e39a533e25716a92a3e9b8fcc982a88",
+      "derived_from": "runs/final-shoe/oracle.mp4",
+      "transform": "ffmpeg -c copy -movflags +faststart (no re-encoding)"
+    },
+    {
+      "path": "runs/v6-shoe-wrong/result.json",
+      "bytes": 3665,
+      "sha256": "8d914a5533a28604e82e550033c11113e999dce5f11e5957a0448bf2b4a96045"
+    },
+    {
+      "path": "runs/v6-shoe-wrong/initial.png",
+      "bytes": 51723,
+      "sha256": "4f3c4738fb5605d52ae996bbadbf800283fb889362a5e60592865eae805560de"
+    },
+    {
+      "path": "runs/v6-shoe-wrong/final.png",
+      "bytes": 66743,
+      "sha256": "b77bdcf628ad5e2fbd4b531dc8e68de1fd57661081060b7dc15a5b8c1706f3b2"
+    },
+    {
+      "path": "runs/v6-shoe-wrong/oracle.mp4",
+      "bytes": 469060,
+      "sha256": "d0fb4c4a464735012d8f9901ec484eb990fa10e2e6e265588a8c26be346271e7"
+    },
+    {
+      "path": "runs/v6-shoe-wrong/frames.json",
+      "bytes": 49250,
+      "sha256": "3e9b7a5118b351d3060c29bf1639c7aaffd0485f7ba5f7a9a1b04c79557c91f7"
+    },
+    {
+      "path": "runs/v6-shoe-wrong/trace.npz",
+      "bytes": 4670,
+      "sha256": "29fc195a0e17e9221e1d31fb519c83ab742cc1140f806cb1c8fe544fce478de2"
+    },
+    {
+      "path": "runs/v6-shoe-wrong/playback.mp4",
+      "bytes": 469060,
+      "sha256": "55863f6aeb796926ab1f0b02673c1f1a1e3552d5f1ddca7871d28f3baca68e04",
+      "derived_from": "runs/v6-shoe-wrong/oracle.mp4",
+      "transform": "ffmpeg -c copy -movflags +faststart (no re-encoding)"
+    },
+    {
+      "path": "runs/final-shoe-open-direct/result.json",
+      "bytes": 7247,
+      "sha256": "a6aa072f2d95f441ead60d88d0df670613c308a1fe3c0cb9a8312620c26ace50"
+    },
+    {
+      "path": "runs/final-shoe-open-direct/initial.png",
+      "bytes": 48183,
+      "sha256": "c2c51ce368b027c090b1ff3dc46d9f6d6905e0f5219ee327f02f304be833db74"
+    },
+    {
+      "path": "runs/final-shoe-open-direct/final.png",
+      "bytes": 72124,
+      "sha256": "f01b6f094eebe70af33a36146062714fe13d0c9fd662bea7c3139ee21dcc5c8c"
+    },
+    {
+      "path": "runs/final-shoe-open-direct/oracle.mp4",
+      "bytes": 498514,
+      "sha256": "8e0ea971e6a2f7a50d8638b8460b986f006b3aefd91d5ec3b2339177b8168ad1"
+    },
+    {
+      "path": "runs/final-shoe-open-direct/frames.json",
+      "bytes": 54292,
+      "sha256": "1398dac7d8e08e8c0ff501d5067077dd531fdf9436615ca0af6203ee79187aeb"
+    },
+    {
+      "path": "runs/final-shoe-open-direct/trace.npz",
+      "bytes": 21243,
+      "sha256": "aab8bab4d9716e0ed7782b5a961abb84d3e641ca7e35bd80d835c1bf885f178b"
+    },
+    {
+      "path": "runs/final-shoe-open-direct/sources.zip",
+      "bytes": 103579,
+      "sha256": "8e2f68e6ef2dc53c9787e192d61880dd07e6c5215823e2a29eb77a4178e672ed"
+    },
+    {
+      "path": "runs/final-shoe-open-direct/playback.mp4",
+      "bytes": 498514,
+      "sha256": "4d5c7fed73651c77b54cc7b8ffbe65c6498bcdc5e55b38dbad0b04e5818d31a1",
+      "derived_from": "runs/final-shoe-open-direct/oracle.mp4",
+      "transform": "ffmpeg -c copy -movflags +faststart (no re-encoding)"
+    },
+    {
+      "path": "runs/final-hammer/result.json",
+      "bytes": 8554,
+      "sha256": "c997de5ce69d907e2bda5fcabb443aca374b8ac4dab5acdc250edfa60714a5f0"
+    },
+    {
+      "path": "runs/final-hammer/initial.png",
+      "bytes": 48703,
+      "sha256": "56f5c805cf186a1bf8116649635d2ac4df2d7253d1b31a430a31b3edeb8507d2"
+    },
+    {
+      "path": "runs/final-hammer/final.png",
+      "bytes": 57597,
+      "sha256": "08b1a92ea21490aad151dfc62b1d9672d8499b4ba12dba059cd4bbd79e033583"
+    },
+    {
+      "path": "runs/final-hammer/oracle.mp4",
+      "bytes": 716975,
+      "sha256": "f92da63fc9a892bda658159cf43fcdb301e3ac35b8f98dba0f1208b73b6200c5"
+    },
+    {
+      "path": "runs/final-hammer/frames.json",
+      "bytes": 41616,
+      "sha256": "4e620b912f581e78fa26359f3ff294323e633038c35778080732d35a939a4065"
+    },
+    {
+      "path": "runs/final-hammer/trace.npz",
+      "bytes": 25460,
+      "sha256": "b65bc89efff70876e985731e668fb2c8ee32e301c9f486ead3ca7b4308c6224d"
+    },
+    {
+      "path": "runs/final-hammer/sources.zip",
+      "bytes": 103579,
+      "sha256": "bd2394a4f64b79564f198275c8836c7d9aa0c3a05d3184245f06e9ed6a2f2aa4"
+    },
+    {
+      "path": "runs/final-hammer/playback.mp4",
+      "bytes": 716975,
+      "sha256": "6b07a9966cfe4d389478731271aaa8c1952b0b9b13b21c6c4097b712544b1f43",
+      "derived_from": "runs/final-hammer/oracle.mp4",
+      "transform": "ffmpeg -c copy -movflags +faststart (no re-encoding)"
+    },
+    {
+      "path": "runs/final-hammer-direct/result.json",
+      "bytes": 8666,
+      "sha256": "f611e949233ea31d1898c070374f358ac73e3b10dfb902ec6d657f111b46fbd5"
+    },
+    {
+      "path": "runs/final-hammer-direct/initial.png",
+      "bytes": 48703,
+      "sha256": "56f5c805cf186a1bf8116649635d2ac4df2d7253d1b31a430a31b3edeb8507d2"
+    },
+    {
+      "path": "runs/final-hammer-direct/final.png",
+      "bytes": 61913,
+      "sha256": "d2b8fccd503947040906ea8ec0ab7e6ea8b22e8be40a2d89a83b0a97d67410da"
+    },
+    {
+      "path": "runs/final-hammer-direct/oracle.mp4",
+      "bytes": 530110,
+      "sha256": "84704b1815223f270cf09c6e981f67078ca57c114c687eaba7d7dfd6b597a388"
+    },
+    {
+      "path": "runs/final-hammer-direct/frames.json",
+      "bytes": 36166,
+      "sha256": "db90f2eb972913783f600e772140a2570549c4407aeb43e4f5ce36895c2a10c2"
+    },
+    {
+      "path": "runs/final-hammer-direct/trace.npz",
+      "bytes": 18562,
+      "sha256": "54ba5affffd3cfb53df26a9e98a65aee7a42d96c589b00e23685abba4f749308"
+    },
+    {
+      "path": "runs/final-hammer-direct/sources.zip",
+      "bytes": 103579,
+      "sha256": "fb0e1b3aa2c5ce7cc830ab6d2e319e1030491a44e1408052f9fe877f5a63d30d"
+    },
+    {
+      "path": "runs/final-hammer-direct/playback.mp4",
+      "bytes": 530110,
+      "sha256": "a65edc6f822a12ef299e24b5e37f27b5f9e5c185903bd50fbf82113cde9f1081",
+      "derived_from": "runs/final-hammer-direct/oracle.mp4",
+      "transform": "ffmpeg -c copy -movflags +faststart (no re-encoding)"
+    },
+    {
+      "path": "runs/final-hammer-open-direct/result.json",
+      "bytes": 7389,
+      "sha256": "51d35398d870f36073ceb3a18fd598606d96355cedd4c6e97396b9f0ac1b5d7d"
+    },
+    {
+      "path": "runs/final-hammer-open-direct/initial.png",
+      "bytes": 41927,
+      "sha256": "ecb6665ee1ef07e483ff88f68a0021da7047df8ad94915351ee618cd864b213d"
+    },
+    {
+      "path": "runs/final-hammer-open-direct/final.png",
+      "bytes": 62261,
+      "sha256": "b7789ca99792367f2155c0e839651b38eb271089b00f82064ddf1cf27e2236d7"
+    },
+    {
+      "path": "runs/final-hammer-open-direct/oracle.mp4",
+      "bytes": 519074,
+      "sha256": "42f347d8dd36e32d5e6fd1e86066295f2b9d94dff0631caee79bc8927558c871"
+    },
+    {
+      "path": "runs/final-hammer-open-direct/frames.json",
+      "bytes": 35897,
+      "sha256": "c4b93bbd99a8ce01a312baf2e34318ccebd3e0657dd0042dec4253ab2dffbf77"
+    },
+    {
+      "path": "runs/final-hammer-open-direct/trace.npz",
+      "bytes": 18240,
+      "sha256": "d94fb9ff899e9cf82a99db17fb01b52fbed0d4e3ea9c2ae78cccb892b9479f59"
+    },
+    {
+      "path": "runs/final-hammer-open-direct/sources.zip",
+      "bytes": 103579,
+      "sha256": "ffd13bb9fd803ee1f40721586498943d12097880408e6f69af0e3dd304a8bb0b"
+    },
+    {
+      "path": "runs/final-hammer-open-direct/playback.mp4",
+      "bytes": 519074,
+      "sha256": "91581d8a4bb9283f1406ef4af7bb4676264cc00f035bcfb816af346dee543333",
+      "derived_from": "runs/final-hammer-open-direct/oracle.mp4",
+      "transform": "ffmpeg -c copy -movflags +faststart (no re-encoding)"
+    }
+  ],
+  "previous_archives": [
+    {
+      "file": "robotwin-motion-review-v2.zip",
+      "bytes": 34428383,
+      "sha256": "cbe3a4d74a030c8429575c8eefcbc15f8eb5106e77334b6f60b5686252ece43b"
+    }
+  ]
+}

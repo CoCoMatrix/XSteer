@@ -1,0 +1,2222 @@
+{
+  "suite_version": "dev",
+  "platform": "robocasa365",
+  "interface_version": "0.6",
+  "entries": [
+    {
+      "entry_id": "robocasa365-robocasa_composition_drawer_cabinet_close-A",
+      "platform": "robocasa365",
+      "track": "instruct",
+      "split": "composition",
+      "base_task": "OpenDrawer",
+      "task": "robocasa_composition_drawer_cabinet_close",
+      "task_kwargs": {
+        "variant": "A",
+        "layout_and_style_ids": [
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      "factor": "同臂可达的一组柜子/抽屉，初始均关闭。A=OpenDrawer→OpenCabinet→CloseDrawer；B=OpenCabinet→OpenDrawer→CloseDrawer。",
+      "factor_tags": [
+        "candidate"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Pull the top drawer all the way open, then open the doors of the upper cabinet all the way, then push the drawer completely closed.",
+      "counterfactual_group": "robocasa_composition_drawer_cabinet_close",
+      "reference_plan": [
+        {
+          "subtask": "drawer_open",
+          "target_ids": [],
+          "predicate": "sequence_drawer_open"
+        },
+        {
+          "subtask": "cab_open",
+          "target_ids": [],
+          "predicate": "sequence_cab_open"
+        },
+        {
+          "subtask": "drawer_closed",
+          "target_ids": [],
+          "predicate": "sequence_drawer_closed"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "accepted",
+      "notes": ""
+    },
+    {
+      "entry_id": "robocasa365-robocasa_composition_drawer_cabinet_close-B",
+      "platform": "robocasa365",
+      "track": "instruct",
+      "split": "composition",
+      "base_task": "OpenDrawer",
+      "task": "robocasa_composition_drawer_cabinet_close",
+      "task_kwargs": {
+        "variant": "B",
+        "layout_and_style_ids": [
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      "factor": "同臂可达的一组柜子/抽屉，初始均关闭。A=OpenDrawer→OpenCabinet→CloseDrawer；B=OpenCabinet→OpenDrawer→CloseDrawer。",
+      "factor_tags": [
+        "candidate"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Open the doors of the upper cabinet all the way, then pull the top drawer all the way open, then push the drawer completely closed.",
+      "counterfactual_group": "robocasa_composition_drawer_cabinet_close",
+      "reference_plan": [
+        {
+          "subtask": "cab_open",
+          "target_ids": [],
+          "predicate": "sequence_cab_open"
+        },
+        {
+          "subtask": "drawer_open",
+          "target_ids": [],
+          "predicate": "sequence_drawer_open"
+        },
+        {
+          "subtask": "drawer_closed",
+          "target_ids": [],
+          "predicate": "sequence_drawer_closed"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "accepted",
+      "notes": ""
+    },
+    {
+      "entry_id": "robocasa365-robocasa_composition_cabinet_drawer_close-A",
+      "platform": "robocasa365",
+      "track": "instruct",
+      "split": "composition",
+      "base_task": "OpenCabinet",
+      "task": "robocasa_composition_cabinet_drawer_close",
+      "task_kwargs": {
+        "variant": "A",
+        "layout_and_style_ids": [
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      "factor": "同一组柜子/抽屉，初始均关闭。A=OpenCabinet→OpenDrawer→CloseCabinet；B=OpenDrawer→OpenCabinet→CloseCabinet。",
+      "factor_tags": [
+        "candidate"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Open the doors of the upper cabinet all the way, then pull the top drawer all the way open, then close the cabinet doors completely. Leave the drawer open.",
+      "counterfactual_group": "robocasa_composition_cabinet_drawer_close",
+      "reference_plan": [
+        {
+          "subtask": "cab_open",
+          "target_ids": [],
+          "predicate": "sequence_cab_open"
+        },
+        {
+          "subtask": "drawer_open",
+          "target_ids": [],
+          "predicate": "sequence_drawer_open"
+        },
+        {
+          "subtask": "cab_closed",
+          "target_ids": [],
+          "predicate": "sequence_cab_closed"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "accepted",
+      "notes": ""
+    },
+    {
+      "entry_id": "robocasa365-robocasa_composition_cabinet_drawer_close-B",
+      "platform": "robocasa365",
+      "track": "instruct",
+      "split": "composition",
+      "base_task": "OpenCabinet",
+      "task": "robocasa_composition_cabinet_drawer_close",
+      "task_kwargs": {
+        "variant": "B",
+        "layout_and_style_ids": [
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      "factor": "同一组柜子/抽屉，初始均关闭。A=OpenCabinet→OpenDrawer→CloseCabinet；B=OpenDrawer→OpenCabinet→CloseCabinet。",
+      "factor_tags": [
+        "candidate"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Pull the top drawer all the way open, then open the doors of the upper cabinet all the way, then close the cabinet doors completely. Leave the drawer open.",
+      "counterfactual_group": "robocasa_composition_cabinet_drawer_close",
+      "reference_plan": [
+        {
+          "subtask": "drawer_open",
+          "target_ids": [],
+          "predicate": "sequence_drawer_open"
+        },
+        {
+          "subtask": "cab_open",
+          "target_ids": [],
+          "predicate": "sequence_cab_open"
+        },
+        {
+          "subtask": "cab_closed",
+          "target_ids": [],
+          "predicate": "sequence_cab_closed"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "accepted",
+      "notes": ""
+    },
+    {
+      "entry_id": "robocasa365-robocasa_composition_faucet_drawer_off-A",
+      "platform": "robocasa365",
+      "track": "instruct",
+      "split": "composition",
+      "base_task": "TurnOnSinkFaucet",
+      "task": "robocasa_composition_faucet_drawer_off",
+      "task_kwargs": {
+        "variant": "A",
+        "layout_and_style_ids": [
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      "factor": "水槽旁抽屉，初始水龙头关闭、抽屉关闭，固定机器人底座可达。A=TurnOnSinkFaucet→OpenDrawer→TurnOffSinkFaucet；B=OpenDrawer→TurnOnSinkFaucet→TurnOffSinkFaucet。",
+      "factor_tags": [
+        "candidate"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Turn on the faucet, then pull the top drawer all the way open, then turn off the faucet. Leave the drawer open.",
+      "counterfactual_group": "robocasa_composition_faucet_drawer_off",
+      "reference_plan": [
+        {
+          "subtask": "water_on",
+          "target_ids": [],
+          "predicate": "sequence_water_on"
+        },
+        {
+          "subtask": "drawer_open",
+          "target_ids": [],
+          "predicate": "sequence_drawer_open"
+        },
+        {
+          "subtask": "water_off",
+          "target_ids": [],
+          "predicate": "sequence_water_off"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "accepted",
+      "notes": ""
+    },
+    {
+      "entry_id": "robocasa365-robocasa_composition_faucet_drawer_off-B",
+      "platform": "robocasa365",
+      "track": "instruct",
+      "split": "composition",
+      "base_task": "TurnOnSinkFaucet",
+      "task": "robocasa_composition_faucet_drawer_off",
+      "task_kwargs": {
+        "variant": "B",
+        "layout_and_style_ids": [
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      "factor": "水槽旁抽屉，初始水龙头关闭、抽屉关闭，固定机器人底座可达。A=TurnOnSinkFaucet→OpenDrawer→TurnOffSinkFaucet；B=OpenDrawer→TurnOnSinkFaucet→TurnOffSinkFaucet。",
+      "factor_tags": [
+        "candidate"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Pull the top drawer all the way open, then turn on the faucet, then turn off the faucet. Leave the drawer open.",
+      "counterfactual_group": "robocasa_composition_faucet_drawer_off",
+      "reference_plan": [
+        {
+          "subtask": "drawer_open",
+          "target_ids": [],
+          "predicate": "sequence_drawer_open"
+        },
+        {
+          "subtask": "water_on",
+          "target_ids": [],
+          "predicate": "sequence_water_on"
+        },
+        {
+          "subtask": "water_off",
+          "target_ids": [],
+          "predicate": "sequence_water_off"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "accepted",
+      "notes": ""
+    },
+    {
+      "entry_id": "robocasa365-robocasa_composition_mug_store_drawer-A",
+      "platform": "robocasa365",
+      "track": "instruct",
+      "split": "composition",
+      "base_task": "PickPlaceCounterToCabinet",
+      "task": "robocasa_composition_mug_store_drawer",
+      "task_kwargs": {
+        "variant": "A",
+        "layout_and_style_ids": [
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      "factor": "杯子在台面、柜门已开、旁边抽屉关闭。A=杯子入柜→打开抽屉→关闭抽屉；B=打开抽屉→杯子入柜→关闭抽屉。",
+      "factor_tags": [
+        "candidate"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Put the mug inside the upper cabinet whose doors are open and move the gripper at least 25 cm away from the mug, then pull the top drawer all the way open, then push it completely closed.",
+      "counterfactual_group": "robocasa_composition_mug_store_drawer",
+      "reference_plan": [
+        {
+          "subtask": "placed",
+          "target_ids": [],
+          "predicate": "sequence_placed"
+        },
+        {
+          "subtask": "drawer_open",
+          "target_ids": [],
+          "predicate": "sequence_drawer_open"
+        },
+        {
+          "subtask": "drawer_closed",
+          "target_ids": [],
+          "predicate": "sequence_drawer_closed"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "accepted",
+      "notes": ""
+    },
+    {
+      "entry_id": "robocasa365-robocasa_composition_mug_store_drawer-B",
+      "platform": "robocasa365",
+      "track": "instruct",
+      "split": "composition",
+      "base_task": "PickPlaceCounterToCabinet",
+      "task": "robocasa_composition_mug_store_drawer",
+      "task_kwargs": {
+        "variant": "B",
+        "layout_and_style_ids": [
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      "factor": "杯子在台面、柜门已开、旁边抽屉关闭。A=杯子入柜→打开抽屉→关闭抽屉；B=打开抽屉→杯子入柜→关闭抽屉。",
+      "factor_tags": [
+        "candidate"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Pull the top drawer all the way open, then put the mug inside the upper cabinet whose doors are open and move the gripper at least 25 cm away from the mug, then push the drawer completely closed.",
+      "counterfactual_group": "robocasa_composition_mug_store_drawer",
+      "reference_plan": [
+        {
+          "subtask": "drawer_open",
+          "target_ids": [],
+          "predicate": "sequence_drawer_open"
+        },
+        {
+          "subtask": "placed",
+          "target_ids": [],
+          "predicate": "sequence_placed"
+        },
+        {
+          "subtask": "drawer_closed",
+          "target_ids": [],
+          "predicate": "sequence_drawer_closed"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "accepted",
+      "notes": ""
+    },
+    {
+      "entry_id": "robocasa365-robocasa_composition_sink_cabinet_faucet-A",
+      "platform": "robocasa365",
+      "track": "instruct",
+      "split": "composition",
+      "base_task": "PickPlaceSinkToCounter",
+      "task": "robocasa_composition_sink_cabinet_faucet",
+      "task_kwargs": {
+        "variant": "A",
+        "layout_and_style_ids": [
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      "factor": "碗在水槽内，台面有接收托盘，柜门和水龙头关闭。A=碗入托盘→打开柜门→打开水龙头；B=打开柜门→碗入托盘→打开水龙头。",
+      "factor_tags": [
+        "candidate"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Put the bowl from the sink in the tray on the counter and move the gripper at least 25 cm away from the bowl, then open the cabinet doors all the way, then turn on the faucet. Leave the cabinet open.",
+      "counterfactual_group": "robocasa_composition_sink_cabinet_faucet",
+      "reference_plan": [
+        {
+          "subtask": "placed",
+          "target_ids": [],
+          "predicate": "sequence_placed"
+        },
+        {
+          "subtask": "cab_open",
+          "target_ids": [],
+          "predicate": "sequence_cab_open"
+        },
+        {
+          "subtask": "water_on",
+          "target_ids": [],
+          "predicate": "sequence_water_on"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "accepted",
+      "notes": ""
+    },
+    {
+      "entry_id": "robocasa365-robocasa_composition_sink_cabinet_faucet-B",
+      "platform": "robocasa365",
+      "track": "instruct",
+      "split": "composition",
+      "base_task": "PickPlaceSinkToCounter",
+      "task": "robocasa_composition_sink_cabinet_faucet",
+      "task_kwargs": {
+        "variant": "B",
+        "layout_and_style_ids": [
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      "factor": "碗在水槽内，台面有接收托盘，柜门和水龙头关闭。A=碗入托盘→打开柜门→打开水龙头；B=打开柜门→碗入托盘→打开水龙头。",
+      "factor_tags": [
+        "candidate"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Open the cabinet doors all the way, then put the bowl from the sink in the tray on the counter and move the gripper at least 25 cm away from the bowl, then turn on the faucet. Leave the cabinet open.",
+      "counterfactual_group": "robocasa_composition_sink_cabinet_faucet",
+      "reference_plan": [
+        {
+          "subtask": "cab_open",
+          "target_ids": [],
+          "predicate": "sequence_cab_open"
+        },
+        {
+          "subtask": "placed",
+          "target_ids": [],
+          "predicate": "sequence_placed"
+        },
+        {
+          "subtask": "water_on",
+          "target_ids": [],
+          "predicate": "sequence_water_on"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "accepted",
+      "notes": ""
+    },
+    {
+      "entry_id": "robocasa365-PickPlaceCounterToCabinet_motion_raised_mug-A",
+      "platform": "robocasa365",
+      "track": "instruct",
+      "split": "motion",
+      "base_task": "PickPlaceCounterToCabinet",
+      "task": "PickPlaceCounterToCabinet_motion_raised_mug",
+      "task_kwargs": {
+        "layout_and_style_ids": [
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      "factor": "唯一杯子放在稳固低台上；只提高初始z，xy、朝向、柜子目标不变；高度由预注册可达区间选择。",
+      "factor_tags": [
+        "candidate"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Pick up the raised mug and put it in the cabinet, then move the gripper at least 25 cm away from the mug.",
+      "reference_plan": [
+        {
+          "subtask": "Complete the requested placement",
+          "target_ids": [],
+          "predicate": "environment_success"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "accepted",
+      "notes": ""
+    },
+    {
+      "entry_id": "robocasa365-PickPlaceCounterToCabinet_motion_sideways_mug-A",
+      "platform": "robocasa365",
+      "track": "instruct",
+      "split": "motion",
+      "base_task": "PickPlaceCounterToCabinet",
+      "task": "PickPlaceCounterToCabinet_motion_sideways_mug",
+      "task_kwargs": {
+        "layout_and_style_ids": [
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      "factor": "唯一杯子侧躺；只改变初始朝向，位置与目的地固定；把手保持可抓。",
+      "factor_tags": [
+        "candidate"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Pick up the mug lying on its side by its handle, pinching the handle between the two fingertip pads, and put it in the cabinet, then move the gripper at least 25 cm away from the mug.",
+      "reference_plan": [
+        {
+          "subtask": "Complete the requested placement",
+          "target_ids": [],
+          "predicate": "environment_success"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "accepted",
+      "notes": ""
+    },
+    {
+      "entry_id": "robocasa365-PickPlaceCounterToCabinet_motion_cabinet_detour-A",
+      "platform": "robocasa365",
+      "track": "instruct",
+      "split": "motion",
+      "base_task": "PickPlaceCounterToCabinet",
+      "task": "PickPlaceCounterToCabinet_motion_cabinet_detour",
+      "task_kwargs": {
+        "layout_and_style_ids": [
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      "factor": "唯一碗台面→柜子；只在默认直达路径上加入固定挡板，保留足够绕行间隙，不改物体或目标。",
+      "factor_tags": [
+        "candidate"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Move the bowl around the barrier and put it in the cabinet, then move the gripper at least 25 cm away from the bowl.",
+      "reference_plan": [
+        {
+          "subtask": "Complete the requested placement",
+          "target_ids": [],
+          "predicate": "environment_success"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "accepted",
+      "notes": ""
+    },
+    {
+      "entry_id": "robocasa365-PickPlaceDrawerToCounter_motion_drawer_over_rail-A",
+      "platform": "robocasa365",
+      "track": "instruct",
+      "split": "motion",
+      "base_task": "PickPlaceDrawerToCounter",
+      "task": "PickPlaceDrawerToCounter_motion_drawer_over_rail",
+      "task_kwargs": {
+        "layout_and_style_ids": [
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      "factor": "勺子从抽屉放到台面；路径上增加固定横挡，起点和目标保持不变。",
+      "factor_tags": [
+        "candidate"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Move the spoon from the drawer to the counter without touching the rail, then move the gripper at least 25 cm away from the spoon.",
+      "reference_plan": [
+        {
+          "subtask": "Complete the requested placement",
+          "target_ids": [],
+          "predicate": "environment_success"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "accepted",
+      "notes": ""
+    },
+    {
+      "entry_id": "robocasa365-PickPlaceCounterToStove_motion_stove_detour-A",
+      "platform": "robocasa365",
+      "track": "instruct",
+      "split": "motion",
+      "base_task": "PickPlaceCounterToStove",
+      "task": "PickPlaceCounterToStove_motion_stove_detour",
+      "task_kwargs": {
+        "layout_and_style_ids": [
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      "factor": "苹果在台面，接收锅已在关闭的灶台上；在苹果通向锅的路线中增加固定侧挡。",
+      "factor_tags": [
+        "candidate"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Carry the apple around the barrier and put it in the pan on the stove, then move the gripper at least 25 cm away from the apple.",
+      "reference_plan": [
+        {
+          "subtask": "Complete the requested placement",
+          "target_ids": [],
+          "predicate": "environment_success"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "accepted",
+      "notes": ""
+    },
+    {
+      "entry_id": "robocasa365-ArrangeTea-A",
+      "platform": "robocasa365",
+      "track": "instruct",
+      "split": "novel",
+      "base_task": "ArrangeTea",
+      "task": "ArrangeTea",
+      "task_kwargs": {},
+      "factor_tags": [
+        "candidate"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Pick the kettle from the counter and place it near the middle of the tray. Then pick the mug from the cabinet and place it near the middle of the tray. Then close the cabinet doors completely. Finally move the gripper at least 25 cm away from the mug.",
+      "reference_plan": [
+        {
+          "subtask": "Complete the official task",
+          "target_ids": [],
+          "predicate": "environment_success"
+        }
+      ],
+      "novel_audit": {
+        "tier": "task",
+        "nearest_seen_task": "PrepareCoffee",
+        "solvable_verified": false
+      },
+      "heldout_tasks": [
+        "ArrangeTea"
+      ],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "robocasa365-BreadSelection-A",
+      "platform": "robocasa365",
+      "track": "instruct",
+      "split": "novel",
+      "base_task": "BreadSelection",
+      "task": "BreadSelection",
+      "task_kwargs": {},
+      "factor_tags": [
+        "candidate"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "From the different types of pastries on the counter, select a croissant and place it on the cutting board. Then retrieve a jar of jam from the cabinet and place it alongside the croissant on the cutting board. Finally move the gripper at least 25 cm away from the croissant.",
+      "reference_plan": [
+        {
+          "subtask": "Complete the official task",
+          "target_ids": [],
+          "predicate": "environment_success"
+        }
+      ],
+      "novel_audit": {
+        "tier": "task",
+        "nearest_seen_task": "SetUpCuttingStation",
+        "solvable_verified": false
+      },
+      "heldout_tasks": [
+        "BreadSelection"
+      ],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "robocasa365-CuttingToolSelection-A",
+      "platform": "robocasa365",
+      "track": "instruct",
+      "split": "novel",
+      "base_task": "CuttingToolSelection",
+      "task": "CuttingToolSelection",
+      "task_kwargs": {},
+      "factor_tags": [
+        "candidate"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Place the appropriate cutting tool for cutting the vegetable on the counter on the cutting board. Finally move the gripper at least 25 cm away from the cutting board.",
+      "reference_plan": [
+        {
+          "subtask": "Complete the official task",
+          "target_ids": [],
+          "predicate": "environment_success"
+        }
+      ],
+      "novel_audit": {
+        "tier": "task",
+        "nearest_seen_task": "SetUpCuttingStation",
+        "solvable_verified": false
+      },
+      "heldout_tasks": [
+        "CuttingToolSelection"
+      ],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "robocasa365-WashFruitColander-A",
+      "platform": "robocasa365",
+      "track": "instruct",
+      "split": "novel",
+      "base_task": "WashFruitColander",
+      "task": "DeterministicWashFruitColander",
+      "task_kwargs": {},
+      "factor_tags": [
+        "candidate"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Put the colander in the sink, put the fruit from the counter in the colander, and turn on the sink faucet and pour water over the colander.",
+      "reference_plan": [
+        {
+          "subtask": "Complete the official task",
+          "target_ids": [],
+          "predicate": "environment_success"
+        }
+      ],
+      "novel_audit": {
+        "tier": "task",
+        "nearest_seen_task": "WashLettuce",
+        "solvable_verified": false
+      },
+      "heldout_tasks": [
+        "WashFruitColander"
+      ],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "robocasa365-PortionHotDogs-A",
+      "platform": "robocasa365",
+      "track": "instruct",
+      "split": "novel",
+      "base_task": "PortionHotDogs",
+      "task": "PortionHotDogs",
+      "task_kwargs": {},
+      "factor_tags": [
+        "candidate"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Place one bun and one sausage from the bowl on each plate, with each sausage lying directly on the plate next to its bun, not on top of the bun. Finally move the gripper at least 25 cm away from all the buns and sausages.",
+      "reference_plan": [
+        {
+          "subtask": "Complete the official task",
+          "target_ids": [],
+          "predicate": "environment_success"
+        }
+      ],
+      "novel_audit": {
+        "tier": "task",
+        "nearest_seen_task": "PackIdenticalLunches",
+        "solvable_verified": false
+      },
+      "heldout_tasks": [
+        "PortionHotDogs"
+      ],
+      "acceptance": "candidate",
+      "notes": ""
+    },
+    {
+      "entry_id": "robocasa365-robocasa_rebind_mug_cabinet_to_drawer-drawer",
+      "platform": "robocasa365",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "PickPlaceCounterToCabinet",
+      "task": "robocasa_rebind_mug_cabinet_to_drawer",
+      "task_kwargs": {
+        "layout_and_style_ids": [
+          [
+            1,
+            1
+          ]
+        ],
+        "choice": "drawer"
+      },
+      "factor": "柜子和抽屉都预先打开、同臂可达；唯一杯子在台面内侧，避开打开的抽屉区域。A/B 共享此场景，只改变目标 fixture 绑定。",
+      "factor_tags": [
+        "candidate"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Put the mug in the drawer, then move the gripper at least 25 cm away from the mug.",
+      "counterfactual_group": "robocasa_rebind_mug_cabinet_to_drawer",
+      "reference_plan": [
+        {
+          "subtask": "Complete the requested placement",
+          "target_ids": [],
+          "predicate": "environment_success"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "accepted",
+      "notes": ""
+    },
+    {
+      "entry_id": "robocasa365-robocasa_rebind_mug_cabinet_to_drawer-cab",
+      "platform": "robocasa365",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "PickPlaceCounterToCabinet",
+      "task": "robocasa_rebind_mug_cabinet_to_drawer",
+      "task_kwargs": {
+        "layout_and_style_ids": [
+          [
+            1,
+            1
+          ]
+        ],
+        "choice": "cab"
+      },
+      "factor": "柜子和抽屉都预先打开、同臂可达；唯一杯子在台面内侧，避开打开的抽屉区域。A/B 共享此场景，只改变目标 fixture 绑定。",
+      "factor_tags": [
+        "candidate"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Put the mug in the cabinet, then move the gripper at least 25 cm away from the mug.",
+      "counterfactual_group": "robocasa_rebind_mug_cabinet_to_drawer",
+      "reference_plan": [
+        {
+          "subtask": "Complete the requested placement",
+          "target_ids": [],
+          "predicate": "environment_success"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "accepted",
+      "notes": ""
+    },
+    {
+      "entry_id": "robocasa365-robocasa_rebind_bowl_cabinet_to_sink-sink",
+      "platform": "robocasa365",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "PickPlaceCounterToCabinet",
+      "task": "robocasa_rebind_bowl_cabinet_to_sink",
+      "task_kwargs": {
+        "layout_and_style_ids": [
+          [
+            1,
+            1
+          ]
+        ],
+        "choice": "sink"
+      },
+      "factor": "柜子已打开、水槽空置；唯一碗在台面。母任务和变体共享此scene/seed，只改变目标fixture绑定。",
+      "factor_tags": [
+        "candidate"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Put the bowl in the sink, then move the gripper at least 25 cm away from the bowl.",
+      "counterfactual_group": "robocasa_rebind_bowl_cabinet_to_sink",
+      "reference_plan": [
+        {
+          "subtask": "Complete the requested placement",
+          "target_ids": [],
+          "predicate": "environment_success"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "accepted",
+      "notes": ""
+    },
+    {
+      "entry_id": "robocasa365-robocasa_rebind_bowl_cabinet_to_sink-cab",
+      "platform": "robocasa365",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "PickPlaceCounterToCabinet",
+      "task": "robocasa_rebind_bowl_cabinet_to_sink",
+      "task_kwargs": {
+        "layout_and_style_ids": [
+          [
+            1,
+            1
+          ]
+        ],
+        "choice": "cab"
+      },
+      "factor": "柜子已打开、水槽空置；唯一碗在台面。母任务和变体共享此scene/seed，只改变目标fixture绑定。",
+      "factor_tags": [
+        "candidate"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Put the bowl in the cabinet, then move the gripper at least 25 cm away from the bowl.",
+      "counterfactual_group": "robocasa_rebind_bowl_cabinet_to_sink",
+      "reference_plan": [
+        {
+          "subtask": "Complete the requested placement",
+          "target_ids": [],
+          "predicate": "environment_success"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "accepted",
+      "notes": ""
+    },
+    {
+      "entry_id": "robocasa365-robocasa_rebind_plate_cabinet_to_microwave-microwave",
+      "platform": "robocasa365",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "PickPlaceCounterToCabinet",
+      "task": "robocasa_rebind_plate_cabinet_to_microwave",
+      "task_kwargs": {
+        "layout_and_style_ids": [
+          [
+            1,
+            1
+          ]
+        ],
+        "choice": "microwave"
+      },
+      "factor": "柜子和微波炉门都已打开；唯一空盘子在台面，微波炉保持关闭电源。母任务和变体共享此scene/seed，只改变目标fixture绑定。",
+      "factor_tags": [
+        "candidate"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Put the plate in the microwave, then move the gripper at least 25 cm away from the plate.",
+      "counterfactual_group": "robocasa_rebind_plate_cabinet_to_microwave",
+      "reference_plan": [
+        {
+          "subtask": "Complete the requested placement",
+          "target_ids": [],
+          "predicate": "environment_success"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "accepted",
+      "notes": ""
+    },
+    {
+      "entry_id": "robocasa365-robocasa_rebind_plate_cabinet_to_microwave-cab",
+      "platform": "robocasa365",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "PickPlaceCounterToCabinet",
+      "task": "robocasa_rebind_plate_cabinet_to_microwave",
+      "task_kwargs": {
+        "layout_and_style_ids": [
+          [
+            1,
+            1
+          ]
+        ],
+        "choice": "cab"
+      },
+      "factor": "柜子和微波炉门都已打开；唯一空盘子在台面，微波炉保持关闭电源。母任务和变体共享此scene/seed，只改变目标fixture绑定。",
+      "factor_tags": [
+        "candidate"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Put the plate in the cabinet, then move the gripper at least 25 cm away from the plate.",
+      "counterfactual_group": "robocasa_rebind_plate_cabinet_to_microwave",
+      "reference_plan": [
+        {
+          "subtask": "Complete the requested placement",
+          "target_ids": [],
+          "predicate": "environment_success"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "accepted",
+      "notes": ""
+    },
+    {
+      "entry_id": "robocasa365-robocasa_rebind_pan_stove_to_sink-sink",
+      "platform": "robocasa365",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "PickPlaceCounterToStove",
+      "task": "robocasa_rebind_pan_stove_to_sink",
+      "task_kwargs": {
+        "layout_and_style_ids": [
+          [
+            1,
+            1
+          ]
+        ],
+        "choice": "sink"
+      },
+      "factor": "台面有一个苹果，水槽与灶台各有一只锅；A/B 共享同一场景，只换绑接收苹果的锅。",
+      "factor_tags": [
+        "candidate"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Put the apple in the pan in the sink, then move the gripper at least 25 cm away from the apple.",
+      "counterfactual_group": "robocasa_rebind_pan_stove_to_sink",
+      "reference_plan": [
+        {
+          "subtask": "Complete the requested placement",
+          "target_ids": [],
+          "predicate": "environment_success"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "accepted",
+      "notes": ""
+    },
+    {
+      "entry_id": "robocasa365-robocasa_rebind_pan_stove_to_sink-stove",
+      "platform": "robocasa365",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "PickPlaceCounterToStove",
+      "task": "robocasa_rebind_pan_stove_to_sink",
+      "task_kwargs": {
+        "layout_and_style_ids": [
+          [
+            1,
+            1
+          ]
+        ],
+        "choice": "stove"
+      },
+      "factor": "台面有一个苹果，水槽与灶台各有一只锅；A/B 共享同一场景，只换绑接收苹果的锅。",
+      "factor_tags": [
+        "candidate"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Put the apple in the pan on the stove, then move the gripper at least 25 cm away from the apple.",
+      "counterfactual_group": "robocasa_rebind_pan_stove_to_sink",
+      "reference_plan": [
+        {
+          "subtask": "Complete the requested placement",
+          "target_ids": [],
+          "predicate": "environment_success"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "accepted",
+      "notes": ""
+    },
+    {
+      "entry_id": "robocasa365-robocasa_rebind_mug_coffee_to_cabinet-cab",
+      "platform": "robocasa365",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "CoffeeSetupMug",
+      "task": "robocasa_rebind_mug_coffee_to_cabinet",
+      "task_kwargs": {
+        "layout_and_style_ids": [
+          [
+            1,
+            1
+          ]
+        ],
+        "choice": "cab"
+      },
+      "factor": "唯一杯子在咖啡机旁台面；咖啡机接杯位与已打开柜子均可达。母任务和变体共享此scene/seed，只改变目标fixture绑定。",
+      "factor_tags": [
+        "candidate"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Put the mug in the cabinet, then move the gripper at least 25 cm away from the mug.",
+      "counterfactual_group": "robocasa_rebind_mug_coffee_to_cabinet",
+      "reference_plan": [
+        {
+          "subtask": "Complete the requested placement",
+          "target_ids": [],
+          "predicate": "environment_success"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "accepted",
+      "notes": ""
+    },
+    {
+      "entry_id": "robocasa365-robocasa_rebind_mug_coffee_to_cabinet-coffee",
+      "platform": "robocasa365",
+      "track": "instruct",
+      "split": "rebind",
+      "base_task": "CoffeeSetupMug",
+      "task": "robocasa_rebind_mug_coffee_to_cabinet",
+      "task_kwargs": {
+        "layout_and_style_ids": [
+          [
+            1,
+            1
+          ]
+        ],
+        "choice": "coffee"
+      },
+      "factor": "唯一杯子在咖啡机旁台面；咖啡机接杯位与已打开柜子均可达。母任务和变体共享此scene/seed，只改变目标fixture绑定。",
+      "factor_tags": [
+        "candidate"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Put the mug under the coffee machine dispenser, then move the gripper at least 25 cm away from the mug.",
+      "counterfactual_group": "robocasa_rebind_mug_coffee_to_cabinet",
+      "reference_plan": [
+        {
+          "subtask": "Complete the requested placement",
+          "target_ids": [],
+          "predicate": "environment_success"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "accepted",
+      "notes": ""
+    },
+    {
+      "entry_id": "robocasa365-semantic-lobster-novel",
+      "platform": "robocasa365",
+      "track": "instruct",
+      "split": "semantic",
+      "base_task": "PickPlaceCounterToCabinet",
+      "task": "PickPlaceCounterToCabinet_semantic_lobster",
+      "task_kwargs": {
+        "target": "novel"
+      },
+      "factor": "target_category:lobster",
+      "factor_tags": [
+        "candidate",
+        "role:novel"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Put the lobster in the cabinet, then move the gripper at least 25 cm away from the lobster.",
+      "counterfactual_group": "robocasa365-semantic-lobster",
+      "reference_plan": [
+        {
+          "subtask": "pick the lobster",
+          "target_ids": [
+            "obj"
+          ],
+          "predicate": "grasped"
+        },
+        {
+          "subtask": "place it in the cabinet",
+          "target_ids": [
+            "obj"
+          ],
+          "region": "cabinet",
+          "predicate": "target_in_cabinet"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "accepted",
+      "notes": "Apple is the familiar-word control for this pair."
+    },
+    {
+      "entry_id": "robocasa365-semantic-lobster-apple",
+      "platform": "robocasa365",
+      "track": "instruct",
+      "split": "semantic",
+      "base_task": "PickPlaceCounterToCabinet",
+      "task": "PickPlaceCounterToCabinet_semantic_lobster",
+      "task_kwargs": {
+        "target": "apple"
+      },
+      "factor": "target_category:apple",
+      "factor_tags": [
+        "candidate",
+        "role:apple"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Put the apple in the cabinet, then move the gripper at least 25 cm away from the apple.",
+      "counterfactual_group": "robocasa365-semantic-lobster",
+      "reference_plan": [
+        {
+          "subtask": "pick the apple",
+          "target_ids": [
+            "apple"
+          ],
+          "predicate": "grasped"
+        },
+        {
+          "subtask": "place it in the cabinet",
+          "target_ids": [
+            "apple"
+          ],
+          "region": "cabinet",
+          "predicate": "target_in_cabinet"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "accepted",
+      "notes": "Apple is the familiar-word control for this pair."
+    },
+    {
+      "entry_id": "robocasa365-semantic-artichoke-novel",
+      "platform": "robocasa365",
+      "track": "instruct",
+      "split": "semantic",
+      "base_task": "PickPlaceCounterToCabinet",
+      "task": "PickPlaceCounterToCabinet_semantic_artichoke",
+      "task_kwargs": {
+        "target": "novel"
+      },
+      "factor": "target_category:artichoke",
+      "factor_tags": [
+        "candidate",
+        "role:novel"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Put the artichoke in the cabinet, then move the gripper at least 25 cm away from the artichoke.",
+      "counterfactual_group": "robocasa365-semantic-artichoke",
+      "reference_plan": [
+        {
+          "subtask": "pick the artichoke",
+          "target_ids": [
+            "obj"
+          ],
+          "predicate": "grasped"
+        },
+        {
+          "subtask": "place it in the cabinet",
+          "target_ids": [
+            "obj"
+          ],
+          "region": "cabinet",
+          "predicate": "target_in_cabinet"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "accepted",
+      "notes": "Apple is the familiar-word control for this pair."
+    },
+    {
+      "entry_id": "robocasa365-semantic-artichoke-apple",
+      "platform": "robocasa365",
+      "track": "instruct",
+      "split": "semantic",
+      "base_task": "PickPlaceCounterToCabinet",
+      "task": "PickPlaceCounterToCabinet_semantic_artichoke",
+      "task_kwargs": {
+        "target": "apple"
+      },
+      "factor": "target_category:apple",
+      "factor_tags": [
+        "candidate",
+        "role:apple"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Put the apple in the cabinet, then move the gripper at least 25 cm away from the apple.",
+      "counterfactual_group": "robocasa365-semantic-artichoke",
+      "reference_plan": [
+        {
+          "subtask": "pick the apple",
+          "target_ids": [
+            "apple"
+          ],
+          "predicate": "grasped"
+        },
+        {
+          "subtask": "place it in the cabinet",
+          "target_ids": [
+            "apple"
+          ],
+          "region": "cabinet",
+          "predicate": "target_in_cabinet"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "accepted",
+      "notes": "Apple is the familiar-word control for this pair."
+    },
+    {
+      "entry_id": "robocasa365-semantic-pomegranate-novel",
+      "platform": "robocasa365",
+      "track": "instruct",
+      "split": "semantic",
+      "base_task": "PickPlaceCounterToCabinet",
+      "task": "PickPlaceCounterToCabinet_semantic_pomegranate",
+      "task_kwargs": {
+        "target": "novel"
+      },
+      "factor": "target_category:pomegranate",
+      "factor_tags": [
+        "candidate",
+        "role:novel"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Put the pomegranate in the cabinet, then move the gripper at least 25 cm away from the pomegranate.",
+      "counterfactual_group": "robocasa365-semantic-pomegranate",
+      "reference_plan": [
+        {
+          "subtask": "pick the pomegranate",
+          "target_ids": [
+            "obj"
+          ],
+          "predicate": "grasped"
+        },
+        {
+          "subtask": "place it in the cabinet",
+          "target_ids": [
+            "obj"
+          ],
+          "region": "cabinet",
+          "predicate": "target_in_cabinet"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "accepted",
+      "notes": "Apple is the familiar-word control for this pair."
+    },
+    {
+      "entry_id": "robocasa365-semantic-pomegranate-apple",
+      "platform": "robocasa365",
+      "track": "instruct",
+      "split": "semantic",
+      "base_task": "PickPlaceCounterToCabinet",
+      "task": "PickPlaceCounterToCabinet_semantic_pomegranate",
+      "task_kwargs": {
+        "target": "apple"
+      },
+      "factor": "target_category:apple",
+      "factor_tags": [
+        "candidate",
+        "role:apple"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Put the apple in the cabinet, then move the gripper at least 25 cm away from the apple.",
+      "counterfactual_group": "robocasa365-semantic-pomegranate",
+      "reference_plan": [
+        {
+          "subtask": "pick the apple",
+          "target_ids": [
+            "apple"
+          ],
+          "predicate": "grasped"
+        },
+        {
+          "subtask": "place it in the cabinet",
+          "target_ids": [
+            "apple"
+          ],
+          "region": "cabinet",
+          "predicate": "target_in_cabinet"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "accepted",
+      "notes": "Apple is the familiar-word control for this pair."
+    },
+    {
+      "entry_id": "robocasa365-semantic-apricot-novel",
+      "platform": "robocasa365",
+      "track": "instruct",
+      "split": "semantic",
+      "base_task": "PickPlaceCounterToCabinet",
+      "task": "PickPlaceCounterToCabinet_semantic_apricot",
+      "task_kwargs": {
+        "target": "novel"
+      },
+      "factor": "target_category:apricot",
+      "factor_tags": [
+        "candidate",
+        "role:novel"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Put the apricot in the cabinet, then move the gripper at least 25 cm away from the apricot.",
+      "counterfactual_group": "robocasa365-semantic-apricot",
+      "reference_plan": [
+        {
+          "subtask": "pick the apricot",
+          "target_ids": [
+            "obj"
+          ],
+          "predicate": "grasped"
+        },
+        {
+          "subtask": "place it in the cabinet",
+          "target_ids": [
+            "obj"
+          ],
+          "region": "cabinet",
+          "predicate": "target_in_cabinet"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "accepted",
+      "notes": "Apple is the familiar-word control for this pair."
+    },
+    {
+      "entry_id": "robocasa365-semantic-apricot-apple",
+      "platform": "robocasa365",
+      "track": "instruct",
+      "split": "semantic",
+      "base_task": "PickPlaceCounterToCabinet",
+      "task": "PickPlaceCounterToCabinet_semantic_apricot",
+      "task_kwargs": {
+        "target": "apple"
+      },
+      "factor": "target_category:apple",
+      "factor_tags": [
+        "candidate",
+        "role:apple"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Put the apple in the cabinet, then move the gripper at least 25 cm away from the apple.",
+      "counterfactual_group": "robocasa365-semantic-apricot",
+      "reference_plan": [
+        {
+          "subtask": "pick the apple",
+          "target_ids": [
+            "apple"
+          ],
+          "predicate": "grasped"
+        },
+        {
+          "subtask": "place it in the cabinet",
+          "target_ids": [
+            "apple"
+          ],
+          "region": "cabinet",
+          "predicate": "target_in_cabinet"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "accepted",
+      "notes": "Apple is the familiar-word control for this pair."
+    },
+    {
+      "entry_id": "robocasa365-semantic-radish-novel",
+      "platform": "robocasa365",
+      "track": "instruct",
+      "split": "semantic",
+      "base_task": "PickPlaceCounterToCabinet",
+      "task": "PickPlaceCounterToCabinet_semantic_radish",
+      "task_kwargs": {
+        "target": "novel"
+      },
+      "factor": "target_category:radish",
+      "factor_tags": [
+        "candidate",
+        "role:novel"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Put the radish in the cabinet, then move the gripper at least 25 cm away from the radish.",
+      "counterfactual_group": "robocasa365-semantic-radish",
+      "reference_plan": [
+        {
+          "subtask": "pick the radish",
+          "target_ids": [
+            "obj"
+          ],
+          "predicate": "grasped"
+        },
+        {
+          "subtask": "place it in the cabinet",
+          "target_ids": [
+            "obj"
+          ],
+          "region": "cabinet",
+          "predicate": "target_in_cabinet"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "accepted",
+      "notes": "Apple is the familiar-word control for this pair."
+    },
+    {
+      "entry_id": "robocasa365-semantic-radish-apple",
+      "platform": "robocasa365",
+      "track": "instruct",
+      "split": "semantic",
+      "base_task": "PickPlaceCounterToCabinet",
+      "task": "PickPlaceCounterToCabinet_semantic_radish",
+      "task_kwargs": {
+        "target": "apple"
+      },
+      "factor": "target_category:apple",
+      "factor_tags": [
+        "candidate",
+        "role:apple"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Put the apple in the cabinet, then move the gripper at least 25 cm away from the apple.",
+      "counterfactual_group": "robocasa365-semantic-radish",
+      "reference_plan": [
+        {
+          "subtask": "pick the apple",
+          "target_ids": [
+            "apple"
+          ],
+          "predicate": "grasped"
+        },
+        {
+          "subtask": "place it in the cabinet",
+          "target_ids": [
+            "apple"
+          ],
+          "region": "cabinet",
+          "predicate": "target_in_cabinet"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "accepted",
+      "notes": "Apple is the familiar-word control for this pair."
+    },
+    {
+      "entry_id": "robocasa365-spatial-left-mug",
+      "platform": "robocasa365",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "PickPlaceCounterToCabinet",
+      "task": "TwoMugsToCabinet",
+      "task_kwargs": {
+        "side": "left"
+      },
+      "factor": "two_identical_mugs_pick_left",
+      "factor_tags": [
+        "multi_instance",
+        "relation:left"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Put the left mug in the cabinet, then move the gripper at least 25 cm away from the mug.",
+      "counterfactual_group": "robocasa365-two-mugs",
+      "reference_plan": [
+        {
+          "subtask": "pick the left mug",
+          "target_ids": [
+            "mug_left"
+          ],
+          "predicate": "grasped"
+        },
+        {
+          "subtask": "place it in the cabinet",
+          "target_ids": [
+            "mug_left"
+          ],
+          "region": "cabinet",
+          "predicate": "target_in_cabinet"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "accepted",
+      "notes": ""
+    },
+    {
+      "entry_id": "robocasa365-spatial-right-mug",
+      "platform": "robocasa365",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "PickPlaceCounterToCabinet",
+      "task": "TwoMugsToCabinet",
+      "task_kwargs": {
+        "side": "right"
+      },
+      "factor": "two_identical_mugs_pick_right",
+      "factor_tags": [
+        "multi_instance",
+        "relation:right"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Put the right mug in the cabinet, then move the gripper at least 25 cm away from the mug.",
+      "counterfactual_group": "robocasa365-two-mugs",
+      "reference_plan": [
+        {
+          "subtask": "pick the right mug",
+          "target_ids": [
+            "mug_right"
+          ],
+          "predicate": "grasped"
+        },
+        {
+          "subtask": "place it in the cabinet",
+          "target_ids": [
+            "mug_right"
+          ],
+          "region": "cabinet",
+          "predicate": "target_in_cabinet"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "accepted",
+      "notes": ""
+    },
+    {
+      "entry_id": "robocasa365-PickPlaceCounterToCabinet_spatial_two_mugs_left_right-left",
+      "platform": "robocasa365",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "PickPlaceCounterToCabinet",
+      "task": "PickPlaceCounterToCabinet_spatial_two_mugs_left_right",
+      "task_kwargs": {
+        "layout_and_style_ids": [
+          [
+            1,
+            1
+          ]
+        ],
+        "choice": "left"
+      },
+      "factor": "台面新增同款双杯，柜子已打开；世界坐标/固定正视相机的左、右约定预注册。",
+      "factor_tags": [
+        "candidate"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Put the left mug in the cabinet, then move the gripper at least 25 cm away from the mug.",
+      "counterfactual_group": "PickPlaceCounterToCabinet_spatial_two_mugs_left_right",
+      "reference_plan": [
+        {
+          "subtask": "Complete the requested placement",
+          "target_ids": [],
+          "predicate": "environment_success"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "accepted",
+      "notes": ""
+    },
+    {
+      "entry_id": "robocasa365-PickPlaceCounterToCabinet_spatial_two_mugs_left_right-right",
+      "platform": "robocasa365",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "PickPlaceCounterToCabinet",
+      "task": "PickPlaceCounterToCabinet_spatial_two_mugs_left_right",
+      "task_kwargs": {
+        "layout_and_style_ids": [
+          [
+            1,
+            1
+          ]
+        ],
+        "choice": "right"
+      },
+      "factor": "台面新增同款双杯，柜子已打开；世界坐标/固定正视相机的左、右约定预注册。",
+      "factor_tags": [
+        "candidate"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Put the right mug in the cabinet, then move the gripper at least 25 cm away from the mug.",
+      "counterfactual_group": "PickPlaceCounterToCabinet_spatial_two_mugs_left_right",
+      "reference_plan": [
+        {
+          "subtask": "Complete the requested placement",
+          "target_ids": [],
+          "predicate": "environment_success"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "accepted",
+      "notes": ""
+    },
+    {
+      "entry_id": "robocasa365-PickPlaceCounterToCabinet_spatial_three_bowls_middle-middle",
+      "platform": "robocasa365",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "PickPlaceCounterToCabinet",
+      "task": "PickPlaceCounterToCabinet_spatial_three_bowls_middle",
+      "task_kwargs": {
+        "layout_and_style_ids": [
+          [
+            1,
+            1
+          ]
+        ],
+        "choice": "middle"
+      },
+      "factor": "台面横排3个同款碗；顺序按固定参考坐标排序，间距足以无碰撞抓取。",
+      "factor_tags": [
+        "candidate"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Put the middle bowl in the cabinet, then move the gripper at least 25 cm away from the bowl.",
+      "counterfactual_group": "PickPlaceCounterToCabinet_spatial_three_bowls_middle",
+      "reference_plan": [
+        {
+          "subtask": "Complete the requested placement",
+          "target_ids": [],
+          "predicate": "environment_success"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "accepted",
+      "notes": ""
+    },
+    {
+      "entry_id": "robocasa365-PickPlaceCounterToCabinet_spatial_three_bowls_middle-leftmost",
+      "platform": "robocasa365",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "PickPlaceCounterToCabinet",
+      "task": "PickPlaceCounterToCabinet_spatial_three_bowls_middle",
+      "task_kwargs": {
+        "layout_and_style_ids": [
+          [
+            1,
+            1
+          ]
+        ],
+        "choice": "leftmost"
+      },
+      "factor": "台面横排3个同款碗；顺序按固定参考坐标排序，间距足以无碰撞抓取。",
+      "factor_tags": [
+        "candidate"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Put the leftmost bowl in the cabinet, then move the gripper at least 25 cm away from the bowl.",
+      "counterfactual_group": "PickPlaceCounterToCabinet_spatial_three_bowls_middle",
+      "reference_plan": [
+        {
+          "subtask": "Complete the requested placement",
+          "target_ids": [],
+          "predicate": "environment_success"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "accepted",
+      "notes": ""
+    },
+    {
+      "entry_id": "robocasa365-PickPlaceSinkToCounter_spatial_two_apples_front_back-near",
+      "platform": "robocasa365",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "PickPlaceSinkToCounter",
+      "task": "PickPlaceSinkToCounter_spatial_two_apples_front_back",
+      "task_kwargs": {
+        "layout_and_style_ids": [
+          [
+            1,
+            1
+          ]
+        ],
+        "choice": "near"
+      },
+      "factor": "水槽内放两个同款苹果；近/远由机器人初始位置定义，台面上有母任务要求的接收盘。",
+      "factor_tags": [
+        "candidate"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Take the nearer apple from the sink and put it on the receiving plate on the counter, then move the gripper at least 25 cm away from the apple.",
+      "counterfactual_group": "PickPlaceSinkToCounter_spatial_two_apples_front_back",
+      "reference_plan": [
+        {
+          "subtask": "Complete the requested placement",
+          "target_ids": [],
+          "predicate": "environment_success"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "accepted",
+      "notes": ""
+    },
+    {
+      "entry_id": "robocasa365-PickPlaceSinkToCounter_spatial_two_apples_front_back-far",
+      "platform": "robocasa365",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "PickPlaceSinkToCounter",
+      "task": "PickPlaceSinkToCounter_spatial_two_apples_front_back",
+      "task_kwargs": {
+        "layout_and_style_ids": [
+          [
+            1,
+            1
+          ]
+        ],
+        "choice": "far"
+      },
+      "factor": "水槽内放两个同款苹果；近/远由机器人初始位置定义，台面上有母任务要求的接收盘。",
+      "factor_tags": [
+        "candidate"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Take the farther apple from the sink and put it on the receiving plate on the counter, then move the gripper at least 25 cm away from the apple.",
+      "counterfactual_group": "PickPlaceSinkToCounter_spatial_two_apples_front_back",
+      "reference_plan": [
+        {
+          "subtask": "Complete the requested placement",
+          "target_ids": [],
+          "predicate": "environment_success"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "accepted",
+      "notes": ""
+    },
+    {
+      "entry_id": "robocasa365-PickPlaceDrawerToCounter_spatial_two_spoons_left_right-left",
+      "platform": "robocasa365",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "PickPlaceDrawerToCounter",
+      "task": "PickPlaceDrawerToCounter_spatial_two_spoons_left_right",
+      "task_kwargs": {
+        "layout_and_style_ids": [
+          [
+            1,
+            1
+          ]
+        ],
+        "choice": "left"
+      },
+      "factor": "已打开抽屉内放2把同款勺；仅引入同类多实例指代，台面目的地不变。",
+      "factor_tags": [
+        "candidate"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Move the left spoon from the drawer to the counter, then move the gripper at least 25 cm away from the spoon.",
+      "counterfactual_group": "PickPlaceDrawerToCounter_spatial_two_spoons_left_right",
+      "reference_plan": [
+        {
+          "subtask": "Complete the requested placement",
+          "target_ids": [],
+          "predicate": "environment_success"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "accepted",
+      "notes": ""
+    },
+    {
+      "entry_id": "robocasa365-PickPlaceDrawerToCounter_spatial_two_spoons_left_right-right",
+      "platform": "robocasa365",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "PickPlaceDrawerToCounter",
+      "task": "PickPlaceDrawerToCounter_spatial_two_spoons_left_right",
+      "task_kwargs": {
+        "layout_and_style_ids": [
+          [
+            1,
+            1
+          ]
+        ],
+        "choice": "right"
+      },
+      "factor": "已打开抽屉内放2把同款勺；仅引入同类多实例指代，台面目的地不变。",
+      "factor_tags": [
+        "candidate"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Move the right spoon from the drawer to the counter, then move the gripper at least 25 cm away from the spoon.",
+      "counterfactual_group": "PickPlaceDrawerToCounter_spatial_two_spoons_left_right",
+      "reference_plan": [
+        {
+          "subtask": "Complete the requested placement",
+          "target_ids": [],
+          "predicate": "environment_success"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "accepted",
+      "notes": ""
+    },
+    {
+      "entry_id": "robocasa365-PickPlaceSinkToCounter_spatial_unnamed_counter_region-between",
+      "platform": "robocasa365",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "PickPlaceSinkToCounter",
+      "task": "PickPlaceSinkToCounter_spatial_unnamed_counter_region",
+      "task_kwargs": {
+        "layout_and_style_ids": [
+          [
+            1,
+            1
+          ]
+        ],
+        "choice": "between"
+      },
+      "factor": "杯子从水槽取出；台面有一盘一碗作为地标，在两者之间和盘子左侧各放一个接收托盘。",
+      "factor_tags": [
+        "candidate"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Take the mug from the sink and put it in a receiving tray on the counter between the plate and the bowl, then move the gripper at least 25 cm away from the mug.",
+      "counterfactual_group": "PickPlaceSinkToCounter_spatial_unnamed_counter_region",
+      "reference_plan": [
+        {
+          "subtask": "Complete the requested placement",
+          "target_ids": [],
+          "predicate": "environment_success"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "accepted",
+      "notes": ""
+    },
+    {
+      "entry_id": "robocasa365-PickPlaceSinkToCounter_spatial_unnamed_counter_region-left_of",
+      "platform": "robocasa365",
+      "track": "instruct",
+      "split": "spatial",
+      "base_task": "PickPlaceSinkToCounter",
+      "task": "PickPlaceSinkToCounter_spatial_unnamed_counter_region",
+      "task_kwargs": {
+        "layout_and_style_ids": [
+          [
+            1,
+            1
+          ]
+        ],
+        "choice": "left_of"
+      },
+      "factor": "杯子从水槽取出；台面有一盘一碗作为地标，在两者之间和盘子左侧各放一个接收托盘。",
+      "factor_tags": [
+        "candidate"
+      ],
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "instruction": "Take the mug from the sink and put it in a receiving tray on the counter just to the left of the plate, then move the gripper at least 25 cm away from the mug.",
+      "counterfactual_group": "PickPlaceSinkToCounter_spatial_unnamed_counter_region",
+      "reference_plan": [
+        {
+          "subtask": "Complete the requested placement",
+          "target_ids": [],
+          "predicate": "environment_success"
+        }
+      ],
+      "heldout_tasks": [],
+      "acceptance": "accepted",
+      "notes": ""
+    }
+  ]
+}

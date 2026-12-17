@@ -1,0 +1,10 @@
+{
+  "description": "Native asset-name aliases only. No tasks, phase order, frame boundaries or motion thresholds.",
+  "geoms": {
+    "camera_body_top_cap": {
+      "role": "button",
+      "label": "shutter button",
+      "basis": "Native photograph collision top-cap geometry is the shutter activation surface. The exporter uses its recorded pose and the same contact/mask algorithm as every other functional part."
+    }
+  }
+}

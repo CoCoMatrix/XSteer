@@ -1,0 +1,167 @@
+{
+  "revision": "1127bda94f172d757386945af3eb3a6754d1a4e6",
+  "files": [
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/mug/00004/description.json",
+      "size": 7108,
+      "blobId": "8a8c91cdd22d66592ad5960418ed26ae5cb3105b",
+      "lfs": {
+        "sha256": "8caac01ad356a866aace8c8357874086717237755315a889c1069357bbb3ffb6",
+        "size": 7108
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/mug/00004/metadata.json",
+      "size": 4683,
+      "blobId": "2cb714adf38f30d287e4339eb0a5a4c582cf81f1",
+      "lfs": {
+        "sha256": "b04c5a6e35a697018cbd488a6fcf72e0cd7523ac00004f3e564e0e5d4aa836a3",
+        "size": 4683
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/mug/00004/object.usdz",
+      "size": 21796992,
+      "blobId": "e49159387a5601ca329026579186beea2ef5dd61",
+      "lfs": {
+        "sha256": "c3958e636da2af31932b1d8616ea3e7c9a2fcdc4acbfab007326dd9e72b1f050",
+        "size": 21796992
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/mug/00005/description.json",
+      "size": 7706,
+      "blobId": "a2ea3a57646a93b7634f232d06f961871b1e065e",
+      "lfs": {
+        "sha256": "f0ebafea4a971a199f9ded0db12b0964b85de0ec2c1776a26e27760296994f90",
+        "size": 7706
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/mug/00005/metadata.json",
+      "size": 4687,
+      "blobId": "caf616cf25e3959370612816277eabd49ff0e599",
+      "lfs": {
+        "sha256": "af8164c080fa8413e1a42821a909381c6ef22050a1eaa8bfc0b92b037bef5d0f",
+        "size": 4687
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/mug/00005/object.usdz",
+      "size": 19974487,
+      "blobId": "076da3e8a66cb4c0b9677bf22a89f0188ff780c1",
+      "lfs": {
+        "sha256": "9422cb6be8bc238b4c3a07142a1d72ed76407cbe6ea1ac10421fa1c8e315f814",
+        "size": 19974487
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/mug/00007/description.json",
+      "size": 6734,
+      "blobId": "fff700c5ab9556629c48f58e83ab1389a7aad984",
+      "lfs": {
+        "sha256": "bd086573bba1fd3cb160ea82a78e34687e28626835b9ee915e83ae2b9dae8b52",
+        "size": 6734
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/mug/00007/metadata.json",
+      "size": 4644,
+      "blobId": "26bc1606322dd9d0ef0fe5d821304af1f41aa51f",
+      "lfs": {
+        "sha256": "56c4ccd99056761ac5bc1017294d216fbc7d28c69db39561d3252912fb20ec1c",
+        "size": 4644
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/mug/00007/object.usdz",
+      "size": 8694248,
+      "blobId": "7ee3282bccf887f30211293972f425aac78200c0",
+      "lfs": {
+        "sha256": "294f55ff25f16cbc0a506dfff0341a1edc813be5f3e20c37a4ea621aeefc0073",
+        "size": 8694248
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/mug/00008/description.json",
+      "size": 7767,
+      "blobId": "c1c375c1e53843905c308d58b22c833b89ca7f0a",
+      "lfs": {
+        "sha256": "f5a77f8a16b4ee726ce58c012dd40704f9db02f78385b9bbbc1a2a007796f277",
+        "size": 7767
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/mug/00008/metadata.json",
+      "size": 4695,
+      "blobId": "027abe7c08e754a3939cfedc3c428adcdb0e0884",
+      "lfs": {
+        "sha256": "b03015142a220d1a15c87477f49be911aada48f68617428837075a5026833580",
+        "size": 4695
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/mug/00008/object.usdz",
+      "size": 26872786,
+      "blobId": "25df6d7e93d8f5776ce1e6cd8f6da6e4ca86ac05",
+      "lfs": {
+        "sha256": "b552d000d0f3abd1e9336d5df3041e52e9ae44e1f8445783e087fdb606d6de00",
+        "size": 26872786
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/mug/00014/description.json",
+      "size": 7644,
+      "blobId": "df84ec8cda24fbead3c305a31a967aaf249d6c8f",
+      "lfs": {
+        "sha256": "33cc3195984443ddba29f18883af96cbf43a9f69b9f83e07d06503aeb6e02260",
+        "size": 7644
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/mug/00014/metadata.json",
+      "size": 4656,
+      "blobId": "9331c459035664a7dcc5ba47c72f9ce6831719d0",
+      "lfs": {
+        "sha256": "f90d7d864f4981cc5a5b98a0782cfac21d18db5b5ded9469a02d2f628852b57b",
+        "size": 4656
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Rigid/mug/00014/object.usdz",
+      "size": 30154698,
+      "blobId": "344a3599f14b0957e81ab2f9fb645a55cb22c858",
+      "lfs": {
+        "sha256": "7d93d01f03d95731e2031d45cbce63fa8be28ca040cdd694605953007a9bde12",
+        "size": 30154698
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Geometry/cup_holder/00000/description.json",
+      "size": 6787,
+      "blobId": "5c1bcdd065deb50807153a29f390fc5909f972c6",
+      "lfs": {
+        "sha256": "a57709afdfcc551542feb5e8e49131fabc6bba98be3b5e352451b1b393023ca5",
+        "size": 6787
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Geometry/cup_holder/00000/metadata.json",
+      "size": 5887,
+      "blobId": "249d89991ee0f1e0a71c50ea662c64d65795bd64",
+      "lfs": {
+        "sha256": "0d8361d4d4b30c9b1c23401b5f56aaa87d27ad72efd3318cfff603fbb8d14efa",
+        "size": 5887
+      }
+    },
+    {
+      "rfilename": "Assets/Object/RoboDojo/Geometry/cup_holder/00000/object.usdz",
+      "size": 1118796,
+      "blobId": "9b8e186293d4dd4c7e9e95de304210ec57673bc0",
+      "lfs": {
+        "sha256": "8a5aab5c880d741c34030104e3f52ebf0fd68e4680d286f973b5cb6654f1e77c",
+        "size": 1118796
+      }
+    }
+  ]
+}

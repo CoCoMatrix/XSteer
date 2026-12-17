@@ -1,0 +1,113 @@
+{
+  "entry_id": "RT-MOT-004",
+  "instruction": "Keep supporting the loaded tray with the right arm and press the stapler with the free left arm.",
+  "seed": 100000,
+  "mode": "direct",
+  "source_commit": "d65f8ed14a96041316d595a5ac653d5a40d90a5d",
+  "fps": 10,
+  "formal_acceptance": false,
+  "source_files": {
+    "motion_arm.py": "8e426dd2b57ff9bf2fe3665ae40c358e54cdec5b07d3bf1f3d2fe77352637d9f",
+    "motion_grasp.py": "1097c26e894570e023e2bd8d5978bd82453a9177ce7081fec6d843a4902bc3f7",
+    "motion_evidence.py": "1352b4a520eeea5378766247f077775a26f0af63920a6dcdf071b64b81e25b34",
+    "motion_hammer.py": "9e200ecdbc0acbbc1a10a5ad1dd05f3d70fdc643b16b3d9d040c6266fb8c1fd8",
+    "motion_catalog.py": "716988d005286329f223fe4b8a740b892b62c848d8053c6ed119af5cf81c3a60",
+    "motion.py": "413521c60b528bd1405d537413b8b6ceae698a37a3a7f2860671450be68875fa",
+    "motion_drawer.py": "b674a738649807f092b232a0e5c878ea634cec043f4805faea93b85e26f22b23",
+    "motion_tray.py": "a2966a21961f21389584d0f9554624ea75441b09a45adb3cbbe41f05fc408ee4"
+  },
+  "initial_result": {
+    "success": false,
+    "rubric": {
+      "native_top_contact": false,
+      "free_arm_contact": false,
+      "continuously_loaded": true
+    }
+  },
+  "objects": {
+    "subject": [
+      -0.15000000596046448,
+      -0.029999999329447746,
+      0.7400000095367432,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "destination": [
+      -0.15000000596046448,
+      -0.029999999329447746,
+      0.7400000095367432,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "tray": [
+      0.24004891514778137,
+      -0.1638394296169281,
+      0.8375946283340454,
+      0.9999934434890747,
+      -0.0014631450176239014,
+      0.002220592927187681,
+      -0.0024741189554333687
+    ],
+    "load": [
+      0.3274008631706238,
+      -0.1643780916929245,
+      0.8672080039978027,
+      0.999990701675415,
+      -0.0014523235149681568,
+      0.0022259438410401344,
+      0.0034071425907313824
+    ]
+  },
+  "result": {
+    "success": false,
+    "rubric": {
+      "native_top_contact": true,
+      "free_arm_contact": false,
+      "continuously_loaded": false
+    }
+  },
+  "events": [],
+  "obstacle_hits": [],
+  "final_objects": {
+    "subject": [
+      -0.15000000596046448,
+      -0.029999999329447746,
+      0.7400000095367432,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "destination": [
+      -0.15000000596046448,
+      -0.029999999329447746,
+      0.7400000095367432,
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "tray": [
+      -0.10392690449953079,
+      -0.05930403620004654,
+      0.8086866736412048,
+      0.5771043300628662,
+      -0.4023967385292053,
+      0.40497153997421265,
+      -0.5839740037918091
+    ],
+    "load": [
+      0.02647407166659832,
+      -0.1523253321647644,
+      0.7580000162124634,
+      0.509229838848114,
+      -0.5092303156852722,
+      0.4905965030193329,
+      -0.4905961751937866
+    ]
+  }
+}

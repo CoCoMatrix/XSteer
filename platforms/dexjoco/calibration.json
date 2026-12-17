@@ -1,0 +1,174 @@
+{
+  "grasp_center_palm_m": {
+    "left": [
+      0.08634722860897937,
+      -0.10726919072274672,
+      0.007952162840343235
+    ],
+    "right": [
+      0.08696228763051513,
+      0.038242413549345815,
+      -0.007047402149464768
+    ]
+  },
+  "method": "median object visual AABB centre at >=3-frame opposed grasp onsets",
+  "scope": "initial training-sample calibration; broader sampling and visual review pending",
+  "samples": [
+    {
+      "arm": "right",
+      "object": "boxed_food_0",
+      "palm": "allegro_palm",
+      "task": "pick_bucket",
+      "episode": 0,
+      "frame": 152,
+      "offset_m": [
+        0.06226564945484909,
+        0.028277711036097313,
+        0.008227169751134343
+      ]
+    },
+    {
+      "arm": "right",
+      "object": "glass",
+      "palm": "allegro_palm",
+      "task": "fold_glasses",
+      "episode": 0,
+      "frame": 162,
+      "offset_m": [
+        0.10498052096082454,
+        0.15677146092519068,
+        0.08151175111068007
+      ]
+    },
+    {
+      "arm": "right",
+      "object": "glass",
+      "palm": "allegro_palm",
+      "task": "fold_glasses",
+      "episode": 0,
+      "frame": 303,
+      "offset_m": [
+        0.09031320063757389,
+        0.12176023386318385,
+        0.043947056787473515
+      ]
+    },
+    {
+      "arm": "right",
+      "object": "glass",
+      "palm": "allegro_palm",
+      "task": "fold_glasses",
+      "episode": 0,
+      "frame": 440,
+      "offset_m": [
+        0.09103907867031484,
+        0.07252737489912246,
+        -0.008387950040668923
+      ]
+    },
+    {
+      "arm": "right",
+      "object": "glass",
+      "palm": "allegro_palm",
+      "task": "fold_glasses",
+      "episode": 0,
+      "frame": 446,
+      "offset_m": [
+        0.07719474808147908,
+        0.038242413549345815,
+        -0.007047402149464768
+      ]
+    },
+    {
+      "arm": "right",
+      "object": "hammer_body",
+      "palm": "allegro_palm",
+      "task": "hammer_nail",
+      "episode": 0,
+      "frame": 68,
+      "offset_m": [
+        0.01926507857302132,
+        0.03556319054132171,
+        -0.018878277515262734
+      ]
+    },
+    {
+      "arm": "left",
+      "object": "ipad_body",
+      "palm": "allegro_palm_left",
+      "task": "bimanual_unlock_ipad",
+      "episode": 0,
+      "frame": 117,
+      "offset_m": [
+        0.12114945156940682,
+        -0.18682975008603045,
+        0.058333360169676225
+      ]
+    },
+    {
+      "arm": "right",
+      "object": "industreal_round_peg_8mm",
+      "palm": "allegro_palm_right",
+      "task": "bimanual_assembly",
+      "episode": 0,
+      "frame": 281,
+      "offset_m": [
+        0.08696228763051513,
+        0.008239667061734186,
+        -0.07706702395807076
+      ]
+    },
+    {
+      "arm": "left",
+      "object": "industreal_tray_insert_round_peg_8mm",
+      "palm": "allegro_palm_left",
+      "task": "bimanual_assembly",
+      "episode": 0,
+      "frame": 103,
+      "offset_m": [
+        0.08005440890064695,
+        -0.12169217111574052,
+        -0.012426896202988303
+      ]
+    },
+    {
+      "arm": "left",
+      "object": "industreal_tray_insert_round_peg_8mm",
+      "palm": "allegro_palm_left",
+      "task": "bimanual_assembly",
+      "episode": 0,
+      "frame": 153,
+      "offset_m": [
+        0.08093733642128435,
+        -0.10220929234232262,
+        -0.0016692075682050566
+      ]
+    },
+    {
+      "arm": "left",
+      "object": "industreal_tray_insert_round_peg_8mm",
+      "palm": "allegro_palm_left",
+      "task": "bimanual_assembly",
+      "episode": 0,
+      "frame": 184,
+      "offset_m": [
+        0.08634722860897937,
+        -0.10726919072274672,
+        0.007952162840343235
+      ]
+    },
+    {
+      "arm": "left",
+      "object": "link_19",
+      "palm": "allegro_palm_left",
+      "task": "bimanual_photograph",
+      "episode": 0,
+      "frame": 118,
+      "offset_m": [
+        0.11691192010784339,
+        -0.05278110578569013,
+        0.019540315221444258
+      ]
+    }
+  ]
+}

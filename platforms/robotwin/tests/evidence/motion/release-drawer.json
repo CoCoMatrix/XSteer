@@ -1,0 +1,298 @@
+{
+  "entry_id": "RT-MOT-003",
+  "instruction": "Open the drawer, carry the object around the divider's left side, and put it inside.",
+  "seed": 100000,
+  "mode": "guided",
+  "source_commit": "da4e6f0e647900557d271bad15752c2f98766dfe",
+  "fps": 10,
+  "formal_acceptance": false,
+  "entry": {
+    "entry_id": "RT-MOT-003",
+    "platform": "robotwin",
+    "track": "instruct",
+    "split": "motion",
+    "base_task": "put_object_cabinet",
+    "task": "Motion_put_object_cabinet",
+    "task_kwargs": {
+      "variant": "left",
+      "step_budget": 1500
+    },
+    "factor": "motion_trajectory",
+    "factor_tags": [
+      "trajectory",
+      "left"
+    ],
+    "seeds": [
+      100000,
+      100001
+    ],
+    "instruction": "Open the drawer, carry the object around the divider's left side, and put it inside.",
+    "counterfactual_group": null,
+    "success_predicate": null,
+    "reference_plan": [
+      {
+        "subtask": "complete the constrained motion",
+        "target_ids": [],
+        "region": null,
+        "predicate": "motion_success"
+      }
+    ],
+    "demo": null,
+    "recover": null,
+    "novel_audit": null,
+    "heldout_tasks": [
+      "adjust_bottle",
+      "grab_roller",
+      "hanging_mug",
+      "lift_pot",
+      "open_laptop",
+      "open_microwave",
+      "dump_bin_bigbin",
+      "rotate_qrcode",
+      "shake_bottle",
+      "shake_bottle_horizontally"
+    ],
+    "acceptance": "candidate",
+    "notes": "task_id=RT-MOT-003; motion_primitive=trajectory; constraint_variant=left; control_variant=direct,open,open-direct; upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; assets=tasks/upstream.lock.json; oracle=platforms.robotwin.tasks.solve; checker=MotionEvidence.result; mirrors are different scenes, not language counterfactuals; physical oracle and necessity verification required before acceptance; excluded from D0"
+  },
+  "source_files": {
+    "adapter.py": "c0fc8dc19f572568d7988e9c8e28e0b6bbb47c5d7062401fb47160ad572842be",
+    "predicates.py": "2de7871c2fc3891c6767740f84a8e959d6c333207271a652ce38100c810f8d07",
+    "tasks/__init__.py": "98c1c68674ca534d4928b88c6d85f30281429d8dfcc02149637ffec57a94b232",
+    "tasks/assets.py": "8fcc0cd8e65524bf4dd38e7620840cda26fb2f349ebb0636bdb38ee86240859f",
+    "tasks/audit_motion_reachability.py": "991ecf4945f1f172c69b6d9b88dabfeeb046805c55b59d05500fbd52f1b80ed2",
+    "tasks/catalog.py": "f27c5f2ba3ebe51cddf2d6168822bb41ac191128852794b6a9ac045929ac10fc",
+    "tasks/checker_config.py": "dedd840d0e392f70af69bb9193ecfb5ccc853620069f17a4c21a1a79f62ddb6c",
+    "tasks/checkers.py": "11430136b1898cfef2e49604b80ec9cc6e84f961f7d3c3eebd4bfd0a5da2fdee",
+    "tasks/control.py": "7965c3dc8884acc4d4ac3f212b7d69338109b549d1ea8e9dc42976f616bba253",
+    "tasks/geometry.py": "547dafba409c8583a686c276e9f455b7f2e322356301fc4402b8991876be598a",
+    "tasks/motion.py": "0aed499260254eb24f37a58c86ab53bac13e5e026f070695c2f2ee46d7cc3eed",
+    "tasks/motion_arm.py": "cdf48ed0e3a296576b5cf7375b89dd4f1623e8e60613caf3f66f50052849341e",
+    "tasks/motion_catalog.py": "716988d005286329f223fe4b8a740b892b62c848d8053c6ed119af5cf81c3a60",
+    "tasks/motion_drawer.py": "303fe4ef1bfdf2830cafe0cf94488f0a6941be8e92295017bfd05943ee2d7468",
+    "tasks/motion_evidence.py": "5549ce1e3ae92ea2cb5882ef582a89634254b4e74b1cb172fa345b86eed8d15d",
+    "tasks/motion_grasp.py": "f464f8c20b85041cd82f70d37088eafec2534a5ab17b10c8792801ac9ee7906c",
+    "tasks/motion_hammer.py": "307baa08f7144a4754fbad048d44c7144d798601c892d4b92735e262db7cf05a",
+    "tasks/motion_tray.py": "d7e6d7bcef8bf1886559ad788ccaff91de2c9744d704f250d15ed2f5766f4c70",
+    "tasks/pair_catalog.py": "46bdaeac1ade08882c56080674c258ed8bce1560571f785e70b1d45ba00f4f94",
+    "tasks/paired.py": "428cb771b4f9d27b0ed9e5e27c4e8c27636169a77192a082d9281d80062292a4",
+    "tasks/planner.py": "21acb5b4cffb8ad68c66294e63ff899bdc2a3da77a7af5e4d983219ed5ba5002",
+    "tasks/rebind.py": "b45e6e2d48d0a61ee115b56490376697dc38dcc5a699cf2add05d4b871fb4f79",
+    "tasks/review_motion.py": "1a745ce6ae044c80bbd72185ef80114bd734de5f2dcbd1f9b036d02864991022",
+    "tasks/semantic.py": "cb767d7dbb3dee65d380de1da7cb4345beb3b00ff80e5c4c4cd20ef5eed154ee",
+    "tasks/spatial.py": "47f9592e7efb404ad846234314e0b74ef20692129ed759388c234d0881bbbe06",
+    "tasks/upstream.lock.json": "8018a2f236a8bf8cb225561378124bf6ac7c868646edae3f1f1da9d208754034",
+    "tasks/verify_motion.py": "60867e6d4a557f5f5eaba3e88196f4f42ea3a773210cbbb3b0b10b33c74a4d85",
+    "upstream.py": "97811b0c2847eca1e90738be4ecf8bd6a8f412109e0fc85ea3c02dd291b0be0a",
+    "variants/instruct/__init__.py": "b6280e2cd4c749a4091a360e2ca089cc1803bc0632e32fc6b87bc0c6af27772e",
+    "variants/instruct/motion.py": "ffcdd238fa88e25512960d70e252fcb03d973c1023eab7ef4e11cdf92d9a1221",
+    "variants/instruct/rebind.py": "edc03761cad0a2b0124e0428e7be6c5a8b772749b0eed1e70504261c5b4a46a1",
+    "variants/instruct/semantic.py": "9f5fbd66ed11b6a6b1430823f24084822b1e51d30eae13c096907157ec916ae2",
+    "variants/instruct/spatial.py": "d204caac73a26ff452b986792fa130efe560ece293fed4155159a2452df65762"
+  },
+  "source_archive": {
+    "file": "sources.zip",
+    "sha256": "ff050ec42292d961add27ea816a08413025d4d62630fc63e1e4544aee5d44948"
+  },
+  "asset_selection": {
+    "model_name": "036_cabinet",
+    "model_id": 46653,
+    "selected_modelname": "073_rubikscube",
+    "selected_model_id": 0
+  },
+  "initial_result": {
+    "success": false,
+    "rubric": {
+      "native_goal": false,
+      "target_region": false,
+      "released": true,
+      "supported": false,
+      "stable": false,
+      "physically_grasped": false,
+      "passage": false,
+      "obstacle_clear": true
+    }
+  },
+  "initial_physics_sha256": "79abebfb87de979e1461060257f429a308cb1b3b1b207c32659f8adf2cb5824b",
+  "physics_hash_encoding": "Python pickle protocol 5 (hash only)",
+  "objects": {
+    "subject": [
+      -0.2399999350309372,
+      -0.2600002586841583,
+      0.740683913230896,
+      0.7070332169532776,
+      0.7071803212165833,
+      -7.967215060489252e-05,
+      8.240780880441889e-05
+    ],
+    "destination": [
+      -0.002244391478598118,
+      0.1550000011920929,
+      0.9578800797462463,
+      0.707109808921814,
+      2.360258690714545e-07,
+      -4.875359991274308e-07,
+      0.7071038484573364
+    ],
+    "obstacle_0": [
+      -0.125,
+      -0.13750000298023224,
+      1.2675000429153442,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "result": {
+    "success": true,
+    "rubric": {
+      "native_goal": true,
+      "target_region": true,
+      "released": true,
+      "supported": true,
+      "stable": true,
+      "physically_grasped": true,
+      "passage": true,
+      "obstacle_clear": true
+    }
+  },
+  "plan_success": true,
+  "events": [
+    {
+      "step": 988,
+      "event": "physical_grasp"
+    },
+    {
+      "step": 3570,
+      "event": "drawer_pull",
+      "qpos": [
+        0.0,
+        0.0,
+        1.883386557821609e-09
+      ],
+      "wrist": [
+        -0.011115367524325848,
+        -0.10790690034627914,
+        0.864709198474884,
+        0.4784345924539145,
+        -0.4929855464300594,
+        -0.5136525034566151,
+        0.5140298604626631
+      ]
+    },
+    {
+      "step": 3749,
+      "event": "drawer_pull",
+      "qpos": [
+        0.03261678293347359,
+        8.819509821478277e-05,
+        2.504218832299898e-09
+      ],
+      "wrist": [
+        -0.010182595811784267,
+        -0.145538330078125,
+        0.8665590882301331,
+        0.48114355595847785,
+        -0.4909007151183285,
+        -0.5142329845465083,
+        0.5129150066632239
+      ]
+    },
+    {
+      "step": 3917,
+      "event": "drawer_pull",
+      "qpos": [
+        0.07040531188249588,
+        8.819509821478277e-05,
+        3.0868994027599683e-09
+      ],
+      "wrist": [
+        -0.009546923451125622,
+        -0.18335241079330444,
+        0.8671872615814209,
+        0.4827007266619612,
+        -0.4894817730761876,
+        -0.5143052286217643,
+        0.5127355401359662
+      ]
+    },
+    {
+      "step": 4076,
+      "event": "drawer_pull",
+      "qpos": [
+        0.10817431658506393,
+        8.819509821478277e-05,
+        3.6383649426596776e-09
+      ],
+      "wrist": [
+        -0.008932416327297688,
+        -0.22114403545856476,
+        0.867407500743866,
+        0.48410350905887406,
+        -0.4883903327658348,
+        -0.5139935979531823,
+        0.512766278767339
+      ]
+    },
+    {
+      "step": 4805,
+      "event": "open_passage_crossed",
+      "object_pose": [
+        -0.24436037242412567,
+        -0.1372356414794922,
+        0.91153883934021
+      ]
+    },
+    {
+      "step": 5006,
+      "event": "drawer_opened",
+      "target": [
+        -0.0024645832460711754,
+        -0.03342466948349999,
+        0.7569783198436377
+      ],
+      "qpos": [
+        0.14783844351768494,
+        8.819509821478277e-05,
+        6.863918322608242e-09
+      ]
+    }
+  ],
+  "obstacle_hits": [],
+  "final_objects": {
+    "subject": [
+      0.022059742361307144,
+      -0.030637113377451897,
+      0.791998565196991,
+      0.5040083527565002,
+      0.4961475729942322,
+      0.5038825273513794,
+      -0.49589863419532776
+    ],
+    "destination": [
+      -0.002244391478598118,
+      0.1550000011920929,
+      0.9578800797462463,
+      0.707109808921814,
+      2.360258690714545e-07,
+      -4.875359991274308e-07,
+      0.7071038484573364
+    ],
+    "obstacle_0": [
+      -0.125,
+      -0.13750000298023224,
+      1.2675000429153442,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "snapshot_restore": {
+    "initial_equal": true,
+    "initial_unsolved": true,
+    "final_equal": true,
+    "final_result_equal": true
+  }
+}

@@ -1,0 +1,60 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "xsteer"
+version = "0.0.1"
+description = "XSteer: a cross-embodiment simulation benchmark for robot steerability"
+readme = "README.md"
+requires-python = ">=3.10"
+# The core package stays light so it can be installed into every platform environment.
+dependencies = ["numpy>=1.24", "pydantic>=2.5"]
+
+[project.optional-dependencies]
+# ruff is pinned to the same version as .pre-commit-config.yaml so local and CI formatting agree.
+dev = ["pytest>=7", "ruff==0.17.5", "pre-commit>=3"]
+# Canvas rendering of visual primitives (xsteer/primitives). Canvas bytes were measured equal on
+# Pillow 11.1.0 (libjpeg-turbo 3.1.0), 12.3.0 (3.1.4.1) and 13.0.0; 10.4 and 11.0
+# (libjpeg-turbo 3.0.x) draw one pixel differently in a few frames.
+canvas = ["Pillow>=11.1,<14"]
+# Policy servers and remote evaluation (xsteer/serving).
+serve = ["msgpack>=1.0", "websockets>=13", "pyyaml>=6"]
+# hf:// benchmark assets (Imitate demos): xsteer/assets.py.
+assets = ["huggingface_hub>=0.24"]
+
+[tool.setuptools.packages.find]
+include = ["xsteer*", "platforms*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+# Copied verbatim from steering_data_gen (see the file headers); linting would break the diff.
+extend-exclude = ["xsteer/primitives/draw.py"]
+force-exclude = true
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.ruff.lint.per-file-ignores]
+# Scene tables: one instruction / layout per line reads better than wrapped strings.
+"platforms/humanoiddojo/scenes.py" = ["E501"]
+# Iterate agent prompts and tool replies: frozen text, kept byte for byte.
+"xsteer/agents/e2e_harness.py" = ["E501"]
+"xsteer/agents/e2e_tools.py" = ["E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "platforms"]
+
+[tool.setuptools.package-data]
+"xsteer.tracks" = ["iterate_roster.json"]
+"xsteer.agents" = ["*.sh", "codex_catalogs/*.json"]
+"platforms.robocasa365" = ["examples/*.json", "proposals.json", "planning_v3_assets/*.png"]
+"platforms.robocasa_gr1" = ["examples/*.json"]
+"platforms.robotwin" = ["eval_seeds.json"]
+"platforms.robotwin.tasks" = ["standard.json", "upstream.lock.json", "manifests/*.json", "templates/*.html"]
+"platforms.robodojo" = ["env/layouts/*.json", "env/layouts/*/*.json", "env/layouts/*/*.state.npz", "env/assets-*.json", "env/sources.lock.json", "tasks/docs/*.md", "tasks/docs/*/*.md", "tasks/docs/*/VALIDATION.json"]
+"platforms.libero" = ["examples/*.json", "examples/instruct_environment_check.csv", "tasks/*.bddl", "tasks/instruct_layouts.json", "tasks/instruct_scenes/*.bddl", "tasks/instruct_states/*.npz"]
+
+"platforms.robocasa_gr1.tasks" = ["proposals.json"]
+"platforms.dexjoco" = ["calibration.json", "native_geometry.json", "design_catalog.json", "training_tasks.json", "evaluation_tasks.json", "variants/instruct/*.json"]

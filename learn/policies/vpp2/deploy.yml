@@ -1,0 +1,18 @@
+# VPP2 RoboDojo joint Video + Action2B, step 100k (the published inference checkpoint).
+# Runs in the VPP2 environment, from the repository root:
+#   python scripts/serve_policy.py --policy learn/policies/vpp2 --port 8000
+# Set the paths below (or pass --set key=value): the VPP2 source tree and its released weights.
+vpp2_src: <path/to/vpp2>/src
+checkpoint_path: <path/to/vpp2/checkpoints>/joint2b_s100000/action.pt
+dataset_stats_path: <path/to/vpp2/checkpoints>/joint2b_s100000/dataset_stats.json
+wan_model_dir: <path/to/vpp2/checkpoints>/Wan2.1-I2V-14B-480P
+device: cuda
+mixed_precision: bf16
+# Published evaluation setting: shift 1, 10 Euler steps, seed 1, horizon 32 / execute 24.
+num_inference_steps: 10
+sigma_shift: 1.0
+seed: 1
+replan_steps: 24
+default_instruction: follow the instruction
+# Allocate parameters on the GPU while building (host RAM is too small for fp32 DiT).
+construct_on_device: true

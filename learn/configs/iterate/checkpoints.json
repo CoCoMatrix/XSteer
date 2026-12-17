@@ -1,0 +1,18 @@
+{
+  "pi05-robotwin": {
+    "repository": "Myungkyu/pi05_robotwin_vanilla_b128_60k",
+    "revision": "16ec95ed95f8fa091cec6e5262f4970588422fda"
+  },
+  "longwam-robotwin": {
+    "repository": "Efficient-Large-Model/Long-WAM-RoboTwin2.0-IDM",
+    "revision": "f456378dec6c4d38ee74717f5d71c0e7490bcc78"
+  },
+  "pi05-robocasa365": {
+    "repository": "lerobot/pi05_robocasa",
+    "revision": "3206f64542999b9c57b17df73e6f7729eb0849e8"
+  },
+  "longwam-robocasa365": {
+    "repository": "Efficient-Large-Model/Long-WAM-RoboCasa365",
+    "revision": "b0061fbc1d59e57525640ebf4a1cb2db066afccc"
+  }
+}
