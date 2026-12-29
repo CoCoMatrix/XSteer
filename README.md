@@ -249,6 +249,21 @@ Start with the [task design guide](docs/specs/tasks.md) or [add a platform](docs
 using the [platform template](platforms/_template). Keep evaluation seeds separate from training
 data and demonstrations. Changes to frozen suites require a new version.
 
+## Citation
+
+If you find XSteer useful, please cite our technical report ([PDF](https://xsteerbench.github.io/XSteer_Paper.pdf)):
+
+```bibtex
+@techreport{xu2026xsteer,
+  title       = {{XSteer}: A Benchmark for Robot Policy Steerability},
+  author      = {Xu, He-Yang and Sheng, Pingyue and Qin, Xinyao and Zhao, Yujie and Fang, Jiaxin and Chen, Ruoqu and Zhang, Chenyu and Lu, Yidan and Xie, Yuxiang and Zhang, Wenbo and Jia, Mingyuan and Xue, Feiyang and Liu, Jiajun and Cai, Lvpan and Li, Yiduo and Liu, Jiyuan and Ye, Baijun and Jing, Junqi and Cong, Xiaoyan and Wang, Yuyang and Li, Qiwei and Xue, Tianfan and Luo, Ping and Wei, Xiu-Shen and Sui, Wei and Liu, Weiyu and Zou, Xueyan and Gu, Jiayuan and Zhao, Hang and Wan, Weikang and Gao, Yuxiang and Xu, Mengdi},
+  institution = {COCO Matrix},
+  type        = {Technical Report},
+  year        = {2026},
+  url         = {https://xsteerbench.github.io/}
+}
+```
+
 ## License
 
 XSteer code is licensed under the [Apache License 2.0](LICENSE).
