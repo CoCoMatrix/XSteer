@@ -4289,7 +4289,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "First, place the mouse in the center of its pad, turned so its long side points toward the robot; then press the stapler; finally stand the phone in its stand. Complete each operation before starting the next, and do not touch the objects of a later operation early. Fully open both grippers after each operation, and leave every placed object where it is until the end.",
         "counterfactual_group": "RT-COMP-001",
         "reference_plan": [
           {
@@ -4325,7 +4325,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: First, place the mouse in the center of its pad, turned so its long side points toward the robot; then press the stapler; finally stand the phone in its stand. Complete each operation before starting the next, and do not touch the objects of a later operation early. Fully open both grippers after each operation, and leave every placed object where it is until the end.. native segments=place_mouse_pad,press_stapler,place_phone_stand; same initial scene for both orders; events sampled from physics; accepted after main-side review 2026-11-24; excluded from D0",
+        "notes": "native segments=place_mouse_pad,press_stapler,place_phone_stand; same initial scene for both orders; events sampled from physics; accepted after main-side review 2026-11-24; excluded from D0",
         "eval_seeds": [
           100000,
           100001,
@@ -4374,7 +4374,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "First, stand the phone in its stand; then press the stapler; finally place the mouse in the center of its pad, turned so its long side points toward the robot. Complete each operation before starting the next, and do not touch the objects of a later operation early. Fully open both grippers after each operation, and leave every placed object where it is until the end.",
         "counterfactual_group": "RT-COMP-001",
         "reference_plan": [
           {
@@ -4410,7 +4410,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: First, stand the phone in its stand; then press the stapler; finally place the mouse in the center of its pad, turned so its long side points toward the robot. Complete each operation before starting the next, and do not touch the objects of a later operation early. Fully open both grippers after each operation, and leave every placed object where it is until the end.. native segments=place_mouse_pad,press_stapler,place_phone_stand; same initial scene for both orders; events sampled from physics; accepted after main-side review 2026-11-24; excluded from D0"
+        "notes": "native segments=place_mouse_pad,press_stapler,place_phone_stand; same initial scene for both orders; events sampled from physics; accepted after main-side review 2026-11-24; excluded from D0"
       },
       {
         "entry_id": "RT-COMP-002",
@@ -4432,7 +4432,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "First, place the empty cup upright in the center of its coaster; then press the switch to its target position; finally place the bowl in the center of the plate. Complete each operation before starting the next, and do not touch the objects of a later operation early. Fully open both grippers after each operation, and leave every placed object where it is until the end.",
         "counterfactual_group": "RT-COMP-002",
         "reference_plan": [
           {
@@ -4468,7 +4468,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: First, place the empty cup upright in the center of its coaster; then press the switch to its target position; finally place the bowl in the center of the plate. Complete each operation before starting the next, and do not touch the objects of a later operation early. Fully open both grippers after each operation, and leave every placed object where it is until the end.. native segments=place_empty_cup,turn_switch,place_container_plate; same initial scene for both orders; events sampled from physics; accepted after main-side review 2026-11-24; excluded from D0",
+        "notes": "native segments=place_empty_cup,turn_switch,place_container_plate; same initial scene for both orders; events sampled from physics; accepted after main-side review 2026-11-24; excluded from D0",
         "eval_seeds": [
           100000,
           100001,
@@ -4517,7 +4517,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "First, place the bowl in the center of the plate; then press the switch to its target position; finally place the empty cup upright in the center of its coaster. Complete each operation before starting the next, and do not touch the objects of a later operation early. Fully open both grippers after each operation, and leave every placed object where it is until the end.",
         "counterfactual_group": "RT-COMP-002",
         "reference_plan": [
           {
@@ -4553,7 +4553,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: First, place the bowl in the center of the plate; then press the switch to its target position; finally place the empty cup upright in the center of its coaster. Complete each operation before starting the next, and do not touch the objects of a later operation early. Fully open both grippers after each operation, and leave every placed object where it is until the end.. native segments=place_empty_cup,turn_switch,place_container_plate; same initial scene for both orders; events sampled from physics; accepted after main-side review 2026-11-24; excluded from D0"
+        "notes": "native segments=place_empty_cup,turn_switch,place_container_plate; same initial scene for both orders; events sampled from physics; accepted after main-side review 2026-11-24; excluded from D0"
       },
       {
         "entry_id": "RT-COMP-003",
@@ -4575,7 +4575,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "First, pick up the block with the left gripper, pass it to the right gripper, and stand it upright in the center of the blue platform, with the same end down as at the start; then press the bell; finally place the mouse in the center of its pad, turned so its long side points toward the robot. Complete each operation before starting the next, and do not touch the objects of a later operation early. Fully open both grippers after each operation, and leave every placed object where it is until the end.",
         "counterfactual_group": "RT-COMP-003",
         "reference_plan": [
           {
@@ -4611,7 +4611,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: First, pick up the block with the left gripper, pass it to the right gripper, and stand it upright in the center of the blue platform, with the same end down as at the start; then press the bell; finally place the mouse in the center of its pad, turned so its long side points toward the robot. Complete each operation before starting the next, and do not touch the objects of a later operation early. Fully open both grippers after each operation, and leave every placed object where it is until the end.. native segments=handover_block,click_bell,place_mouse_pad; same initial scene for both orders; events sampled from physics; accepted after main-side review 2026-11-24; excluded from D0",
+        "notes": "native segments=handover_block,click_bell,place_mouse_pad; same initial scene for both orders; events sampled from physics; accepted after main-side review 2026-11-24; excluded from D0",
         "eval_seeds": [
           100000,
           100001,
@@ -4660,7 +4660,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "First, place the mouse in the center of its pad, turned so its long side points toward the robot; then press the bell; finally pick up the block with the left gripper, pass it to the right gripper, and stand it upright in the center of the blue platform, with the same end down as at the start. Complete each operation before starting the next, and do not touch the objects of a later operation early. Fully open both grippers after each operation, and leave every placed object where it is until the end.",
         "counterfactual_group": "RT-COMP-003",
         "reference_plan": [
           {
@@ -4696,7 +4696,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: First, place the mouse in the center of its pad, turned so its long side points toward the robot; then press the bell; finally pick up the block with the left gripper, pass it to the right gripper, and stand it upright in the center of the blue platform, with the same end down as at the start. Complete each operation before starting the next, and do not touch the objects of a later operation early. Fully open both grippers after each operation, and leave every placed object where it is until the end.. native segments=handover_block,click_bell,place_mouse_pad; same initial scene for both orders; events sampled from physics; accepted after main-side review 2026-11-24; excluded from D0"
+        "notes": "native segments=handover_block,click_bell,place_mouse_pad; same initial scene for both orders; events sampled from physics; accepted after main-side review 2026-11-24; excluded from D0"
       },
       {
         "entry_id": "RT-COMP-004",
@@ -4718,7 +4718,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "First, open the drawer and put the Rubik's cube fully inside it; then press the switch to its target position; finally place the bowl in the center of the plate. Complete each operation before starting the next, and do not touch the objects of a later operation early. Fully open both grippers after each operation, and leave every placed object where it is until the end.",
         "counterfactual_group": "RT-COMP-004",
         "reference_plan": [
           {
@@ -4754,7 +4754,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: First, open the drawer and put the Rubik's cube fully inside it; then press the switch to its target position; finally place the bowl in the center of the plate. Complete each operation before starting the next, and do not touch the objects of a later operation early. Fully open both grippers after each operation, and leave every placed object where it is until the end.. native segments=put_object_cabinet,turn_switch,place_container_plate; same initial scene for both orders; events sampled from physics; accepted after main-side review 2026-11-24; excluded from D0",
+        "notes": "native segments=put_object_cabinet,turn_switch,place_container_plate; same initial scene for both orders; events sampled from physics; accepted after main-side review 2026-11-24; excluded from D0",
         "eval_seeds": [
           100000,
           100001,
@@ -4803,7 +4803,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "First, place the bowl in the center of the plate; then press the switch to its target position; finally open the drawer and put the Rubik's cube fully inside it. Complete each operation before starting the next, and do not touch the objects of a later operation early. Fully open both grippers after each operation, and leave every placed object where it is until the end.",
         "counterfactual_group": "RT-COMP-004",
         "reference_plan": [
           {
@@ -4839,7 +4839,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: First, place the bowl in the center of the plate; then press the switch to its target position; finally open the drawer and put the Rubik's cube fully inside it. Complete each operation before starting the next, and do not touch the objects of a later operation early. Fully open both grippers after each operation, and leave every placed object where it is until the end.. native segments=put_object_cabinet,turn_switch,place_container_plate; same initial scene for both orders; events sampled from physics; accepted after main-side review 2026-11-24; excluded from D0"
+        "notes": "native segments=put_object_cabinet,turn_switch,place_container_plate; same initial scene for both orders; events sampled from physics; accepted after main-side review 2026-11-24; excluded from D0"
       },
       {
         "entry_id": "RT-MOT-001",
@@ -4861,7 +4861,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Without touching the divider, pick up the fan and carry it through the left passage onto the center of the mat, facing straight toward the robot. Finish with both grippers fully open.",
         "reference_plan": [
           {
             "subtask": "complete the constrained motion",
@@ -4886,7 +4886,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Without touching the divider, pick up the fan and carry it through the left passage onto the center of the mat, facing straight toward the robot. Finish with both grippers fully open.. task_id=RT-MOT-001; motion_primitive=trajectory; constraint_variant=left; control_variant=direct,open,open-direct; upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; assets=tasks/upstream.lock.json; oracle=platforms.robotwin.tasks.solve; checker=MotionEvidence.result; mirrors are different scenes, not language counterfactuals; accepted after main-side review 2026-11-23; excluded from D0",
+        "notes": "task_id=RT-MOT-001; motion_primitive=trajectory; constraint_variant=left; control_variant=direct,open,open-direct; upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; assets=tasks/upstream.lock.json; oracle=platforms.robotwin.tasks.solve; checker=MotionEvidence.result; mirrors are different scenes, not language counterfactuals; accepted after main-side review 2026-11-23; excluded from D0",
         "eval_seeds": [
           100000,
           100001,
@@ -4935,7 +4935,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Without touching the divider, pick up the fan and carry it through the right passage onto the center of the mat, facing straight toward the robot. Finish with both grippers fully open.",
         "reference_plan": [
           {
             "subtask": "complete the constrained motion",
@@ -4960,7 +4960,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Without touching the divider, pick up the fan and carry it through the right passage onto the center of the mat, facing straight toward the robot. Finish with both grippers fully open.. task_id=RT-MOT-001; motion_primitive=trajectory; constraint_variant=right; control_variant=direct,open,open-direct; upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; assets=tasks/upstream.lock.json; oracle=platforms.robotwin.tasks.solve; checker=MotionEvidence.result; mirrors are different scenes, not language counterfactuals; accepted after main-side review 2026-11-23; excluded from D0",
+        "notes": "task_id=RT-MOT-001; motion_primitive=trajectory; constraint_variant=right; control_variant=direct,open,open-direct; upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; assets=tasks/upstream.lock.json; oracle=platforms.robotwin.tasks.solve; checker=MotionEvidence.result; mirrors are different scenes, not language counterfactuals; accepted after main-side review 2026-11-23; excluded from D0",
         "eval_seeds": [
           100000,
           100001,
@@ -5009,7 +5009,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Without touching the obstacle, pick up the cards and carry them outward through the passage closer to the robot onto the mat. Finish with both grippers fully open.",
         "reference_plan": [
           {
             "subtask": "complete the constrained motion",
@@ -5034,7 +5034,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Without touching the obstacle, pick up the cards and carry them outward through the passage closer to the robot onto the mat. Finish with both grippers fully open.. task_id=RT-MOT-002; motion_primitive=trajectory; constraint_variant=near; control_variant=direct,open,open-direct; upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; assets=tasks/upstream.lock.json; oracle=platforms.robotwin.tasks.solve; checker=MotionEvidence.result; mirrors are different scenes, not language counterfactuals; accepted after main-side review 2026-11-23; excluded from D0",
+        "notes": "task_id=RT-MOT-002; motion_primitive=trajectory; constraint_variant=near; control_variant=direct,open,open-direct; upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; assets=tasks/upstream.lock.json; oracle=platforms.robotwin.tasks.solve; checker=MotionEvidence.result; mirrors are different scenes, not language counterfactuals; accepted after main-side review 2026-11-23; excluded from D0",
         "eval_seeds": [
           100000,
           100001,
@@ -5083,7 +5083,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Without touching the obstacle, pick up the cards and carry them outward through the passage farther from the robot onto the mat. Finish with both grippers fully open.",
         "reference_plan": [
           {
             "subtask": "complete the constrained motion",
@@ -5108,7 +5108,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Without touching the obstacle, pick up the cards and carry them outward through the passage farther from the robot onto the mat. Finish with both grippers fully open.. task_id=RT-MOT-002; motion_primitive=trajectory; constraint_variant=far; control_variant=direct,open,open-direct; upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; assets=tasks/upstream.lock.json; oracle=platforms.robotwin.tasks.solve; checker=MotionEvidence.result; mirrors are different scenes, not language counterfactuals; accepted after main-side review 2026-11-23; excluded from D0",
+        "notes": "task_id=RT-MOT-002; motion_primitive=trajectory; constraint_variant=far; control_variant=direct,open,open-direct; upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; assets=tasks/upstream.lock.json; oracle=platforms.robotwin.tasks.solve; checker=MotionEvidence.result; mirrors are different scenes, not language counterfactuals; accepted after main-side review 2026-11-23; excluded from D0",
         "eval_seeds": [
           100000,
           100001,
@@ -5157,7 +5157,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Open the drawer, pick up the object and carry it around the divider's left side without touching the divider, and put it fully inside the drawer. Finish with both grippers fully open.",
         "reference_plan": [
           {
             "subtask": "complete the constrained motion",
@@ -5182,7 +5182,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Open the drawer, pick up the object and carry it around the divider's left side without touching the divider, and put it fully inside the drawer. Finish with both grippers fully open.. task_id=RT-MOT-003; motion_primitive=trajectory; constraint_variant=left; control_variant=direct,open,open-direct; upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; assets=tasks/upstream.lock.json; oracle=platforms.robotwin.tasks.solve; checker=MotionEvidence.result; mirrors are different scenes, not language counterfactuals; accepted after main-side review 2026-11-23; excluded from D0",
+        "notes": "task_id=RT-MOT-003; motion_primitive=trajectory; constraint_variant=left; control_variant=direct,open,open-direct; upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; assets=tasks/upstream.lock.json; oracle=platforms.robotwin.tasks.solve; checker=MotionEvidence.result; mirrors are different scenes, not language counterfactuals; accepted after main-side review 2026-11-23; excluded from D0",
         "eval_seeds": [
           100000,
           100001,
@@ -5231,7 +5231,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Open the drawer, pick up the object and carry it around the divider's right side without touching the divider, and put it fully inside the drawer. Finish with both grippers fully open.",
         "reference_plan": [
           {
             "subtask": "complete the constrained motion",
@@ -5256,7 +5256,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Open the drawer, pick up the object and carry it around the divider's right side without touching the divider, and put it fully inside the drawer. Finish with both grippers fully open.. task_id=RT-MOT-003; motion_primitive=trajectory; constraint_variant=right; control_variant=direct,open,open-direct; upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; assets=tasks/upstream.lock.json; oracle=platforms.robotwin.tasks.solve; checker=MotionEvidence.result; mirrors are different scenes, not language counterfactuals; accepted after main-side review 2026-11-23; excluded from D0",
+        "notes": "task_id=RT-MOT-003; motion_primitive=trajectory; constraint_variant=right; control_variant=direct,open,open-direct; upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; assets=tasks/upstream.lock.json; oracle=platforms.robotwin.tasks.solve; checker=MotionEvidence.result; mirrors are different scenes, not language counterfactuals; accepted after main-side review 2026-11-23; excluded from D0",
         "eval_seeds": [
           100000,
           100001,
@@ -5305,7 +5305,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Use only the right arm to pick up the seal and place it upright in the center of the colored square (within about 1 cm), without touching the fixed guard. Finish with both grippers fully open.",
         "reference_plan": [
           {
             "subtask": "complete the constrained motion",
@@ -5330,7 +5330,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Use only the right arm to pick up the seal and place it upright in the center of the colored square (within about 1 cm), without touching the fixed guard. Finish with both grippers fully open.. task_id=RT-MOT-006; motion_primitive=arm; constraint_variant=right; control_variant=direct,open,open-direct,alternative; upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; assets=tasks/upstream.lock.json; oracle=platforms.robotwin.tasks.solve; checker=MotionEvidence.result; mirrors are different scenes, not language counterfactuals; accepted after main-side review 2026-11-23; excluded from D0",
+        "notes": "task_id=RT-MOT-006; motion_primitive=arm; constraint_variant=right; control_variant=direct,open,open-direct,alternative; upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; assets=tasks/upstream.lock.json; oracle=platforms.robotwin.tasks.solve; checker=MotionEvidence.result; mirrors are different scenes, not language counterfactuals; accepted after main-side review 2026-11-23; excluded from D0",
         "eval_seeds": [
           100000,
           100001,
@@ -5379,7 +5379,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Use only the left arm to pick up the seal and place it upright in the center of the colored square (within about 1 cm), without touching the fixed guard. Finish with both grippers fully open.",
         "reference_plan": [
           {
             "subtask": "complete the constrained motion",
@@ -5404,7 +5404,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Use only the left arm to pick up the seal and place it upright in the center of the colored square (within about 1 cm), without touching the fixed guard. Finish with both grippers fully open.. task_id=RT-MOT-006; motion_primitive=arm; constraint_variant=left; control_variant=direct,open,open-direct,alternative; upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; assets=tasks/upstream.lock.json; oracle=platforms.robotwin.tasks.solve; checker=MotionEvidence.result; mirrors are different scenes, not language counterfactuals; accepted after main-side review 2026-11-23; excluded from D0",
+        "notes": "task_id=RT-MOT-006; motion_primitive=arm; constraint_variant=left; control_variant=direct,open,open-direct,alternative; upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; assets=tasks/upstream.lock.json; oracle=platforms.robotwin.tasks.solve; checker=MotionEvidence.result; mirrors are different scenes, not language counterfactuals; accepted after main-side review 2026-11-23; excluded from D0",
         "eval_seeds": [
           100000,
           100001,
@@ -5453,7 +5453,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Grasp the shoe by the heel, insert it toe first under the low cover onto the center of the mat without touching the cover, and release it. Complete the task without regrasping. Finish with both grippers fully open.",
         "reference_plan": [
           {
             "subtask": "complete the constrained motion",
@@ -5478,7 +5478,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Grasp the shoe by the heel, insert it toe first under the low cover onto the center of the mat without touching the cover, and release it. Complete the task without regrasping. Finish with both grippers fully open.. task_id=RT-MOT-008; motion_primitive=grasp_point; constraint_variant=heel; control_variant=direct,open,open-direct; upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; assets=tasks/upstream.lock.json; oracle=platforms.robotwin.tasks.solve; checker=MotionEvidence.result; mirrors are different scenes, not language counterfactuals; accepted after main-side review 2026-11-23; excluded from D0",
+        "notes": "task_id=RT-MOT-008; motion_primitive=grasp_point; constraint_variant=heel; control_variant=direct,open,open-direct; upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; assets=tasks/upstream.lock.json; oracle=platforms.robotwin.tasks.solve; checker=MotionEvidence.result; mirrors are different scenes, not language counterfactuals; accepted after main-side review 2026-11-23; excluded from D0",
         "eval_seeds": [
           100000,
           100001,
@@ -5527,7 +5527,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Lift the bowl over the low wall and place it in the center of the plate. Do not let the grippers, arms, or bowl touch the wall at any time. Finish with both grippers fully open.",
         "reference_plan": [
           {
             "subtask": "complete the constrained motion",
@@ -5552,7 +5552,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Lift the bowl over the low wall and place it in the center of the plate. Do not let the grippers, arms, or bowl touch the wall at any time. Finish with both grippers fully open.. task_id=RT-MOT-010; motion_primitive=trajectory; constraint_variant=left; control_variant=direct,open,open-direct; upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; assets=tasks/upstream.lock.json; oracle=platforms.robotwin.tasks.solve; checker=MotionEvidence.result; mirrors are different scenes, not language counterfactuals; accepted after main-side review 2026-11-23; excluded from D0",
+        "notes": "task_id=RT-MOT-010; motion_primitive=trajectory; constraint_variant=left; control_variant=direct,open,open-direct; upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; assets=tasks/upstream.lock.json; oracle=platforms.robotwin.tasks.solve; checker=MotionEvidence.result; mirrors are different scenes, not language counterfactuals; accepted after main-side review 2026-11-23; excluded from D0",
         "eval_seeds": [
           100000,
           100001,
@@ -5601,7 +5601,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Lift the bowl over the low wall and place it in the center of the plate. Do not let the grippers, arms, or bowl touch the wall at any time. Finish with both grippers fully open.",
         "reference_plan": [
           {
             "subtask": "complete the constrained motion",
@@ -5626,7 +5626,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Lift the bowl over the low wall and place it in the center of the plate. Do not let the grippers, arms, or bowl touch the wall at any time. Finish with both grippers fully open.. task_id=RT-MOT-010; motion_primitive=trajectory; constraint_variant=right; control_variant=direct,open,open-direct; upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; assets=tasks/upstream.lock.json; oracle=platforms.robotwin.tasks.solve; checker=MotionEvidence.result; mirrors are different scenes, not language counterfactuals; accepted after main-side review 2026-11-23; excluded from D0",
+        "notes": "task_id=RT-MOT-010; motion_primitive=trajectory; constraint_variant=right; control_variant=direct,open,open-direct; upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; assets=tasks/upstream.lock.json; oracle=platforms.robotwin.tasks.solve; checker=MotionEvidence.result; mirrors are different scenes, not language counterfactuals; accepted after main-side review 2026-11-23; excluded from D0",
         "eval_seeds": [
           100000,
           100001,
@@ -5675,7 +5675,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Place the small rounded hamburg in the blue plasticbox. End with the fries on the tray. Finish with both grippers fully open.",
         "counterfactual_group": "robotwin-RB-P1",
         "reference_plan": [
           {
@@ -5705,7 +5705,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Place the small rounded hamburg in the blue plasticbox. End with the fries on the tray. Finish with both grippers fully open.. upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; matched evaluation fixture; controls and oracles excluded from D0; actual training binding audit pending",
+        "notes": "upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; matched evaluation fixture; controls and oracles excluded from D0; actual training binding audit pending",
         "eval_seeds": [
           100000,
           100001,
@@ -5754,7 +5754,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Place the white can from the table on the beige tray. End with the other can in the blue plasticbox. Finish with both grippers fully open.",
         "counterfactual_group": "robotwin-RB-P1",
         "reference_plan": [
           {
@@ -5784,7 +5784,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Place the white can from the table on the beige tray. End with the other can in the blue plasticbox. Finish with both grippers fully open.. upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; matched evaluation fixture; controls and oracles excluded from D0; actual training binding audit pending"
+        "notes": "upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; matched evaluation fixture; controls and oracles excluded from D0; actual training binding audit pending"
       },
       {
         "entry_id": "RT-REB-003",
@@ -5806,7 +5806,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Place the white bottle with orange label in the center of the white electronicscale. Finish with both grippers fully open.",
         "counterfactual_group": "robotwin-RB-P2",
         "reference_plan": [
           {
@@ -5836,7 +5836,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Place the white bottle with orange label in the center of the white electronicscale. Finish with both grippers fully open.. upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; matched evaluation fixture; controls and oracles excluded from D0; actual training binding audit pending",
+        "notes": "upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; matched evaluation fixture; controls and oracles excluded from D0; actual training binding audit pending",
         "eval_seeds": [
           100000,
           100001,
@@ -5885,7 +5885,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Place the white bell in the center of the pad. Finish with both grippers fully open.",
         "counterfactual_group": "robotwin-RB-P2",
         "reference_plan": [
           {
@@ -5915,7 +5915,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Place the white bell in the center of the pad. Finish with both grippers fully open.. upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; matched evaluation fixture; controls and oracles excluded from D0; actual training binding audit pending"
+        "notes": "upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; matched evaluation fixture; controls and oracles excluded from D0; actual training binding audit pending"
       },
       {
         "entry_id": "RT-REB-005",
@@ -5937,7 +5937,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Place the bowl in the black dustbin. Finish with both grippers fully open.",
         "counterfactual_group": "robotwin-RB-P3",
         "reference_plan": [
           {
@@ -5967,7 +5967,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Place the bowl in the black dustbin. Finish with both grippers fully open.. upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; matched evaluation fixture; controls and oracles excluded from D0; actual training binding audit pending",
+        "notes": "upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; matched evaluation fixture; controls and oracles excluded from D0; actual training binding audit pending",
         "eval_seeds": [
           100000,
           100001,
@@ -6016,7 +6016,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Place the yellow bottle from the table on the plate. End with the other two bottles in the black dustbin. Finish with both grippers fully open.",
         "counterfactual_group": "robotwin-RB-P3",
         "reference_plan": [
           {
@@ -6046,7 +6046,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Place the yellow bottle from the table on the plate. End with the other two bottles in the black dustbin. Finish with both grippers fully open.. upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; matched evaluation fixture; controls and oracles excluded from D0; actual training binding audit pending"
+        "notes": "upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; matched evaluation fixture; controls and oracles excluded from D0; actual training binding audit pending"
       },
       {
         "entry_id": "RT-REB-007",
@@ -6068,7 +6068,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Arrange red, green, then blue from right to left in one straight row: neighbouring blocks less than 13 cm apart center to center and lined up front to back within 3 cm. Finish with both grippers fully open.",
         "counterfactual_group": "robotwin-rgb_order",
         "reference_plan": [
           {
@@ -6095,7 +6095,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Arrange red, green, then blue from right to left in one straight row: neighbouring blocks less than 13 cm apart center to center and lined up front to back within 3 cm. Finish with both grippers fully open.. upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; the mother's native predicate accepts only the official order, so the reversed order is the cross binding and the official order is the seen control; controls are not counted as new tasks",
+        "notes": "upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; the mother's native predicate accepts only the official order, so the reversed order is the cross binding and the official order is the seen control; controls are not counted as new tasks",
         "eval_seeds": [
           100000,
           100001,
@@ -6144,7 +6144,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Arrange red, green, then blue from left to right in one straight row: neighbouring blocks less than 13 cm apart center to center and lined up front to back within 3 cm. Finish with both grippers fully open.",
         "counterfactual_group": "robotwin-rgb_order",
         "reference_plan": [
           {
@@ -6171,7 +6171,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Arrange red, green, then blue from left to right in one straight row: neighbouring blocks less than 13 cm apart center to center and lined up front to back within 3 cm. Finish with both grippers fully open.. upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; the mother's native predicate accepts only the official order, so the reversed order is the cross binding and the official order is the seen control; controls are not counted as new tasks"
+        "notes": "upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; the mother's native predicate accepts only the official order, so the reversed order is the cross binding and the official order is the seen control; controls are not counted as new tasks"
       },
       {
         "entry_id": "RT-REB-008",
@@ -6193,7 +6193,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Arrange the blocks from large to small, right to left, in one straight row: neighbouring blocks less than 13 cm apart center to center and lined up front to back within 3 cm. Finish with both grippers fully open.",
         "counterfactual_group": "robotwin-size_order",
         "reference_plan": [
           {
@@ -6220,7 +6220,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Arrange the blocks from large to small, right to left, in one straight row: neighbouring blocks less than 13 cm apart center to center and lined up front to back within 3 cm. Finish with both grippers fully open.. upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; the mother's native predicate accepts only the official order, so the reversed order is the cross binding and the official order is the seen control; controls are not counted as new tasks",
+        "notes": "upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; the mother's native predicate accepts only the official order, so the reversed order is the cross binding and the official order is the seen control; controls are not counted as new tasks",
         "eval_seeds": [
           100000,
           100001,
@@ -6269,7 +6269,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Arrange the blocks from large to small, left to right, in one straight row: neighbouring blocks less than 13 cm apart center to center and lined up front to back within 3 cm. Finish with both grippers fully open.",
         "counterfactual_group": "robotwin-size_order",
         "reference_plan": [
           {
@@ -6296,7 +6296,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Arrange the blocks from large to small, left to right, in one straight row: neighbouring blocks less than 13 cm apart center to center and lined up front to back within 3 cm. Finish with both grippers fully open.. upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; the mother's native predicate accepts only the official order, so the reversed order is the cross binding and the official order is the seen control; controls are not counted as new tasks"
+        "notes": "upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; the mother's native predicate accepts only the official order, so the reversed order is the cross binding and the official order is the seen control; controls are not counted as new tasks"
       },
       {
         "entry_id": "RT-SPA-001",
@@ -6317,7 +6317,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Put the left empty cup upright in the center of the coaster and leave the other cup off the coaster. Finish with both grippers fully open.",
         "counterfactual_group": "RT-SPA-001",
         "reference_plan": [
           {
@@ -6344,7 +6344,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Put the left empty cup upright in the center of the coaster and leave the other cup off the coaster. Finish with both grippers fully open.. upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; robot frame: +x right, +y away; four logical tasks, eight conditions; development seeds not frozen",
+        "notes": "upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; robot frame: +x right, +y away; four logical tasks, eight conditions; development seeds not frozen",
         "eval_seeds": [
           100000,
           100001,
@@ -6392,7 +6392,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Put the right empty cup upright in the center of the coaster and leave the other cup off the coaster. Finish with both grippers fully open.",
         "counterfactual_group": "RT-SPA-001",
         "reference_plan": [
           {
@@ -6419,7 +6419,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Put the right empty cup upright in the center of the coaster and leave the other cup off the coaster. Finish with both grippers fully open.. upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; robot frame: +x right, +y away; four logical tasks, eight conditions; development seeds not frozen"
+        "notes": "upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; robot frame: +x right, +y away; four logical tasks, eight conditions; development seeds not frozen"
       },
       {
         "entry_id": "RT-SPA-002",
@@ -6440,7 +6440,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Place the mouse in the center of the mat closer to the robot, turned so its long side points toward the robot. Finish with both grippers fully open.",
         "counterfactual_group": "RT-SPA-002",
         "reference_plan": [
           {
@@ -6467,7 +6467,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Place the mouse in the center of the mat closer to the robot, turned so its long side points toward the robot. Finish with both grippers fully open.. upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; robot frame: +x right, +y away; four logical tasks, eight conditions; development seeds not frozen",
+        "notes": "upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; robot frame: +x right, +y away; four logical tasks, eight conditions; development seeds not frozen",
         "eval_seeds": [
           100000,
           100001,
@@ -6515,7 +6515,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Place the mouse in the center of the mat farther from the robot, turned so its long side points toward the robot. Finish with both grippers fully open.",
         "counterfactual_group": "RT-SPA-002",
         "reference_plan": [
           {
@@ -6542,7 +6542,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Place the mouse in the center of the mat farther from the robot, turned so its long side points toward the robot. Finish with both grippers fully open.. upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; robot frame: +x right, +y away; four logical tasks, eight conditions; development seeds not frozen"
+        "notes": "upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; robot frame: +x right, +y away; four logical tasks, eight conditions; development seeds not frozen"
       },
       {
         "entry_id": "RT-SPA-003",
@@ -6563,7 +6563,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Put the toy car in front of the bell, on the side closer to the robot: in line with the bell (within about 5 cm to either side) and 8 to 20 cm from it. Finish with both grippers fully open.",
         "counterfactual_group": "RT-SPA-003",
         "reference_plan": [
           {
@@ -6590,7 +6590,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Put the toy car in front of the bell, on the side closer to the robot: in line with the bell (within about 5 cm to either side) and 8 to 20 cm from it. Finish with both grippers fully open.. upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; robot frame: +x right, +y away; four logical tasks, eight conditions; development seeds not frozen",
+        "notes": "upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; robot frame: +x right, +y away; four logical tasks, eight conditions; development seeds not frozen",
         "eval_seeds": [
           100000,
           100001,
@@ -6638,7 +6638,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Put the toy car behind the bell, on the side farther from the robot: in line with the bell (within about 5 cm to either side) and 8 to 20 cm from it. Finish with both grippers fully open.",
         "counterfactual_group": "RT-SPA-003",
         "reference_plan": [
           {
@@ -6665,7 +6665,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Put the toy car behind the bell, on the side farther from the robot: in line with the bell (within about 5 cm to either side) and 8 to 20 cm from it. Finish with both grippers fully open.. upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; robot frame: +x right, +y away; four logical tasks, eight conditions; development seeds not frozen"
+        "notes": "upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; robot frame: +x right, +y away; four logical tasks, eight conditions; development seeds not frozen"
       },
       {
         "entry_id": "RT-SPA-004",
@@ -6686,7 +6686,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Stack the green block squarely on top of the red block. Finish with both grippers fully open.",
         "counterfactual_group": "RT-SPA-004",
         "reference_plan": [
           {
@@ -6713,7 +6713,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Stack the green block squarely on top of the red block. Finish with both grippers fully open.. upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; robot frame: +x right, +y away; four logical tasks, eight conditions; development seeds not frozen",
+        "notes": "upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; robot frame: +x right, +y away; four logical tasks, eight conditions; development seeds not frozen",
         "eval_seeds": [
           100000,
           100001,
@@ -6761,7 +6761,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Place the green block on the table directly to the left or right of the red block, level with it front to back, leaving a gap of about 4 cm between the blocks (do not let them touch). Finish with both grippers fully open.",
         "counterfactual_group": "RT-SPA-004",
         "reference_plan": [
           {
@@ -6788,7 +6788,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Place the green block on the table directly to the left or right of the red block, level with it front to back, leaving a gap of about 4 cm between the blocks (do not let them touch). Finish with both grippers fully open.. upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; robot frame: +x right, +y away; four logical tasks, eight conditions; development seeds not frozen"
+        "notes": "upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; robot frame: +x right, +y away; four logical tasks, eight conditions; development seeds not frozen"
       }
     ],
     "imitate_human": [
@@ -6812,7 +6812,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "First, place the mouse in the center of its pad, turned so its long side points toward the robot; then press the stapler; finally stand the phone in its stand. Complete each operation before starting the next, and do not touch the objects of a later operation early. Fully open both grippers after each operation, and leave every placed object where it is until the end.",
         "counterfactual_group": "RT-COMP-001",
         "reference_plan": [
           {
@@ -6848,7 +6848,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: First, place the mouse in the center of its pad, turned so its long side points toward the robot; then press the stapler; finally stand the phone in its stand. Complete each operation before starting the next, and do not touch the objects of a later operation early. Fully open both grippers after each operation, and leave every placed object where it is until the end.. native segments=place_mouse_pad,press_stapler,place_phone_stand; same initial scene for both orders; events sampled from physics; accepted after main-side review 2026-11-24; excluded from D0",
+        "notes": "native segments=place_mouse_pad,press_stapler,place_phone_stand; same initial scene for both orders; events sampled from physics; accepted after main-side review 2026-11-24; excluded from D0",
         "eval_seeds": [
           100000,
           100001,
@@ -6897,7 +6897,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "First, stand the phone in its stand; then press the stapler; finally place the mouse in the center of its pad, turned so its long side points toward the robot. Complete each operation before starting the next, and do not touch the objects of a later operation early. Fully open both grippers after each operation, and leave every placed object where it is until the end.",
         "counterfactual_group": "RT-COMP-001",
         "reference_plan": [
           {
@@ -6933,7 +6933,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: First, stand the phone in its stand; then press the stapler; finally place the mouse in the center of its pad, turned so its long side points toward the robot. Complete each operation before starting the next, and do not touch the objects of a later operation early. Fully open both grippers after each operation, and leave every placed object where it is until the end.. native segments=place_mouse_pad,press_stapler,place_phone_stand; same initial scene for both orders; events sampled from physics; accepted after main-side review 2026-11-24; excluded from D0"
+        "notes": "native segments=place_mouse_pad,press_stapler,place_phone_stand; same initial scene for both orders; events sampled from physics; accepted after main-side review 2026-11-24; excluded from D0"
       },
       {
         "entry_id": "RT-COMP-002",
@@ -6955,7 +6955,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "First, place the empty cup upright in the center of its coaster; then press the switch to its target position; finally place the bowl in the center of the plate. Complete each operation before starting the next, and do not touch the objects of a later operation early. Fully open both grippers after each operation, and leave every placed object where it is until the end.",
         "counterfactual_group": "RT-COMP-002",
         "reference_plan": [
           {
@@ -6991,7 +6991,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: First, place the empty cup upright in the center of its coaster; then press the switch to its target position; finally place the bowl in the center of the plate. Complete each operation before starting the next, and do not touch the objects of a later operation early. Fully open both grippers after each operation, and leave every placed object where it is until the end.. native segments=place_empty_cup,turn_switch,place_container_plate; same initial scene for both orders; events sampled from physics; accepted after main-side review 2026-11-24; excluded from D0",
+        "notes": "native segments=place_empty_cup,turn_switch,place_container_plate; same initial scene for both orders; events sampled from physics; accepted after main-side review 2026-11-24; excluded from D0",
         "eval_seeds": [
           100000,
           100001,
@@ -7040,7 +7040,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "First, place the bowl in the center of the plate; then press the switch to its target position; finally place the empty cup upright in the center of its coaster. Complete each operation before starting the next, and do not touch the objects of a later operation early. Fully open both grippers after each operation, and leave every placed object where it is until the end.",
         "counterfactual_group": "RT-COMP-002",
         "reference_plan": [
           {
@@ -7076,7 +7076,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: First, place the bowl in the center of the plate; then press the switch to its target position; finally place the empty cup upright in the center of its coaster. Complete each operation before starting the next, and do not touch the objects of a later operation early. Fully open both grippers after each operation, and leave every placed object where it is until the end.. native segments=place_empty_cup,turn_switch,place_container_plate; same initial scene for both orders; events sampled from physics; accepted after main-side review 2026-11-24; excluded from D0"
+        "notes": "native segments=place_empty_cup,turn_switch,place_container_plate; same initial scene for both orders; events sampled from physics; accepted after main-side review 2026-11-24; excluded from D0"
       },
       {
         "entry_id": "RT-COMP-003",
@@ -7098,7 +7098,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "First, pick up the block with the left gripper, pass it to the right gripper, and stand it upright in the center of the blue platform, with the same end down as at the start; then press the bell; finally place the mouse in the center of its pad, turned so its long side points toward the robot. Complete each operation before starting the next, and do not touch the objects of a later operation early. Fully open both grippers after each operation, and leave every placed object where it is until the end.",
         "counterfactual_group": "RT-COMP-003",
         "reference_plan": [
           {
@@ -7134,7 +7134,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: First, pick up the block with the left gripper, pass it to the right gripper, and stand it upright in the center of the blue platform, with the same end down as at the start; then press the bell; finally place the mouse in the center of its pad, turned so its long side points toward the robot. Complete each operation before starting the next, and do not touch the objects of a later operation early. Fully open both grippers after each operation, and leave every placed object where it is until the end.. native segments=handover_block,click_bell,place_mouse_pad; same initial scene for both orders; events sampled from physics; accepted after main-side review 2026-11-24; excluded from D0",
+        "notes": "native segments=handover_block,click_bell,place_mouse_pad; same initial scene for both orders; events sampled from physics; accepted after main-side review 2026-11-24; excluded from D0",
         "eval_seeds": [
           100000,
           100001,
@@ -7183,7 +7183,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "First, place the mouse in the center of its pad, turned so its long side points toward the robot; then press the bell; finally pick up the block with the left gripper, pass it to the right gripper, and stand it upright in the center of the blue platform, with the same end down as at the start. Complete each operation before starting the next, and do not touch the objects of a later operation early. Fully open both grippers after each operation, and leave every placed object where it is until the end.",
         "counterfactual_group": "RT-COMP-003",
         "reference_plan": [
           {
@@ -7219,7 +7219,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: First, place the mouse in the center of its pad, turned so its long side points toward the robot; then press the bell; finally pick up the block with the left gripper, pass it to the right gripper, and stand it upright in the center of the blue platform, with the same end down as at the start. Complete each operation before starting the next, and do not touch the objects of a later operation early. Fully open both grippers after each operation, and leave every placed object where it is until the end.. native segments=handover_block,click_bell,place_mouse_pad; same initial scene for both orders; events sampled from physics; accepted after main-side review 2026-11-24; excluded from D0"
+        "notes": "native segments=handover_block,click_bell,place_mouse_pad; same initial scene for both orders; events sampled from physics; accepted after main-side review 2026-11-24; excluded from D0"
       },
       {
         "entry_id": "RT-COMP-004",
@@ -7241,7 +7241,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "First, open the drawer and put the Rubik's cube fully inside it; then press the switch to its target position; finally place the bowl in the center of the plate. Complete each operation before starting the next, and do not touch the objects of a later operation early. Fully open both grippers after each operation, and leave every placed object where it is until the end.",
         "counterfactual_group": "RT-COMP-004",
         "reference_plan": [
           {
@@ -7277,7 +7277,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: First, open the drawer and put the Rubik's cube fully inside it; then press the switch to its target position; finally place the bowl in the center of the plate. Complete each operation before starting the next, and do not touch the objects of a later operation early. Fully open both grippers after each operation, and leave every placed object where it is until the end.. native segments=put_object_cabinet,turn_switch,place_container_plate; same initial scene for both orders; events sampled from physics; accepted after main-side review 2026-11-24; excluded from D0",
+        "notes": "native segments=put_object_cabinet,turn_switch,place_container_plate; same initial scene for both orders; events sampled from physics; accepted after main-side review 2026-11-24; excluded from D0",
         "eval_seeds": [
           100000,
           100001,
@@ -7326,7 +7326,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "First, place the bowl in the center of the plate; then press the switch to its target position; finally open the drawer and put the Rubik's cube fully inside it. Complete each operation before starting the next, and do not touch the objects of a later operation early. Fully open both grippers after each operation, and leave every placed object where it is until the end.",
         "counterfactual_group": "RT-COMP-004",
         "reference_plan": [
           {
@@ -7362,7 +7362,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: First, place the bowl in the center of the plate; then press the switch to its target position; finally open the drawer and put the Rubik's cube fully inside it. Complete each operation before starting the next, and do not touch the objects of a later operation early. Fully open both grippers after each operation, and leave every placed object where it is until the end.. native segments=put_object_cabinet,turn_switch,place_container_plate; same initial scene for both orders; events sampled from physics; accepted after main-side review 2026-11-24; excluded from D0"
+        "notes": "native segments=put_object_cabinet,turn_switch,place_container_plate; same initial scene for both orders; events sampled from physics; accepted after main-side review 2026-11-24; excluded from D0"
       },
       {
         "entry_id": "RT-MOT-001",
@@ -7384,7 +7384,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Without touching the divider, pick up the fan and carry it through the left passage onto the center of the mat, facing straight toward the robot. Finish with both grippers fully open.",
         "reference_plan": [
           {
             "subtask": "complete the constrained motion",
@@ -7409,7 +7409,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Without touching the divider, pick up the fan and carry it through the left passage onto the center of the mat, facing straight toward the robot. Finish with both grippers fully open.. task_id=RT-MOT-001; motion_primitive=trajectory; constraint_variant=left; control_variant=direct,open,open-direct; upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; assets=tasks/upstream.lock.json; oracle=platforms.robotwin.tasks.solve; checker=MotionEvidence.result; mirrors are different scenes, not language counterfactuals; accepted after main-side review 2026-11-23; excluded from D0",
+        "notes": "task_id=RT-MOT-001; motion_primitive=trajectory; constraint_variant=left; control_variant=direct,open,open-direct; upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; assets=tasks/upstream.lock.json; oracle=platforms.robotwin.tasks.solve; checker=MotionEvidence.result; mirrors are different scenes, not language counterfactuals; accepted after main-side review 2026-11-23; excluded from D0",
         "eval_seeds": [
           100000,
           100001,
@@ -7458,7 +7458,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Without touching the divider, pick up the fan and carry it through the right passage onto the center of the mat, facing straight toward the robot. Finish with both grippers fully open.",
         "reference_plan": [
           {
             "subtask": "complete the constrained motion",
@@ -7483,7 +7483,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Without touching the divider, pick up the fan and carry it through the right passage onto the center of the mat, facing straight toward the robot. Finish with both grippers fully open.. task_id=RT-MOT-001; motion_primitive=trajectory; constraint_variant=right; control_variant=direct,open,open-direct; upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; assets=tasks/upstream.lock.json; oracle=platforms.robotwin.tasks.solve; checker=MotionEvidence.result; mirrors are different scenes, not language counterfactuals; accepted after main-side review 2026-11-23; excluded from D0",
+        "notes": "task_id=RT-MOT-001; motion_primitive=trajectory; constraint_variant=right; control_variant=direct,open,open-direct; upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; assets=tasks/upstream.lock.json; oracle=platforms.robotwin.tasks.solve; checker=MotionEvidence.result; mirrors are different scenes, not language counterfactuals; accepted after main-side review 2026-11-23; excluded from D0",
         "eval_seeds": [
           100000,
           100001,
@@ -7532,7 +7532,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Without touching the obstacle, pick up the cards and carry them outward through the passage closer to the robot onto the mat. Finish with both grippers fully open.",
         "reference_plan": [
           {
             "subtask": "complete the constrained motion",
@@ -7557,7 +7557,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Without touching the obstacle, pick up the cards and carry them outward through the passage closer to the robot onto the mat. Finish with both grippers fully open.. task_id=RT-MOT-002; motion_primitive=trajectory; constraint_variant=near; control_variant=direct,open,open-direct; upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; assets=tasks/upstream.lock.json; oracle=platforms.robotwin.tasks.solve; checker=MotionEvidence.result; mirrors are different scenes, not language counterfactuals; accepted after main-side review 2026-11-23; excluded from D0",
+        "notes": "task_id=RT-MOT-002; motion_primitive=trajectory; constraint_variant=near; control_variant=direct,open,open-direct; upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; assets=tasks/upstream.lock.json; oracle=platforms.robotwin.tasks.solve; checker=MotionEvidence.result; mirrors are different scenes, not language counterfactuals; accepted after main-side review 2026-11-23; excluded from D0",
         "eval_seeds": [
           100000,
           100001,
@@ -7606,7 +7606,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Without touching the obstacle, pick up the cards and carry them outward through the passage farther from the robot onto the mat. Finish with both grippers fully open.",
         "reference_plan": [
           {
             "subtask": "complete the constrained motion",
@@ -7631,7 +7631,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Without touching the obstacle, pick up the cards and carry them outward through the passage farther from the robot onto the mat. Finish with both grippers fully open.. task_id=RT-MOT-002; motion_primitive=trajectory; constraint_variant=far; control_variant=direct,open,open-direct; upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; assets=tasks/upstream.lock.json; oracle=platforms.robotwin.tasks.solve; checker=MotionEvidence.result; mirrors are different scenes, not language counterfactuals; accepted after main-side review 2026-11-23; excluded from D0",
+        "notes": "task_id=RT-MOT-002; motion_primitive=trajectory; constraint_variant=far; control_variant=direct,open,open-direct; upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; assets=tasks/upstream.lock.json; oracle=platforms.robotwin.tasks.solve; checker=MotionEvidence.result; mirrors are different scenes, not language counterfactuals; accepted after main-side review 2026-11-23; excluded from D0",
         "eval_seeds": [
           100000,
           100001,
@@ -7680,7 +7680,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Open the drawer, pick up the object and carry it around the divider's left side without touching the divider, and put it fully inside the drawer. Finish with both grippers fully open.",
         "reference_plan": [
           {
             "subtask": "complete the constrained motion",
@@ -7705,7 +7705,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Open the drawer, pick up the object and carry it around the divider's left side without touching the divider, and put it fully inside the drawer. Finish with both grippers fully open.. task_id=RT-MOT-003; motion_primitive=trajectory; constraint_variant=left; control_variant=direct,open,open-direct; upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; assets=tasks/upstream.lock.json; oracle=platforms.robotwin.tasks.solve; checker=MotionEvidence.result; mirrors are different scenes, not language counterfactuals; accepted after main-side review 2026-11-23; excluded from D0",
+        "notes": "task_id=RT-MOT-003; motion_primitive=trajectory; constraint_variant=left; control_variant=direct,open,open-direct; upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; assets=tasks/upstream.lock.json; oracle=platforms.robotwin.tasks.solve; checker=MotionEvidence.result; mirrors are different scenes, not language counterfactuals; accepted after main-side review 2026-11-23; excluded from D0",
         "eval_seeds": [
           100000,
           100001,
@@ -7754,7 +7754,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Open the drawer, pick up the object and carry it around the divider's right side without touching the divider, and put it fully inside the drawer. Finish with both grippers fully open.",
         "reference_plan": [
           {
             "subtask": "complete the constrained motion",
@@ -7779,7 +7779,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Open the drawer, pick up the object and carry it around the divider's right side without touching the divider, and put it fully inside the drawer. Finish with both grippers fully open.. task_id=RT-MOT-003; motion_primitive=trajectory; constraint_variant=right; control_variant=direct,open,open-direct; upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; assets=tasks/upstream.lock.json; oracle=platforms.robotwin.tasks.solve; checker=MotionEvidence.result; mirrors are different scenes, not language counterfactuals; accepted after main-side review 2026-11-23; excluded from D0",
+        "notes": "task_id=RT-MOT-003; motion_primitive=trajectory; constraint_variant=right; control_variant=direct,open,open-direct; upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; assets=tasks/upstream.lock.json; oracle=platforms.robotwin.tasks.solve; checker=MotionEvidence.result; mirrors are different scenes, not language counterfactuals; accepted after main-side review 2026-11-23; excluded from D0",
         "eval_seeds": [
           100000,
           100001,
@@ -7828,7 +7828,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Use only the right arm to pick up the seal and place it upright in the center of the colored square (within about 1 cm), without touching the fixed guard. Finish with both grippers fully open.",
         "reference_plan": [
           {
             "subtask": "complete the constrained motion",
@@ -7853,7 +7853,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Use only the right arm to pick up the seal and place it upright in the center of the colored square (within about 1 cm), without touching the fixed guard. Finish with both grippers fully open.. task_id=RT-MOT-006; motion_primitive=arm; constraint_variant=right; control_variant=direct,open,open-direct,alternative; upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; assets=tasks/upstream.lock.json; oracle=platforms.robotwin.tasks.solve; checker=MotionEvidence.result; mirrors are different scenes, not language counterfactuals; accepted after main-side review 2026-11-23; excluded from D0",
+        "notes": "task_id=RT-MOT-006; motion_primitive=arm; constraint_variant=right; control_variant=direct,open,open-direct,alternative; upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; assets=tasks/upstream.lock.json; oracle=platforms.robotwin.tasks.solve; checker=MotionEvidence.result; mirrors are different scenes, not language counterfactuals; accepted after main-side review 2026-11-23; excluded from D0",
         "eval_seeds": [
           100000,
           100001,
@@ -7902,7 +7902,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Use only the left arm to pick up the seal and place it upright in the center of the colored square (within about 1 cm), without touching the fixed guard. Finish with both grippers fully open.",
         "reference_plan": [
           {
             "subtask": "complete the constrained motion",
@@ -7927,7 +7927,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Use only the left arm to pick up the seal and place it upright in the center of the colored square (within about 1 cm), without touching the fixed guard. Finish with both grippers fully open.. task_id=RT-MOT-006; motion_primitive=arm; constraint_variant=left; control_variant=direct,open,open-direct,alternative; upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; assets=tasks/upstream.lock.json; oracle=platforms.robotwin.tasks.solve; checker=MotionEvidence.result; mirrors are different scenes, not language counterfactuals; accepted after main-side review 2026-11-23; excluded from D0",
+        "notes": "task_id=RT-MOT-006; motion_primitive=arm; constraint_variant=left; control_variant=direct,open,open-direct,alternative; upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; assets=tasks/upstream.lock.json; oracle=platforms.robotwin.tasks.solve; checker=MotionEvidence.result; mirrors are different scenes, not language counterfactuals; accepted after main-side review 2026-11-23; excluded from D0",
         "eval_seeds": [
           100000,
           100001,
@@ -7976,7 +7976,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Grasp the shoe by the heel, insert it toe first under the low cover onto the center of the mat without touching the cover, and release it. Complete the task without regrasping. Finish with both grippers fully open.",
         "reference_plan": [
           {
             "subtask": "complete the constrained motion",
@@ -8001,7 +8001,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Grasp the shoe by the heel, insert it toe first under the low cover onto the center of the mat without touching the cover, and release it. Complete the task without regrasping. Finish with both grippers fully open.. task_id=RT-MOT-008; motion_primitive=grasp_point; constraint_variant=heel; control_variant=direct,open,open-direct; upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; assets=tasks/upstream.lock.json; oracle=platforms.robotwin.tasks.solve; checker=MotionEvidence.result; mirrors are different scenes, not language counterfactuals; accepted after main-side review 2026-11-23; excluded from D0",
+        "notes": "task_id=RT-MOT-008; motion_primitive=grasp_point; constraint_variant=heel; control_variant=direct,open,open-direct; upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; assets=tasks/upstream.lock.json; oracle=platforms.robotwin.tasks.solve; checker=MotionEvidence.result; mirrors are different scenes, not language counterfactuals; accepted after main-side review 2026-11-23; excluded from D0",
         "eval_seeds": [
           100000,
           100001,
@@ -8050,7 +8050,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Lift the bowl over the low wall and place it in the center of the plate. Do not let the grippers, arms, or bowl touch the wall at any time. Finish with both grippers fully open.",
         "reference_plan": [
           {
             "subtask": "complete the constrained motion",
@@ -8075,7 +8075,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Lift the bowl over the low wall and place it in the center of the plate. Do not let the grippers, arms, or bowl touch the wall at any time. Finish with both grippers fully open.. task_id=RT-MOT-010; motion_primitive=trajectory; constraint_variant=left; control_variant=direct,open,open-direct; upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; assets=tasks/upstream.lock.json; oracle=platforms.robotwin.tasks.solve; checker=MotionEvidence.result; mirrors are different scenes, not language counterfactuals; accepted after main-side review 2026-11-23; excluded from D0",
+        "notes": "task_id=RT-MOT-010; motion_primitive=trajectory; constraint_variant=left; control_variant=direct,open,open-direct; upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; assets=tasks/upstream.lock.json; oracle=platforms.robotwin.tasks.solve; checker=MotionEvidence.result; mirrors are different scenes, not language counterfactuals; accepted after main-side review 2026-11-23; excluded from D0",
         "eval_seeds": [
           100000,
           100001,
@@ -8124,7 +8124,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Lift the bowl over the low wall and place it in the center of the plate. Do not let the grippers, arms, or bowl touch the wall at any time. Finish with both grippers fully open.",
         "reference_plan": [
           {
             "subtask": "complete the constrained motion",
@@ -8149,7 +8149,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Lift the bowl over the low wall and place it in the center of the plate. Do not let the grippers, arms, or bowl touch the wall at any time. Finish with both grippers fully open.. task_id=RT-MOT-010; motion_primitive=trajectory; constraint_variant=right; control_variant=direct,open,open-direct; upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; assets=tasks/upstream.lock.json; oracle=platforms.robotwin.tasks.solve; checker=MotionEvidence.result; mirrors are different scenes, not language counterfactuals; accepted after main-side review 2026-11-23; excluded from D0",
+        "notes": "task_id=RT-MOT-010; motion_primitive=trajectory; constraint_variant=right; control_variant=direct,open,open-direct; upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; assets=tasks/upstream.lock.json; oracle=platforms.robotwin.tasks.solve; checker=MotionEvidence.result; mirrors are different scenes, not language counterfactuals; accepted after main-side review 2026-11-23; excluded from D0",
         "eval_seeds": [
           100000,
           100001,
@@ -8198,7 +8198,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Place the small rounded hamburg in the blue plasticbox. End with the fries on the tray. Finish with both grippers fully open.",
         "counterfactual_group": "robotwin-RB-P1",
         "reference_plan": [
           {
@@ -8228,7 +8228,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Place the small rounded hamburg in the blue plasticbox. End with the fries on the tray. Finish with both grippers fully open.. upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; matched evaluation fixture; controls and oracles excluded from D0; actual training binding audit pending",
+        "notes": "upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; matched evaluation fixture; controls and oracles excluded from D0; actual training binding audit pending",
         "eval_seeds": [
           100000,
           100001,
@@ -8277,7 +8277,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Place the white can from the table on the beige tray. End with the other can in the blue plasticbox. Finish with both grippers fully open.",
         "counterfactual_group": "robotwin-RB-P1",
         "reference_plan": [
           {
@@ -8307,7 +8307,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Place the white can from the table on the beige tray. End with the other can in the blue plasticbox. Finish with both grippers fully open.. upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; matched evaluation fixture; controls and oracles excluded from D0; actual training binding audit pending"
+        "notes": "upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; matched evaluation fixture; controls and oracles excluded from D0; actual training binding audit pending"
       },
       {
         "entry_id": "RT-REB-003",
@@ -8329,7 +8329,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Place the white bottle with orange label in the center of the white electronicscale. Finish with both grippers fully open.",
         "counterfactual_group": "robotwin-RB-P2",
         "reference_plan": [
           {
@@ -8359,7 +8359,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Place the white bottle with orange label in the center of the white electronicscale. Finish with both grippers fully open.. upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; matched evaluation fixture; controls and oracles excluded from D0; actual training binding audit pending",
+        "notes": "upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; matched evaluation fixture; controls and oracles excluded from D0; actual training binding audit pending",
         "eval_seeds": [
           100000,
           100001,
@@ -8408,7 +8408,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Place the white bell in the center of the pad. Finish with both grippers fully open.",
         "counterfactual_group": "robotwin-RB-P2",
         "reference_plan": [
           {
@@ -8438,7 +8438,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Place the white bell in the center of the pad. Finish with both grippers fully open.. upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; matched evaluation fixture; controls and oracles excluded from D0; actual training binding audit pending"
+        "notes": "upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; matched evaluation fixture; controls and oracles excluded from D0; actual training binding audit pending"
       },
       {
         "entry_id": "RT-REB-005",
@@ -8460,7 +8460,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Place the bowl in the black dustbin. Finish with both grippers fully open.",
         "counterfactual_group": "robotwin-RB-P3",
         "reference_plan": [
           {
@@ -8490,7 +8490,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Place the bowl in the black dustbin. Finish with both grippers fully open.. upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; matched evaluation fixture; controls and oracles excluded from D0; actual training binding audit pending",
+        "notes": "upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; matched evaluation fixture; controls and oracles excluded from D0; actual training binding audit pending",
         "eval_seeds": [
           100000,
           100001,
@@ -8539,7 +8539,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Place the yellow bottle from the table on the plate. End with the other two bottles in the black dustbin. Finish with both grippers fully open.",
         "counterfactual_group": "robotwin-RB-P3",
         "reference_plan": [
           {
@@ -8569,7 +8569,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Place the yellow bottle from the table on the plate. End with the other two bottles in the black dustbin. Finish with both grippers fully open.. upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; matched evaluation fixture; controls and oracles excluded from D0; actual training binding audit pending"
+        "notes": "upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; matched evaluation fixture; controls and oracles excluded from D0; actual training binding audit pending"
       },
       {
         "entry_id": "RT-REB-007",
@@ -8591,7 +8591,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Arrange red, green, then blue from right to left in one straight row: neighbouring blocks less than 13 cm apart center to center and lined up front to back within 3 cm. Finish with both grippers fully open.",
         "counterfactual_group": "robotwin-rgb_order",
         "reference_plan": [
           {
@@ -8618,7 +8618,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Arrange red, green, then blue from right to left in one straight row: neighbouring blocks less than 13 cm apart center to center and lined up front to back within 3 cm. Finish with both grippers fully open.. upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; the mother's native predicate accepts only the official order, so the reversed order is the cross binding and the official order is the seen control; controls are not counted as new tasks",
+        "notes": "upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; the mother's native predicate accepts only the official order, so the reversed order is the cross binding and the official order is the seen control; controls are not counted as new tasks",
         "eval_seeds": [
           100000,
           100001,
@@ -8667,7 +8667,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Arrange red, green, then blue from left to right in one straight row: neighbouring blocks less than 13 cm apart center to center and lined up front to back within 3 cm. Finish with both grippers fully open.",
         "counterfactual_group": "robotwin-rgb_order",
         "reference_plan": [
           {
@@ -8694,7 +8694,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Arrange red, green, then blue from left to right in one straight row: neighbouring blocks less than 13 cm apart center to center and lined up front to back within 3 cm. Finish with both grippers fully open.. upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; the mother's native predicate accepts only the official order, so the reversed order is the cross binding and the official order is the seen control; controls are not counted as new tasks"
+        "notes": "upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; the mother's native predicate accepts only the official order, so the reversed order is the cross binding and the official order is the seen control; controls are not counted as new tasks"
       },
       {
         "entry_id": "RT-REB-008",
@@ -8716,7 +8716,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Arrange the blocks from large to small, right to left, in one straight row: neighbouring blocks less than 13 cm apart center to center and lined up front to back within 3 cm. Finish with both grippers fully open.",
         "counterfactual_group": "robotwin-size_order",
         "reference_plan": [
           {
@@ -8743,7 +8743,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Arrange the blocks from large to small, right to left, in one straight row: neighbouring blocks less than 13 cm apart center to center and lined up front to back within 3 cm. Finish with both grippers fully open.. upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; the mother's native predicate accepts only the official order, so the reversed order is the cross binding and the official order is the seen control; controls are not counted as new tasks",
+        "notes": "upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; the mother's native predicate accepts only the official order, so the reversed order is the cross binding and the official order is the seen control; controls are not counted as new tasks",
         "eval_seeds": [
           100000,
           100001,
@@ -8792,7 +8792,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Arrange the blocks from large to small, left to right, in one straight row: neighbouring blocks less than 13 cm apart center to center and lined up front to back within 3 cm. Finish with both grippers fully open.",
         "counterfactual_group": "robotwin-size_order",
         "reference_plan": [
           {
@@ -8819,7 +8819,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Arrange the blocks from large to small, left to right, in one straight row: neighbouring blocks less than 13 cm apart center to center and lined up front to back within 3 cm. Finish with both grippers fully open.. upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; the mother's native predicate accepts only the official order, so the reversed order is the cross binding and the official order is the seen control; controls are not counted as new tasks"
+        "notes": "upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; the mother's native predicate accepts only the official order, so the reversed order is the cross binding and the official order is the seen control; controls are not counted as new tasks"
       },
       {
         "entry_id": "RT-SPA-001",
@@ -8840,7 +8840,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Put the left empty cup upright in the center of the coaster and leave the other cup off the coaster. Finish with both grippers fully open.",
         "counterfactual_group": "RT-SPA-001",
         "reference_plan": [
           {
@@ -8867,7 +8867,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Put the left empty cup upright in the center of the coaster and leave the other cup off the coaster. Finish with both grippers fully open.. upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; robot frame: +x right, +y away; four logical tasks, eight conditions; development seeds not frozen",
+        "notes": "upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; robot frame: +x right, +y away; four logical tasks, eight conditions; development seeds not frozen",
         "eval_seeds": [
           100000,
           100001,
@@ -8915,7 +8915,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Put the right empty cup upright in the center of the coaster and leave the other cup off the coaster. Finish with both grippers fully open.",
         "counterfactual_group": "RT-SPA-001",
         "reference_plan": [
           {
@@ -8942,7 +8942,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Put the right empty cup upright in the center of the coaster and leave the other cup off the coaster. Finish with both grippers fully open.. upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; robot frame: +x right, +y away; four logical tasks, eight conditions; development seeds not frozen"
+        "notes": "upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; robot frame: +x right, +y away; four logical tasks, eight conditions; development seeds not frozen"
       },
       {
         "entry_id": "RT-SPA-002",
@@ -8963,7 +8963,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Place the mouse in the center of the mat closer to the robot, turned so its long side points toward the robot. Finish with both grippers fully open.",
         "counterfactual_group": "RT-SPA-002",
         "reference_plan": [
           {
@@ -8990,7 +8990,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Place the mouse in the center of the mat closer to the robot, turned so its long side points toward the robot. Finish with both grippers fully open.. upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; robot frame: +x right, +y away; four logical tasks, eight conditions; development seeds not frozen",
+        "notes": "upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; robot frame: +x right, +y away; four logical tasks, eight conditions; development seeds not frozen",
         "eval_seeds": [
           100000,
           100001,
@@ -9038,7 +9038,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Place the mouse in the center of the mat farther from the robot, turned so its long side points toward the robot. Finish with both grippers fully open.",
         "counterfactual_group": "RT-SPA-002",
         "reference_plan": [
           {
@@ -9065,7 +9065,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Place the mouse in the center of the mat farther from the robot, turned so its long side points toward the robot. Finish with both grippers fully open.. upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; robot frame: +x right, +y away; four logical tasks, eight conditions; development seeds not frozen"
+        "notes": "upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; robot frame: +x right, +y away; four logical tasks, eight conditions; development seeds not frozen"
       },
       {
         "entry_id": "RT-SPA-003",
@@ -9086,7 +9086,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Put the toy car in front of the bell, on the side closer to the robot: in line with the bell (within about 5 cm to either side) and 8 to 20 cm from it. Finish with both grippers fully open.",
         "counterfactual_group": "RT-SPA-003",
         "reference_plan": [
           {
@@ -9113,7 +9113,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Put the toy car in front of the bell, on the side closer to the robot: in line with the bell (within about 5 cm to either side) and 8 to 20 cm from it. Finish with both grippers fully open.. upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; robot frame: +x right, +y away; four logical tasks, eight conditions; development seeds not frozen",
+        "notes": "upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; robot frame: +x right, +y away; four logical tasks, eight conditions; development seeds not frozen",
         "eval_seeds": [
           100000,
           100001,
@@ -9161,7 +9161,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Put the toy car behind the bell, on the side farther from the robot: in line with the bell (within about 5 cm to either side) and 8 to 20 cm from it. Finish with both grippers fully open.",
         "counterfactual_group": "RT-SPA-003",
         "reference_plan": [
           {
@@ -9188,7 +9188,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Put the toy car behind the bell, on the side farther from the robot: in line with the bell (within about 5 cm to either side) and 8 to 20 cm from it. Finish with both grippers fully open.. upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; robot frame: +x right, +y away; four logical tasks, eight conditions; development seeds not frozen"
+        "notes": "upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; robot frame: +x right, +y away; four logical tasks, eight conditions; development seeds not frozen"
       },
       {
         "entry_id": "RT-SPA-004",
@@ -9209,7 +9209,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Stack the green block squarely on top of the red block. Finish with both grippers fully open.",
         "counterfactual_group": "RT-SPA-004",
         "reference_plan": [
           {
@@ -9236,7 +9236,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Stack the green block squarely on top of the red block. Finish with both grippers fully open.. upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; robot frame: +x right, +y away; four logical tasks, eight conditions; development seeds not frozen",
+        "notes": "upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; robot frame: +x right, +y away; four logical tasks, eight conditions; development seeds not frozen",
         "eval_seeds": [
           100000,
           100001,
@@ -9284,7 +9284,7 @@
           100000,
           100001
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Place the green block on the table directly to the left or right of the red block, level with it front to back, leaving a gap of about 4 cm between the blocks (do not let them touch). Finish with both grippers fully open.",
         "counterfactual_group": "RT-SPA-004",
         "reference_plan": [
           {
@@ -9311,7 +9311,7 @@
           "shake_bottle_horizontally"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Place the green block on the table directly to the left or right of the red block, level with it front to back, leaving a gap of about 4 cm between the blocks (do not let them touch). Finish with both grippers fully open.. upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; robot frame: +x right, +y away; four logical tasks, eight conditions; development seeds not frozen"
+        "notes": "upstream=ea8b21121ebb3cd201ff5b3fe361944ac94eda3f; robot frame: +x right, +y away; four logical tasks, eight conditions; development seeds not frozen"
       }
     ],
     "iterate": [

@@ -1,13 +1,13 @@
 """Build an Imitate track from the frozen Instruct track (docs/specs/imitate.md).
 
-Imitate reuses the Instruct scenes, success checks and seeds; only the steer changes: the entry
-gets a demonstration and a generic text prompt. Splits map Spatial/Rebind -> imitate_target,
-Motion -> imitate_manner, Composition -> imitate_sequence, Novel -> imitate_novel; other splits
-are left out.
+Imitate reuses the Instruct scenes, success checks, seeds and instruction; the entry additionally
+gets a demonstration, so the prompt is exactly the Instruct track's prompt. Splits map
+Spatial/Rebind -> imitate_target, Motion -> imitate_manner, Composition -> imitate_sequence,
+Novel -> imitate_novel; other splits are left out.
 An entry is kept only if a demo exists for it: a record in --records, or its id in --videos (a
 text file with one entry id per line, e.g. a listing of the demo directory); with
 --require-video, also its video under a local --uri-root. --splits keeps only the named Imitate
-splits. --keep-instruction keeps the Instruct instruction instead of the generic prompt.
+splits. --generic-prompt replaces the instruction with the generic prompt (an ablation).
 
 Demo records: <records>/<entry_id>.json with the recording seed under "seed" (as written by the
 Imitate demo recorders). The video is <uri_root>/<entry_id>.mp4; uri_root may be an hf:// URI
@@ -49,16 +49,19 @@ SPLITS = {
 }
 
 
-def imitate_entry(entry: SuiteEntry, demo: DemoRef, keep_instruction: bool = False) -> SuiteEntry:
+def imitate_entry(entry: SuiteEntry, demo: DemoRef, generic_prompt: bool = False) -> SuiteEntry:
+    """The Instruct entry with a demo; the instruction stays the Instruct prompt unless
+    ``generic_prompt`` asks for the ``Follow the demonstration.`` ablation."""
     data = entry.model_dump(mode="json")
-    note = f"Instruct instruction: {entry.instruction}"
     data.update(
         track=Track.IMITATE.value,
         split=SPLITS[entry.split].value,
-        instruction=entry.instruction if keep_instruction else PROMPT,
+        instruction=PROMPT if generic_prompt else entry.instruction,
         demo=demo.model_dump(mode="json"),
-        notes=f"{note}. {entry.notes}".strip() if entry.notes else note,
     )
+    if generic_prompt:
+        note = f"Instruct instruction: {entry.instruction}"
+        data["notes"] = f"{note}. {entry.notes}".strip() if entry.notes else note
     return SuiteEntry.model_validate(data)
 
 
@@ -70,7 +73,7 @@ def build(
     version: str,
     splits: set[Split] | None = None,
     require_video: bool = False,
-    keep_instruction: bool = False,
+    generic_prompt: bool = False,
     videos: set[str] | None = None,
     seeds: dict[str, int] | None = None,
 ) -> Suite:
@@ -93,7 +96,7 @@ def build(
             seed = (seeds or {}).get(entry.entry_id)
         uri = f"{uri_root.rstrip('/')}/{entry.entry_id}.mp4"
         demo = DemoRef(uri=uri, source=source, source_seed=seed)
-        entries.append(imitate_entry(entry, demo, keep_instruction))
+        entries.append(imitate_entry(entry, demo, generic_prompt))
     groups: dict[str, int] = {}
     for e in entries:
         if e.counterfactual_group:
@@ -114,7 +117,7 @@ def main() -> None:
     ap.add_argument("--track", required=True, choices=("imitate", "imitate_human"))
     ap.add_argument("--splits", nargs="+", choices=[s.value for s in set(SPLITS.values())])
     ap.add_argument("--require-video", action="store_true")
-    ap.add_argument("--keep-instruction", action="store_true")
+    ap.add_argument("--generic-prompt", action="store_true")
     args = ap.parse_args()
     if args.records is None and args.videos is None:
         ap.error("give --records and/or --videos")
@@ -130,7 +133,7 @@ def main() -> None:
         f"{RELEASE}-{args.track}",
         splits,
         args.require_video,
-        args.keep_instruction,
+        args.generic_prompt,
         set(args.videos.read_text().split()) if args.videos else None,
     )
     add_track(release, args.track, suite)

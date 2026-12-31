@@ -957,7 +957,10 @@ def test_policy_sockets_send_no_keepalive_pings():
 def test_imitate_demo_reaches_s1_and_s2_unchanged():
     demo = {"uri": "/demos/toy.mp4", "source": "self", "source_seed": 100}
     entry = make_entry(
-        track="imitate", split="imitate_target", instruction="Follow the demonstration.", demo=demo
+        track="imitate",
+        split="imitate_target",
+        instruction="Put the left cup on the coaster.",
+        demo=demo,
     )
     adapter, s1, s2 = ToyAdapter(), Creep({"speed": 0.01}), Planner({})
     s1.capabilities = S1Capabilities(accepts={"text"})
@@ -971,7 +974,7 @@ def test_imitate_demo_reaches_s1_and_s2_unchanged():
         ToyIO(adapter),
     )
     assert s1.seen and all(obs["demo"] == demo for obs in s1.seen)
-    context = {"instruction": "Follow the demonstration.", "platform": "toy", "demo": demo}
+    context = {"instruction": "Put the left cup on the coaster.", "platform": "toy", "demo": demo}
     assert s2.contexts == [context]
 
 

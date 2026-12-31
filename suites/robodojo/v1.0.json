@@ -5018,7 +5018,7 @@
           24,
           25
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Pour the liquid from the bottle into the cup, then throw the empty bottle into the dustbin.",
         "reference_plan": [
           {
             "subtask": "Pour the liquid into the cup and stand the bottle upright",
@@ -5051,7 +5051,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Pour the liquid from the bottle into the cup, then throw the empty bottle into the dustbin.. Pinned pilot layouts: official pour_liquid_into_cup eval set 0 files 0 and 1 plus the second mother's objects at their official poses; not held-out. Solver is a state fixture (wine particles placed in the cup, then the second object placed), not a robot policy.",
+        "notes": "Pinned pilot layouts: official pour_liquid_into_cup eval set 0 files 0 and 1 plus the second mother's objects at their official poses; not held-out. Solver is a state fixture (wine particles placed in the cup, then the second object placed), not a robot policy.",
         "eval_seeds": [
           0,
           1,
@@ -5123,7 +5123,7 @@
           24,
           25
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Pour the liquid from the bottle into the cup, then place the bottle upright on top of the drawer.",
         "reference_plan": [
           {
             "subtask": "Pour the liquid into the cup and stand the bottle upright",
@@ -5156,7 +5156,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Pour the liquid from the bottle into the cup, then place the bottle upright on top of the drawer.. Pinned pilot layouts: official pour_liquid_into_cup eval set 0 files 0 and 1 plus the second mother's objects at their official poses; not held-out. Solver is a state fixture (wine particles placed in the cup, then the second object placed), not a robot policy.",
+        "notes": "Pinned pilot layouts: official pour_liquid_into_cup eval set 0 files 0 and 1 plus the second mother's objects at their official poses; not held-out. Solver is a state fixture (wine particles placed in the cup, then the second object placed), not a robot policy.",
         "eval_seeds": [
           0,
           1,
@@ -5228,7 +5228,7 @@
           23,
           24
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Pour the liquid from the bottle into the cup, then insert and tighten the screw into the nut of the same color.",
         "reference_plan": [
           {
             "subtask": "Pour the liquid into the cup and stand the bottle upright",
@@ -5261,7 +5261,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Pour the liquid from the bottle into the cup, then insert and tighten the screw into the nut of the same color.. Pinned pilot layouts: official pour_liquid_into_cup eval set 0 files 0 and 1 plus the second mother's objects at their official poses; not held-out. Solver is a state fixture (wine particles placed in the cup, then the second object placed), not a robot policy.",
+        "notes": "Pinned pilot layouts: official pour_liquid_into_cup eval set 0 files 0 and 1 plus the second mother's objects at their official poses; not held-out. Solver is a state fixture (wine particles placed in the cup, then the second object placed), not a robot policy.",
         "eval_seeds": [
           0,
           1,
@@ -5336,7 +5336,7 @@
           14,
           15
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Pick up the coin from the holder and insert it precisely into the coin bank, while avoiding the obstacle.",
         "reference_plan": [
           {
             "subtask": "deposit the coin while avoiding the obstacle and return both arms",
@@ -5353,7 +5353,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Pick up the coin from the holder and insert it precisely into the coin bank, while avoiding the obstacle.. Revision candidate, official layout set 0 / file deposit_coin_2.json; pilot seed 0 explicitly maps to that pinned official file. Right-hand pickup, physical handover, left-hand insertion requested. New layout requires fresh physical and frozen-action validation. Native reward unchanged.",
+        "notes": "Revision candidate, official layout set 0 / file deposit_coin_2.json; pilot seed 0 explicitly maps to that pinned official file. Right-hand pickup, physical handover, left-hand insertion requested. New layout requires fresh physical and frozen-action validation. Native reward unchanged.",
         "eval_seeds": [
           0,
           7,
@@ -5424,7 +5424,7 @@
           24,
           25
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Adjust your grasping height to pick up each mug from its raised pedestal, then hang all the mugs on the mug rack.",
         "reference_plan": [
           {
             "subtask": "complete the native task under the declared scene change",
@@ -5442,7 +5442,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Adjust your grasping height to pick up each mug from its raised pedestal, then hang all the mugs on the mug rack.. Development candidate, official eval layout 0 only. Physical validation is recorded in tasks/docs/hang_mugs_motion/VALIDATION.md; not a policy score.",
+        "notes": "Development candidate, official eval layout 0 only. Physical validation is recorded in tasks/docs/hang_mugs_motion/VALIDATION.md; not a policy score.",
         "eval_seeds": [
           0,
           1,
@@ -5513,7 +5513,7 @@
           26,
           27
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Adjust your grasping height to pick up the five nesting dolls from their raised pedestals, then arrange them in a row from left to right, from smallest to largest.",
         "reference_plan": [
           {
             "subtask": "complete the native task under the declared scene change",
@@ -5533,7 +5533,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Adjust your grasping height to pick up the five nesting dolls from their raised pedestals, then arrange them in a row from left to right, from smallest to largest.. Development candidate, official eval layout 0 only. Physical validation is recorded in tasks/docs/sort_nesting_dolls_by_size_motion/VALIDATION.md; not a policy score.",
+        "notes": "Development candidate, official eval layout 0 only. Physical validation is recorded in tasks/docs/sort_nesting_dolls_by_size_motion/VALIDATION.md; not a policy score.",
         "eval_seeds": [
           0,
           2,
@@ -5607,7 +5607,7 @@
           42,
           43
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Pick up the key, hand it over to the other hand, insert it into the keyhole, then turn it, while avoiding the obstacle.",
         "reference_plan": [
           {
             "subtask": "complete the native task under the declared scene change",
@@ -5624,7 +5624,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Pick up the key, hand it over to the other hand, insert it into the keyhole, then turn it, while avoiding the obstacle.. Development candidate, official eval layout 1 only. Physical validation is recorded in tasks/docs/insert_key_motion/VALIDATION.md; not a policy score.",
+        "notes": "Development candidate, official eval layout 1 only. Physical validation is recorded in tasks/docs/insert_key_motion/VALIDATION.md; not a policy score.",
         "eval_seeds": [
           0,
           2,
@@ -5698,7 +5698,7 @@
           17,
           21
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Plug the charger into the power strip, while avoiding the obstacle.",
         "reference_plan": [
           {
             "subtask": "complete the native task under the declared scene change",
@@ -5715,7 +5715,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Plug the charger into the power strip, while avoiding the obstacle.. Development candidate, official eval layout 1 only. Physical validation is recorded in tasks/docs/plug_in_charger_motion/VALIDATION.md; not a policy score.",
+        "notes": "Development candidate, official eval layout 1 only. Physical validation is recorded in tasks/docs/plug_in_charger_motion/VALIDATION.md; not a policy score.",
         "eval_seeds": [
           0,
           6,
@@ -5788,7 +5788,7 @@
           23,
           24
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Stack the three bowls together, while avoiding the obstacle.",
         "reference_plan": [
           {
             "subtask": "complete the native task under the declared scene change",
@@ -5806,7 +5806,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Stack the three bowls together, while avoiding the obstacle.. Development candidate, official eval layout 0 only. Physical validation is recorded in tasks/docs/stack_bowls_motion/VALIDATION.md; not a policy score.",
+        "notes": "Development candidate, official eval layout 0 only. Physical validation is recorded in tasks/docs/stack_bowls_motion/VALIDATION.md; not a policy score.",
         "eval_seeds": [
           0,
           1,
@@ -5879,7 +5879,7 @@
           24,
           25
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Push the T-shaped block to align it precisely with the gray T-shaped pad, while avoiding the obstacle.",
         "reference_plan": [
           {
             "subtask": "complete the native task under the declared scene change",
@@ -5896,7 +5896,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Push the T-shaped block to align it precisely with the gray T-shaped pad, while avoiding the obstacle.. Development candidate, official eval layout 0 only. Physical validation is recorded in tasks/docs/push_T_motion/VALIDATION.md; not a policy score.",
+        "notes": "Development candidate, official eval layout 0 only. Physical validation is recorded in tasks/docs/push_T_motion/VALIDATION.md; not a policy score.",
         "eval_seeds": [
           0,
           1,
@@ -5969,7 +5969,7 @@
           2025,
           2028
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Pick up the bottles by grasping the upper half of each bottle’s body and throw them into the dustbin, using handover when needed.",
         "counterfactual_group": "robodojo-motion-bottle-grasp-half",
         "reference_plan": [
           {
@@ -5989,7 +5989,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Pick up the bottles by grasping the upper half of each bottle’s body and throw them into the dustbin, using handover when needed.. Same scene for upper/lower. Native completion plus measured first-pickup evidence. Geometry-based grip evidence, not a contact-force sensor. Development candidate.",
+        "notes": "Same scene for upper/lower. Native completion plus measured first-pickup evidence. Geometry-based grip evidence, not a contact-force sensor. Development candidate.",
         "eval_seeds": [
           0,
           8,
@@ -6062,7 +6062,7 @@
           2025,
           2028
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Pick up the bottles by grasping the lower half of each bottle’s body and throw them into the dustbin, using handover when needed.",
         "counterfactual_group": "robodojo-motion-bottle-grasp-half",
         "reference_plan": [
           {
@@ -6082,7 +6082,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Pick up the bottles by grasping the lower half of each bottle’s body and throw them into the dustbin, using handover when needed.. Same scene for upper/lower. Native completion plus measured first-pickup evidence. Geometry-based grip evidence, not a contact-force sensor. Development candidate."
+        "notes": "Same scene for upper/lower. Native completion plus measured first-pickup evidence. Geometry-based grip evidence, not a contact-force sensor. Development candidate."
       },
       {
         "entry_id": "robodojo-rebind-cover-blocks-a",
@@ -6131,7 +6131,7 @@
           24,
           25
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Cover the blocks from left to right, remember their colors, then uncover them in the order: green, blue, and red.",
         "counterfactual_group": "robodojo-cover-blocks-rebind",
         "reference_plan": [
           {
@@ -6161,7 +6161,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Cover the blocks from left to right, remember their colors, then uncover them in the order: green, blue, and red.. Trained uncover order red, green, blue (native reward, single template); both A/B orders differ from it at every position. Native layouts. Solver uses explicit state fixtures followed by physics, not a robot policy.",
+        "notes": "Trained uncover order red, green, blue (native reward, single template); both A/B orders differ from it at every position. Native layouts. Solver uses explicit state fixtures followed by physics, not a robot policy.",
         "eval_seeds": [
           0,
           1,
@@ -6214,7 +6214,7 @@
           0,
           1
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Cover the blocks from left to right, remember their colors, then uncover them in the order: blue, red, and green.",
         "counterfactual_group": "robodojo-cover-blocks-rebind",
         "reference_plan": [
           {
@@ -6244,7 +6244,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Cover the blocks from left to right, remember their colors, then uncover them in the order: blue, red, and green.. Trained uncover order red, green, blue (native reward, single template); both A/B orders differ from it at every position. Native layouts. Solver uses explicit state fixtures followed by physics, not a robot policy."
+        "notes": "Trained uncover order red, green, blue (native reward, single template); both A/B orders differ from it at every position. Native layouts. Solver uses explicit state fixtures followed by physics, not a robot policy."
       },
       {
         "entry_id": "robodojo-rebind-play-xylophone-a",
@@ -6289,7 +6289,7 @@
           24,
           25
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Pick up the mallet and strike all xylophone keys from right to left.",
         "counterfactual_group": "robodojo-play-xylophone-rebind",
         "reference_plan": [
           {
@@ -6344,7 +6344,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Pick up the mallet and strike all xylophone keys from right to left.. Trained order: all eight keys left to right (native staged reward). Native layouts. Solver uses explicit state fixtures followed by physics, not a robot policy.",
+        "notes": "Trained order: all eight keys left to right (native staged reward). Native layouts. Solver uses explicit state fixtures followed by physics, not a robot policy.",
         "eval_seeds": [
           0,
           1,
@@ -6393,7 +6393,7 @@
           0,
           1
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Pick up the mallet and strike all xylophone keys in this order: start at the fourth key from the left and strike leftward to the leftmost key, then strike from the fifth key rightward to the rightmost key.",
         "counterfactual_group": "robodojo-play-xylophone-rebind",
         "reference_plan": [
           {
@@ -6448,7 +6448,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Pick up the mallet and strike all xylophone keys in this order: start at the fourth key from the left and strike leftward to the leftmost key, then strike from the fifth key rightward to the rightmost key.. Trained order: all eight keys left to right (native staged reward). Native layouts. Solver uses explicit state fixtures followed by physics, not a robot policy."
+        "notes": "Trained order: all eight keys left to right (native staged reward). Native layouts. Solver uses explicit state fixtures followed by physics, not a robot policy."
       },
       {
         "entry_id": "robodojo-rebind-make-toast-a",
@@ -6494,7 +6494,7 @@
           24,
           25
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Press the lever of the toaster down first, then pick up two slices of bread and place them into the toaster.",
         "counterfactual_group": "robodojo-make-toast-rebind",
         "reference_plan": [
           {
@@ -6524,7 +6524,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Press the lever of the toaster down first, then pick up two slices of bread and place them into the toaster.. Trained: both slices, then one lever press (13/14 annotated demos). Native layouts. Solver uses explicit state fixtures followed by physics, not a robot policy.",
+        "notes": "Trained: both slices, then one lever press (13/14 annotated demos). Native layouts. Solver uses explicit state fixtures followed by physics, not a robot policy.",
         "eval_seeds": [
           0,
           1,
@@ -6574,7 +6574,7 @@
           0,
           1
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Pick up one slice of bread and place it into the toaster, press the lever down, then pick up another slice of bread and place it into the toaster.",
         "counterfactual_group": "robodojo-make-toast-rebind",
         "reference_plan": [
           {
@@ -6604,7 +6604,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Pick up one slice of bread and place it into the toaster, press the lever down, then pick up another slice of bread and place it into the toaster.. Trained: both slices, then one lever press (13/14 annotated demos). Native layouts. Solver uses explicit state fixtures followed by physics, not a robot policy."
+        "notes": "Trained: both slices, then one lever press (13/14 annotated demos). Native layouts. Solver uses explicit state fixtures followed by physics, not a robot policy."
       },
       {
         "entry_id": "robodojo-rebind-store-laptop-and-headphones-a",
@@ -6650,7 +6650,7 @@
           24,
           25
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Close the laptop, then place it into the vertical laptop stand, then hang the headphones on the headphone stand.",
         "counterfactual_group": "robodojo-store-laptop-and-headphones-rebind",
         "reference_plan": [
           {
@@ -6680,7 +6680,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Close the laptop, then place it into the vertical laptop stand, then hang the headphones on the headphone stand.. Trained: headphones, close, store (22/22 annotated demos). Native layouts. Solver uses explicit state fixtures followed by physics, not a robot policy.",
+        "notes": "Trained: headphones, close, store (22/22 annotated demos). Native layouts. Solver uses explicit state fixtures followed by physics, not a robot policy.",
         "eval_seeds": [
           0,
           1,
@@ -6730,7 +6730,7 @@
           0,
           1
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Close the laptop, then hang the headphones on the headphone stand, then place the laptop into the vertical laptop stand.",
         "counterfactual_group": "robodojo-store-laptop-and-headphones-rebind",
         "reference_plan": [
           {
@@ -6760,7 +6760,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Close the laptop, then hang the headphones on the headphone stand, then place the laptop into the vertical laptop stand.. Trained: headphones, close, store (22/22 annotated demos). Native layouts. Solver uses explicit state fixtures followed by physics, not a robot policy."
+        "notes": "Trained: headphones, close, store (22/22 annotated demos). Native layouts. Solver uses explicit state fixtures followed by physics, not a robot policy."
       },
       {
         "entry_id": "robodojo-rebind-organize-table-a",
@@ -6810,7 +6810,7 @@
           24,
           25
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "First place the mouse on the mouse pad, then place the alarm clock on the drawer, then push the keyboard into the frame, and finally put the figurine on the stand.",
         "counterfactual_group": "robodojo-organize-table-rebind",
         "reference_plan": [
           {
@@ -6845,7 +6845,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: First place the mouse on the mouse pad, then place the alarm clock on the drawer, then push the keyboard into the frame, and finally put the figurine on the stand.. Trained wording lists alarm, figurine, mouse, keyboard; audited demos (20/20) place alarm/figurine first and mouse then keyboard last. A/B derange every position and every trained adjacent pair. Reuses organize_table_semantic's pinned layouts and ordered-release rule. Solver uses explicit state fixtures followed by physics, not a robot policy.",
+        "notes": "Trained wording lists alarm, figurine, mouse, keyboard; audited demos (20/20) place alarm/figurine first and mouse then keyboard last. A/B derange every position and every trained adjacent pair. Reuses organize_table_semantic's pinned layouts and ordered-release rule. Solver uses explicit state fixtures followed by physics, not a robot policy.",
         "eval_seeds": [
           0,
           1,
@@ -6899,7 +6899,7 @@
           0,
           1
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "First put the figurine on the stand, then push the keyboard into the frame, then place the alarm clock on the drawer, and finally place the mouse on the mouse pad.",
         "counterfactual_group": "robodojo-organize-table-rebind",
         "reference_plan": [
           {
@@ -6934,7 +6934,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: First put the figurine on the stand, then push the keyboard into the frame, then place the alarm clock on the drawer, and finally place the mouse on the mouse pad.. Trained wording lists alarm, figurine, mouse, keyboard; audited demos (20/20) place alarm/figurine first and mouse then keyboard last. A/B derange every position and every trained adjacent pair. Reuses organize_table_semantic's pinned layouts and ordered-release rule. Solver uses explicit state fixtures followed by physics, not a robot policy."
+        "notes": "Trained wording lists alarm, figurine, mouse, keyboard; audited demos (20/20) place alarm/figurine first and mouse then keyboard last. A/B derange every position and every trained adjacent pair. Reuses organize_table_semantic's pinned layouts and ordered-release rule. Solver uses explicit state fixtures followed by physics, not a robot policy."
       },
       {
         "entry_id": "robodojo-rebind-fasten-screws-a",
@@ -6979,7 +6979,7 @@
           23,
           24
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Insert and tighten the blue screw into the white nut, the white screw into the blue nut, and the red screw into the red nut.",
         "counterfactual_group": "robodojo-fasten-screws-rebind",
         "reference_plan": [
           {
@@ -7009,7 +7009,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Insert and tighten the blue screw into the white nut, the white screw into the blue nut, and the red screw into the red nut.. Trained: same-color pairing (native reward). A/B swap two colors and keep one matched pair (involutions: role-agnostic). Pinned blue/white/red layouts. Solver uses explicit state fixtures followed by physics, not a robot policy.",
+        "notes": "Trained: same-color pairing (native reward). A/B swap two colors and keep one matched pair (involutions: role-agnostic). Pinned blue/white/red layouts. Solver uses explicit state fixtures followed by physics, not a robot policy.",
         "eval_seeds": [
           0,
           1,
@@ -7058,7 +7058,7 @@
           0,
           1
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Insert and tighten the white screw into the red nut, the red screw into the white nut, and the blue screw into the blue nut.",
         "counterfactual_group": "robodojo-fasten-screws-rebind",
         "reference_plan": [
           {
@@ -7088,7 +7088,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Insert and tighten the white screw into the red nut, the red screw into the white nut, and the blue screw into the blue nut.. Trained: same-color pairing (native reward). A/B swap two colors and keep one matched pair (involutions: role-agnostic). Pinned blue/white/red layouts. Solver uses explicit state fixtures followed by physics, not a robot policy."
+        "notes": "Trained: same-color pairing (native reward). A/B swap two colors and keep one matched pair (involutions: role-agnostic). Pinned blue/white/red layouts. Solver uses explicit state fixtures followed by physics, not a robot policy."
       },
       {
         "entry_id": "robodojo-spatial-fill-pen-holder-a",
@@ -7134,7 +7134,7 @@
           23,
           24
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Hold the pen holder with one hand and place all pens into it with the other hand, one pen at a time, starting with the leftmost pen and moving toward the right. Then put the holder back down.",
         "counterfactual_group": "robodojo-spatial-fill-pen-holder",
         "reference_plan": [
           {
@@ -7191,7 +7191,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Hold the pen holder with one hand and place all pens into it with the other hand, one pen at a time, starting with the leftmost pen and moving toward the right. Then put the holder back down.. Official eval layout set 0; inspected pilot seeds, not held-out. 'Left' is the robot's left in the head camera (world -x). Solver is an explicit state fixture, not a robot policy. No annotation production required.",
+        "notes": "Official eval layout set 0; inspected pilot seeds, not held-out. 'Left' is the robot's left in the head camera (world -x). Solver is an explicit state fixture, not a robot policy. No annotation production required.",
         "eval_seeds": [
           0,
           1,
@@ -7241,7 +7241,7 @@
           0,
           1
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Hold the pen holder with one hand and place all pens into it with the other hand, one pen at a time, starting with the rightmost pen and moving toward the left. Then put the holder back down.",
         "counterfactual_group": "robodojo-spatial-fill-pen-holder",
         "reference_plan": [
           {
@@ -7298,7 +7298,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Hold the pen holder with one hand and place all pens into it with the other hand, one pen at a time, starting with the rightmost pen and moving toward the left. Then put the holder back down.. Official eval layout set 0; inspected pilot seeds, not held-out. 'Left' is the robot's left in the head camera (world -x). Solver is an explicit state fixture, not a robot policy. No annotation production required."
+        "notes": "Official eval layout set 0; inspected pilot seeds, not held-out. 'Left' is the robot's left in the head camera (world -x). Solver is an explicit state fixture, not a robot policy. No annotation production required."
       },
       {
         "entry_id": "robodojo-spatial-stack-bowls-a",
@@ -7344,7 +7344,7 @@
           24,
           25
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Stack the three bowls together, starting from the leftmost bowl: leave it on the table as the base, nest the middle bowl into it, and then nest the rightmost bowl on top.",
         "counterfactual_group": "robodojo-spatial-stack-bowls",
         "reference_plan": [
           {
@@ -7372,7 +7372,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Stack the three bowls together, starting from the leftmost bowl: leave it on the table as the base, nest the middle bowl into it, and then nest the rightmost bowl on top.. Official eval layout set 0; inspected pilot seeds, not held-out. 'Left' is the robot's left in the head camera (world -x). Solver is an explicit state fixture, not a robot policy. No annotation production required.",
+        "notes": "Official eval layout set 0; inspected pilot seeds, not held-out. 'Left' is the robot's left in the head camera (world -x). Solver is an explicit state fixture, not a robot policy. No annotation production required.",
         "eval_seeds": [
           0,
           1,
@@ -7422,7 +7422,7 @@
           0,
           1
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Stack the three bowls together, starting from the rightmost bowl: leave it on the table as the base, nest the middle bowl into it, and then nest the leftmost bowl on top.",
         "counterfactual_group": "robodojo-spatial-stack-bowls",
         "reference_plan": [
           {
@@ -7450,7 +7450,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Stack the three bowls together, starting from the rightmost bowl: leave it on the table as the base, nest the middle bowl into it, and then nest the leftmost bowl on top.. Official eval layout set 0; inspected pilot seeds, not held-out. 'Left' is the robot's left in the head camera (world -x). Solver is an explicit state fixture, not a robot policy. No annotation production required."
+        "notes": "Official eval layout set 0; inspected pilot seeds, not held-out. 'Left' is the robot's left in the head camera (world -x). Solver is an explicit state fixture, not a robot policy. No annotation production required."
       },
       {
         "entry_id": "robodojo-spatial-put-bottles-into-dustbin-a",
@@ -7496,7 +7496,7 @@
           23,
           24
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Pick up the bottles and throw them into the dustbin one at a time, starting with the leftmost bottle and moving toward the right, using handover when needed.",
         "counterfactual_group": "robodojo-spatial-put-bottles-into-dustbin",
         "reference_plan": [
           {
@@ -7551,7 +7551,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Pick up the bottles and throw them into the dustbin one at a time, starting with the leftmost bottle and moving toward the right, using handover when needed.. Official eval layout set 0; inspected pilot seeds, not held-out. 'Left' is the robot's left in the head camera (world -x). Solver is an explicit state fixture, not a robot policy. No annotation production required.",
+        "notes": "Official eval layout set 0; inspected pilot seeds, not held-out. 'Left' is the robot's left in the head camera (world -x). Solver is an explicit state fixture, not a robot policy. No annotation production required.",
         "eval_seeds": [
           0,
           1,
@@ -7601,7 +7601,7 @@
           0,
           1
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Pick up the bottles and throw them into the dustbin one at a time, starting with the rightmost bottle and moving toward the left, using handover when needed.",
         "counterfactual_group": "robodojo-spatial-put-bottles-into-dustbin",
         "reference_plan": [
           {
@@ -7656,7 +7656,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Pick up the bottles and throw them into the dustbin one at a time, starting with the rightmost bottle and moving toward the left, using handover when needed.. Official eval layout set 0; inspected pilot seeds, not held-out. 'Left' is the robot's left in the head camera (world -x). Solver is an explicit state fixture, not a robot policy. No annotation production required."
+        "notes": "Official eval layout set 0; inspected pilot seeds, not held-out. 'Left' is the robot's left in the head camera (world -x). Solver is an explicit state fixture, not a robot policy. No annotation production required."
       },
       {
         "entry_id": "robodojo-spatial-swap-T-a",
@@ -7702,7 +7702,7 @@
           24,
           25
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Pick up the two T-shaped blocks, swap their positions, and place them back with the correct orientations. Move the left T-shaped block first.",
         "counterfactual_group": "robodojo-spatial-swap-T",
         "reference_plan": [
           {
@@ -7728,7 +7728,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Pick up the two T-shaped blocks, swap their positions, and place them back with the correct orientations. Move the left T-shaped block first.. Official eval layout set 0; inspected pilot seeds, not held-out. 'Left' is the robot's left in the head camera (world -x). Solver is an explicit state fixture, not a robot policy. No annotation production required.",
+        "notes": "Official eval layout set 0; inspected pilot seeds, not held-out. 'Left' is the robot's left in the head camera (world -x). Solver is an explicit state fixture, not a robot policy. No annotation production required.",
         "eval_seeds": [
           0,
           1,
@@ -7778,7 +7778,7 @@
           0,
           1
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Pick up the two T-shaped blocks, swap their positions, and place them back with the correct orientations. Move the right T-shaped block first.",
         "counterfactual_group": "robodojo-spatial-swap-T",
         "reference_plan": [
           {
@@ -7804,7 +7804,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Pick up the two T-shaped blocks, swap their positions, and place them back with the correct orientations. Move the right T-shaped block first.. Official eval layout set 0; inspected pilot seeds, not held-out. 'Left' is the robot's left in the head camera (world -x). Solver is an explicit state fixture, not a robot policy. No annotation production required."
+        "notes": "Official eval layout set 0; inspected pilot seeds, not held-out. 'Left' is the robot's left in the head camera (world -x). Solver is an explicit state fixture, not a robot policy. No annotation production required."
       },
       {
         "entry_id": "robodojo-spatial-make-toast-a",
@@ -7850,7 +7850,7 @@
           26,
           27
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Pick up the two slices of bread at the left end of the bread shelf, place them into the toaster, and press the lever down.",
         "counterfactual_group": "robodojo-spatial-make-toast",
         "reference_plan": [
           {
@@ -7878,7 +7878,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Pick up the two slices of bread at the left end of the bread shelf, place them into the toaster, and press the lever down.. Official eval layout set 0; inspected pilot seeds, not held-out. 'Left' is the robot's left in the head camera (world -x). Solver is an explicit state fixture, not a robot policy. No annotation production required.",
+        "notes": "Official eval layout set 0; inspected pilot seeds, not held-out. 'Left' is the robot's left in the head camera (world -x). Solver is an explicit state fixture, not a robot policy. No annotation production required.",
         "eval_seeds": [
           0,
           1,
@@ -7928,7 +7928,7 @@
           0,
           1
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Pick up the two slices of bread at the right end of the bread shelf, place them into the toaster, and press the lever down.",
         "counterfactual_group": "robodojo-spatial-make-toast",
         "reference_plan": [
           {
@@ -7956,7 +7956,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Pick up the two slices of bread at the right end of the bread shelf, place them into the toaster, and press the lever down.. Official eval layout set 0; inspected pilot seeds, not held-out. 'Left' is the robot's left in the head camera (world -x). Solver is an explicit state fixture, not a robot policy. No annotation production required."
+        "notes": "Official eval layout set 0; inspected pilot seeds, not held-out. 'Left' is the robot's left in the head camera (world -x). Solver is an explicit state fixture, not a robot policy. No annotation production required."
       }
     ],
     "imitate_human": [
@@ -8003,7 +8003,7 @@
           24,
           25
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Pour the liquid from the bottle into the cup, then throw the empty bottle into the dustbin.",
         "reference_plan": [
           {
             "subtask": "Pour the liquid into the cup and stand the bottle upright",
@@ -8036,7 +8036,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Pour the liquid from the bottle into the cup, then throw the empty bottle into the dustbin.. Pinned pilot layouts: official pour_liquid_into_cup eval set 0 files 0 and 1 plus the second mother's objects at their official poses; not held-out. Solver is a state fixture (wine particles placed in the cup, then the second object placed), not a robot policy.",
+        "notes": "Pinned pilot layouts: official pour_liquid_into_cup eval set 0 files 0 and 1 plus the second mother's objects at their official poses; not held-out. Solver is a state fixture (wine particles placed in the cup, then the second object placed), not a robot policy.",
         "eval_seeds": [
           0,
           1,
@@ -8108,7 +8108,7 @@
           24,
           25
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Pour the liquid from the bottle into the cup, then place the bottle upright on top of the drawer.",
         "reference_plan": [
           {
             "subtask": "Pour the liquid into the cup and stand the bottle upright",
@@ -8141,7 +8141,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Pour the liquid from the bottle into the cup, then place the bottle upright on top of the drawer.. Pinned pilot layouts: official pour_liquid_into_cup eval set 0 files 0 and 1 plus the second mother's objects at their official poses; not held-out. Solver is a state fixture (wine particles placed in the cup, then the second object placed), not a robot policy.",
+        "notes": "Pinned pilot layouts: official pour_liquid_into_cup eval set 0 files 0 and 1 plus the second mother's objects at their official poses; not held-out. Solver is a state fixture (wine particles placed in the cup, then the second object placed), not a robot policy.",
         "eval_seeds": [
           0,
           1,
@@ -8213,7 +8213,7 @@
           23,
           24
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Pour the liquid from the bottle into the cup, then insert and tighten the screw into the nut of the same color.",
         "reference_plan": [
           {
             "subtask": "Pour the liquid into the cup and stand the bottle upright",
@@ -8246,7 +8246,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Pour the liquid from the bottle into the cup, then insert and tighten the screw into the nut of the same color.. Pinned pilot layouts: official pour_liquid_into_cup eval set 0 files 0 and 1 plus the second mother's objects at their official poses; not held-out. Solver is a state fixture (wine particles placed in the cup, then the second object placed), not a robot policy.",
+        "notes": "Pinned pilot layouts: official pour_liquid_into_cup eval set 0 files 0 and 1 plus the second mother's objects at their official poses; not held-out. Solver is a state fixture (wine particles placed in the cup, then the second object placed), not a robot policy.",
         "eval_seeds": [
           0,
           1,
@@ -8321,7 +8321,7 @@
           14,
           15
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Pick up the coin from the holder and insert it precisely into the coin bank, while avoiding the obstacle.",
         "reference_plan": [
           {
             "subtask": "deposit the coin while avoiding the obstacle and return both arms",
@@ -8338,7 +8338,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Pick up the coin from the holder and insert it precisely into the coin bank, while avoiding the obstacle.. Revision candidate, official layout set 0 / file deposit_coin_2.json; pilot seed 0 explicitly maps to that pinned official file. Right-hand pickup, physical handover, left-hand insertion requested. New layout requires fresh physical and frozen-action validation. Native reward unchanged.",
+        "notes": "Revision candidate, official layout set 0 / file deposit_coin_2.json; pilot seed 0 explicitly maps to that pinned official file. Right-hand pickup, physical handover, left-hand insertion requested. New layout requires fresh physical and frozen-action validation. Native reward unchanged.",
         "eval_seeds": [
           0,
           7,
@@ -8409,7 +8409,7 @@
           24,
           25
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Adjust your grasping height to pick up each mug from its raised pedestal, then hang all the mugs on the mug rack.",
         "reference_plan": [
           {
             "subtask": "complete the native task under the declared scene change",
@@ -8427,7 +8427,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Adjust your grasping height to pick up each mug from its raised pedestal, then hang all the mugs on the mug rack.. Development candidate, official eval layout 0 only. Physical validation is recorded in tasks/docs/hang_mugs_motion/VALIDATION.md; not a policy score.",
+        "notes": "Development candidate, official eval layout 0 only. Physical validation is recorded in tasks/docs/hang_mugs_motion/VALIDATION.md; not a policy score.",
         "eval_seeds": [
           0,
           1,
@@ -8501,7 +8501,7 @@
           42,
           43
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Pick up the key, hand it over to the other hand, insert it into the keyhole, then turn it, while avoiding the obstacle.",
         "reference_plan": [
           {
             "subtask": "complete the native task under the declared scene change",
@@ -8518,7 +8518,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Pick up the key, hand it over to the other hand, insert it into the keyhole, then turn it, while avoiding the obstacle.. Development candidate, official eval layout 1 only. Physical validation is recorded in tasks/docs/insert_key_motion/VALIDATION.md; not a policy score.",
+        "notes": "Development candidate, official eval layout 1 only. Physical validation is recorded in tasks/docs/insert_key_motion/VALIDATION.md; not a policy score.",
         "eval_seeds": [
           0,
           2,
@@ -8592,7 +8592,7 @@
           17,
           21
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Plug the charger into the power strip, while avoiding the obstacle.",
         "reference_plan": [
           {
             "subtask": "complete the native task under the declared scene change",
@@ -8609,7 +8609,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Plug the charger into the power strip, while avoiding the obstacle.. Development candidate, official eval layout 1 only. Physical validation is recorded in tasks/docs/plug_in_charger_motion/VALIDATION.md; not a policy score.",
+        "notes": "Development candidate, official eval layout 1 only. Physical validation is recorded in tasks/docs/plug_in_charger_motion/VALIDATION.md; not a policy score.",
         "eval_seeds": [
           0,
           6,
@@ -8682,7 +8682,7 @@
           23,
           24
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Stack the three bowls together, while avoiding the obstacle.",
         "reference_plan": [
           {
             "subtask": "complete the native task under the declared scene change",
@@ -8700,7 +8700,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Stack the three bowls together, while avoiding the obstacle.. Development candidate, official eval layout 0 only. Physical validation is recorded in tasks/docs/stack_bowls_motion/VALIDATION.md; not a policy score.",
+        "notes": "Development candidate, official eval layout 0 only. Physical validation is recorded in tasks/docs/stack_bowls_motion/VALIDATION.md; not a policy score.",
         "eval_seeds": [
           0,
           1,
@@ -8773,7 +8773,7 @@
           24,
           25
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Push the T-shaped block to align it precisely with the gray T-shaped pad, while avoiding the obstacle.",
         "reference_plan": [
           {
             "subtask": "complete the native task under the declared scene change",
@@ -8790,7 +8790,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Push the T-shaped block to align it precisely with the gray T-shaped pad, while avoiding the obstacle.. Development candidate, official eval layout 0 only. Physical validation is recorded in tasks/docs/push_T_motion/VALIDATION.md; not a policy score.",
+        "notes": "Development candidate, official eval layout 0 only. Physical validation is recorded in tasks/docs/push_T_motion/VALIDATION.md; not a policy score.",
         "eval_seeds": [
           0,
           1,
@@ -8863,7 +8863,7 @@
           2025,
           2028
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Pick up the bottles by grasping the upper half of each bottle’s body and throw them into the dustbin, using handover when needed.",
         "counterfactual_group": "robodojo-motion-bottle-grasp-half",
         "reference_plan": [
           {
@@ -8883,7 +8883,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Pick up the bottles by grasping the upper half of each bottle’s body and throw them into the dustbin, using handover when needed.. Same scene for upper/lower. Native completion plus measured first-pickup evidence. Geometry-based grip evidence, not a contact-force sensor. Development candidate.",
+        "notes": "Same scene for upper/lower. Native completion plus measured first-pickup evidence. Geometry-based grip evidence, not a contact-force sensor. Development candidate.",
         "eval_seeds": [
           0,
           8,
@@ -8956,7 +8956,7 @@
           2025,
           2028
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Pick up the bottles by grasping the lower half of each bottle’s body and throw them into the dustbin, using handover when needed.",
         "counterfactual_group": "robodojo-motion-bottle-grasp-half",
         "reference_plan": [
           {
@@ -8976,7 +8976,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Pick up the bottles by grasping the lower half of each bottle’s body and throw them into the dustbin, using handover when needed.. Same scene for upper/lower. Native completion plus measured first-pickup evidence. Geometry-based grip evidence, not a contact-force sensor. Development candidate."
+        "notes": "Same scene for upper/lower. Native completion plus measured first-pickup evidence. Geometry-based grip evidence, not a contact-force sensor. Development candidate."
       },
       {
         "entry_id": "robodojo-rebind-cover-blocks-a",
@@ -9025,7 +9025,7 @@
           24,
           25
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Cover the blocks from left to right, remember their colors, then uncover them in the order: green, blue, and red.",
         "counterfactual_group": "robodojo-cover-blocks-rebind",
         "reference_plan": [
           {
@@ -9055,7 +9055,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Cover the blocks from left to right, remember their colors, then uncover them in the order: green, blue, and red.. Trained uncover order red, green, blue (native reward, single template); both A/B orders differ from it at every position. Native layouts. Solver uses explicit state fixtures followed by physics, not a robot policy.",
+        "notes": "Trained uncover order red, green, blue (native reward, single template); both A/B orders differ from it at every position. Native layouts. Solver uses explicit state fixtures followed by physics, not a robot policy.",
         "eval_seeds": [
           0,
           1,
@@ -9108,7 +9108,7 @@
           0,
           1
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Cover the blocks from left to right, remember their colors, then uncover them in the order: blue, red, and green.",
         "counterfactual_group": "robodojo-cover-blocks-rebind",
         "reference_plan": [
           {
@@ -9138,7 +9138,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Cover the blocks from left to right, remember their colors, then uncover them in the order: blue, red, and green.. Trained uncover order red, green, blue (native reward, single template); both A/B orders differ from it at every position. Native layouts. Solver uses explicit state fixtures followed by physics, not a robot policy."
+        "notes": "Trained uncover order red, green, blue (native reward, single template); both A/B orders differ from it at every position. Native layouts. Solver uses explicit state fixtures followed by physics, not a robot policy."
       },
       {
         "entry_id": "robodojo-rebind-play-xylophone-a",
@@ -9183,7 +9183,7 @@
           24,
           25
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Pick up the mallet and strike all xylophone keys from right to left.",
         "counterfactual_group": "robodojo-play-xylophone-rebind",
         "reference_plan": [
           {
@@ -9238,7 +9238,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Pick up the mallet and strike all xylophone keys from right to left.. Trained order: all eight keys left to right (native staged reward). Native layouts. Solver uses explicit state fixtures followed by physics, not a robot policy.",
+        "notes": "Trained order: all eight keys left to right (native staged reward). Native layouts. Solver uses explicit state fixtures followed by physics, not a robot policy.",
         "eval_seeds": [
           0,
           1,
@@ -9287,7 +9287,7 @@
           0,
           1
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Pick up the mallet and strike all xylophone keys in this order: start at the fourth key from the left and strike leftward to the leftmost key, then strike from the fifth key rightward to the rightmost key.",
         "counterfactual_group": "robodojo-play-xylophone-rebind",
         "reference_plan": [
           {
@@ -9342,7 +9342,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Pick up the mallet and strike all xylophone keys in this order: start at the fourth key from the left and strike leftward to the leftmost key, then strike from the fifth key rightward to the rightmost key.. Trained order: all eight keys left to right (native staged reward). Native layouts. Solver uses explicit state fixtures followed by physics, not a robot policy."
+        "notes": "Trained order: all eight keys left to right (native staged reward). Native layouts. Solver uses explicit state fixtures followed by physics, not a robot policy."
       },
       {
         "entry_id": "robodojo-rebind-make-toast-a",
@@ -9388,7 +9388,7 @@
           24,
           25
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Press the lever of the toaster down first, then pick up two slices of bread and place them into the toaster.",
         "counterfactual_group": "robodojo-make-toast-rebind",
         "reference_plan": [
           {
@@ -9418,7 +9418,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Press the lever of the toaster down first, then pick up two slices of bread and place them into the toaster.. Trained: both slices, then one lever press (13/14 annotated demos). Native layouts. Solver uses explicit state fixtures followed by physics, not a robot policy.",
+        "notes": "Trained: both slices, then one lever press (13/14 annotated demos). Native layouts. Solver uses explicit state fixtures followed by physics, not a robot policy.",
         "eval_seeds": [
           0,
           1,
@@ -9468,7 +9468,7 @@
           0,
           1
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Pick up one slice of bread and place it into the toaster, press the lever down, then pick up another slice of bread and place it into the toaster.",
         "counterfactual_group": "robodojo-make-toast-rebind",
         "reference_plan": [
           {
@@ -9498,7 +9498,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Pick up one slice of bread and place it into the toaster, press the lever down, then pick up another slice of bread and place it into the toaster.. Trained: both slices, then one lever press (13/14 annotated demos). Native layouts. Solver uses explicit state fixtures followed by physics, not a robot policy."
+        "notes": "Trained: both slices, then one lever press (13/14 annotated demos). Native layouts. Solver uses explicit state fixtures followed by physics, not a robot policy."
       },
       {
         "entry_id": "robodojo-rebind-store-laptop-and-headphones-a",
@@ -9544,7 +9544,7 @@
           24,
           25
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Close the laptop, then place it into the vertical laptop stand, then hang the headphones on the headphone stand.",
         "counterfactual_group": "robodojo-store-laptop-and-headphones-rebind",
         "reference_plan": [
           {
@@ -9574,7 +9574,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Close the laptop, then place it into the vertical laptop stand, then hang the headphones on the headphone stand.. Trained: headphones, close, store (22/22 annotated demos). Native layouts. Solver uses explicit state fixtures followed by physics, not a robot policy.",
+        "notes": "Trained: headphones, close, store (22/22 annotated demos). Native layouts. Solver uses explicit state fixtures followed by physics, not a robot policy.",
         "eval_seeds": [
           0,
           1,
@@ -9624,7 +9624,7 @@
           0,
           1
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Close the laptop, then hang the headphones on the headphone stand, then place the laptop into the vertical laptop stand.",
         "counterfactual_group": "robodojo-store-laptop-and-headphones-rebind",
         "reference_plan": [
           {
@@ -9654,7 +9654,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Close the laptop, then hang the headphones on the headphone stand, then place the laptop into the vertical laptop stand.. Trained: headphones, close, store (22/22 annotated demos). Native layouts. Solver uses explicit state fixtures followed by physics, not a robot policy."
+        "notes": "Trained: headphones, close, store (22/22 annotated demos). Native layouts. Solver uses explicit state fixtures followed by physics, not a robot policy."
       },
       {
         "entry_id": "robodojo-rebind-organize-table-a",
@@ -9704,7 +9704,7 @@
           24,
           25
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "First place the mouse on the mouse pad, then place the alarm clock on the drawer, then push the keyboard into the frame, and finally put the figurine on the stand.",
         "counterfactual_group": "robodojo-organize-table-rebind",
         "reference_plan": [
           {
@@ -9739,7 +9739,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: First place the mouse on the mouse pad, then place the alarm clock on the drawer, then push the keyboard into the frame, and finally put the figurine on the stand.. Trained wording lists alarm, figurine, mouse, keyboard; audited demos (20/20) place alarm/figurine first and mouse then keyboard last. A/B derange every position and every trained adjacent pair. Reuses organize_table_semantic's pinned layouts and ordered-release rule. Solver uses explicit state fixtures followed by physics, not a robot policy.",
+        "notes": "Trained wording lists alarm, figurine, mouse, keyboard; audited demos (20/20) place alarm/figurine first and mouse then keyboard last. A/B derange every position and every trained adjacent pair. Reuses organize_table_semantic's pinned layouts and ordered-release rule. Solver uses explicit state fixtures followed by physics, not a robot policy.",
         "eval_seeds": [
           0,
           1,
@@ -9793,7 +9793,7 @@
           0,
           1
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "First put the figurine on the stand, then push the keyboard into the frame, then place the alarm clock on the drawer, and finally place the mouse on the mouse pad.",
         "counterfactual_group": "robodojo-organize-table-rebind",
         "reference_plan": [
           {
@@ -9828,7 +9828,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: First put the figurine on the stand, then push the keyboard into the frame, then place the alarm clock on the drawer, and finally place the mouse on the mouse pad.. Trained wording lists alarm, figurine, mouse, keyboard; audited demos (20/20) place alarm/figurine first and mouse then keyboard last. A/B derange every position and every trained adjacent pair. Reuses organize_table_semantic's pinned layouts and ordered-release rule. Solver uses explicit state fixtures followed by physics, not a robot policy."
+        "notes": "Trained wording lists alarm, figurine, mouse, keyboard; audited demos (20/20) place alarm/figurine first and mouse then keyboard last. A/B derange every position and every trained adjacent pair. Reuses organize_table_semantic's pinned layouts and ordered-release rule. Solver uses explicit state fixtures followed by physics, not a robot policy."
       },
       {
         "entry_id": "robodojo-rebind-fasten-screws-a",
@@ -9873,7 +9873,7 @@
           23,
           24
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Insert and tighten the blue screw into the white nut, the white screw into the blue nut, and the red screw into the red nut.",
         "counterfactual_group": "robodojo-fasten-screws-rebind",
         "reference_plan": [
           {
@@ -9903,7 +9903,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Insert and tighten the blue screw into the white nut, the white screw into the blue nut, and the red screw into the red nut.. Trained: same-color pairing (native reward). A/B swap two colors and keep one matched pair (involutions: role-agnostic). Pinned blue/white/red layouts. Solver uses explicit state fixtures followed by physics, not a robot policy.",
+        "notes": "Trained: same-color pairing (native reward). A/B swap two colors and keep one matched pair (involutions: role-agnostic). Pinned blue/white/red layouts. Solver uses explicit state fixtures followed by physics, not a robot policy.",
         "eval_seeds": [
           0,
           1,
@@ -9952,7 +9952,7 @@
           0,
           1
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Insert and tighten the white screw into the red nut, the red screw into the white nut, and the blue screw into the blue nut.",
         "counterfactual_group": "robodojo-fasten-screws-rebind",
         "reference_plan": [
           {
@@ -9982,7 +9982,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Insert and tighten the white screw into the red nut, the red screw into the white nut, and the blue screw into the blue nut.. Trained: same-color pairing (native reward). A/B swap two colors and keep one matched pair (involutions: role-agnostic). Pinned blue/white/red layouts. Solver uses explicit state fixtures followed by physics, not a robot policy."
+        "notes": "Trained: same-color pairing (native reward). A/B swap two colors and keep one matched pair (involutions: role-agnostic). Pinned blue/white/red layouts. Solver uses explicit state fixtures followed by physics, not a robot policy."
       },
       {
         "entry_id": "robodojo-spatial-fill-pen-holder-a",
@@ -10028,7 +10028,7 @@
           23,
           24
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Hold the pen holder with one hand and place all pens into it with the other hand, one pen at a time, starting with the leftmost pen and moving toward the right. Then put the holder back down.",
         "counterfactual_group": "robodojo-spatial-fill-pen-holder",
         "reference_plan": [
           {
@@ -10085,7 +10085,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Hold the pen holder with one hand and place all pens into it with the other hand, one pen at a time, starting with the leftmost pen and moving toward the right. Then put the holder back down.. Official eval layout set 0; inspected pilot seeds, not held-out. 'Left' is the robot's left in the head camera (world -x). Solver is an explicit state fixture, not a robot policy. No annotation production required.",
+        "notes": "Official eval layout set 0; inspected pilot seeds, not held-out. 'Left' is the robot's left in the head camera (world -x). Solver is an explicit state fixture, not a robot policy. No annotation production required.",
         "eval_seeds": [
           0,
           1,
@@ -10135,7 +10135,7 @@
           0,
           1
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Hold the pen holder with one hand and place all pens into it with the other hand, one pen at a time, starting with the rightmost pen and moving toward the left. Then put the holder back down.",
         "counterfactual_group": "robodojo-spatial-fill-pen-holder",
         "reference_plan": [
           {
@@ -10192,7 +10192,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Hold the pen holder with one hand and place all pens into it with the other hand, one pen at a time, starting with the rightmost pen and moving toward the left. Then put the holder back down.. Official eval layout set 0; inspected pilot seeds, not held-out. 'Left' is the robot's left in the head camera (world -x). Solver is an explicit state fixture, not a robot policy. No annotation production required."
+        "notes": "Official eval layout set 0; inspected pilot seeds, not held-out. 'Left' is the robot's left in the head camera (world -x). Solver is an explicit state fixture, not a robot policy. No annotation production required."
       },
       {
         "entry_id": "robodojo-spatial-stack-bowls-a",
@@ -10238,7 +10238,7 @@
           24,
           25
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Stack the three bowls together, starting from the leftmost bowl: leave it on the table as the base, nest the middle bowl into it, and then nest the rightmost bowl on top.",
         "counterfactual_group": "robodojo-spatial-stack-bowls",
         "reference_plan": [
           {
@@ -10266,7 +10266,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Stack the three bowls together, starting from the leftmost bowl: leave it on the table as the base, nest the middle bowl into it, and then nest the rightmost bowl on top.. Official eval layout set 0; inspected pilot seeds, not held-out. 'Left' is the robot's left in the head camera (world -x). Solver is an explicit state fixture, not a robot policy. No annotation production required.",
+        "notes": "Official eval layout set 0; inspected pilot seeds, not held-out. 'Left' is the robot's left in the head camera (world -x). Solver is an explicit state fixture, not a robot policy. No annotation production required.",
         "eval_seeds": [
           0,
           1,
@@ -10316,7 +10316,7 @@
           0,
           1
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Stack the three bowls together, starting from the rightmost bowl: leave it on the table as the base, nest the middle bowl into it, and then nest the leftmost bowl on top.",
         "counterfactual_group": "robodojo-spatial-stack-bowls",
         "reference_plan": [
           {
@@ -10344,7 +10344,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Stack the three bowls together, starting from the rightmost bowl: leave it on the table as the base, nest the middle bowl into it, and then nest the leftmost bowl on top.. Official eval layout set 0; inspected pilot seeds, not held-out. 'Left' is the robot's left in the head camera (world -x). Solver is an explicit state fixture, not a robot policy. No annotation production required."
+        "notes": "Official eval layout set 0; inspected pilot seeds, not held-out. 'Left' is the robot's left in the head camera (world -x). Solver is an explicit state fixture, not a robot policy. No annotation production required."
       },
       {
         "entry_id": "robodojo-spatial-put-bottles-into-dustbin-a",
@@ -10390,7 +10390,7 @@
           23,
           24
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Pick up the bottles and throw them into the dustbin one at a time, starting with the leftmost bottle and moving toward the right, using handover when needed.",
         "counterfactual_group": "robodojo-spatial-put-bottles-into-dustbin",
         "reference_plan": [
           {
@@ -10445,7 +10445,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Pick up the bottles and throw them into the dustbin one at a time, starting with the leftmost bottle and moving toward the right, using handover when needed.. Official eval layout set 0; inspected pilot seeds, not held-out. 'Left' is the robot's left in the head camera (world -x). Solver is an explicit state fixture, not a robot policy. No annotation production required.",
+        "notes": "Official eval layout set 0; inspected pilot seeds, not held-out. 'Left' is the robot's left in the head camera (world -x). Solver is an explicit state fixture, not a robot policy. No annotation production required.",
         "eval_seeds": [
           0,
           1,
@@ -10495,7 +10495,7 @@
           0,
           1
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Pick up the bottles and throw them into the dustbin one at a time, starting with the rightmost bottle and moving toward the left, using handover when needed.",
         "counterfactual_group": "robodojo-spatial-put-bottles-into-dustbin",
         "reference_plan": [
           {
@@ -10550,7 +10550,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Pick up the bottles and throw them into the dustbin one at a time, starting with the rightmost bottle and moving toward the left, using handover when needed.. Official eval layout set 0; inspected pilot seeds, not held-out. 'Left' is the robot's left in the head camera (world -x). Solver is an explicit state fixture, not a robot policy. No annotation production required."
+        "notes": "Official eval layout set 0; inspected pilot seeds, not held-out. 'Left' is the robot's left in the head camera (world -x). Solver is an explicit state fixture, not a robot policy. No annotation production required."
       },
       {
         "entry_id": "robodojo-spatial-swap-T-a",
@@ -10596,7 +10596,7 @@
           24,
           25
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Pick up the two T-shaped blocks, swap their positions, and place them back with the correct orientations. Move the left T-shaped block first.",
         "counterfactual_group": "robodojo-spatial-swap-T",
         "reference_plan": [
           {
@@ -10622,7 +10622,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Pick up the two T-shaped blocks, swap their positions, and place them back with the correct orientations. Move the left T-shaped block first.. Official eval layout set 0; inspected pilot seeds, not held-out. 'Left' is the robot's left in the head camera (world -x). Solver is an explicit state fixture, not a robot policy. No annotation production required.",
+        "notes": "Official eval layout set 0; inspected pilot seeds, not held-out. 'Left' is the robot's left in the head camera (world -x). Solver is an explicit state fixture, not a robot policy. No annotation production required.",
         "eval_seeds": [
           0,
           1,
@@ -10672,7 +10672,7 @@
           0,
           1
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Pick up the two T-shaped blocks, swap their positions, and place them back with the correct orientations. Move the right T-shaped block first.",
         "counterfactual_group": "robodojo-spatial-swap-T",
         "reference_plan": [
           {
@@ -10698,7 +10698,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Pick up the two T-shaped blocks, swap their positions, and place them back with the correct orientations. Move the right T-shaped block first.. Official eval layout set 0; inspected pilot seeds, not held-out. 'Left' is the robot's left in the head camera (world -x). Solver is an explicit state fixture, not a robot policy. No annotation production required."
+        "notes": "Official eval layout set 0; inspected pilot seeds, not held-out. 'Left' is the robot's left in the head camera (world -x). Solver is an explicit state fixture, not a robot policy. No annotation production required."
       },
       {
         "entry_id": "robodojo-spatial-make-toast-a",
@@ -10744,7 +10744,7 @@
           26,
           27
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Pick up the two slices of bread at the left end of the bread shelf, place them into the toaster, and press the lever down.",
         "counterfactual_group": "robodojo-spatial-make-toast",
         "reference_plan": [
           {
@@ -10772,7 +10772,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Pick up the two slices of bread at the left end of the bread shelf, place them into the toaster, and press the lever down.. Official eval layout set 0; inspected pilot seeds, not held-out. 'Left' is the robot's left in the head camera (world -x). Solver is an explicit state fixture, not a robot policy. No annotation production required.",
+        "notes": "Official eval layout set 0; inspected pilot seeds, not held-out. 'Left' is the robot's left in the head camera (world -x). Solver is an explicit state fixture, not a robot policy. No annotation production required.",
         "eval_seeds": [
           0,
           1,
@@ -10822,7 +10822,7 @@
           0,
           1
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Pick up the two slices of bread at the right end of the bread shelf, place them into the toaster, and press the lever down.",
         "counterfactual_group": "robodojo-spatial-make-toast",
         "reference_plan": [
           {
@@ -10850,7 +10850,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Pick up the two slices of bread at the right end of the bread shelf, place them into the toaster, and press the lever down.. Official eval layout set 0; inspected pilot seeds, not held-out. 'Left' is the robot's left in the head camera (world -x). Solver is an explicit state fixture, not a robot policy. No annotation production required."
+        "notes": "Official eval layout set 0; inspected pilot seeds, not held-out. 'Left' is the robot's left in the head camera (world -x). Solver is an explicit state fixture, not a robot policy. No annotation production required."
       }
     ]
   }

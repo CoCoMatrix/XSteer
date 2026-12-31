@@ -1,7 +1,7 @@
-# Zero-WAM training
+# Zero-WAM training and evaluation
 
-This source package contains one training implementation per benchmark and a shared
-model core. Each benchmark has one shell entry point and a resource template.
+This source package contains one training and one evaluation implementation per benchmark,
+sharing one model core. Training uses one shell entry point and a resource template per benchmark.
 The resume adapters require an existing training state.
 
 | Benchmark | Mode | PPU layout | Training code |
@@ -12,7 +12,24 @@ The resume adapters require an existing training state.
 | [RoboCasa365](benchmarks/robocasa365/README.md) | Train on 300 tasks | 3 x 8 | [job.py](benchmarks/robocasa365/code/job.py) |
 | [RoboCasa GR1](benchmarks/robocasa_gr1/README.md) | Train on 24 tasks | 5 x 16 | [job.py](benchmarks/robocasa_gr1/code/job.py) |
 
-## Setup
+## Evaluation
+
+See the [evaluation guide](evaluation/README.md) and the [entry point index](eval_entrypoints.json).
+Each adapter provides plan, run and summary commands on the XSteer policy loop of this repository.
+Export the track to evaluate from `suites/<platform>/v1.0.json` with `python -m evaluation.export_suite`.
+Imitate entries carry the Instruct track's instruction; the runner rejects the generic prompt.
+
+| Benchmark | Attention window | Frames per chunk | Controls per frame | Entry point |
+| --- | ---: | ---: | ---: | --- |
+| [LIBERO](benchmarks/libero/eval/README.md) | 64 | 1 | 4 | [run.py](benchmarks/libero/eval/run.py) |
+| [RoboTwin](benchmarks/robotwin/eval/README.md) | 64 | 2 | 16 | [run.py](benchmarks/robotwin/eval/run.py) |
+| [RoboDojo](benchmarks/robodojo/eval/README.md) | 64 | 1 | 4 | [run.py](benchmarks/robodojo/eval/run.py) |
+| [RoboCasa365](benchmarks/robocasa365/eval/README.md) | 16 | 1 | 4 | [run.py](benchmarks/robocasa365/eval/run.py) |
+| [RoboCasa GR1](benchmarks/robocasa_gr1/eval/README.md) | 64 | 2 | 4 | [run.py](benchmarks/robocasa_gr1/eval/run.py) |
+
+RoboTwin resets each episode from its seed, as in the public suites.
+
+## Training setup
 
 1. Read entrypoints.json and the benchmark README. Make a private copy of the templates outside this package. Replace all placeholders before use. Use absolute paths.
 2. Set PACKAGE to the full package directory in the command. Set RUN to an isolated writable directory. For continuation runs, prepare a copy of the verified parent state there. Never point RUN at the source package.

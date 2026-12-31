@@ -19,7 +19,7 @@ them on the benchmark.
 | π0.5 (OpenPI JAX) trained with subtask text, task text + canvas, or task text only | Instruct | [methods/pi05_openpi](src/xsteer_learn/methods/pi05_openpi/README.md), [policies/pi05_openpi](policies/pi05_openpi) |
 | Planner (S2, a VLM) + executor (S1: LingBot-VA or OpenWAM) | Instruct | [methods/planexec](src/xsteer_learn/methods/planexec/README.md), [policies/planexec_s1](policies/planexec_s1), [policies/planexec_s2](policies/planexec_s2) |
 | SimpleICL (demo video in context, Wan2.2 video + action experts) fine-tuned per platform | Imitate, Instruct | [methods/simpleicl](src/xsteer_learn/methods/simpleicl/README.md), [policies/simpleicl](policies/simpleicl) |
-| [Zero-WAM](https://github.com/robbyant-research/Zero-WAM) training: the model core (Apache-2.0, upstream notices kept) and one training adapter per platform | Instruct | [methods/zero_wam](src/xsteer_learn/methods/zero_wam/README.md) |
+| [Zero-WAM](https://github.com/robbyant-research/Zero-WAM) training and evaluation: the model core (Apache-2.0, upstream notices kept) and one training and one evaluation adapter per platform | Imitate | [methods/zero_wam](src/xsteer_learn/methods/zero_wam/README.md) |
 | Public π0.5 (LeRobot) and VPP2 baselines | Instruct | [policies/](policies/README.md) |
 | Iterate adapters: frozen policies given their own past failures | Iterate | [docs/iterate.md](docs/iterate.md) |
 | Real-robot example: π0.5 on a dual-arm Piper, from recorded data to closed-loop control | — | [examples/real_robot](examples/real_robot/README.md) |

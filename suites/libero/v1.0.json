@@ -4385,7 +4385,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Put the alphabet soup in the basket, then put the butter in the basket.",
         "counterfactual_group": "xsteer_composition_001",
         "reference_plan": [
           {
@@ -4414,7 +4414,7 @@
           "xsteer_composition_001"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Put the alphabet soup in the basket, then put the butter in the basket.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -4465,7 +4465,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Put the butter in the basket, then put the alphabet soup in the basket.",
         "counterfactual_group": "xsteer_composition_001",
         "reference_plan": [
           {
@@ -4494,7 +4494,7 @@
           "xsteer_composition_001"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Put the butter in the basket, then put the alphabet soup in the basket."
+        "notes": ""
       },
       {
         "entry_id": "libero-composition-003-a",
@@ -4517,7 +4517,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Put the cream cheese in the middle of the black bowl (within about 3 cm of the bowl's center), then pull the middle drawer all the way open (at least 14 cm).",
         "counterfactual_group": "xsteer_composition_003",
         "reference_plan": [
           {
@@ -4545,7 +4545,7 @@
           "xsteer_composition_003"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Put the cream cheese in the middle of the black bowl (within about 3 cm of the bowl's center), then pull the middle drawer all the way open (at least 14 cm).",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -4596,7 +4596,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Pull the middle drawer all the way open (at least 14 cm), then put the cream cheese in the middle of the black bowl (within about 3 cm of the bowl's center).",
         "counterfactual_group": "xsteer_composition_003",
         "reference_plan": [
           {
@@ -4624,7 +4624,7 @@
           "xsteer_composition_003"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Pull the middle drawer all the way open (at least 14 cm), then put the cream cheese in the middle of the black bowl (within about 3 cm of the bowl's center)."
+        "notes": ""
       },
       {
         "entry_id": "libero-composition-006-a",
@@ -4647,7 +4647,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Pull the middle drawer all the way open (at least 14 cm), then lay the wine bottle on the upper slanted shelf of the wine rack with its neck pointing up the slope.",
         "counterfactual_group": "xsteer_composition_006",
         "reference_plan": [
           {
@@ -4675,7 +4675,7 @@
           "xsteer_composition_006"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Pull the middle drawer all the way open (at least 14 cm), then lay the wine bottle on the upper slanted shelf of the wine rack with its neck pointing up the slope.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -4726,7 +4726,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Lay the wine bottle on the upper slanted shelf of the wine rack with its neck pointing up the slope, then pull the middle drawer all the way open (at least 14 cm).",
         "counterfactual_group": "xsteer_composition_006",
         "reference_plan": [
           {
@@ -4754,7 +4754,7 @@
           "xsteer_composition_006"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Lay the wine bottle on the upper slanted shelf of the wine rack with its neck pointing up the slope, then pull the middle drawer all the way open (at least 14 cm)."
+        "notes": ""
       },
       {
         "entry_id": "libero-composition-009-a",
@@ -4777,7 +4777,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Lay the wine bottle on the upper slanted shelf of the wine rack with its neck pointing up the slope, then switch on the stove.",
         "counterfactual_group": "xsteer_composition_009",
         "reference_plan": [
           {
@@ -4805,7 +4805,7 @@
           "xsteer_composition_009"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Lay the wine bottle on the upper slanted shelf of the wine rack with its neck pointing up the slope, then switch on the stove.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -4856,7 +4856,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Put the black bowl on the plate, centered on it (its center within about 3 cm of the plate's center), then pull the middle drawer all the way open (at least 14 cm).",
         "counterfactual_group": "xsteer_composition_009",
         "reference_plan": [
           {
@@ -4884,7 +4884,7 @@
           "xsteer_composition_009"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Put the black bowl on the plate, centered on it (its center within about 3 cm of the plate's center), then pull the middle drawer all the way open (at least 14 cm)."
+        "notes": ""
       },
       {
         "entry_id": "libero-composition-010-a",
@@ -4907,7 +4907,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Put the black bowl on the plate, centered on it (its center within about 3 cm of the plate's center), then put the cream cheese in the middle of the black bowl (within about 3 cm of the bowl's center).",
         "counterfactual_group": "xsteer_composition_010",
         "reference_plan": [
           {
@@ -4936,7 +4936,7 @@
           "xsteer_composition_010"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Put the black bowl on the plate, centered on it (its center within about 3 cm of the plate's center), then put the cream cheese in the middle of the black bowl (within about 3 cm of the bowl's center).",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -4987,7 +4987,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Lay the wine bottle on the upper slanted shelf of the wine rack with its neck pointing up the slope, then put the cream cheese in the middle of the black bowl (within about 3 cm of the bowl's center).",
         "counterfactual_group": "xsteer_composition_010",
         "reference_plan": [
           {
@@ -5016,7 +5016,7 @@
           "xsteer_composition_010"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Lay the wine bottle on the upper slanted shelf of the wine rack with its neck pointing up the slope, then put the cream cheese in the middle of the black bowl (within about 3 cm of the bowl's center)."
+        "notes": ""
       },
       {
         "entry_id": "libero-composition-011-a",
@@ -5039,7 +5039,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Push the plate straight out from the stove toward the far edge of the table until the plate's center is about 36 cm in front of the stove's center and in line with it (within about 4 cm), then lay the wine bottle on the upper slanted shelf of the wine rack with its neck pointing up the slope.",
         "counterfactual_group": "xsteer_composition_011",
         "reference_plan": [
           {
@@ -5068,7 +5068,7 @@
           "xsteer_composition_011"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Push the plate straight out from the stove toward the far edge of the table until the plate's center is about 36 cm in front of the stove's center and in line with it (within about 4 cm), then lay the wine bottle on the upper slanted shelf of the wine rack with its neck pointing up the slope.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -5119,7 +5119,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Switch on the stove, then pull the middle drawer all the way open (at least 14 cm).",
         "counterfactual_group": "xsteer_composition_011",
         "reference_plan": [
           {
@@ -5146,7 +5146,7 @@
           "xsteer_composition_011"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Switch on the stove, then pull the middle drawer all the way open (at least 14 cm)."
+        "notes": ""
       },
       {
         "entry_id": "libero-motion-001-a",
@@ -5170,7 +5170,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Grip the positive y rim below the overhang, draw it clear, and place the black bowl on the plate, centered on it (its center within about 3 cm of the plate's center).",
         "reference_plan": [
           {
             "subtask": "On akita black bowl 1 plate 1",
@@ -5190,7 +5190,7 @@
           "xsteer_motion_001"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Grip the positive y rim below the overhang, draw it clear, and place the black bowl on the plate, centered on it (its center within about 3 cm of the plate's center).",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -5242,7 +5242,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Place the alphabet soup in the basket using a collision-free detour past the divider.",
         "reference_plan": [
           {
             "subtask": "In alphabet soup 1 basket 1 contain region",
@@ -5262,7 +5262,7 @@
           "xsteer_motion_005"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Place the alphabet soup in the basket using a collision-free detour past the divider.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -5314,7 +5314,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Place the tomato sauce in the basket using a collision-free detour past the divider.",
         "reference_plan": [
           {
             "subtask": "In tomato sauce 1 basket 1 contain region",
@@ -5334,7 +5334,7 @@
           "xsteer_motion_006"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Place the tomato sauce in the basket using a collision-free detour past the divider.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -5386,7 +5386,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Place the white mug on the plate, centered on it (its center within about 3 cm of the plate's center), using a collision-free detour past the divider.",
         "reference_plan": [
           {
             "subtask": "On porcelain mug 1 plate 1",
@@ -5406,7 +5406,7 @@
           "xsteer_motion_008"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Place the white mug on the plate, centered on it (its center within about 3 cm of the plate's center), using a collision-free detour past the divider.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -5458,7 +5458,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Place the black bowl on the stove using a collision-free detour past the divider.",
         "reference_plan": [
           {
             "subtask": "On akita black bowl 1 flat stove 1 cook region",
@@ -5478,7 +5478,7 @@
           "xsteer_motion_009"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Place the black bowl on the stove using a collision-free detour past the divider.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -5530,7 +5530,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Place the book in the back compartment of the caddy using a collision-free detour past the divider.",
         "reference_plan": [
           {
             "subtask": "In black book 1 desk caddy 1 back contain region",
@@ -5550,7 +5550,7 @@
           "xsteer_motion_010"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Place the book in the back compartment of the caddy using a collision-free detour past the divider.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -5601,7 +5601,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Place the cream cheese box on the top of the cabinet.",
         "reference_plan": [
           {
             "subtask": "On cream cheese 1 wooden cabinet 1 top side",
@@ -5621,7 +5621,7 @@
           "xsteer_rebind_001"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Place the cream cheese box on the top of the cabinet.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -5672,7 +5672,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Stand the wine bottle upright on the plate, centered on it (its center within about 3 cm of the plate's center).",
         "counterfactual_group": "xsteer_rebind_002",
         "reference_plan": [
           {
@@ -5693,7 +5693,7 @@
           "xsteer_rebind_002"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Stand the wine bottle upright on the plate, centered on it (its center within about 3 cm of the plate's center).",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -5744,7 +5744,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Place the wine bottle on the stove.",
         "counterfactual_group": "xsteer_rebind_002",
         "reference_plan": [
           {
@@ -5765,7 +5765,7 @@
           "xsteer_rebind_002"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Place the wine bottle on the stove."
+        "notes": ""
       },
       {
         "entry_id": "libero-rebind-005-a",
@@ -5788,7 +5788,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Place the wine bottle in the bottom drawer.",
         "counterfactual_group": "xsteer_rebind_005",
         "reference_plan": [
           {
@@ -5809,7 +5809,7 @@
           "xsteer_rebind_005"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Place the wine bottle in the bottom drawer.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -5860,7 +5860,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Lay the wine bottle on the upper slanted shelf of the wine rack with its neck pointing up the slope.",
         "counterfactual_group": "xsteer_rebind_005",
         "reference_plan": [
           {
@@ -5881,7 +5881,7 @@
           "xsteer_rebind_005"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Lay the wine bottle on the upper slanted shelf of the wine rack with its neck pointing up the slope."
+        "notes": ""
       },
       {
         "entry_id": "libero-rebind-012-a",
@@ -5904,7 +5904,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Place the white mug on the plate on the robot's right-hand side and the yellow and white mug on the plate on the robot's left-hand side, each mug centered on its plate (within about 3 cm of the plate's center), in either order.",
         "counterfactual_group": "xsteer_rebind_012",
         "reference_plan": [
           {
@@ -5933,7 +5933,7 @@
           "xsteer_rebind_012"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Place the white mug on the plate on the robot's right-hand side and the yellow and white mug on the plate on the robot's left-hand side, each mug centered on its plate (within about 3 cm of the plate's center), in either order.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -5984,7 +5984,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Place the white mug on the plate on the robot's left-hand side and the yellow and white mug on the plate on the robot's right-hand side, each mug centered on its plate (within about 3 cm of the plate's center), in either order.",
         "counterfactual_group": "xsteer_rebind_012",
         "reference_plan": [
           {
@@ -6013,7 +6013,7 @@
           "xsteer_rebind_012"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Place the white mug on the plate on the robot's left-hand side and the yellow and white mug on the plate on the robot's right-hand side, each mug centered on its plate (within about 3 cm of the plate's center), in either order."
+        "notes": ""
       },
       {
         "entry_id": "libero-spatial-001-left",
@@ -6036,7 +6036,7 @@
           502,
           503
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Place the left black bowl on the plate, centered on it (its center within about 3 cm of the plate's center); left and right refer to the initial agentview image.",
         "counterfactual_group": "libero-spatial-001",
         "reference_plan": [
           {
@@ -6055,7 +6055,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Place the left black bowl on the plate, centered on it (its center within about 3 cm of the plate's center); left and right refer to the initial agentview image.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -6106,7 +6106,7 @@
           502,
           503
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Place the right black bowl on the plate, centered on it (its center within about 3 cm of the plate's center); left and right refer to the initial agentview image.",
         "counterfactual_group": "libero-spatial-001",
         "reference_plan": [
           {
@@ -6125,7 +6125,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Place the right black bowl on the plate, centered on it (its center within about 3 cm of the plate's center); left and right refer to the initial agentview image."
+        "notes": ""
       },
       {
         "entry_id": "libero-spatial-001-a",
@@ -6148,7 +6148,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Place the black bowl in the middle of the table, the one nearer the wooden cabinet, on the plate, centered on it (its center within about 3 cm of the plate's center).",
         "counterfactual_group": "xsteer_spatial_001",
         "reference_plan": [
           {
@@ -6169,7 +6169,7 @@
           "xsteer_spatial_001"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Place the black bowl in the middle of the table, the one nearer the wooden cabinet, on the plate, centered on it (its center within about 3 cm of the plate's center).",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -6220,7 +6220,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Place the black bowl beside the plate, the one farther from the wooden cabinet, on the plate, centered on it (its center within about 3 cm of the plate's center).",
         "counterfactual_group": "xsteer_spatial_001",
         "reference_plan": [
           {
@@ -6241,7 +6241,7 @@
           "xsteer_spatial_001"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Place the black bowl beside the plate, the one farther from the wooden cabinet, on the plate, centered on it (its center within about 3 cm of the plate's center)."
+        "notes": ""
       },
       {
         "entry_id": "libero-spatial-003-a",
@@ -6264,7 +6264,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Place the black bowl nearer to the robot base on the plate, centered on it (its center within about 3 cm of the plate's center).",
         "counterfactual_group": "xsteer_spatial_003",
         "reference_plan": [
           {
@@ -6285,7 +6285,7 @@
           "xsteer_spatial_003"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Place the black bowl nearer to the robot base on the plate, centered on it (its center within about 3 cm of the plate's center).",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -6336,7 +6336,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Place the black bowl farther from the robot base on the plate, centered on it (its center within about 3 cm of the plate's center).",
         "counterfactual_group": "xsteer_spatial_003",
         "reference_plan": [
           {
@@ -6357,7 +6357,7 @@
           "xsteer_spatial_003"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Place the black bowl farther from the robot base on the plate, centered on it (its center within about 3 cm of the plate's center)."
+        "notes": ""
       },
       {
         "entry_id": "libero-spatial-004-a",
@@ -6380,7 +6380,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Place the cream cheese box nearer to the robot base in the basket.",
         "counterfactual_group": "xsteer_spatial_004",
         "reference_plan": [
           {
@@ -6401,7 +6401,7 @@
           "xsteer_spatial_004"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Place the cream cheese box nearer to the robot base in the basket.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -6452,7 +6452,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Place the cream cheese box farther from the robot base in the basket.",
         "counterfactual_group": "xsteer_spatial_004",
         "reference_plan": [
           {
@@ -6473,7 +6473,7 @@
           "xsteer_spatial_004"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Place the cream cheese box farther from the robot base in the basket."
+        "notes": ""
       },
       {
         "entry_id": "libero-spatial-006-a",
@@ -6496,7 +6496,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Place the white mug on the robot's right-hand side on the plate on the same side, centered on it (its center within about 3 cm of the plate's center).",
         "counterfactual_group": "xsteer_spatial_006",
         "reference_plan": [
           {
@@ -6517,7 +6517,7 @@
           "xsteer_spatial_006"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Place the white mug on the robot's right-hand side on the plate on the same side, centered on it (its center within about 3 cm of the plate's center).",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -6568,7 +6568,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Place the white mug on the robot's left-hand side on the plate on the robot's right-hand side, past the red mug, centered on it (its center within about 3 cm of the plate's center).",
         "counterfactual_group": "xsteer_spatial_006",
         "reference_plan": [
           {
@@ -6589,7 +6589,7 @@
           "xsteer_spatial_006"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Place the white mug on the robot's left-hand side on the plate on the robot's right-hand side, past the red mug, centered on it (its center within about 3 cm of the plate's center)."
+        "notes": ""
       },
       {
         "entry_id": "libero-spatial-013-a",
@@ -6612,7 +6612,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Place the cream cheese box flat on the open table straight out from the stove toward the far edge of the table, in line with the stove's center (within about 1 cm sideways), with its center about 34 cm in front of the stove's center (within about 2 cm).",
         "counterfactual_group": "xsteer_spatial_013",
         "reference_plan": [
           {
@@ -6633,7 +6633,7 @@
           "xsteer_spatial_013"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Place the cream cheese box flat on the open table straight out from the stove toward the far edge of the table, in line with the stove's center (within about 1 cm sideways), with its center about 34 cm in front of the stove's center (within about 2 cm).",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -6684,7 +6684,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Place the cream cheese box flat on the open table straight out from the stove toward the far edge of the table, in line with the stove's center (within about 1 cm sideways), with its center about 38 cm in front of the stove's center (within about 2 cm).",
         "counterfactual_group": "xsteer_spatial_013",
         "reference_plan": [
           {
@@ -6705,7 +6705,7 @@
           "xsteer_spatial_013"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Place the cream cheese box flat on the open table straight out from the stove toward the far edge of the table, in line with the stove's center (within about 1 cm sideways), with its center about 38 cm in front of the stove's center (within about 2 cm)."
+        "notes": ""
       },
       {
         "entry_id": "libero-spatial-016-a",
@@ -6728,7 +6728,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Place the cookies flat on the table beside the plate on the wooden cabinet side, level with the plate's center, with the cookies' center about 9.5 cm from the plate's center (within about 1 cm).",
         "counterfactual_group": "xsteer_spatial_016",
         "reference_plan": [
           {
@@ -6749,7 +6749,7 @@
           "xsteer_spatial_016"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Place the cookies flat on the table beside the plate on the wooden cabinet side, level with the plate's center, with the cookies' center about 9.5 cm from the plate's center (within about 1 cm).",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -6800,7 +6800,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Place the cookies flat on the table on the robot's center line (within about 1 cm sideways), with their center about 13 cm closer to the robot than the plate's center (within about 2 cm).",
         "counterfactual_group": "xsteer_spatial_016",
         "reference_plan": [
           {
@@ -6821,7 +6821,7 @@
           "xsteer_spatial_016"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Place the cookies flat on the table on the robot's center line (within about 1 cm sideways), with their center about 13 cm closer to the robot than the plate's center (within about 2 cm)."
+        "notes": ""
       }
     ],
     "imitate_human": [
@@ -6846,7 +6846,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Put the alphabet soup in the basket, then put the butter in the basket.",
         "counterfactual_group": "xsteer_composition_001",
         "reference_plan": [
           {
@@ -6875,7 +6875,7 @@
           "xsteer_composition_001"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Put the alphabet soup in the basket, then put the butter in the basket.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -6926,7 +6926,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Put the butter in the basket, then put the alphabet soup in the basket.",
         "counterfactual_group": "xsteer_composition_001",
         "reference_plan": [
           {
@@ -6955,7 +6955,7 @@
           "xsteer_composition_001"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Put the butter in the basket, then put the alphabet soup in the basket."
+        "notes": ""
       },
       {
         "entry_id": "libero-composition-003-a",
@@ -6978,7 +6978,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Put the cream cheese in the middle of the black bowl (within about 3 cm of the bowl's center), then pull the middle drawer all the way open (at least 14 cm).",
         "counterfactual_group": "xsteer_composition_003",
         "reference_plan": [
           {
@@ -7006,7 +7006,7 @@
           "xsteer_composition_003"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Put the cream cheese in the middle of the black bowl (within about 3 cm of the bowl's center), then pull the middle drawer all the way open (at least 14 cm).",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -7057,7 +7057,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Pull the middle drawer all the way open (at least 14 cm), then put the cream cheese in the middle of the black bowl (within about 3 cm of the bowl's center).",
         "counterfactual_group": "xsteer_composition_003",
         "reference_plan": [
           {
@@ -7085,7 +7085,7 @@
           "xsteer_composition_003"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Pull the middle drawer all the way open (at least 14 cm), then put the cream cheese in the middle of the black bowl (within about 3 cm of the bowl's center)."
+        "notes": ""
       },
       {
         "entry_id": "libero-composition-006-a",
@@ -7108,7 +7108,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Pull the middle drawer all the way open (at least 14 cm), then lay the wine bottle on the upper slanted shelf of the wine rack with its neck pointing up the slope.",
         "counterfactual_group": "xsteer_composition_006",
         "reference_plan": [
           {
@@ -7136,7 +7136,7 @@
           "xsteer_composition_006"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Pull the middle drawer all the way open (at least 14 cm), then lay the wine bottle on the upper slanted shelf of the wine rack with its neck pointing up the slope.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -7187,7 +7187,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Lay the wine bottle on the upper slanted shelf of the wine rack with its neck pointing up the slope, then pull the middle drawer all the way open (at least 14 cm).",
         "counterfactual_group": "xsteer_composition_006",
         "reference_plan": [
           {
@@ -7215,7 +7215,7 @@
           "xsteer_composition_006"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Lay the wine bottle on the upper slanted shelf of the wine rack with its neck pointing up the slope, then pull the middle drawer all the way open (at least 14 cm)."
+        "notes": ""
       },
       {
         "entry_id": "libero-composition-009-a",
@@ -7238,7 +7238,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Lay the wine bottle on the upper slanted shelf of the wine rack with its neck pointing up the slope, then switch on the stove.",
         "counterfactual_group": "xsteer_composition_009",
         "reference_plan": [
           {
@@ -7266,7 +7266,7 @@
           "xsteer_composition_009"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Lay the wine bottle on the upper slanted shelf of the wine rack with its neck pointing up the slope, then switch on the stove.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -7317,7 +7317,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Put the black bowl on the plate, centered on it (its center within about 3 cm of the plate's center), then pull the middle drawer all the way open (at least 14 cm).",
         "counterfactual_group": "xsteer_composition_009",
         "reference_plan": [
           {
@@ -7345,7 +7345,7 @@
           "xsteer_composition_009"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Put the black bowl on the plate, centered on it (its center within about 3 cm of the plate's center), then pull the middle drawer all the way open (at least 14 cm)."
+        "notes": ""
       },
       {
         "entry_id": "libero-composition-010-a",
@@ -7368,7 +7368,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Put the black bowl on the plate, centered on it (its center within about 3 cm of the plate's center), then put the cream cheese in the middle of the black bowl (within about 3 cm of the bowl's center).",
         "counterfactual_group": "xsteer_composition_010",
         "reference_plan": [
           {
@@ -7397,7 +7397,7 @@
           "xsteer_composition_010"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Put the black bowl on the plate, centered on it (its center within about 3 cm of the plate's center), then put the cream cheese in the middle of the black bowl (within about 3 cm of the bowl's center).",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -7448,7 +7448,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Lay the wine bottle on the upper slanted shelf of the wine rack with its neck pointing up the slope, then put the cream cheese in the middle of the black bowl (within about 3 cm of the bowl's center).",
         "counterfactual_group": "xsteer_composition_010",
         "reference_plan": [
           {
@@ -7477,7 +7477,7 @@
           "xsteer_composition_010"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Lay the wine bottle on the upper slanted shelf of the wine rack with its neck pointing up the slope, then put the cream cheese in the middle of the black bowl (within about 3 cm of the bowl's center)."
+        "notes": ""
       },
       {
         "entry_id": "libero-composition-011-a",
@@ -7500,7 +7500,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Push the plate straight out from the stove toward the far edge of the table until the plate's center is about 36 cm in front of the stove's center and in line with it (within about 4 cm), then lay the wine bottle on the upper slanted shelf of the wine rack with its neck pointing up the slope.",
         "counterfactual_group": "xsteer_composition_011",
         "reference_plan": [
           {
@@ -7529,7 +7529,7 @@
           "xsteer_composition_011"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Push the plate straight out from the stove toward the far edge of the table until the plate's center is about 36 cm in front of the stove's center and in line with it (within about 4 cm), then lay the wine bottle on the upper slanted shelf of the wine rack with its neck pointing up the slope.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -7580,7 +7580,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Switch on the stove, then pull the middle drawer all the way open (at least 14 cm).",
         "counterfactual_group": "xsteer_composition_011",
         "reference_plan": [
           {
@@ -7607,7 +7607,7 @@
           "xsteer_composition_011"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Switch on the stove, then pull the middle drawer all the way open (at least 14 cm)."
+        "notes": ""
       },
       {
         "entry_id": "libero-motion-001-a",
@@ -7631,7 +7631,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Grip the positive y rim below the overhang, draw it clear, and place the black bowl on the plate, centered on it (its center within about 3 cm of the plate's center).",
         "reference_plan": [
           {
             "subtask": "On akita black bowl 1 plate 1",
@@ -7651,7 +7651,7 @@
           "xsteer_motion_001"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Grip the positive y rim below the overhang, draw it clear, and place the black bowl on the plate, centered on it (its center within about 3 cm of the plate's center).",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -7703,7 +7703,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Place the alphabet soup in the basket using a collision-free detour past the divider.",
         "reference_plan": [
           {
             "subtask": "In alphabet soup 1 basket 1 contain region",
@@ -7723,7 +7723,7 @@
           "xsteer_motion_005"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Place the alphabet soup in the basket using a collision-free detour past the divider.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -7775,7 +7775,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Place the tomato sauce in the basket using a collision-free detour past the divider.",
         "reference_plan": [
           {
             "subtask": "In tomato sauce 1 basket 1 contain region",
@@ -7795,7 +7795,7 @@
           "xsteer_motion_006"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Place the tomato sauce in the basket using a collision-free detour past the divider.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -7847,7 +7847,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Place the white mug on the plate, centered on it (its center within about 3 cm of the plate's center), using a collision-free detour past the divider.",
         "reference_plan": [
           {
             "subtask": "On porcelain mug 1 plate 1",
@@ -7867,7 +7867,7 @@
           "xsteer_motion_008"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Place the white mug on the plate, centered on it (its center within about 3 cm of the plate's center), using a collision-free detour past the divider.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -7919,7 +7919,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Place the black bowl on the stove using a collision-free detour past the divider.",
         "reference_plan": [
           {
             "subtask": "On akita black bowl 1 flat stove 1 cook region",
@@ -7939,7 +7939,7 @@
           "xsteer_motion_009"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Place the black bowl on the stove using a collision-free detour past the divider.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -7991,7 +7991,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Place the book in the back compartment of the caddy using a collision-free detour past the divider.",
         "reference_plan": [
           {
             "subtask": "In black book 1 desk caddy 1 back contain region",
@@ -8011,7 +8011,7 @@
           "xsteer_motion_010"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Place the book in the back compartment of the caddy using a collision-free detour past the divider.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -8062,7 +8062,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Place the cream cheese box on the top of the cabinet.",
         "reference_plan": [
           {
             "subtask": "On cream cheese 1 wooden cabinet 1 top side",
@@ -8082,7 +8082,7 @@
           "xsteer_rebind_001"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Place the cream cheese box on the top of the cabinet.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -8133,7 +8133,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Stand the wine bottle upright on the plate, centered on it (its center within about 3 cm of the plate's center).",
         "counterfactual_group": "xsteer_rebind_002",
         "reference_plan": [
           {
@@ -8154,7 +8154,7 @@
           "xsteer_rebind_002"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Stand the wine bottle upright on the plate, centered on it (its center within about 3 cm of the plate's center).",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -8205,7 +8205,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Place the wine bottle on the stove.",
         "counterfactual_group": "xsteer_rebind_002",
         "reference_plan": [
           {
@@ -8226,7 +8226,7 @@
           "xsteer_rebind_002"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Place the wine bottle on the stove."
+        "notes": ""
       },
       {
         "entry_id": "libero-rebind-005-a",
@@ -8249,7 +8249,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Place the wine bottle in the bottom drawer.",
         "counterfactual_group": "xsteer_rebind_005",
         "reference_plan": [
           {
@@ -8270,7 +8270,7 @@
           "xsteer_rebind_005"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Place the wine bottle in the bottom drawer.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -8321,7 +8321,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Lay the wine bottle on the upper slanted shelf of the wine rack with its neck pointing up the slope.",
         "counterfactual_group": "xsteer_rebind_005",
         "reference_plan": [
           {
@@ -8342,7 +8342,7 @@
           "xsteer_rebind_005"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Lay the wine bottle on the upper slanted shelf of the wine rack with its neck pointing up the slope."
+        "notes": ""
       },
       {
         "entry_id": "libero-rebind-012-a",
@@ -8365,7 +8365,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Place the white mug on the plate on the robot's right-hand side and the yellow and white mug on the plate on the robot's left-hand side, each mug centered on its plate (within about 3 cm of the plate's center), in either order.",
         "counterfactual_group": "xsteer_rebind_012",
         "reference_plan": [
           {
@@ -8394,7 +8394,7 @@
           "xsteer_rebind_012"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Place the white mug on the plate on the robot's right-hand side and the yellow and white mug on the plate on the robot's left-hand side, each mug centered on its plate (within about 3 cm of the plate's center), in either order.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -8445,7 +8445,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Place the white mug on the plate on the robot's left-hand side and the yellow and white mug on the plate on the robot's right-hand side, each mug centered on its plate (within about 3 cm of the plate's center), in either order.",
         "counterfactual_group": "xsteer_rebind_012",
         "reference_plan": [
           {
@@ -8474,7 +8474,7 @@
           "xsteer_rebind_012"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Place the white mug on the plate on the robot's left-hand side and the yellow and white mug on the plate on the robot's right-hand side, each mug centered on its plate (within about 3 cm of the plate's center), in either order."
+        "notes": ""
       },
       {
         "entry_id": "libero-spatial-001-left",
@@ -8497,7 +8497,7 @@
           502,
           503
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Place the left black bowl on the plate, centered on it (its center within about 3 cm of the plate's center); left and right refer to the initial agentview image.",
         "counterfactual_group": "libero-spatial-001",
         "reference_plan": [
           {
@@ -8516,7 +8516,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Place the left black bowl on the plate, centered on it (its center within about 3 cm of the plate's center); left and right refer to the initial agentview image.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -8567,7 +8567,7 @@
           502,
           503
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Place the right black bowl on the plate, centered on it (its center within about 3 cm of the plate's center); left and right refer to the initial agentview image.",
         "counterfactual_group": "libero-spatial-001",
         "reference_plan": [
           {
@@ -8586,7 +8586,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Place the right black bowl on the plate, centered on it (its center within about 3 cm of the plate's center); left and right refer to the initial agentview image."
+        "notes": ""
       },
       {
         "entry_id": "libero-spatial-001-a",
@@ -8609,7 +8609,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Place the black bowl in the middle of the table, the one nearer the wooden cabinet, on the plate, centered on it (its center within about 3 cm of the plate's center).",
         "counterfactual_group": "xsteer_spatial_001",
         "reference_plan": [
           {
@@ -8630,7 +8630,7 @@
           "xsteer_spatial_001"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Place the black bowl in the middle of the table, the one nearer the wooden cabinet, on the plate, centered on it (its center within about 3 cm of the plate's center).",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -8681,7 +8681,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Place the black bowl beside the plate, the one farther from the wooden cabinet, on the plate, centered on it (its center within about 3 cm of the plate's center).",
         "counterfactual_group": "xsteer_spatial_001",
         "reference_plan": [
           {
@@ -8702,7 +8702,7 @@
           "xsteer_spatial_001"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Place the black bowl beside the plate, the one farther from the wooden cabinet, on the plate, centered on it (its center within about 3 cm of the plate's center)."
+        "notes": ""
       },
       {
         "entry_id": "libero-spatial-003-a",
@@ -8725,7 +8725,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Place the black bowl nearer to the robot base on the plate, centered on it (its center within about 3 cm of the plate's center).",
         "counterfactual_group": "xsteer_spatial_003",
         "reference_plan": [
           {
@@ -8746,7 +8746,7 @@
           "xsteer_spatial_003"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Place the black bowl nearer to the robot base on the plate, centered on it (its center within about 3 cm of the plate's center).",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -8797,7 +8797,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Place the black bowl farther from the robot base on the plate, centered on it (its center within about 3 cm of the plate's center).",
         "counterfactual_group": "xsteer_spatial_003",
         "reference_plan": [
           {
@@ -8818,7 +8818,7 @@
           "xsteer_spatial_003"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Place the black bowl farther from the robot base on the plate, centered on it (its center within about 3 cm of the plate's center)."
+        "notes": ""
       },
       {
         "entry_id": "libero-spatial-004-a",
@@ -8841,7 +8841,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Place the cream cheese box nearer to the robot base in the basket.",
         "counterfactual_group": "xsteer_spatial_004",
         "reference_plan": [
           {
@@ -8862,7 +8862,7 @@
           "xsteer_spatial_004"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Place the cream cheese box nearer to the robot base in the basket.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -8913,7 +8913,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Place the cream cheese box farther from the robot base in the basket.",
         "counterfactual_group": "xsteer_spatial_004",
         "reference_plan": [
           {
@@ -8934,7 +8934,7 @@
           "xsteer_spatial_004"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Place the cream cheese box farther from the robot base in the basket."
+        "notes": ""
       },
       {
         "entry_id": "libero-spatial-006-a",
@@ -8957,7 +8957,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Place the white mug on the robot's right-hand side on the plate on the same side, centered on it (its center within about 3 cm of the plate's center).",
         "counterfactual_group": "xsteer_spatial_006",
         "reference_plan": [
           {
@@ -8978,7 +8978,7 @@
           "xsteer_spatial_006"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Place the white mug on the robot's right-hand side on the plate on the same side, centered on it (its center within about 3 cm of the plate's center).",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -9029,7 +9029,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Place the white mug on the robot's left-hand side on the plate on the robot's right-hand side, past the red mug, centered on it (its center within about 3 cm of the plate's center).",
         "counterfactual_group": "xsteer_spatial_006",
         "reference_plan": [
           {
@@ -9050,7 +9050,7 @@
           "xsteer_spatial_006"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Place the white mug on the robot's left-hand side on the plate on the robot's right-hand side, past the red mug, centered on it (its center within about 3 cm of the plate's center)."
+        "notes": ""
       },
       {
         "entry_id": "libero-spatial-013-a",
@@ -9073,7 +9073,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Place the cream cheese box flat on the open table straight out from the stove toward the far edge of the table, in line with the stove's center (within about 1 cm sideways), with its center about 34 cm in front of the stove's center (within about 2 cm).",
         "counterfactual_group": "xsteer_spatial_013",
         "reference_plan": [
           {
@@ -9094,7 +9094,7 @@
           "xsteer_spatial_013"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Place the cream cheese box flat on the open table straight out from the stove toward the far edge of the table, in line with the stove's center (within about 1 cm sideways), with its center about 34 cm in front of the stove's center (within about 2 cm).",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -9145,7 +9145,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Place the cream cheese box flat on the open table straight out from the stove toward the far edge of the table, in line with the stove's center (within about 1 cm sideways), with its center about 38 cm in front of the stove's center (within about 2 cm).",
         "counterfactual_group": "xsteer_spatial_013",
         "reference_plan": [
           {
@@ -9166,7 +9166,7 @@
           "xsteer_spatial_013"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Place the cream cheese box flat on the open table straight out from the stove toward the far edge of the table, in line with the stove's center (within about 1 cm sideways), with its center about 38 cm in front of the stove's center (within about 2 cm)."
+        "notes": ""
       },
       {
         "entry_id": "libero-spatial-016-a",
@@ -9189,7 +9189,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Place the cookies flat on the table beside the plate on the wooden cabinet side, level with the plate's center, with the cookies' center about 9.5 cm from the plate's center (within about 1 cm).",
         "counterfactual_group": "xsteer_spatial_016",
         "reference_plan": [
           {
@@ -9210,7 +9210,7 @@
           "xsteer_spatial_016"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Place the cookies flat on the table beside the plate on the wooden cabinet side, level with the plate's center, with the cookies' center about 9.5 cm from the plate's center (within about 1 cm).",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -9261,7 +9261,7 @@
           7,
           9
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Place the cookies flat on the table on the robot's center line (within about 1 cm sideways), with their center about 13 cm closer to the robot than the plate's center (within about 2 cm).",
         "counterfactual_group": "xsteer_spatial_016",
         "reference_plan": [
           {
@@ -9282,7 +9282,7 @@
           "xsteer_spatial_016"
         ],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Place the cookies flat on the table on the robot's center line (within about 1 cm sideways), with their center about 13 cm closer to the robot than the plate's center (within about 2 cm)."
+        "notes": ""
       }
     ]
   }

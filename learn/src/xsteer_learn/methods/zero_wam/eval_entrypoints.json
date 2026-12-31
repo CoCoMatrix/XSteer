@@ -1,0 +1,84 @@
+[
+  {
+    "benchmark": "libero",
+    "platform": "libero",
+    "launch": "benchmarks/libero/eval/run.py",
+    "adapter": "benchmarks/libero/eval/adapter.py",
+    "guide": "benchmarks/libero/eval/README.md",
+    "attn_window": 64,
+    "frame_chunk_size": 1,
+    "action_per_frame": 4,
+    "action": "delta_ee",
+    "observations": [
+      "front",
+      "wrist"
+    ],
+    "implementation": "refactored"
+  },
+  {
+    "benchmark": "robotwin",
+    "platform": "robotwin",
+    "launch": "benchmarks/robotwin/eval/run.py",
+    "adapter": "benchmarks/robotwin/eval/adapter.py",
+    "guide": "benchmarks/robotwin/eval/README.md",
+    "attn_window": 64,
+    "frame_chunk_size": 2,
+    "action_per_frame": 16,
+    "action": "ee",
+    "observations": [
+      "head",
+      "left_wrist",
+      "right_wrist"
+    ],
+    "implementation": "refactored"
+  },
+  {
+    "benchmark": "robodojo",
+    "platform": "robodojo",
+    "launch": "benchmarks/robodojo/eval/run.py",
+    "adapter": "benchmarks/robodojo/eval/adapter.py",
+    "guide": "benchmarks/robodojo/eval/README.md",
+    "attn_window": 64,
+    "frame_chunk_size": 1,
+    "action_per_frame": 4,
+    "action": "joint",
+    "observations": [
+      "head",
+      "left_wrist",
+      "right_wrist"
+    ],
+    "implementation": "refactored"
+  },
+  {
+    "benchmark": "robocasa365",
+    "platform": "robocasa365",
+    "launch": "benchmarks/robocasa365/eval/run.py",
+    "adapter": "benchmarks/robocasa365/eval/adapter.py",
+    "guide": "benchmarks/robocasa365/eval/README.md",
+    "attn_window": 16,
+    "frame_chunk_size": 1,
+    "action_per_frame": 4,
+    "action": "delta_ee",
+    "observations": [
+      "left",
+      "right",
+      "wrist"
+    ],
+    "implementation": "refactored"
+  },
+  {
+    "benchmark": "robocasa_gr1",
+    "platform": "robocasa_gr1",
+    "launch": "benchmarks/robocasa_gr1/eval/run.py",
+    "adapter": "benchmarks/robocasa_gr1/eval/adapter.py",
+    "guide": "benchmarks/robocasa_gr1/eval/README.md",
+    "attn_window": 64,
+    "frame_chunk_size": 2,
+    "action_per_frame": 4,
+    "action": "joint",
+    "observations": [
+      "head"
+    ],
+    "implementation": "contract_port"
+  }
+]

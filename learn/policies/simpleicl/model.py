@@ -123,8 +123,8 @@ class Model(PolicyModel):
             "yes",
         )
         # Text given to the model instead of the observation's instruction (the demo lookup still
-        # uses the observation's instruction), e.g. "Follow the demonstration." for Standard runs
-        # paired with Imitate.
+        # uses the observation's instruction). Imitate entries already carry the Instruct prompt,
+        # so this is only for the generic-prompt ablation (prompt_override=imitate).
         self.prompt_override = str(config.get("prompt_override") or "").strip()
         if self.prompt_override == "imitate":  # --set cannot carry spaces
             self.prompt_override = "Follow the demonstration."

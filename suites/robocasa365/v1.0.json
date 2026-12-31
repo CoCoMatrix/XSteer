@@ -3168,7 +3168,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Pull the top drawer all the way open, then open the doors of the upper cabinet all the way, then push the drawer completely closed.",
         "counterfactual_group": "robocasa_composition_drawer_cabinet_close",
         "reference_plan": [
           {
@@ -3193,7 +3193,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Pull the top drawer all the way open, then open the doors of the upper cabinet all the way, then push the drawer completely closed.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -3250,7 +3250,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Open the doors of the upper cabinet all the way, then pull the top drawer all the way open, then push the drawer completely closed.",
         "counterfactual_group": "robocasa_composition_drawer_cabinet_close",
         "reference_plan": [
           {
@@ -3275,7 +3275,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Open the doors of the upper cabinet all the way, then pull the top drawer all the way open, then push the drawer completely closed."
+        "notes": ""
       },
       {
         "entry_id": "robocasa365-robocasa_composition_cabinet_drawer_close-A",
@@ -3304,7 +3304,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Open the doors of the upper cabinet all the way, then pull the top drawer all the way open, then close the cabinet doors completely. Leave the drawer open.",
         "counterfactual_group": "robocasa_composition_cabinet_drawer_close",
         "reference_plan": [
           {
@@ -3329,7 +3329,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Open the doors of the upper cabinet all the way, then pull the top drawer all the way open, then close the cabinet doors completely. Leave the drawer open.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -3386,7 +3386,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Pull the top drawer all the way open, then open the doors of the upper cabinet all the way, then close the cabinet doors completely. Leave the drawer open.",
         "counterfactual_group": "robocasa_composition_cabinet_drawer_close",
         "reference_plan": [
           {
@@ -3411,7 +3411,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Pull the top drawer all the way open, then open the doors of the upper cabinet all the way, then close the cabinet doors completely. Leave the drawer open."
+        "notes": ""
       },
       {
         "entry_id": "robocasa365-robocasa_composition_faucet_drawer_off-A",
@@ -3440,7 +3440,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Turn on the faucet, then pull the top drawer all the way open, then turn off the faucet. Leave the drawer open.",
         "counterfactual_group": "robocasa_composition_faucet_drawer_off",
         "reference_plan": [
           {
@@ -3465,7 +3465,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Turn on the faucet, then pull the top drawer all the way open, then turn off the faucet. Leave the drawer open.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -3522,7 +3522,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Pull the top drawer all the way open, then turn on the faucet, then turn off the faucet. Leave the drawer open.",
         "counterfactual_group": "robocasa_composition_faucet_drawer_off",
         "reference_plan": [
           {
@@ -3547,7 +3547,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Pull the top drawer all the way open, then turn on the faucet, then turn off the faucet. Leave the drawer open."
+        "notes": ""
       },
       {
         "entry_id": "robocasa365-robocasa_composition_mug_store_drawer-A",
@@ -3576,7 +3576,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Put the mug inside the upper cabinet whose doors are open and move the gripper at least 25 cm away from the mug, then pull the top drawer all the way open, then push it completely closed.",
         "counterfactual_group": "robocasa_composition_mug_store_drawer",
         "reference_plan": [
           {
@@ -3601,7 +3601,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Put the mug inside the upper cabinet whose doors are open and move the gripper at least 25 cm away from the mug, then pull the top drawer all the way open, then push it completely closed.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -3658,7 +3658,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Pull the top drawer all the way open, then put the mug inside the upper cabinet whose doors are open and move the gripper at least 25 cm away from the mug, then push the drawer completely closed.",
         "counterfactual_group": "robocasa_composition_mug_store_drawer",
         "reference_plan": [
           {
@@ -3683,7 +3683,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Pull the top drawer all the way open, then put the mug inside the upper cabinet whose doors are open and move the gripper at least 25 cm away from the mug, then push the drawer completely closed."
+        "notes": ""
       },
       {
         "entry_id": "robocasa365-robocasa_composition_sink_cabinet_faucet-A",
@@ -3712,7 +3712,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Put the bowl from the sink in the tray on the counter and move the gripper at least 25 cm away from the bowl, then open the cabinet doors all the way, then turn on the faucet. Leave the cabinet open.",
         "counterfactual_group": "robocasa_composition_sink_cabinet_faucet",
         "reference_plan": [
           {
@@ -3737,7 +3737,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Put the bowl from the sink in the tray on the counter and move the gripper at least 25 cm away from the bowl, then open the cabinet doors all the way, then turn on the faucet. Leave the cabinet open.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -3794,7 +3794,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Open the cabinet doors all the way, then put the bowl from the sink in the tray on the counter and move the gripper at least 25 cm away from the bowl, then turn on the faucet. Leave the cabinet open.",
         "counterfactual_group": "robocasa_composition_sink_cabinet_faucet",
         "reference_plan": [
           {
@@ -3819,7 +3819,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Open the cabinet doors all the way, then put the bowl from the sink in the tray on the counter and move the gripper at least 25 cm away from the bowl, then turn on the faucet. Leave the cabinet open."
+        "notes": ""
       },
       {
         "entry_id": "robocasa365-PickPlaceCounterToCabinet_motion_raised_mug-A",
@@ -3847,7 +3847,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Pick up the raised mug and put it in the cabinet, then move the gripper at least 25 cm away from the mug.",
         "reference_plan": [
           {
             "subtask": "Complete the requested placement",
@@ -3861,7 +3861,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Pick up the raised mug and put it in the cabinet, then move the gripper at least 25 cm away from the mug.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -3917,7 +3917,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Pick up the mug lying on its side by its handle, pinching the handle between the two fingertip pads, and put it in the cabinet, then move the gripper at least 25 cm away from the mug.",
         "reference_plan": [
           {
             "subtask": "Complete the requested placement",
@@ -3931,7 +3931,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Pick up the mug lying on its side by its handle, pinching the handle between the two fingertip pads, and put it in the cabinet, then move the gripper at least 25 cm away from the mug.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -3987,7 +3987,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Move the bowl around the barrier and put it in the cabinet, then move the gripper at least 25 cm away from the bowl.",
         "reference_plan": [
           {
             "subtask": "Complete the requested placement",
@@ -4001,7 +4001,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Move the bowl around the barrier and put it in the cabinet, then move the gripper at least 25 cm away from the bowl.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -4057,7 +4057,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Move the spoon from the drawer to the counter without touching the rail, then move the gripper at least 25 cm away from the spoon.",
         "reference_plan": [
           {
             "subtask": "Complete the requested placement",
@@ -4071,7 +4071,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Move the spoon from the drawer to the counter without touching the rail, then move the gripper at least 25 cm away from the spoon.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -4127,7 +4127,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Carry the apple around the barrier and put it in the pan on the stove, then move the gripper at least 25 cm away from the apple.",
         "reference_plan": [
           {
             "subtask": "Complete the requested placement",
@@ -4141,7 +4141,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Carry the apple around the barrier and put it in the pan on the stove, then move the gripper at least 25 cm away from the apple.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -4198,7 +4198,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Put the mug in the drawer, then move the gripper at least 25 cm away from the mug.",
         "counterfactual_group": "robocasa_rebind_mug_cabinet_to_drawer",
         "reference_plan": [
           {
@@ -4214,7 +4214,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Put the mug in the drawer, then move the gripper at least 25 cm away from the mug.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -4271,7 +4271,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Put the mug in the cabinet, then move the gripper at least 25 cm away from the mug.",
         "counterfactual_group": "robocasa_rebind_mug_cabinet_to_drawer",
         "reference_plan": [
           {
@@ -4287,7 +4287,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Put the mug in the cabinet, then move the gripper at least 25 cm away from the mug."
+        "notes": ""
       },
       {
         "entry_id": "robocasa365-robocasa_rebind_bowl_cabinet_to_sink-sink",
@@ -4316,7 +4316,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Put the bowl in the sink, then move the gripper at least 25 cm away from the bowl.",
         "counterfactual_group": "robocasa_rebind_bowl_cabinet_to_sink",
         "reference_plan": [
           {
@@ -4332,7 +4332,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Put the bowl in the sink, then move the gripper at least 25 cm away from the bowl.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -4389,7 +4389,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Put the bowl in the cabinet, then move the gripper at least 25 cm away from the bowl.",
         "counterfactual_group": "robocasa_rebind_bowl_cabinet_to_sink",
         "reference_plan": [
           {
@@ -4405,7 +4405,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Put the bowl in the cabinet, then move the gripper at least 25 cm away from the bowl."
+        "notes": ""
       },
       {
         "entry_id": "robocasa365-robocasa_rebind_plate_cabinet_to_microwave-microwave",
@@ -4434,7 +4434,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Put the plate in the microwave, then move the gripper at least 25 cm away from the plate.",
         "counterfactual_group": "robocasa_rebind_plate_cabinet_to_microwave",
         "reference_plan": [
           {
@@ -4450,7 +4450,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Put the plate in the microwave, then move the gripper at least 25 cm away from the plate.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -4507,7 +4507,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Put the plate in the cabinet, then move the gripper at least 25 cm away from the plate.",
         "counterfactual_group": "robocasa_rebind_plate_cabinet_to_microwave",
         "reference_plan": [
           {
@@ -4523,7 +4523,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Put the plate in the cabinet, then move the gripper at least 25 cm away from the plate."
+        "notes": ""
       },
       {
         "entry_id": "robocasa365-robocasa_rebind_pan_stove_to_sink-sink",
@@ -4552,7 +4552,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Put the apple in the pan in the sink, then move the gripper at least 25 cm away from the apple.",
         "counterfactual_group": "robocasa_rebind_pan_stove_to_sink",
         "reference_plan": [
           {
@@ -4568,7 +4568,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Put the apple in the pan in the sink, then move the gripper at least 25 cm away from the apple.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -4625,7 +4625,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Put the apple in the pan on the stove, then move the gripper at least 25 cm away from the apple.",
         "counterfactual_group": "robocasa_rebind_pan_stove_to_sink",
         "reference_plan": [
           {
@@ -4641,7 +4641,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Put the apple in the pan on the stove, then move the gripper at least 25 cm away from the apple."
+        "notes": ""
       },
       {
         "entry_id": "robocasa365-robocasa_rebind_mug_coffee_to_cabinet-cab",
@@ -4670,7 +4670,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Put the mug in the cabinet, then move the gripper at least 25 cm away from the mug.",
         "counterfactual_group": "robocasa_rebind_mug_coffee_to_cabinet",
         "reference_plan": [
           {
@@ -4686,7 +4686,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Put the mug in the cabinet, then move the gripper at least 25 cm away from the mug.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -4743,7 +4743,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Put the mug under the coffee machine dispenser, then move the gripper at least 25 cm away from the mug.",
         "counterfactual_group": "robocasa_rebind_mug_coffee_to_cabinet",
         "reference_plan": [
           {
@@ -4759,7 +4759,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Put the mug under the coffee machine dispenser, then move the gripper at least 25 cm away from the mug."
+        "notes": ""
       },
       {
         "entry_id": "robocasa365-spatial-left-mug",
@@ -4783,7 +4783,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Put the left mug in the cabinet, then move the gripper at least 25 cm away from the mug.",
         "counterfactual_group": "robocasa365-two-mugs",
         "reference_plan": [
           {
@@ -4809,7 +4809,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Put the left mug in the cabinet, then move the gripper at least 25 cm away from the mug.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -4861,7 +4861,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Put the right mug in the cabinet, then move the gripper at least 25 cm away from the mug.",
         "counterfactual_group": "robocasa365-two-mugs",
         "reference_plan": [
           {
@@ -4887,7 +4887,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Put the right mug in the cabinet, then move the gripper at least 25 cm away from the mug."
+        "notes": ""
       },
       {
         "entry_id": "robocasa365-PickPlaceCounterToCabinet_spatial_two_mugs_left_right-left",
@@ -4916,7 +4916,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Put the left mug in the cabinet, then move the gripper at least 25 cm away from the mug.",
         "counterfactual_group": "PickPlaceCounterToCabinet_spatial_two_mugs_left_right",
         "reference_plan": [
           {
@@ -4932,7 +4932,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Put the left mug in the cabinet, then move the gripper at least 25 cm away from the mug.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -4989,7 +4989,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Put the right mug in the cabinet, then move the gripper at least 25 cm away from the mug.",
         "counterfactual_group": "PickPlaceCounterToCabinet_spatial_two_mugs_left_right",
         "reference_plan": [
           {
@@ -5005,7 +5005,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Put the right mug in the cabinet, then move the gripper at least 25 cm away from the mug."
+        "notes": ""
       },
       {
         "entry_id": "robocasa365-PickPlaceCounterToCabinet_spatial_three_bowls_middle-middle",
@@ -5034,7 +5034,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Put the middle bowl in the cabinet, then move the gripper at least 25 cm away from the bowl.",
         "counterfactual_group": "PickPlaceCounterToCabinet_spatial_three_bowls_middle",
         "reference_plan": [
           {
@@ -5050,7 +5050,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Put the middle bowl in the cabinet, then move the gripper at least 25 cm away from the bowl.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -5107,7 +5107,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Put the leftmost bowl in the cabinet, then move the gripper at least 25 cm away from the bowl.",
         "counterfactual_group": "PickPlaceCounterToCabinet_spatial_three_bowls_middle",
         "reference_plan": [
           {
@@ -5123,7 +5123,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Put the leftmost bowl in the cabinet, then move the gripper at least 25 cm away from the bowl."
+        "notes": ""
       },
       {
         "entry_id": "robocasa365-PickPlaceSinkToCounter_spatial_two_apples_front_back-near",
@@ -5152,7 +5152,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Take the nearer apple from the sink and put it on the receiving plate on the counter, then move the gripper at least 25 cm away from the apple.",
         "counterfactual_group": "PickPlaceSinkToCounter_spatial_two_apples_front_back",
         "reference_plan": [
           {
@@ -5168,7 +5168,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Take the nearer apple from the sink and put it on the receiving plate on the counter, then move the gripper at least 25 cm away from the apple.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -5225,7 +5225,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Take the farther apple from the sink and put it on the receiving plate on the counter, then move the gripper at least 25 cm away from the apple.",
         "counterfactual_group": "PickPlaceSinkToCounter_spatial_two_apples_front_back",
         "reference_plan": [
           {
@@ -5241,7 +5241,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Take the farther apple from the sink and put it on the receiving plate on the counter, then move the gripper at least 25 cm away from the apple."
+        "notes": ""
       },
       {
         "entry_id": "robocasa365-PickPlaceDrawerToCounter_spatial_two_spoons_left_right-left",
@@ -5270,7 +5270,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Move the left spoon from the drawer to the counter, then move the gripper at least 25 cm away from the spoon.",
         "counterfactual_group": "PickPlaceDrawerToCounter_spatial_two_spoons_left_right",
         "reference_plan": [
           {
@@ -5286,7 +5286,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Move the left spoon from the drawer to the counter, then move the gripper at least 25 cm away from the spoon.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -5343,7 +5343,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Move the right spoon from the drawer to the counter, then move the gripper at least 25 cm away from the spoon.",
         "counterfactual_group": "PickPlaceDrawerToCounter_spatial_two_spoons_left_right",
         "reference_plan": [
           {
@@ -5359,7 +5359,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Move the right spoon from the drawer to the counter, then move the gripper at least 25 cm away from the spoon."
+        "notes": ""
       },
       {
         "entry_id": "robocasa365-PickPlaceSinkToCounter_spatial_unnamed_counter_region-between",
@@ -5388,7 +5388,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Take the mug from the sink and put it in a receiving tray on the counter between the plate and the bowl, then move the gripper at least 25 cm away from the mug.",
         "counterfactual_group": "PickPlaceSinkToCounter_spatial_unnamed_counter_region",
         "reference_plan": [
           {
@@ -5404,7 +5404,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Take the mug from the sink and put it in a receiving tray on the counter between the plate and the bowl, then move the gripper at least 25 cm away from the mug.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -5461,7 +5461,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Take the mug from the sink and put it in a receiving tray on the counter just to the left of the plate, then move the gripper at least 25 cm away from the mug.",
         "counterfactual_group": "PickPlaceSinkToCounter_spatial_unnamed_counter_region",
         "reference_plan": [
           {
@@ -5477,7 +5477,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Take the mug from the sink and put it in a receiving tray on the counter just to the left of the plate, then move the gripper at least 25 cm away from the mug."
+        "notes": ""
       }
     ],
     "imitate_human": [
@@ -5508,7 +5508,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Pull the top drawer all the way open, then open the doors of the upper cabinet all the way, then push the drawer completely closed.",
         "counterfactual_group": "robocasa_composition_drawer_cabinet_close",
         "reference_plan": [
           {
@@ -5533,7 +5533,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Pull the top drawer all the way open, then open the doors of the upper cabinet all the way, then push the drawer completely closed.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -5590,7 +5590,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Open the doors of the upper cabinet all the way, then pull the top drawer all the way open, then push the drawer completely closed.",
         "counterfactual_group": "robocasa_composition_drawer_cabinet_close",
         "reference_plan": [
           {
@@ -5615,7 +5615,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Open the doors of the upper cabinet all the way, then pull the top drawer all the way open, then push the drawer completely closed."
+        "notes": ""
       },
       {
         "entry_id": "robocasa365-robocasa_composition_cabinet_drawer_close-A",
@@ -5644,7 +5644,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Open the doors of the upper cabinet all the way, then pull the top drawer all the way open, then close the cabinet doors completely. Leave the drawer open.",
         "counterfactual_group": "robocasa_composition_cabinet_drawer_close",
         "reference_plan": [
           {
@@ -5669,7 +5669,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Open the doors of the upper cabinet all the way, then pull the top drawer all the way open, then close the cabinet doors completely. Leave the drawer open.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -5726,7 +5726,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Pull the top drawer all the way open, then open the doors of the upper cabinet all the way, then close the cabinet doors completely. Leave the drawer open.",
         "counterfactual_group": "robocasa_composition_cabinet_drawer_close",
         "reference_plan": [
           {
@@ -5751,7 +5751,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Pull the top drawer all the way open, then open the doors of the upper cabinet all the way, then close the cabinet doors completely. Leave the drawer open."
+        "notes": ""
       },
       {
         "entry_id": "robocasa365-robocasa_composition_faucet_drawer_off-A",
@@ -5780,7 +5780,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Turn on the faucet, then pull the top drawer all the way open, then turn off the faucet. Leave the drawer open.",
         "counterfactual_group": "robocasa_composition_faucet_drawer_off",
         "reference_plan": [
           {
@@ -5805,7 +5805,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Turn on the faucet, then pull the top drawer all the way open, then turn off the faucet. Leave the drawer open.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -5862,7 +5862,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Pull the top drawer all the way open, then turn on the faucet, then turn off the faucet. Leave the drawer open.",
         "counterfactual_group": "robocasa_composition_faucet_drawer_off",
         "reference_plan": [
           {
@@ -5887,7 +5887,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Pull the top drawer all the way open, then turn on the faucet, then turn off the faucet. Leave the drawer open."
+        "notes": ""
       },
       {
         "entry_id": "robocasa365-robocasa_composition_mug_store_drawer-A",
@@ -5916,7 +5916,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Put the mug inside the upper cabinet whose doors are open and move the gripper at least 25 cm away from the mug, then pull the top drawer all the way open, then push it completely closed.",
         "counterfactual_group": "robocasa_composition_mug_store_drawer",
         "reference_plan": [
           {
@@ -5941,7 +5941,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Put the mug inside the upper cabinet whose doors are open and move the gripper at least 25 cm away from the mug, then pull the top drawer all the way open, then push it completely closed.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -5998,7 +5998,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Pull the top drawer all the way open, then put the mug inside the upper cabinet whose doors are open and move the gripper at least 25 cm away from the mug, then push the drawer completely closed.",
         "counterfactual_group": "robocasa_composition_mug_store_drawer",
         "reference_plan": [
           {
@@ -6023,7 +6023,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Pull the top drawer all the way open, then put the mug inside the upper cabinet whose doors are open and move the gripper at least 25 cm away from the mug, then push the drawer completely closed."
+        "notes": ""
       },
       {
         "entry_id": "robocasa365-robocasa_composition_sink_cabinet_faucet-A",
@@ -6052,7 +6052,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Put the bowl from the sink in the tray on the counter and move the gripper at least 25 cm away from the bowl, then open the cabinet doors all the way, then turn on the faucet. Leave the cabinet open.",
         "counterfactual_group": "robocasa_composition_sink_cabinet_faucet",
         "reference_plan": [
           {
@@ -6077,7 +6077,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Put the bowl from the sink in the tray on the counter and move the gripper at least 25 cm away from the bowl, then open the cabinet doors all the way, then turn on the faucet. Leave the cabinet open.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -6134,7 +6134,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Open the cabinet doors all the way, then put the bowl from the sink in the tray on the counter and move the gripper at least 25 cm away from the bowl, then turn on the faucet. Leave the cabinet open.",
         "counterfactual_group": "robocasa_composition_sink_cabinet_faucet",
         "reference_plan": [
           {
@@ -6159,7 +6159,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Open the cabinet doors all the way, then put the bowl from the sink in the tray on the counter and move the gripper at least 25 cm away from the bowl, then turn on the faucet. Leave the cabinet open."
+        "notes": ""
       },
       {
         "entry_id": "robocasa365-PickPlaceCounterToCabinet_motion_raised_mug-A",
@@ -6187,7 +6187,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Pick up the raised mug and put it in the cabinet, then move the gripper at least 25 cm away from the mug.",
         "reference_plan": [
           {
             "subtask": "Complete the requested placement",
@@ -6201,7 +6201,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Pick up the raised mug and put it in the cabinet, then move the gripper at least 25 cm away from the mug.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -6257,7 +6257,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Pick up the mug lying on its side by its handle, pinching the handle between the two fingertip pads, and put it in the cabinet, then move the gripper at least 25 cm away from the mug.",
         "reference_plan": [
           {
             "subtask": "Complete the requested placement",
@@ -6271,7 +6271,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Pick up the mug lying on its side by its handle, pinching the handle between the two fingertip pads, and put it in the cabinet, then move the gripper at least 25 cm away from the mug.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -6327,7 +6327,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Move the bowl around the barrier and put it in the cabinet, then move the gripper at least 25 cm away from the bowl.",
         "reference_plan": [
           {
             "subtask": "Complete the requested placement",
@@ -6341,7 +6341,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Move the bowl around the barrier and put it in the cabinet, then move the gripper at least 25 cm away from the bowl.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -6397,7 +6397,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Move the spoon from the drawer to the counter without touching the rail, then move the gripper at least 25 cm away from the spoon.",
         "reference_plan": [
           {
             "subtask": "Complete the requested placement",
@@ -6411,7 +6411,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Move the spoon from the drawer to the counter without touching the rail, then move the gripper at least 25 cm away from the spoon.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -6467,7 +6467,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Carry the apple around the barrier and put it in the pan on the stove, then move the gripper at least 25 cm away from the apple.",
         "reference_plan": [
           {
             "subtask": "Complete the requested placement",
@@ -6481,7 +6481,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Carry the apple around the barrier and put it in the pan on the stove, then move the gripper at least 25 cm away from the apple.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -6538,7 +6538,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Put the mug in the drawer, then move the gripper at least 25 cm away from the mug.",
         "counterfactual_group": "robocasa_rebind_mug_cabinet_to_drawer",
         "reference_plan": [
           {
@@ -6554,7 +6554,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Put the mug in the drawer, then move the gripper at least 25 cm away from the mug.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -6611,7 +6611,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Put the mug in the cabinet, then move the gripper at least 25 cm away from the mug.",
         "counterfactual_group": "robocasa_rebind_mug_cabinet_to_drawer",
         "reference_plan": [
           {
@@ -6627,7 +6627,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Put the mug in the cabinet, then move the gripper at least 25 cm away from the mug."
+        "notes": ""
       },
       {
         "entry_id": "robocasa365-robocasa_rebind_bowl_cabinet_to_sink-sink",
@@ -6656,7 +6656,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Put the bowl in the sink, then move the gripper at least 25 cm away from the bowl.",
         "counterfactual_group": "robocasa_rebind_bowl_cabinet_to_sink",
         "reference_plan": [
           {
@@ -6672,7 +6672,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Put the bowl in the sink, then move the gripper at least 25 cm away from the bowl.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -6729,7 +6729,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Put the bowl in the cabinet, then move the gripper at least 25 cm away from the bowl.",
         "counterfactual_group": "robocasa_rebind_bowl_cabinet_to_sink",
         "reference_plan": [
           {
@@ -6745,7 +6745,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Put the bowl in the cabinet, then move the gripper at least 25 cm away from the bowl."
+        "notes": ""
       },
       {
         "entry_id": "robocasa365-robocasa_rebind_plate_cabinet_to_microwave-microwave",
@@ -6774,7 +6774,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Put the plate in the microwave, then move the gripper at least 25 cm away from the plate.",
         "counterfactual_group": "robocasa_rebind_plate_cabinet_to_microwave",
         "reference_plan": [
           {
@@ -6790,7 +6790,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Put the plate in the microwave, then move the gripper at least 25 cm away from the plate.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -6847,7 +6847,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Put the plate in the cabinet, then move the gripper at least 25 cm away from the plate.",
         "counterfactual_group": "robocasa_rebind_plate_cabinet_to_microwave",
         "reference_plan": [
           {
@@ -6863,7 +6863,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Put the plate in the cabinet, then move the gripper at least 25 cm away from the plate."
+        "notes": ""
       },
       {
         "entry_id": "robocasa365-robocasa_rebind_pan_stove_to_sink-sink",
@@ -6892,7 +6892,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Put the apple in the pan in the sink, then move the gripper at least 25 cm away from the apple.",
         "counterfactual_group": "robocasa_rebind_pan_stove_to_sink",
         "reference_plan": [
           {
@@ -6908,7 +6908,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Put the apple in the pan in the sink, then move the gripper at least 25 cm away from the apple.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -6965,7 +6965,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Put the apple in the pan on the stove, then move the gripper at least 25 cm away from the apple.",
         "counterfactual_group": "robocasa_rebind_pan_stove_to_sink",
         "reference_plan": [
           {
@@ -6981,7 +6981,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Put the apple in the pan on the stove, then move the gripper at least 25 cm away from the apple."
+        "notes": ""
       },
       {
         "entry_id": "robocasa365-robocasa_rebind_mug_coffee_to_cabinet-cab",
@@ -7010,7 +7010,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Put the mug in the cabinet, then move the gripper at least 25 cm away from the mug.",
         "counterfactual_group": "robocasa_rebind_mug_coffee_to_cabinet",
         "reference_plan": [
           {
@@ -7026,7 +7026,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Put the mug in the cabinet, then move the gripper at least 25 cm away from the mug.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -7083,7 +7083,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Put the mug under the coffee machine dispenser, then move the gripper at least 25 cm away from the mug.",
         "counterfactual_group": "robocasa_rebind_mug_coffee_to_cabinet",
         "reference_plan": [
           {
@@ -7099,7 +7099,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Put the mug under the coffee machine dispenser, then move the gripper at least 25 cm away from the mug."
+        "notes": ""
       },
       {
         "entry_id": "robocasa365-spatial-left-mug",
@@ -7123,7 +7123,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Put the left mug in the cabinet, then move the gripper at least 25 cm away from the mug.",
         "counterfactual_group": "robocasa365-two-mugs",
         "reference_plan": [
           {
@@ -7149,7 +7149,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Put the left mug in the cabinet, then move the gripper at least 25 cm away from the mug.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -7201,7 +7201,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Put the right mug in the cabinet, then move the gripper at least 25 cm away from the mug.",
         "counterfactual_group": "robocasa365-two-mugs",
         "reference_plan": [
           {
@@ -7227,7 +7227,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Put the right mug in the cabinet, then move the gripper at least 25 cm away from the mug."
+        "notes": ""
       },
       {
         "entry_id": "robocasa365-PickPlaceCounterToCabinet_spatial_two_mugs_left_right-left",
@@ -7256,7 +7256,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Put the left mug in the cabinet, then move the gripper at least 25 cm away from the mug.",
         "counterfactual_group": "PickPlaceCounterToCabinet_spatial_two_mugs_left_right",
         "reference_plan": [
           {
@@ -7272,7 +7272,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Put the left mug in the cabinet, then move the gripper at least 25 cm away from the mug.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -7329,7 +7329,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Put the right mug in the cabinet, then move the gripper at least 25 cm away from the mug.",
         "counterfactual_group": "PickPlaceCounterToCabinet_spatial_two_mugs_left_right",
         "reference_plan": [
           {
@@ -7345,7 +7345,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Put the right mug in the cabinet, then move the gripper at least 25 cm away from the mug."
+        "notes": ""
       },
       {
         "entry_id": "robocasa365-PickPlaceCounterToCabinet_spatial_three_bowls_middle-middle",
@@ -7374,7 +7374,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Put the middle bowl in the cabinet, then move the gripper at least 25 cm away from the bowl.",
         "counterfactual_group": "PickPlaceCounterToCabinet_spatial_three_bowls_middle",
         "reference_plan": [
           {
@@ -7390,7 +7390,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Put the middle bowl in the cabinet, then move the gripper at least 25 cm away from the bowl.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -7447,7 +7447,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Put the leftmost bowl in the cabinet, then move the gripper at least 25 cm away from the bowl.",
         "counterfactual_group": "PickPlaceCounterToCabinet_spatial_three_bowls_middle",
         "reference_plan": [
           {
@@ -7463,7 +7463,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Put the leftmost bowl in the cabinet, then move the gripper at least 25 cm away from the bowl."
+        "notes": ""
       },
       {
         "entry_id": "robocasa365-PickPlaceSinkToCounter_spatial_two_apples_front_back-near",
@@ -7492,7 +7492,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Take the nearer apple from the sink and put it on the receiving plate on the counter, then move the gripper at least 25 cm away from the apple.",
         "counterfactual_group": "PickPlaceSinkToCounter_spatial_two_apples_front_back",
         "reference_plan": [
           {
@@ -7508,7 +7508,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Take the nearer apple from the sink and put it on the receiving plate on the counter, then move the gripper at least 25 cm away from the apple.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -7565,7 +7565,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Take the farther apple from the sink and put it on the receiving plate on the counter, then move the gripper at least 25 cm away from the apple.",
         "counterfactual_group": "PickPlaceSinkToCounter_spatial_two_apples_front_back",
         "reference_plan": [
           {
@@ -7581,7 +7581,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Take the farther apple from the sink and put it on the receiving plate on the counter, then move the gripper at least 25 cm away from the apple."
+        "notes": ""
       },
       {
         "entry_id": "robocasa365-PickPlaceDrawerToCounter_spatial_two_spoons_left_right-left",
@@ -7610,7 +7610,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Move the left spoon from the drawer to the counter, then move the gripper at least 25 cm away from the spoon.",
         "counterfactual_group": "PickPlaceDrawerToCounter_spatial_two_spoons_left_right",
         "reference_plan": [
           {
@@ -7626,7 +7626,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Move the left spoon from the drawer to the counter, then move the gripper at least 25 cm away from the spoon.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -7683,7 +7683,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Move the right spoon from the drawer to the counter, then move the gripper at least 25 cm away from the spoon.",
         "counterfactual_group": "PickPlaceDrawerToCounter_spatial_two_spoons_left_right",
         "reference_plan": [
           {
@@ -7699,7 +7699,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Move the right spoon from the drawer to the counter, then move the gripper at least 25 cm away from the spoon."
+        "notes": ""
       },
       {
         "entry_id": "robocasa365-PickPlaceSinkToCounter_spatial_unnamed_counter_region-between",
@@ -7728,7 +7728,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Take the mug from the sink and put it in a receiving tray on the counter between the plate and the bowl, then move the gripper at least 25 cm away from the mug.",
         "counterfactual_group": "PickPlaceSinkToCounter_spatial_unnamed_counter_region",
         "reference_plan": [
           {
@@ -7744,7 +7744,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Take the mug from the sink and put it in a receiving tray on the counter between the plate and the bowl, then move the gripper at least 25 cm away from the mug.",
+        "notes": "",
         "eval_seeds": [
           0,
           1,
@@ -7801,7 +7801,7 @@
           3,
           4
         ],
-        "instruction": "Follow the demonstration.",
+        "instruction": "Take the mug from the sink and put it in a receiving tray on the counter just to the left of the plate, then move the gripper at least 25 cm away from the mug.",
         "counterfactual_group": "PickPlaceSinkToCounter_spatial_unnamed_counter_region",
         "reference_plan": [
           {
@@ -7817,7 +7817,7 @@
         },
         "heldout_tasks": [],
         "acceptance": "accepted",
-        "notes": "Instruct instruction: Take the mug from the sink and put it in a receiving tray on the counter just to the left of the plate, then move the gripper at least 25 cm away from the mug."
+        "notes": ""
       }
     ],
     "iterate": [

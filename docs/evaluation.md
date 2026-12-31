@@ -59,7 +59,7 @@ class Model(PolicyModel):
 ```
 
 **Observation `obs`** (`xsteer-obs/1`):
-- `instruction`: the task instruction or a generic prompt for Imitate.
+- `instruction`: the task instruction. Imitate entries use the same instruction as the Instruct track.
 - `demo`: demonstration metadata for Imitate, otherwise `None`.
 - `images`: `{"head" | "left_wrist" | "right_wrist" ...: H×W×3 uint8 RGB}`;
 - `state`: `<arm>_joint_pos`, `<arm>_gripper` (opening from 0 to 1, 1 is fully open), `<arm>_ee_pose` (xyz + wxyz);

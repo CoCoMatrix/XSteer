@@ -232,7 +232,7 @@ and planner integration.
 | π0.5 and VPP2 | [Run pretrained policies](learn/policies/README.md) or [fine-tune π0.5](learn/src/xsteer_learn/methods/pi05_openpi/README.md) with text or visual cues. |
 | Planner + executor | [Connect a vision-language planner](learn/src/xsteer_learn/methods/planexec/README.md) to LingBot-VA or OpenWAM. |
 | SimpleICL | [Condition a policy on a demonstration video](learn/src/xsteer_learn/methods/simpleicl/README.md). |
-| Zero-WAM | [Train with platform-specific adapters](learn/src/xsteer_learn/methods/zero_wam/README.md). |
+| Zero-WAM | [Train and evaluate with platform-specific adapters](learn/src/xsteer_learn/methods/zero_wam/README.md). |
 | Iterate | [Give a frozen policy its previous attempt](learn/docs/iterate.md) and compare against control conditions. |
 
 See [XSteer Learn](learn/README.md) for training recipes and a [dual-arm Piper example](learn/examples/real_robot/README.md).

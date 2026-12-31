@@ -1,4 +1,4 @@
-"""The Imitate tracks reuse the Instruct track with a demo and a generic prompt."""
+"""The Imitate tracks reuse the Instruct track, instruction included, and add a demo."""
 
 from pathlib import Path
 
@@ -28,7 +28,8 @@ def test_imitate_mirrors_instruct():
     for e in imitate.entries:
         src = instruct[e.entry_id]
         assert e.track is Track.IMITATE and e.split is SPLITS[src.split.value]
-        assert e.instruction == "Follow the demonstration."
+        assert e.instruction == src.instruction
+        assert e.notes == src.notes
         assert e.demo is not None and e.demo.uri.endswith(f"/{dataset_name(e.entry_id)}.mp4")
 
 
@@ -40,12 +41,12 @@ def test_imitate_covers_every_platform_with_robot_and_human_demos():
         assert {e.demo.source.value for e in robot.entries} == {"self"}
         assert {e.demo.source.value for e in human.entries} == {"human"}
         # The human video is made from the robot one: same entries (minus a missing video), same
-        # recording seed and the generic prompt.
+        # recording seed and the Instruct instruction.
         by_id = {e.entry_id: e for e in robot.entries}
         assert {e.entry_id for e in human.entries} <= set(by_id)
         for e in human.entries:
             assert e.demo.source_seed == by_id[e.entry_id].demo.source_seed
-            assert e.instruction == by_id[e.entry_id].instruction == "Follow the demonstration."
+            assert e.instruction == by_id[e.entry_id].instruction
 
 
 def test_imitate_demos_are_never_recorded_on_an_evaluation_seed():
